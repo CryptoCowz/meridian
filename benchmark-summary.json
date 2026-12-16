@@ -1,0 +1,206 @@
+{
+  "version": "2026-12-15-synthetic-v1",
+  "disclaimer": "Illustrative synthetic closed-matter cohort. Not measured market data, not billing evidence, not legal advice.",
+  "records_total": 34,
+  "default": {
+    "matched_ids": [
+      "NY-SB-001",
+      "NY-SB-002",
+      "NY-SB-003",
+      "NY-SB-004",
+      "NY-SB-005",
+      "NY-SB-006",
+      "NY-SB-007",
+      "NY-SB-008",
+      "NY-SB-009",
+      "NY-SB-010",
+      "NY-SB-011",
+      "NY-SB-012",
+      "NY-SB-013",
+      "NY-SB-014",
+      "NY-SB-015",
+      "NY-SB-016",
+      "NY-SB-017",
+      "NY-SB-018",
+      "NY-SB-019",
+      "NY-SB-020",
+      "NY-SB-021",
+      "NY-SB-022",
+      "NY-SB-023",
+      "NY-SB-024"
+    ],
+    "n": 24,
+    "excluded_open": 3,
+    "excluded_outlier_ids": [
+      "NY-SB-025",
+      "NY-SB-026"
+    ],
+    "excluded_outside": 5,
+    "median_k": 455.0,
+    "p25_k": 387.0,
+    "p75_k": 506.25,
+    "iqr_k": 118.75,
+    "lower_fence": 214.625,
+    "upper_fence": 689.625,
+    "p83": 83,
+    "p70": 70,
+    "p83_ci95": [
+      65.0,
+      96.0
+    ],
+    "p70_ci95": [
+      52.0,
+      87.0
+    ],
+    "median_ci95": [
+      401.0,
+      497.0
+    ],
+    "delta512": 12.5,
+    "delta498": 9.5,
+    "matching": {
+      "jurisdiction": "NY",
+      "matter_type": "Series B preferred financing",
+      "agreement": "SPA",
+      "fee_bucket": "250-750",
+      "include_outliers": false
+    },
+    "bootstrap_draws": 3000,
+    "source": "SYNTHETIC",
+    "provisional": true
+  },
+  "all_jurisdictions": {
+    "matched_ids": [
+      "NY-SB-001",
+      "NY-SB-002",
+      "NY-SB-003",
+      "NY-SB-004",
+      "NY-SB-005",
+      "NY-SB-006",
+      "NY-SB-007",
+      "NY-SB-008",
+      "NY-SB-009",
+      "NY-SB-010",
+      "NY-SB-011",
+      "NY-SB-012",
+      "NY-SB-013",
+      "NY-SB-014",
+      "NY-SB-015",
+      "NY-SB-016",
+      "NY-SB-017",
+      "NY-SB-018",
+      "NY-SB-019",
+      "NY-SB-020",
+      "NY-SB-021",
+      "NY-SB-022",
+      "NY-SB-023",
+      "NY-SB-024",
+      "EX-030"
+    ],
+    "n": 25,
+    "excluded_open": 3,
+    "excluded_outlier_ids": [
+      "NY-SB-025",
+      "NY-SB-026"
+    ],
+    "excluded_outside": 4,
+    "median_k": 455,
+    "p25_k": 390.0,
+    "p75_k": 505.0,
+    "iqr_k": 115.5,
+    "lower_fence": 222.25,
+    "upper_fence": 684.25,
+    "p83": 83,
+    "p70": 71,
+    "p83_ci95": [
+      67.0,
+      96.0
+    ],
+    "p70_ci95": [
+      50.0,
+      88.0
+    ],
+    "median_ci95": [
+      401.0,
+      498.0
+    ],
+    "delta512": 12.5,
+    "delta498": 9.5,
+    "matching": {
+      "jurisdiction": "ALL",
+      "matter_type": "Series B preferred financing",
+      "agreement": "SPA",
+      "fee_bucket": "250-750",
+      "include_outliers": false
+    },
+    "bootstrap_draws": 3000,
+    "source": "SYNTHETIC",
+    "provisional": true
+  },
+  "include_outliers": {
+    "matched_ids": [
+      "NY-SB-001",
+      "NY-SB-002",
+      "NY-SB-003",
+      "NY-SB-004",
+      "NY-SB-005",
+      "NY-SB-006",
+      "NY-SB-007",
+      "NY-SB-008",
+      "NY-SB-009",
+      "NY-SB-010",
+      "NY-SB-011",
+      "NY-SB-012",
+      "NY-SB-013",
+      "NY-SB-014",
+      "NY-SB-015",
+      "NY-SB-016",
+      "NY-SB-017",
+      "NY-SB-018",
+      "NY-SB-019",
+      "NY-SB-020",
+      "NY-SB-021",
+      "NY-SB-022",
+      "NY-SB-023",
+      "NY-SB-024",
+      "NY-SB-025",
+      "NY-SB-026"
+    ],
+    "n": 26,
+    "excluded_open": 3,
+    "excluded_outlier_ids": [],
+    "excluded_outside": 5,
+    "median_k": 466.5,
+    "p25_k": 392.75,
+    "p75_k": 511.5,
+    "iqr_k": 118.75,
+    "lower_fence": 214.625,
+    "upper_fence": 689.625,
+    "p83": 76,
+    "p70": 64,
+    "p83_ci95": [
+      60.0,
+      92.0
+    ],
+    "p70_ci95": [
+      44.0,
+      84.0
+    ],
+    "median_ci95": [
+      407.0,
+      505.0
+    ],
+    "delta512": 9.8,
+    "delta498": 6.8,
+    "matching": {
+      "jurisdiction": "NY",
+      "matter_type": "Series B preferred financing",
+      "agreement": "SPA",
+      "fee_bucket": "250-750",
+      "include_outliers": true
+    },
+    "bootstrap_draws": 3000,
+    "source": "SYNTHETIC",
+    "provisional": true
+  }
+}

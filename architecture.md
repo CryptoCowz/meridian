@@ -1,0 +1,46 @@
+# Meridian prototype architecture
+
+## Runtime
+
+Serve the verified standalone HTML/JavaScript application with Python's standard-library HTTP server on port 3000. Use no database, model API, authentication service, live legal-system connector or external runtime dependencies. The server only provides static assets and the route manifest; all application decisions are local synthetic demonstrations.
+
+The entry point is `index.html`, an unchanged functional port of the verified `meridian-flow.html`. Keep the existing readable `demo.js`, `document.js`, `production.js`, benchmark datasets, fonts and CSS. Keep `test-final.py` and `build_benchmark.py` as the regression and reproducibility utilities.
+
+## Serving and delivery
+
+- Serve `/` and the four in-page screens through one HTML entry; keep navigation in the existing client-side state.
+- Serve `public/manus-routes.json` at `/manus-routes.json` with HTTP 200 JSON.
+- Serve `/health` with HTTP 200 for preview readiness checks.
+- Use relative asset URLs and locally bundled fonts; do not build URLs from the proxy host.
+- Do not add X-Frame-Options or restrictive frame-ancestors headers.
+- Declare a no-build static output for publishing; use `python3 server.py` for the managed preview command.
+- Do not enable auto-publishing. Save a checkpoint only; no publication is requested.
+
+## Data and security boundaries
+
+The existing demo uses localStorage keys `meridian.matter.v1` and `meridian.production.v1`. These are local user-controlled demo stores, not durable production evidence. `?render=1` ignores persisted state and suppresses writes while retaining document interactions.
+
+The six adapters, three boundary tests, source excerpts, signatures, board approval, messages, answer templates, checksummed audit and cohort statistics are local fixtures or synthetic data. Preserve these boundaries in the interface and README. Do not relabel fixture permissions as server-side authorization or citation drawer navigation as canonical evidence resolution.
+
+The application has no server permission enforcement, live source retrieval, external signatures, real model calls, real market fees or signed WORM receipts. The citation/access specification remains a proposal, not a backend implemented by this prototype.
+
+## Existing design direction
+
+Keep the approved near-black launch-control interface, restrained cyan/amber/green telemetry, thin rules, document-first paper center, readable serif agreement typography and locally bundled Inter / IBM Plex Mono / Source Serif 4. Preserve the calm three-zone structure: matter state left, document/work in the center and exceptions/inspection right. Do not add decorative starfields, animations or generic hero imagery.
+
+- **Design movement:** Operational telemetry translated into readable legal-document control; derived from SpaceX broadcast interfaces, not a visual clone.
+- **Core principles:** State before documents; consequence before chronology; explain why; the same truth through internal and client-safe lenses.
+- **Color philosophy:** Near-black reduces operational noise; cyan is navigation, green/amber express a named economic state, blue means HOLD, red means true denial/NO-GO.
+- **Layout paradigm:** Fixed thin-header workspace with a document body, source outline and contextual inspector; four in-page stages share state rather than isolated dashboard cards.
+- **Signature elements:** Telemetry header, the upper-right economics capsule, and a clause-linked material drawer with back navigation.
+- **Interaction philosophy:** Human approval and explicit state changes; no autonomous external action or hidden data writes.
+- **Animation:** Existing restrained 120–180ms state transitions only. Honor the existing render mode and preserve the calm default.
+- **Typography:** Inter for interface labels, IBM Plex Mono for telemetry/receipts, Source Serif 4 for the agreement. Keep paper readable and status text paired with color.
+- **Brand essence:** A calm matter-operations layer for legal teams that already use a DMS. Precise, candid and attentive.
+- **Brand voice:** Operational and specific: “Core decisions complete; production controls block GO.” / “Synthetic cohort · not measured market fees.”
+- **Wordmark/logo:** MERIDIAN, with a compact vertical-rule/horizontal-tick mark; existing cyan is the signature color.
+- **Signature brand color:** `#6ADCF7`.
+
+## Persistent project checks
+
+Retain the original 186-check Playwright regression suite. Run it against the workspace copy and an independent static export after packaging. Verify assets, route manifest, HTTP readiness and diagnostics before delivery. The current four-screen flow is tested in desktop Chromium; mobile/Safari and production performance are not validated.

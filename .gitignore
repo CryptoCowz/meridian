@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+dist/
+meridian-prototype.zip
+build-check.json
+build-check-log.json

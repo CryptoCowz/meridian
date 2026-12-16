@@ -1,0 +1,53 @@
+# Meridian — Matter Control
+
+An interactive launch-style matter-operations prototype with **Command → Matter Control → Flight Deck → Client Room**. The agreement itself is the workspace, not a document image behind a dashboard.
+
+Open Preview or run the local server. No database, model API, API key or live legal-service connection is required. The preview server uses Python's standard library; it serves static files and health/manifest endpoints only.
+
+```bash
+python3 server.py
+# Port 3000 by default; override with PORT.
+```
+
+For a standalone offline copy, open `index.html` in desktop Chromium. The existing fonts and datasets are bundled. `?render=1` gives write-free deterministic captures while preserving document interactions.
+
+## Try the workflow
+
+Use the four step tabs, Next/Previous or keys 1–4. In Matter Control, select clauses and inline references, open related materials, try the outline search and switch Draft, Redline and Client-safe views. The upper-right economics capsule explains the forecast and scope drivers.
+
+1. Approve §7.3. Complete the Flight Deck review locally and record human approval. Upload the original eight signature pages.
+2. Open **Readiness**. Run six local adapter checks and three access-boundary tests.
+3. Align the board record to v13, record its local approval, confirm the signing-set restart and upload eight new pages.
+4. Run a source-bound answer, review its citations and record source review. Unknown questions, missing dates, unsupported execution claims and client-only requests abstain.
+5. Run benchmark uncertainty analysis; inspect matched/excluded cohorts and intervals, then acknowledge the limits. Switch modes to see the previous review invalidate.
+6. Once all four local readiness checks pass, Command and Client Room can show GO. Reload restores the local demonstration.
+
+**Reset demo** returns matter/control state to baseline and retains audit. **Clear local data** requires two clicks and removes both storage keys. Storage keys are `meridian.matter.v1` and `meridian.production.v1`; storage failure falls back to memory for the session.
+
+## What is implemented
+
+The source/access, version/consent, validated-answer and benchmark-uncertainty harnesses work locally. The project also includes the original **186-check Playwright regression suite** and deterministic benchmark generator. The verified original workspace and its independent portable extraction both passed 186/186 checks with no JavaScript errors.
+
+```bash
+python3 test-final.py
+# Requires Playwright and Chromium.
+python3 build_benchmark.py
+```
+
+Benchmark calibration is synthetic: 32 records, default NY cohort n=24, median $455K, interval $401K–$497K, 3,000 deterministic bootstrap draws. The $512K and $498K scenarios are local guided scenarios, not live-model retraining or billing evidence. Full source/access controls remain the original measured synthetic cohort workflow, not a market-fee guarantee.
+
+## Production boundary
+
+All parties, agreement clauses, source excerpts, permissions, board/signature records, messages and cohorts are fictional or synthetic. Six adapter contracts, three policy tests, citation navigation, answer validation and checksummed audit demonstrate a local pattern. They do not establish live-provider authorization, authenticated identity, independent claim correctness, durable signed receipts or real execution evidence.
+
+Production requires server-side permissions before retrieval, canonical source/revision/excerpt identity, explicit atomic claim validation, freshness-bound review invalidation, durable signed append-only audit and governed historical cohort data. No live iManage/Outlook/Teams/Billing/SPM/Client Room connection, real model call, external write or deployment is implemented by this prototype. The citation/access specification is a proposed contract, not an implemented backend.
+
+The current four-screen flow is tested in desktop Chromium. Safari and mobile layouts are not validated. Pocket Console 05 and System 06 are outside this four-screen build.
+
+## Project files
+
+`requirements.md` records the approved product scope; `architecture.md` records serving, architecture and design. `index.html` is the port of the verified standalone `meridian-flow.html`. `demo.js`, `document.js`, `production.js`, CSS, fonts, datasets and benchmark utilities retain the verified behavior.
+
+`build_static.py` exports only the browser application and dependencies to `dist/`. `server.py` provides a dependency-free preview. `app.config.ts` sets committed project branding. `public/manus-routes.json` declares the single entry route.
+
+Run the deliverable checker on explicit browser files and export ZIP if desired. It checks local HTML/CSS assets, JSON specimens, CRC and hashes; it is a consistency tool, not a production security audit.

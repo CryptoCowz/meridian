@@ -1,0 +1,35 @@
+id,jurisdiction,matter_type,agreement,fees_k,closed,fee_bucket,complexity,source
+NY-SB-001,NY,Series B preferred financing,SPA,310,True,250-750,high,SYNTHETIC
+NY-SB-002,NY,Series B preferred financing,SPA,322,True,250-750,high,SYNTHETIC
+NY-SB-003,NY,Series B preferred financing,SPA,336,True,250-750,high,SYNTHETIC
+NY-SB-004,NY,Series B preferred financing,SPA,351,True,250-750,high,SYNTHETIC
+NY-SB-005,NY,Series B preferred financing,SPA,365,True,250-750,high,SYNTHETIC
+NY-SB-006,NY,Series B preferred financing,SPA,378,True,250-750,high,SYNTHETIC
+NY-SB-007,NY,Series B preferred financing,SPA,390,True,250-750,high,SYNTHETIC
+NY-SB-008,NY,Series B preferred financing,SPA,401,True,250-750,high,SYNTHETIC
+NY-SB-009,NY,Series B preferred financing,SPA,412,True,250-750,high,SYNTHETIC
+NY-SB-010,NY,Series B preferred financing,SPA,424,True,250-750,high,SYNTHETIC
+NY-SB-011,NY,Series B preferred financing,SPA,438,True,250-750,high,SYNTHETIC
+NY-SB-012,NY,Series B preferred financing,SPA,448,True,250-750,high,SYNTHETIC
+NY-SB-013,NY,Series B preferred financing,SPA,462,True,250-750,high,SYNTHETIC
+NY-SB-014,NY,Series B preferred financing,SPA,471,True,250-750,high,SYNTHETIC
+NY-SB-015,NY,Series B preferred financing,SPA,480,True,250-750,high,SYNTHETIC
+NY-SB-016,NY,Series B preferred financing,SPA,489,True,250-750,high,SYNTHETIC
+NY-SB-017,NY,Series B preferred financing,SPA,498,True,250-750,high,SYNTHETIC
+NY-SB-018,NY,Series B preferred financing,SPA,505,True,250-750,high,SYNTHETIC
+NY-SB-019,NY,Series B preferred financing,SPA,510,True,250-750,high,SYNTHETIC
+NY-SB-020,NY,Series B preferred financing,SPA,512,True,250-750,high,SYNTHETIC
+NY-SB-021,NY,Series B preferred financing,SPA,519,True,250-750,high,SYNTHETIC
+NY-SB-022,NY,Series B preferred financing,SPA,526,True,250-750,high,SYNTHETIC
+NY-SB-023,NY,Series B preferred financing,SPA,540,True,250-750,high,SYNTHETIC
+NY-SB-024,NY,Series B preferred financing,SPA,610,True,250-750,high,SYNTHETIC
+NY-SB-025,NY,Series B preferred financing,SPA,1450,True,250-750,high,SYNTHETIC
+NY-SB-026,NY,Series B preferred financing,SPA,1950,True,250-750,high,SYNTHETIC
+NY-SB-027,NY,Series B preferred financing,SPA,480,False,250-750,high,SYNTHETIC
+NY-SB-028,NY,Series B preferred financing,SPA,520,False,250-750,high,SYNTHETIC
+NY-SB-029,NY,Series B preferred financing,SPA,450,False,250-750,high,SYNTHETIC
+EX-030,CA,Series B preferred financing,SPA,455,True,250-750,high,SYNTHETIC
+EX-031,NY,LLC equity financing,LLC A&R,420,True,250-750,high,SYNTHETIC
+EX-032,NY,Series A financing,SPA,360,True,250-750,high,SYNTHETIC
+EX-033,NY,Asset purchase,APA,390,True,250-750,high,SYNTHETIC
+EX-034,NY,Series B preferred financing,SPA,900,True,750-1250,high,SYNTHETIC
