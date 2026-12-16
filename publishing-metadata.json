@@ -1,0 +1,40 @@
+{
+  "status": "draft-ready-not-published",
+  "product": {
+    "name": "Meridian",
+    "title": "Meridian | Matter Control Prototype",
+    "short_description": "Explore a document-first legal matter workspace with clause-linked sources, readiness checks and synthetic budget signals.",
+    "long_description": "Meridian is an interactive legal-product prototype with a document-first matter workspace at its center. Command, Matter Control, Flight Deck and Client Room connect agreement clauses, source material, answers, approvals and client updates. The prototype includes synthetic cost comparisons and four local readiness checks.",
+    "tagline": "The matter is the document. The document is the workspace.",
+    "audience": "Legal operations teams, partners, in-house counsel and product reviewers evaluating a document-first matter workspace.",
+    "boundary": "Interactive concept demo. Matters, agreement text, sources, permissions, approvals, answers and cost cohorts are fictional or synthetic. No live legal-system integrations, real model calls or production enforcement are included.",
+    "keywords": [
+      "legal matter management",
+      "legal workspaces",
+      "clause inspection",
+      "readiness checks",
+      "interactive prototype",
+      "document-first UX"
+    ]
+  },
+  "social_preview": {
+    "type": "website",
+    "title": "Meridian | Matter Control Prototype",
+    "description": "Explore a document-first legal matter workspace with clause-linked sources, readiness checks and synthetic budget signals.",
+    "site_name": "Meridian",
+    "locale": "en_US",
+    "image_path": "social-preview.png",
+    "image_width": 1200,
+    "image_height": 630,
+    "image_alt": "Meridian prototype preview: Command and Matter Control screens above Flight Deck and Client Room.",
+    "canonical_url": null,
+    "og_url": null,
+    "og_image_absolute_url": null
+  },
+  "publication_url_steps": [
+    "Publish with the intended audience; obtain the completed deployment's permanent public origin.",
+    "Set canonical_url and og_url to that same public URL, then render them as canonical and og:url tags in the initial HTML.",
+    "Set og_image_absolute_url to the deployed absolute URL for social-preview.png, then add matching og:image and twitter:image tags.",
+    "Check the published response, missing-route status and social preview without relying on browser JavaScript."
+  ]
+}

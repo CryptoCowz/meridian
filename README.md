@@ -50,4 +50,10 @@ The current four-screen flow is tested in desktop Chromium. Safari and mobile la
 
 `build_static.py` exports only the browser application and dependencies to `dist/`. `server.py` provides a dependency-free preview. `app.config.ts` sets committed project branding. `public/manus-routes.json` declares the single entry route.
 
+## Publishing copy
+
+`publishing-metadata.json` contains the product description, audience and boundary, title, short description, tagline, six keywords and social-preview copy. `social-preview.png` is a 1200 × 630 composition using the existing actual Command and Matter Control screenshots; it does not depict a newly implemented production service. The HTML includes descriptive title/description and Open Graph/Twitter text metadata, but omits canonical and absolute image URLs until the public domain is known. The JSON `canonical_url`, `og_url` and `og_image_absolute_url` fields remain null pending publication. Do not replace them with the local Preview address.
+
+Keep the synthetic-data and interactive-concept boundaries in the publishing description. The image file is not a claim of certified security or production enforcement. Review platform analytics and access visibility separately before an external release.
+
 Run the deliverable checker on explicit browser files and export ZIP if desired. It checks local HTML/CSS assets, JSON specimens, CRC and hashes; it is a consistency tool, not a production security audit.

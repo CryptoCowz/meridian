@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'dist'
 FILES = [
     'index.html', 'README.md',
+    'publishing-metadata.json', 'social-preview.png',
     'styles.css', 'styles-cost.css', 'styles-ux.css', 'styles-flow.css',
     'styles-document.css', 'styles-production.css',
     'demo.js', 'document.js', 'production.js',
