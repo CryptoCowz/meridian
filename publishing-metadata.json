@@ -1,5 +1,6 @@
 {
-  "status": "draft-ready-not-published",
+  "status": "ready-for-next-publication-with-open-gates",
+  "public_origin": "https://meridian-zez4kldj.manus.space/",
   "product": {
     "name": "Meridian",
     "title": "Meridian | Matter Control Prototype",
@@ -27,14 +28,36 @@
     "image_width": 1200,
     "image_height": 630,
     "image_alt": "Meridian prototype preview showing Command and Matter Control, with the four-surface workflow labeled above.",
-    "canonical_url": null,
-    "og_url": null,
+    "canonical_url": "https://meridian-zez4kldj.manus.space/",
+    "og_url": "https://meridian-zez4kldj.manus.space/",
     "og_image_absolute_url": null
   },
   "publication_url_steps": [
-    "Publish with the intended audience; obtain the completed deployment's permanent public origin.",
-    "Set canonical_url and og_url to that same public URL, then render them as canonical and og:url tags in the initial HTML.",
-    "Set og_image_absolute_url to the deployed absolute URL for social-preview.png, then add matching og:image and twitter:image tags.",
-    "Check the published response, missing-route status and social preview without relying on browser JavaScript."
-  ]
+    "Use the confirmed permanent public origin, not the local or embedded Preview address.",
+    "The platform already supplies matching canonical and og:url tags in the initial published HTML. Preserve consistency when publishing the revised copy.",
+    "After a new public deployment includes social-preview.png, verify the asset is publicly reachable, set og_image_absolute_url, and add matching og:image and twitter:image tags. Do not point those tags at a missing asset.",
+    "Resolve and verify the missing-route response policy. The current public deployment returns 200 and the root document for an unknown route.",
+    "Recheck initial HTML, the sitemap/robots documents and social-preview metadata on the new public deployment."
+  ],
+  "review": {
+    "date": "2026-12-16",
+    "scope": "Publishing copy, metadata thresholds, static export and public-origin checks; not a production legal-service or security certification.",
+    "passed": [
+      "Title: 35 characters; description: 122 characters; six keywords. All fall within the platform SEO thresholds.",
+      "Open Graph and Twitter text metadata match the product title and description.",
+      "Initial HTML contains substantive prototype content and agreement text; it is not an empty client-rendered shell.",
+      "Branding PNG is a committed, project-relative 256 × 256 file below the 5 MiB limit.",
+      "Social-preview image is 1200 × 630, exported, and has accurate alt text describing the two screens actually shown.",
+      "The product boundary accurately identifies synthetic data, local readiness demonstrations and absent production integrations.",
+      "Confirmed public canonical and og:url match the permanent deployment origin; sitemap and robots are publicly served.",
+      "Automatic publishing is disabled. Saving a checkpoint is not publication."
+    ],
+    "pending_or_open": [
+      "The existing public deployment serves an earlier checkpoint with the previous title and no published social-preview image. Revised metadata appears only after an explicit new publication.",
+      "Absolute social-image URL and matching image tags remain unset until the image is verified on a public deployment.",
+      "An unknown public route currently returns 200 and the application document. Static 404 semantics need configuration or a separately approved server upgrade.",
+      "Platform analytics is enabled. Confirm the owner's privacy/consent decision before any further external promotion; the application adds no external legal-service or model-call integration.",
+      "Desktop Chromium is the supported tested surface; mobile/Safari and hosted performance remain unverified."
+    ]
+  }
 }

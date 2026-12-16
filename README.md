@@ -40,7 +40,7 @@ Benchmark calibration is synthetic: 32 records, default NY cohort n=24, median $
 
 All parties, agreement clauses, source excerpts, permissions, board/signature records, messages and cohorts are fictional or synthetic. Six adapter contracts, three policy tests, citation navigation, answer validation and checksummed audit demonstrate a local pattern. They do not establish live-provider authorization, authenticated identity, independent claim correctness, durable signed receipts or real execution evidence.
 
-Production requires server-side permissions before retrieval, canonical source/revision/excerpt identity, explicit atomic claim validation, freshness-bound review invalidation, durable signed append-only audit and governed historical cohort data. No live iManage/Outlook/Teams/Billing/SPM/Client Room connection, real model call, external write or deployment is implemented by this prototype. The citation/access specification is a proposed contract, not an implemented backend.
+Production requires server-side permissions before retrieval, canonical source/revision/excerpt identity, explicit atomic claim validation, freshness-bound review invalidation, durable signed append-only audit and governed historical cohort data. No live iManage/Outlook/Teams/Billing/SPM/Client Room connection, real model call, external write or production backend is implemented by this prototype. The citation/access specification is a proposed contract, not an implemented backend.
 
 The current four-screen flow is tested in desktop Chromium. Safari and mobile layouts are not validated. Pocket Console 05 and System 06 are outside this four-screen build.
 
@@ -52,8 +52,12 @@ The current four-screen flow is tested in desktop Chromium. Safari and mobile la
 
 ## Publishing copy
 
-`publishing-metadata.json` contains the product description, audience and boundary, title, short description, tagline, six keywords and social-preview copy. `social-preview.png` is a 1200 × 630 composition using the existing actual Command and Matter Control screenshots; it does not depict a newly implemented production service. The HTML includes descriptive title/description and Open Graph/Twitter text metadata, but omits canonical and absolute image URLs until the public domain is known. The JSON `canonical_url`, `og_url` and `og_image_absolute_url` fields remain null pending publication. Do not replace them with the local Preview address.
+`publishing-metadata.json` contains the product description, audience and boundary, title, short description, tagline, six keywords, social-preview copy and review results. The title is 35 characters, the description is 122 characters, and all six keywords meet the platform SEO panel's pass range. `social-preview.png` is a 1200 × 630 composition using the existing actual Command and Matter Control screenshots; it does not depict a newly implemented production service. The HTML includes descriptive title/description and Open Graph/Twitter text metadata.
 
-Keep the synthetic-data and interactive-concept boundaries in the publishing description. The image file is not a claim of certified security or production enforcement. Review platform analytics and access visibility separately before an external release.
+The project has an existing public deployment at `https://meridian-zez4kldj.manus.space/`, serving an earlier checkpoint. The initial published HTML supplies matching canonical and `og:url` tags; the metadata record uses that confirmed permanent origin, not the local or embedded Preview address. Revised copy and the social image appear publicly only after a new publication. Absolute social-image URLs remain pending until the image is publicly reachable and matching `og:image`/`twitter:image` tags can be verified. Do not point those tags at a missing asset.
+
+Platform analytics is enabled. Confirm the privacy/consent decision before further external promotion; the app adds no external legal-service or model-call integration. The existing public deployment returns 200 and the root document for an unknown route: 404 semantics need configuration or a separately approved server upgrade. Check the actual new public response, sitemap/robots and social preview after release. Desktop Chromium remains the tested surface, not a validated mobile/Safari release.
+
+Keep the synthetic-data and interactive-concept boundaries in the publishing description. The image file is not a claim of certified security or production enforcement.
 
 Run the deliverable checker on explicit browser files and export ZIP if desired. It checks local HTML/CSS assets, JSON specimens, CRC and hashes; it is a consistency tool, not a production security audit.

@@ -14,7 +14,7 @@ The entry point is `index.html`, an unchanged functional port of the verified `m
 - Use relative asset URLs and locally bundled fonts; do not build URLs from the proxy host.
 - Do not add X-Frame-Options or restrictive frame-ancestors headers.
 - Declare a no-build static output for publishing; use `python3 server.py` for the managed preview command.
-- Do not enable auto-publishing. Save a checkpoint only; no publication is requested.
+- Keep automatic publishing disabled. Agent work saves checkpoints; owner-controlled publication and visibility changes remain separate. A public deployment serves an earlier checkpoint until a new release is published.
 
 ## Data and security boundaries
 
