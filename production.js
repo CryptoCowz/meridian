@@ -280,6 +280,10 @@
     $('#prodPersist').textContent = RENDER ? 'RENDER MODE' : persistenceOK ? 'LOCAL STORAGE · AUDIT PERSISTS' : 'MEMORY ONLY · STORAGE BLOCKED';
     var clear = $('[data-prod-action="clear"]'); if (clear) clear.textContent = pendingClear ? 'Confirm clear local data' : 'Clear local data';
   }
+  function openTab(which) {
+    tab = ['sources', 'versions', 'answers', 'benchmark'].indexOf(which) !== -1 ? which : 'sources';
+    openPanel();
+  }
   function openPanel() { open = true; pendingReissue = false; pendingClear = false; if (typeof window.openModal === 'function') window.openModal('readiness'); else $('#modal-readiness').classList.add('open'); render(); }
   function close() { open = false; pendingReissue = false; pendingClear = false; if (typeof window.closeModals === 'function') window.closeModals(); }
   function resetControls() {
@@ -333,7 +337,7 @@
   document.addEventListener('meridian:production', function () { if (open) render(); });
 
   window.MeridianProduction = {
-    open: openPanel, close: close, ask: ask, summary: summary, isClosingReady: isClosingReady,
+    open: openPanel, openTab: openTab, close: close, ask: ask, summary: summary, isClosingReady: isClosingReady,
     getSignatureVersion: function () { return store.signatureVersion; }, getAudit: function () { return store.audit.slice().reverse(); },
     getAnswer: function () { return store.answer; }, getBenchmark: function () { return store.benchmark.result; },
     verifyAudit: verifyAudit, sourceReady: sourceReady, versionReady: versionReady, answerReady: answerReady, benchmarkReady: benchmarkReady,

@@ -1,0 +1,55 @@
+[
+  {
+    "screen": 1,
+    "labels": [
+      "Command",
+      "Matters",
+      "Documents",
+      "Approvals",
+      "Sources",
+      "Clients",
+      "Deadlines",
+      "Security"
+    ]
+  },
+  {
+    "screen": 2,
+    "labels": [
+      "Command",
+      "Work Inbox",
+      "Matters",
+      "Documents",
+      "Clients",
+      "Client Rooms",
+      "Flight Deck",
+      "Access",
+      "Economics"
+    ]
+  },
+  {
+    "screen": 3,
+    "labels": [
+      "Command",
+      "Matters",
+      "Documents",
+      "Approvals",
+      "Sources",
+      "Clients",
+      "Deadlines",
+      "Security"
+    ]
+  },
+  {
+    "screen": 4,
+    "labels": [
+      "Command",
+      "Matters",
+      "Documents",
+      "Approvals",
+      "Sources",
+      "Clients",
+      "Deadlines",
+      "Security"
+    ]
+  }
+]

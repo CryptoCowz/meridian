@@ -78,24 +78,24 @@
   <div class="flow-body">
     <div class="flow-stage" id="flowStage">
       <div class="flow-screen active" data-screen="1"><section class="frame" id="screen-command">
-  <aside class="rail">
+  <aside class="rail" role="navigation" aria-label="Primary navigation">
     <div class="brand">
       <svg class="brand-mark i"><use href="#i-orbit"/></svg>
       <div><div class="brand-name">MERIDIAN</div><div class="brand-sub">LEGAL OPERATIONS</div></div>
     </div>
     <div class="rail-section">
       <div class="rail-label">Control</div>
-      <div class="nav-item active"><svg class="i"><use href="#i-command"/></svg>Command</div>
-      <div class="nav-item"><svg class="i"><use href="#i-matter"/></svg>Matters<span class="nav-count">38</span></div>
-      <div class="nav-item"><svg class="i"><use href="#i-doc"/></svg>Documents</div>
-      <div class="nav-item"><svg class="i"><use href="#i-check"/></svg>Approvals<span class="nav-count">3</span></div>
-      <div class="nav-item"><svg class="i"><use href="#i-layers"/></svg>Sources</div>
+      <button type="button" class="nav-item active" data-nav="command" aria-label="Command — Open the Command decision queue" title="Open the Command decision queue"><svg class="i"><use href="#i-command"/></svg>Command</button>
+      <button type="button" class="nav-item" data-nav="matters" aria-label="Matters — Open Project Atlas in Matter Control" title="Open Project Atlas in Matter Control"><svg class="i"><use href="#i-matter"/></svg>Matters<span class="nav-count">38</span></button>
+      <button type="button" class="nav-item" data-nav="documents" aria-label="Documents — Open Matter Control" title="Open Matter Control"><svg class="i"><use href="#i-doc"/></svg>Documents</button>
+      <button type="button" class="nav-item" data-nav="approvals" aria-label="Approvals — Open Board Consent" title="Open Board Consent"><svg class="i"><use href="#i-check"/></svg>Approvals<span class="nav-count">3</span></button>
+      <button type="button" class="nav-item" data-nav="sources" aria-label="Sources — Open local Sources &amp; access checks" title="Open local Sources &amp; access checks"><svg class="i"><use href="#i-layers"/></svg>Sources</button>
     </div>
     <div class="rail-section">
       <div class="rail-label">Practice</div>
-      <div class="nav-item"><svg class="i"><use href="#i-people"/></svg>Clients</div>
-      <div class="nav-item"><svg class="i"><use href="#i-clock"/></svg>Deadlines<span class="nav-count">11</span></div>
-      <div class="nav-item"><svg class="i"><use href="#i-shield"/></svg>Security</div>
+      <button type="button" class="nav-item" data-nav="clients" aria-label="Clients — Open the Atlas Client Room" title="Open the Atlas Client Room"><svg class="i"><use href="#i-people"/></svg>Clients</button>
+      <button type="button" class="nav-item" data-nav="deadlines" aria-label="Deadlines — Open deadline-ranked decisions" title="Open deadline-ranked decisions"><svg class="i"><use href="#i-clock"/></svg>Deadlines<span class="nav-count">11</span></button>
+      <button type="button" class="nav-item" data-nav="security" aria-label="Security — Open the SPM Security Wall" title="Open the SPM Security Wall"><svg class="i"><use href="#i-shield"/></svg>Security</button>
     </div>
     <div class="rail-spacer"></div>
     <div class="rail-bottom">
@@ -219,22 +219,22 @@
   </footer>
 </section></div>
       <div class="flow-screen" data-screen="2"><section class="frame md-frame" id="screen-mission-control">
-  <aside class="rail">
+  <aside class="rail" role="navigation" aria-label="Primary navigation">
     <div class="brand"><svg class="brand-mark i"><use href="#i-orbit"/></svg><div><div class="brand-name">MERIDIAN</div><div class="brand-sub">LEGAL OPERATIONS</div></div></div>
     <div class="rail-section">
       <div class="rail-label">Control</div>
-      <div class="nav-item"><svg class="i"><use href="#i-command"/></svg>Command</div>
-      <div class="nav-item"><svg class="i"><use href="#i-inbox"/></svg>Work Inbox<span class="nav-count">14</span></div>
-      <div class="nav-item"><svg class="i"><use href="#i-matter"/></svg>Matters<span class="nav-count">38</span></div>
-      <div class="nav-item active"><svg class="i"><use href="#i-doc"/></svg>Documents</div>
-      <div class="nav-item"><svg class="i"><use href="#i-people"/></svg>Clients</div>
-      <div class="nav-item"><svg class="i"><use href="#i-room"/></svg>Client Rooms<span class="nav-count">12</span></div>
+      <button type="button" class="nav-item" data-nav="command" aria-label="Command — Open the Command decision queue" title="Open the Command decision queue"><svg class="i"><use href="#i-command"/></svg>Command</button>
+      <button type="button" class="nav-item" data-nav="work-inbox" aria-label="Work Inbox — Open the decision queue" title="Open the decision queue"><svg class="i"><use href="#i-inbox"/></svg>Work Inbox<span class="nav-count">14</span></button>
+      <button type="button" class="nav-item" data-nav="matters" aria-label="Matters — Open Project Atlas in Matter Control" title="Open Project Atlas in Matter Control"><svg class="i"><use href="#i-matter"/></svg>Matters<span class="nav-count">38</span></button>
+      <button type="button" class="nav-item active" data-nav="documents" aria-label="Documents — Open Matter Control" title="Open Matter Control"><svg class="i"><use href="#i-doc"/></svg>Documents</button>
+      <button type="button" class="nav-item" data-nav="clients" aria-label="Clients — Open the Atlas Client Room" title="Open the Atlas Client Room"><svg class="i"><use href="#i-people"/></svg>Clients</button>
+      <button type="button" class="nav-item" data-nav="client-rooms" aria-label="Client Rooms — Open the Atlas Client Room" title="Open the Atlas Client Room"><svg class="i"><use href="#i-room"/></svg>Client Rooms<span class="nav-count">12</span></button>
     </div>
     <div class="rail-section">
       <div class="rail-label">Intelligence</div>
-      <div class="nav-item"><svg class="i"><use href="#i-spark"/></svg>Flight Deck</div>
-      <div class="nav-item"><svg class="i"><use href="#i-shield"/></svg>Access</div>
-      <div class="nav-item"><svg class="i"><use href="#i-invoice"/></svg>Economics</div>
+      <button type="button" class="nav-item" data-nav="flight-deck" aria-label="Flight Deck — Open the Flight Deck" title="Open the Flight Deck"><svg class="i"><use href="#i-spark"/></svg>Flight Deck</button>
+      <button type="button" class="nav-item" data-nav="access" aria-label="Access — Open local Access boundary checks" title="Open local Access boundary checks"><svg class="i"><use href="#i-shield"/></svg>Access</button>
+      <button type="button" class="nav-item" data-nav="economics" aria-label="Economics — Open Matter Economics" title="Open Matter Economics"><svg class="i"><use href="#i-invoice"/></svg>Economics</button>
     </div>
     <div class="rail-spacer"></div>
     <div class="rail-bottom">
@@ -396,10 +396,10 @@
   <footer class="statusbar"><span><b>iManage Cloud</b> · US-EAST</span><span>6/6 SOURCES HEALTHY</span><span>VERSION ID <b>7f3a…c91e</b></span><span>FILED <b>09:42:18 ET</b></span><span class="link md-source-link" data-md-action="modal" data-target="sources">VIEW SOURCES</span><div class="right"><span>INTERACTIVE DRAFT</span><span class="dot"></span><span>SOURCE LINKED</span></div></footer>
 </section></div>
       <div class="flow-screen" data-screen="3"><section class="frame" id="screen-flightdeck">
-  <aside class="rail">
+  <aside class="rail" role="navigation" aria-label="Primary navigation">
     <div class="brand"><svg class="brand-mark i"><use href="#i-orbit"/></svg><div><div class="brand-name">MERIDIAN</div><div class="brand-sub">LEGAL OPERATIONS</div></div></div>
-    <div class="rail-section"><div class="rail-label">Control</div><div class="nav-item"><svg class="i"><use href="#i-command"/></svg>Command</div><div class="nav-item"><svg class="i"><use href="#i-matter"/></svg>Matters<span class="nav-count">38</span></div><div class="nav-item active"><svg class="i"><use href="#i-doc"/></svg>Documents</div><div class="nav-item"><svg class="i"><use href="#i-check"/></svg>Approvals<span class="nav-count">3</span></div><div class="nav-item"><svg class="i"><use href="#i-layers"/></svg>Sources</div></div>
-    <div class="rail-section"><div class="rail-label">Practice</div><div class="nav-item"><svg class="i"><use href="#i-people"/></svg>Clients</div><div class="nav-item"><svg class="i"><use href="#i-clock"/></svg>Deadlines<span class="nav-count">11</span></div><div class="nav-item"><svg class="i"><use href="#i-shield"/></svg>Security</div></div>
+    <div class="rail-section"><div class="rail-label">Control</div><button type="button" class="nav-item" data-nav="command" aria-label="Command — Open the Command decision queue" title="Open the Command decision queue"><svg class="i"><use href="#i-command"/></svg>Command</button><button type="button" class="nav-item" data-nav="matters" aria-label="Matters — Open Project Atlas in Matter Control" title="Open Project Atlas in Matter Control"><svg class="i"><use href="#i-matter"/></svg>Matters<span class="nav-count">38</span></button><button type="button" class="nav-item active" data-nav="documents" aria-label="Documents — Open Matter Control" title="Open Matter Control"><svg class="i"><use href="#i-doc"/></svg>Documents</button><button type="button" class="nav-item" data-nav="approvals" aria-label="Approvals — Open Board Consent" title="Open Board Consent"><svg class="i"><use href="#i-check"/></svg>Approvals<span class="nav-count">3</span></button><button type="button" class="nav-item" data-nav="sources" aria-label="Sources — Open local Sources &amp; access checks" title="Open local Sources &amp; access checks"><svg class="i"><use href="#i-layers"/></svg>Sources</button></div>
+    <div class="rail-section"><div class="rail-label">Practice</div><button type="button" class="nav-item" data-nav="clients" aria-label="Clients — Open the Atlas Client Room" title="Open the Atlas Client Room"><svg class="i"><use href="#i-people"/></svg>Clients</button><button type="button" class="nav-item" data-nav="deadlines" aria-label="Deadlines — Open deadline-ranked decisions" title="Open deadline-ranked decisions"><svg class="i"><use href="#i-clock"/></svg>Deadlines<span class="nav-count">11</span></button><button type="button" class="nav-item" data-nav="security" aria-label="Security — Open the SPM Security Wall" title="Open the SPM Security Wall"><svg class="i"><use href="#i-shield"/></svg>Security</button></div>
     <div class="rail-spacer"></div>
     <div class="rail-bottom"><div class="user"><div class="avatar">MC</div><div><div class="user-name">Maya Chen</div><div class="user-role">PARTNER · CORPORATE</div></div></div><div class="system-mini"><div><b>●</b> iManage Cloud connected</div><div>US-EAST · 09:42:18 ET</div><div>Harlow &amp; Finch LLP</div></div></div>
   </aside>
@@ -492,10 +492,10 @@
   <footer class="statusbar"><span><b>iManage Cloud</b> · US-EAST</span><span>VERSION ID <b>7f3a…c91e</b></span><span>FILED <b>09:42:18 ET</b></span><span class="link">VIEW SOURCES</span><div class="right"><span>DOCUMENT 42 OF 42</span><span class="dot"></span><span>SOURCE LINKED</span></div></footer>
 </section></div>
       <div class="flow-screen" data-screen="4"><section class="frame" id="screen-docking">
-  <aside class="rail">
+  <aside class="rail" role="navigation" aria-label="Primary navigation">
     <div class="brand"><svg class="brand-mark i"><use href="#i-orbit"/></svg><div><div class="brand-name">MERIDIAN</div><div class="brand-sub">LEGAL OPERATIONS</div></div></div>
-    <div class="rail-section"><div class="rail-label">Control</div><div class="nav-item"><svg class="i"><use href="#i-command"/></svg>Command</div><div class="nav-item active"><svg class="i"><use href="#i-matter"/></svg>Matters<span class="nav-count">38</span></div><div class="nav-item"><svg class="i"><use href="#i-doc"/></svg>Documents</div><div class="nav-item"><svg class="i"><use href="#i-check"/></svg>Approvals<span class="nav-count">3</span></div><div class="nav-item"><svg class="i"><use href="#i-layers"/></svg>Sources</div></div>
-    <div class="rail-section"><div class="rail-label">Practice</div><div class="nav-item"><svg class="i"><use href="#i-people"/></svg>Clients</div><div class="nav-item"><svg class="i"><use href="#i-clock"/></svg>Deadlines<span class="nav-count">11</span></div><div class="nav-item"><svg class="i"><use href="#i-shield"/></svg>Security</div></div>
+    <div class="rail-section"><div class="rail-label">Control</div><button type="button" class="nav-item" data-nav="command" aria-label="Command — Open the Command decision queue" title="Open the Command decision queue"><svg class="i"><use href="#i-command"/></svg>Command</button><button type="button" class="nav-item active" data-nav="matters" aria-label="Matters — Open Project Atlas in Matter Control" title="Open Project Atlas in Matter Control"><svg class="i"><use href="#i-matter"/></svg>Matters<span class="nav-count">38</span></button><button type="button" class="nav-item" data-nav="documents" aria-label="Documents — Open Matter Control" title="Open Matter Control"><svg class="i"><use href="#i-doc"/></svg>Documents</button><button type="button" class="nav-item" data-nav="approvals" aria-label="Approvals — Open Board Consent" title="Open Board Consent"><svg class="i"><use href="#i-check"/></svg>Approvals<span class="nav-count">3</span></button><button type="button" class="nav-item" data-nav="sources" aria-label="Sources — Open local Sources &amp; access checks" title="Open local Sources &amp; access checks"><svg class="i"><use href="#i-layers"/></svg>Sources</button></div>
+    <div class="rail-section"><div class="rail-label">Practice</div><button type="button" class="nav-item" data-nav="clients" aria-label="Clients — Open the Atlas Client Room" title="Open the Atlas Client Room"><svg class="i"><use href="#i-people"/></svg>Clients</button><button type="button" class="nav-item" data-nav="deadlines" aria-label="Deadlines — Open deadline-ranked decisions" title="Open deadline-ranked decisions"><svg class="i"><use href="#i-clock"/></svg>Deadlines<span class="nav-count">11</span></button><button type="button" class="nav-item" data-nav="security" aria-label="Security — Open the SPM Security Wall" title="Open the SPM Security Wall"><svg class="i"><use href="#i-shield"/></svg>Security</button></div>
     <div class="rail-spacer"></div>
     <div class="rail-bottom"><div class="user"><div class="avatar">MC</div><div><div class="user-name">Maya Chen</div><div class="user-role">PARTNER · CORPORATE</div></div></div><div class="system-mini"><div><b>●</b> iManage Cloud connected</div><div>US-EAST · 09:42:18 ET</div><div>Harlow &amp; Finch LLP</div></div></div>
   </aside>
@@ -737,6 +737,7 @@ function showScreen(n, push) {
   document.getElementById('fnNow').textContent = String(current).padStart(2, '0');
   document.getElementById('nextBtn').textContent = current === 4 ? 'Restart ↺' : 'Next →';
   if (push !== false) history.replaceState(null, '', '#screen-' + current);
+  document.dispatchEvent(new CustomEvent('meridian:screenchange', { detail: { screen: current } }));
 }
 
 function showToast(msg) {
@@ -778,11 +779,11 @@ document.querySelectorAll('[data-close]').forEach(el => el.addEventListener('cli
 document.querySelectorAll('.flow-modal').forEach(m => m.addEventListener('click', e => { if (e.target === m) closeModals(); }));
 
 document.addEventListener('keydown', e => {
-  if (e.target.matches('input, textarea, select, [contenteditable="true"]')) return;
   if (e.key === 'Escape') {
     if (window.MeridianDocument && window.MeridianDocument.isDrawerOpen()) { window.MeridianDocument.closeDrawer(); return; }
     closeModals(); return;
   }
+  if (e.target.matches('input, textarea, select, button, a, [contenteditable="true"], [role="button"]')) return;
   if (document.querySelector('.flow-modal.open')) return;
   if (e.key === 'ArrowRight') showScreen(current + 1);
   if (e.key === 'ArrowLeft') showScreen(current - 1);
@@ -794,6 +795,7 @@ if (location.hash.startsWith('#screen-')) showScreen(+location.hash.replace('#sc
 fit();
 setTimeout(fit, 50);
 </script>
+<script src="navigation.js"></script>
 <script src="demo.js"></script>
 <script src="document.js"></script>
 <script src="benchmark-data.js"></script>

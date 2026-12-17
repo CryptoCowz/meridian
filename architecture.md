@@ -4,7 +4,13 @@
 
 Serve the verified standalone HTML/JavaScript application with Python's standard-library HTTP server on port 3000. Use no database, model API, authentication service, live legal-system connector or external runtime dependencies. The server only provides static assets and the route manifest; all application decisions are local synthetic demonstrations.
 
-The entry point is `index.html`, an unchanged functional port of the verified `meridian-flow.html`. Keep the existing readable `demo.js`, `document.js`, `production.js`, benchmark datasets, fonts and CSS. Keep `test-final.py` and `build_benchmark.py` as the regression and reproducibility utilities.
+The entry point is `index.html`, a functional port of the verified `meridian-flow.html`. Keep the existing readable `demo.js`, `document.js`, `production.js`, benchmark datasets, fonts and CSS. `navigation.js` is the shared primary-navigation controller. Keep `test-final.py`, `test_navigation.py` and `build_benchmark.py` as the regression and reproducibility utilities.
+
+## Primary navigation
+
+All four left rails use native buttons with explicit destination labels and a shared `navigation.js` controller. Command, Work Inbox and Deadlines open the decision queue; Matters and Documents open the Atlas workspace; Approvals opens Board Consent; Clients and Client Rooms open the client-safe screen; Flight Deck opens review; Security opens the SPM wall; Economics opens the cost explanation. Sources and Access open the existing local readiness Sources & access tab. These are reachable existing local views, not new provider integrations or permission services.
+
+Buttons support pointer and Enter/Space activation, visible keyboard focus and matching screen selection. Navigation emits a local screen-change event; flow arrow shortcuts do not override focused native controls. Opening a destination closes previous modal/drawer overlays. No navigation action seeds audit writes, changes the matter baseline or performs an external write.
 
 ## Serving and delivery
 
@@ -48,4 +54,4 @@ Retain the original 186-check Playwright regression suite. Run it against the wo
 
 `verify_staging_routes.py` checks an isolated strict-static export and loopback server without changing runtime features. It tests every exported file, GET/HEAD, MIME/body identity, HTML/CSS/font dependencies, missing routes, crawler agents, query handling, unsupported methods and traversal safety. Encoded dot segments may normalize to a safe export-owned file; the suite accepts those only when the response is one of the known exported bodies. A staging pass verifies the static files and expected 404 contract, not hosted route matching, platform-generated SEO documents, cache headers or CDN enrichment. Those remain release checks after explicit publication.
 
-`package_web_deployment.py` rebuilds `git archive HEAD` in a temporary checkout using the stored build command, verifies its 36 browser files match the reviewed workspace export, and writes a deterministic root-level ZIP. The adjacent guide, checksum and package manifest are deployment handoff files, not browser routes or files uploaded to the public website root. Packaging does not modify configuration or publish. A different deployment domain needs matching canonical/Open Graph URL updates; the existing archive targets the confirmed Manus origin.
+`package_web_deployment.py` rebuilds `git archive HEAD` in a temporary checkout using the stored build command, verifies its 37 browser files match the reviewed workspace export, and writes a deterministic root-level ZIP. The adjacent guide, checksum and package manifest are deployment handoff files, not browser routes or files uploaded to the public website root. Packaging does not modify configuration or publish. A different deployment domain needs matching canonical/Open Graph URL updates; the existing archive targets the confirmed Manus origin.

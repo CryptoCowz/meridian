@@ -15,6 +15,8 @@ For a standalone offline copy, open `index.html` in desktop Chromium. The existi
 
 Use the four step tabs, Next/Previous or keys 1–4. In Matter Control, select clauses and inline references, open related materials, try the outline search and switch Draft, Redline and Client-safe views. The upper-right economics capsule explains the forecast and scope drivers.
 
+Every left-rail item is a native button, on all four screens. Shared `navigation.js` opens the relevant local view, material drawer, readiness tab or economics explanation. Buttons work with a pointer and Enter/Space; the selected destination has an active state and `aria-current`, and keyboard focus is visible. Escape dismisses the active overlay without leaving its screen.
+
 1. Approve §7.3. Complete the Flight Deck review locally and record human approval. Upload the original eight signature pages.
 2. Open **Readiness**. Run six local adapter checks and three access-boundary tests.
 3. Align the board record to v13, record its local approval, confirm the signing-set restart and upload eight new pages.
@@ -26,11 +28,13 @@ Use the four step tabs, Next/Previous or keys 1–4. In Matter Control, select c
 
 ## What is implemented
 
-The source/access, version/consent, validated-answer and benchmark-uncertainty harnesses work locally. The project also includes the original **186-check Playwright regression suite** and deterministic benchmark generator. The verified original workspace and its independent portable extraction both passed 186/186 checks with no JavaScript errors.
+The source/access, version/consent, validated-answer and benchmark-uncertainty harnesses work locally. The project includes the original **186-check Playwright regression suite**, a dedicated `test_navigation.py` browser suite and a deterministic benchmark generator. The original workspace and its independent portable extraction both passed 186/186 checks in the December 16 checkpoint. The navigation repair is verified separately in `NAVIGATION_VERIFICATION_2026-12-17.md`.
 
 ```bash
-python3 test-final.py
 # Requires Playwright and Chromium.
+MERIDIAN_HTML=/home/ubuntu/meridian/index.html python3 test-final.py
+python3 test_navigation.py
+# Start the preview first; the navigation suite uses /?render=1 on port 3000.
 python3 build_benchmark.py
 ```
 
@@ -60,7 +64,7 @@ The current four-screen flow is tested in desktop Chromium. Safari and mobile la
 
 ## Project files
 
-`requirements.md` records the approved product scope; `architecture.md` records serving, architecture and design. `index.html` is the port of the verified standalone `meridian-flow.html`. `demo.js`, `document.js`, `production.js`, CSS, fonts, datasets and benchmark utilities retain the verified behavior.
+`requirements.md` records the approved product scope; `architecture.md` records serving, architecture and design. `index.html` is the port of the verified standalone `meridian-flow.html`. `navigation.js` maps the 13 distinct left-rail destinations to existing local views. `demo.js`, `document.js`, `production.js`, CSS, fonts, datasets and benchmark utilities retain the verified behavior.
 
 `build_static.py` exports only the browser application and dependencies to `dist/`. `server.py` provides a dependency-free preview. `app.config.ts` sets committed project branding. `public/manus-routes.json` declares the single entry route.
 
@@ -72,7 +76,7 @@ Build a clean browser-only ZIP from the saved HEAD checkpoint, without changing 
 python3 package_web_deployment.py --output-dir /home/ubuntu/meridian-delivery
 ```
 
-The delivery directory receives `meridian-web-deployment.zip`, a SHA-256 checksum, a deployment guide and a package manifest. The ZIP contains 36 browser files at the website root, including `index.html`, the manifest, bundled fonts and the social image. Git history, test scripts, evidence logs and local state are not in the web archive. The script verifies clean-checkpoint export identity, ZIP CRC and extracted bytes.
+The delivery directory receives `meridian-web-deployment.zip`, a SHA-256 checksum, a deployment guide and a package manifest. The ZIP contains 37 browser files at the website root, including `index.html`, `navigation.js`, the manifest, bundled fonts and the social image. Git history, test scripts, evidence logs and local state are not in the web archive. The script verifies clean-checkpoint export identity, ZIP CRC and extracted bytes.
 
 Use a static host with missing routes returning 404 and no SPA fallback. The saved Manus build exports `dist/` with `python3 build_static.py`; its routes are `/*` → `static`. Publishing remains disabled and requires an owner action or a new explicit request. The archive targets the confirmed Manus canonical origin; a different domain requires matching canonical/Open Graph URL updates. Deployed responses still require verification on the actual host.
 

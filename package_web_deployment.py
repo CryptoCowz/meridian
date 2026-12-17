@@ -55,7 +55,7 @@ def extract_checkpoint(destination: Path) -> str:
 def load_export(checkout: Path) -> list[tuple[str, bytes]]:
     export = checkout / OUTPUT_DIRECTORY
     files = sorted(p for p in export.rglob('*') if p.is_file())
-    if len(files) != 36:
+    if len(files) != 37:
         raise SystemExit(f'Unexpected browser export file count: {len(files)}')
     if not (export / 'index.html').is_file():
         raise SystemExit('Export is missing its root index.html')
@@ -100,7 +100,7 @@ def write_guide(output: Path, *, commit: str, files: list[tuple[str, bytes]],
     digest = archive_digest(files)
     guide = f'''# Meridian web deployment
 
-The deployment archive contains the complete browser application in 36 files. Its ZIP SHA-256 is:
+The deployment archive contains the complete browser application in 37 files. Its ZIP SHA-256 is:
 
 ```text
 {zip_hash}

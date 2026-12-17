@@ -4,6 +4,7 @@ Build a self-contained, interactive browser prototype from the verified local Me
 
 ## Interaction requirements
 
+- **Primary navigation:** Every left-rail item on all four screens must be an accessible native button. Wire every occurrence to an existing screen, material drawer, readiness tab or economics view. Preserve focus and selection feedback, Enter/Space activation, and local state. No decorative or non-interactive navigation items.
 - **Command decision queue:** Rank fictional matters by deadline and consequence; open Matter Control and distinguish core decision blockers from readiness blockers.
 - **Interactive agreement:** Select clauses and inline references; inspect findings and available actions; call linked materials through a source drawer with back navigation. Keep approved amendments separate from the agreement body.
 - **Document navigation:** Filter/search the outline without interfering with screen shortcuts. Switch Draft, Redline and Client-safe views while protecting internal work product.
@@ -24,7 +25,7 @@ Use the published static catch-all without SPA fallback so unknown routes return
 
 Provide a clean browser-only web deployment ZIP with bundled dependencies, a deployment guide, integrity checksum and build manifest. Package from the saved checkpoint without changing hosted routing or publishing the site. Preserve strict static 404 behavior and document that a different domain requires matching canonical/Open Graph URL updates. Actual deployment response checks remain separate from the archive verification.
 
-Retain the 186-check Playwright suite and benchmark generator. Validate the application locally, then save a checkpoint to the managed project. Publishing is not requested. No extra PDF, DOCX or PPTX export is required. Desktop Chromium is the supported test surface; mobile/Safari and live production capabilities remain outside this build.
+Retain the 186-check Playwright suite and benchmark generator. Add a dedicated browser regression for every left-rail button, all 13 destinations, selection state, keyboard activation, overlay closure and write-free render mode. Validate the workspace and independent clean-checkpoint export, then save a checkpoint to the managed project. Publishing is not requested. No extra PDF, DOCX or PPTX export is required. Desktop Chromium is the supported test surface; mobile/Safari and live production capabilities remain outside this build.
 
 ## Source provenance
 

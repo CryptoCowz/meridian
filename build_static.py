@@ -11,7 +11,7 @@ FILES = [
     'publishing-metadata.json', 'social-preview.png',
     'styles.css', 'styles-cost.css', 'styles-ux.css', 'styles-flow.css',
     'styles-document.css', 'styles-production.css',
-    'demo.js', 'document.js', 'production.js',
+    'navigation.js', 'demo.js', 'document.js', 'production.js',
     'benchmark-data.js', 'benchmark-data.json', 'benchmark-data.csv',
     'benchmark-summary.json', 'build_benchmark.py',
     'assets/images/icon.png', 'public/manus-routes.json',
@@ -42,7 +42,7 @@ def main():
         bad = z.testzip()
         if bad:
             raise SystemExit(f'Export CRC failure: {bad}')
-    print(f'Static export: {OUT} ({len(entries)} files)')
+    print(f'Static export: {OUT} ({len(entries) + 1} files, including root manifest)')
     print(f'Portable archive: {archive} ({archive.stat().st_size:,} bytes)')
 
 
