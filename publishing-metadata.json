@@ -1,5 +1,5 @@
 {
-  "status": "ready-for-next-publication-with-open-gates",
+  "status": "awaiting-routing-publication-approval",
   "public_origin": "https://meridian-zez4kldj.manus.space/",
   "product": {
     "name": "Meridian",
@@ -36,7 +36,7 @@
     "Use the confirmed permanent public origin, not the local or embedded Preview address.",
     "The platform already supplies matching canonical and og:url tags in the initial published HTML. Preserve consistency when publishing the revised copy.",
     "After a new public deployment includes social-preview.png, verify the asset is publicly reachable, set og_image_absolute_url, and add matching og:image and twitter:image tags. Do not point those tags at a missing asset.",
-    "Resolve and verify the missing-route response policy. The current public deployment returns 200 and the root document for an unknown route.",
+    "Publish the configured strict static routing policy, then verify unknown routes return 404 without the application body. Check root and representative asset URLs as well; the static error response has an empty body.",
     "Recheck initial HTML, the sitemap/robots documents and social-preview metadata on the new public deployment."
   ],
   "review": {
@@ -50,12 +50,13 @@
       "Social-preview image is 1200 × 630, exported, and has accurate alt text describing the two screens actually shown.",
       "The product boundary accurately identifies synthetic data, local readiness demonstrations and absent production integrations.",
       "Confirmed public canonical and og:url match the permanent deployment origin; sitemap and robots are publicly served.",
+      "Strict static catch-all routing is configured without SPA fallback. Configuration is saved but the live missing-route fix awaits publication.",
       "Automatic publishing is disabled. Saving a checkpoint is not publication."
     ],
     "pending_or_open": [
       "The existing public deployment serves an earlier checkpoint with the previous title and no published social-preview image. Revised metadata appears only after an explicit new publication.",
       "Absolute social-image URL and matching image tags remain unset until the image is verified on a public deployment.",
-      "An unknown public route currently returns 200 and the application document. Static 404 semantics need configuration or a separately approved server upgrade.",
+      "The prior public deployment still returns 200 for unknown routes. Strict static routing is saved but requires a new publication; verify unknown-route 404 and root/asset availability on that deployment. Static 404 responses have no custom page body.",
       "Platform analytics is enabled. Confirm the owner's privacy/consent decision before any further external promotion; the application adds no external legal-service or model-call integration.",
       "Desktop Chromium is the supported tested surface; mobile/Safari and hosted performance remain unverified."
     ]

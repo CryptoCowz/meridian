@@ -14,6 +14,7 @@ The entry point is `index.html`, an unchanged functional port of the verified `m
 - Use relative asset URLs and locally bundled fonts; do not build URLs from the proxy host.
 - Do not add X-Frame-Options or restrictive frame-ancestors headers.
 - Declare a no-build static output for publishing; use `python3 server.py` for the managed preview command.
+- Configure the published catch-all as `/*` → `static` without `spaFallback`. Unknown routes must return 404 rather than the application document. The static platform contract supplies an empty error body, not a styled 404 page; no server capability or production backend is enabled by this change. Verify root and representative asset paths after the routing policy is published.
 - Keep automatic publishing disabled. Agent work saves checkpoints; owner-controlled publication and visibility changes remain separate. A public deployment serves an earlier checkpoint until a new release is published.
 
 ## Data and security boundaries

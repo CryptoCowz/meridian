@@ -56,7 +56,9 @@ The current four-screen flow is tested in desktop Chromium. Safari and mobile la
 
 The project has an existing public deployment at `https://meridian-zez4kldj.manus.space/`, serving an earlier checkpoint. The initial published HTML supplies matching canonical and `og:url` tags; the metadata record uses that confirmed permanent origin, not the local or embedded Preview address. Revised copy and the social image appear publicly only after a new publication. Absolute social-image URLs remain pending until the image is publicly reachable and matching `og:image`/`twitter:image` tags can be verified. Do not point those tags at a missing asset.
 
-Platform analytics is enabled. Confirm the privacy/consent decision before further external promotion; the app adds no external legal-service or model-call integration. The existing public deployment returns 200 and the root document for an unknown route: 404 semantics need configuration or a separately approved server upgrade. Check the actual new public response, sitemap/robots and social preview after release. Desktop Chromium remains the tested surface, not a validated mobile/Safari release.
+Platform analytics is enabled. Confirm the privacy/consent decision before further external promotion; the app adds no external legal-service or model-call integration.
+
+Published routing is configured as `/*` → `static` without `spaFallback`. This removes the application-document fallback for unknown routes and makes them return 404. Static routing supplies an empty error body, not a styled error page; a styled page or clean directory URLs would require a separately approved server upgrade. The routing configuration and checkpoint are saved, but the live public deployment must be checked after publication for root and asset availability as well as missing-route status. Check the sitemap/robots and social preview after release. Desktop Chromium remains the tested surface, not a validated mobile/Safari release.
 
 Keep the synthetic-data and interactive-concept boundaries in the publishing description. The image file is not a claim of certified security or production enforcement.
 
