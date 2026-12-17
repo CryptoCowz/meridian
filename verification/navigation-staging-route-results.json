@@ -1,0 +1,2271 @@
+{
+  "environment": "isolated local strict-static staging",
+  "base_url": "http://127.0.0.1:3100/",
+  "generated_at": "2026-12-17T05:58:17.429222+00:00",
+  "export_file_count": 37,
+  "browser": "Chromium 156.0.8078.114",
+  "published_route_verified": false,
+  "policy_scope": "The HTTP server serves only the isolated export with no SPA fallback. The stored hosted policy is /* \u2192 static without spaFallback. This is not hosted-platform route verification.",
+  "platform_error_body": "Local Python error pages are not asserted empty. The platform static 404 contract has an empty body.",
+  "not_verified": [
+    "Hosted route matching after publication",
+    "Generated platform sitemap.xml and robots.txt",
+    "Published cache headers, CDN/badge injection and canonical HTML enrichment",
+    "Safari/mobile browser behavior"
+  ],
+  "total_checks": 450,
+  "passed": 450,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "staging export contains files",
+      "passed": true,
+      "detail": "37 files"
+    },
+    {
+      "name": "GET exact asset 200: README.md",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: README.md",
+      "passed": true,
+      "detail": "10322 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: README.md",
+      "passed": true,
+      "detail": "text/markdown"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: README.md",
+      "passed": true,
+      "detail": "text/markdown"
+    },
+    {
+      "name": "HEAD exact asset 200: README.md",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: README.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: README.md",
+      "passed": true,
+      "detail": "10322"
+    },
+    {
+      "name": "GET exact asset 200: assets/images/icon.png",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: assets/images/icon.png",
+      "passed": true,
+      "detail": "880 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: assets/images/icon.png",
+      "passed": true,
+      "detail": "image/png"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: assets/images/icon.png",
+      "passed": true,
+      "detail": "image/png"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: assets/images/icon.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: assets/images/icon.png",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: assets/images/icon.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: assets/images/icon.png",
+      "passed": true,
+      "detail": "880"
+    },
+    {
+      "name": "GET exact asset 200: benchmark-data.csv",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: benchmark-data.csv",
+      "passed": true,
+      "detail": "2731 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: benchmark-data.csv",
+      "passed": true,
+      "detail": "text/csv"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: benchmark-data.csv",
+      "passed": true,
+      "detail": "text/csv"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: benchmark-data.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: benchmark-data.csv",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: benchmark-data.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: benchmark-data.csv",
+      "passed": true,
+      "detail": "2731"
+    },
+    {
+      "name": "GET exact asset 200: benchmark-data.js",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: benchmark-data.js",
+      "passed": true,
+      "detail": "14018 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: benchmark-data.js",
+      "passed": true,
+      "detail": "text/javascript"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: benchmark-data.js",
+      "passed": true,
+      "detail": "text/javascript"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: benchmark-data.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: benchmark-data.js",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: benchmark-data.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: benchmark-data.js",
+      "passed": true,
+      "detail": "14018"
+    },
+    {
+      "name": "GET exact asset 200: benchmark-data.json",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: benchmark-data.json",
+      "passed": true,
+      "detail": "9505 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: benchmark-data.json",
+      "passed": true,
+      "detail": "application/json"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: benchmark-data.json",
+      "passed": true,
+      "detail": "application/json"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: benchmark-data.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: benchmark-data.json",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: benchmark-data.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: benchmark-data.json",
+      "passed": true,
+      "detail": "9505"
+    },
+    {
+      "name": "GET exact asset 200: benchmark-summary.json",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: benchmark-summary.json",
+      "passed": true,
+      "detail": "4057 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: benchmark-summary.json",
+      "passed": true,
+      "detail": "application/json"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: benchmark-summary.json",
+      "passed": true,
+      "detail": "application/json"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: benchmark-summary.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: benchmark-summary.json",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: benchmark-summary.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: benchmark-summary.json",
+      "passed": true,
+      "detail": "4057"
+    },
+    {
+      "name": "GET exact asset 200: build_benchmark.py",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: build_benchmark.py",
+      "passed": true,
+      "detail": "4439 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: build_benchmark.py",
+      "passed": true,
+      "detail": "text/x-python"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: build_benchmark.py",
+      "passed": true,
+      "detail": "text/x-python"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: build_benchmark.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: build_benchmark.py",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: build_benchmark.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: build_benchmark.py",
+      "passed": true,
+      "detail": "4439"
+    },
+    {
+      "name": "GET exact asset 200: demo.js",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: demo.js",
+      "passed": true,
+      "detail": "19738 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: demo.js",
+      "passed": true,
+      "detail": "text/javascript"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: demo.js",
+      "passed": true,
+      "detail": "text/javascript"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: demo.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: demo.js",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: demo.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: demo.js",
+      "passed": true,
+      "detail": "19738"
+    },
+    {
+      "name": "GET exact asset 200: document.js",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: document.js",
+      "passed": true,
+      "detail": "49592 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: document.js",
+      "passed": true,
+      "detail": "text/javascript"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: document.js",
+      "passed": true,
+      "detail": "text/javascript"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: document.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: document.js",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: document.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: document.js",
+      "passed": true,
+      "detail": "49592"
+    },
+    {
+      "name": "GET exact asset 200: fonts/IBM.css",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: fonts/IBM.css",
+      "passed": true,
+      "detail": "792 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: fonts/IBM.css",
+      "passed": true,
+      "detail": "text/css"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: fonts/IBM.css",
+      "passed": true,
+      "detail": "text/css"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: fonts/IBM.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: fonts/IBM.css",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: fonts/IBM.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: fonts/IBM.css",
+      "passed": true,
+      "detail": "792"
+    },
+    {
+      "name": "GET exact asset 200: fonts/Inter.css",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: fonts/Inter.css",
+      "passed": true,
+      "detail": "1025 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: fonts/Inter.css",
+      "passed": true,
+      "detail": "text/css"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: fonts/Inter.css",
+      "passed": true,
+      "detail": "text/css"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: fonts/Inter.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: fonts/Inter.css",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: fonts/Inter.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: fonts/Inter.css",
+      "passed": true,
+      "detail": "1025"
+    },
+    {
+      "name": "GET exact asset 200: fonts/Source.css",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: fonts/Source.css",
+      "passed": true,
+      "detail": "699 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: fonts/Source.css",
+      "passed": true,
+      "detail": "text/css"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: fonts/Source.css",
+      "passed": true,
+      "detail": "text/css"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: fonts/Source.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: fonts/Source.css",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: fonts/Source.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: fonts/Source.css",
+      "passed": true,
+      "detail": "699"
+    },
+    {
+      "name": "GET exact asset 200: fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf",
+      "passed": true,
+      "detail": "128692 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf",
+      "passed": true,
+      "detail": "128692"
+    },
+    {
+      "name": "GET exact asset 200: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf",
+      "passed": true,
+      "detail": "128336 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf",
+      "passed": true,
+      "detail": "128336"
+    },
+    {
+      "name": "GET exact asset 200: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf",
+      "passed": true,
+      "detail": "129796 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf",
+      "passed": true,
+      "detail": "129796"
+    },
+    {
+      "name": "GET exact asset 200: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf",
+      "passed": true,
+      "detail": "133324 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf",
+      "passed": true,
+      "detail": "133324"
+    },
+    {
+      "name": "GET exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+      "passed": true,
+      "detail": "326468 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+      "passed": true,
+      "detail": "326468"
+    },
+    {
+      "name": "GET exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "passed": true,
+      "detail": "326048 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "passed": true,
+      "detail": "326048"
+    },
+    {
+      "name": "GET exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "passed": true,
+      "detail": "325304 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "passed": true,
+      "detail": "325304"
+    },
+    {
+      "name": "GET exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "passed": true,
+      "detail": "324820 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "passed": true,
+      "detail": "324820"
+    },
+    {
+      "name": "GET exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+      "passed": true,
+      "detail": "325748 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+      "passed": true,
+      "detail": "325748"
+    },
+    {
+      "name": "GET exact asset 200: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf",
+      "passed": true,
+      "detail": "194464 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf",
+      "passed": true,
+      "detail": "194464"
+    },
+    {
+      "name": "GET exact asset 200: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf",
+      "passed": true,
+      "detail": "194716 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf",
+      "passed": true,
+      "detail": "194716"
+    },
+    {
+      "name": "GET exact asset 200: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf",
+      "passed": true,
+      "detail": "194800 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf",
+      "passed": true,
+      "detail": "font/ttf"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf",
+      "passed": true,
+      "detail": "194800"
+    },
+    {
+      "name": "GET exact asset 200: index.html",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: index.html",
+      "passed": true,
+      "detail": "80624 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: index.html",
+      "passed": true,
+      "detail": "text/html"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: index.html",
+      "passed": true,
+      "detail": "text/html"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: index.html",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: index.html",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: index.html",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: index.html",
+      "passed": true,
+      "detail": "80624"
+    },
+    {
+      "name": "GET exact asset 200: manus-routes.json",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: manus-routes.json",
+      "passed": true,
+      "detail": "72 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: manus-routes.json",
+      "passed": true,
+      "detail": "application/json"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: manus-routes.json",
+      "passed": true,
+      "detail": "application/json"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: manus-routes.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: manus-routes.json",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: manus-routes.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: manus-routes.json",
+      "passed": true,
+      "detail": "72"
+    },
+    {
+      "name": "GET exact asset 200: navigation.js",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: navigation.js",
+      "passed": true,
+      "detail": "3675 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: navigation.js",
+      "passed": true,
+      "detail": "text/javascript"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: navigation.js",
+      "passed": true,
+      "detail": "text/javascript"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: navigation.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: navigation.js",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: navigation.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: navigation.js",
+      "passed": true,
+      "detail": "3675"
+    },
+    {
+      "name": "GET exact asset 200: production.js",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: production.js",
+      "passed": true,
+      "detail": "34115 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: production.js",
+      "passed": true,
+      "detail": "text/javascript"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: production.js",
+      "passed": true,
+      "detail": "text/javascript"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: production.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: production.js",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: production.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: production.js",
+      "passed": true,
+      "detail": "34115"
+    },
+    {
+      "name": "GET exact asset 200: public/manus-routes.json",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: public/manus-routes.json",
+      "passed": true,
+      "detail": "72 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: public/manus-routes.json",
+      "passed": true,
+      "detail": "application/json"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: public/manus-routes.json",
+      "passed": true,
+      "detail": "application/json"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: public/manus-routes.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: public/manus-routes.json",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: public/manus-routes.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: public/manus-routes.json",
+      "passed": true,
+      "detail": "72"
+    },
+    {
+      "name": "GET exact asset 200: publishing-metadata.json",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: publishing-metadata.json",
+      "passed": true,
+      "detail": "6806 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: publishing-metadata.json",
+      "passed": true,
+      "detail": "application/json"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: publishing-metadata.json",
+      "passed": true,
+      "detail": "application/json"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: publishing-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: publishing-metadata.json",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: publishing-metadata.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: publishing-metadata.json",
+      "passed": true,
+      "detail": "6806"
+    },
+    {
+      "name": "GET exact asset 200: social-preview.png",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: social-preview.png",
+      "passed": true,
+      "detail": "217797 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: social-preview.png",
+      "passed": true,
+      "detail": "image/png"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: social-preview.png",
+      "passed": true,
+      "detail": "image/png"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: social-preview.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: social-preview.png",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: social-preview.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: social-preview.png",
+      "passed": true,
+      "detail": "217797"
+    },
+    {
+      "name": "GET exact asset 200: styles-cost.css",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: styles-cost.css",
+      "passed": true,
+      "detail": "25413 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: styles-cost.css",
+      "passed": true,
+      "detail": "text/css"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: styles-cost.css",
+      "passed": true,
+      "detail": "text/css"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: styles-cost.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: styles-cost.css",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: styles-cost.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: styles-cost.css",
+      "passed": true,
+      "detail": "25413"
+    },
+    {
+      "name": "GET exact asset 200: styles-document.css",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: styles-document.css",
+      "passed": true,
+      "detail": "27345 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: styles-document.css",
+      "passed": true,
+      "detail": "text/css"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: styles-document.css",
+      "passed": true,
+      "detail": "text/css"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: styles-document.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: styles-document.css",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: styles-document.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: styles-document.css",
+      "passed": true,
+      "detail": "27345"
+    },
+    {
+      "name": "GET exact asset 200: styles-flow.css",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: styles-flow.css",
+      "passed": true,
+      "detail": "15951 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: styles-flow.css",
+      "passed": true,
+      "detail": "text/css"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: styles-flow.css",
+      "passed": true,
+      "detail": "text/css"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: styles-flow.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: styles-flow.css",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: styles-flow.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: styles-flow.css",
+      "passed": true,
+      "detail": "15951"
+    },
+    {
+      "name": "GET exact asset 200: styles-production.css",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: styles-production.css",
+      "passed": true,
+      "detail": "12447 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: styles-production.css",
+      "passed": true,
+      "detail": "text/css"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: styles-production.css",
+      "passed": true,
+      "detail": "text/css"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: styles-production.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: styles-production.css",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: styles-production.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: styles-production.css",
+      "passed": true,
+      "detail": "12447"
+    },
+    {
+      "name": "GET exact asset 200: styles-ux.css",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: styles-ux.css",
+      "passed": true,
+      "detail": "30314 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: styles-ux.css",
+      "passed": true,
+      "detail": "text/css"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: styles-ux.css",
+      "passed": true,
+      "detail": "text/css"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: styles-ux.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: styles-ux.css",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: styles-ux.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: styles-ux.css",
+      "passed": true,
+      "detail": "30314"
+    },
+    {
+      "name": "GET exact asset 200: styles.css",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "GET exact asset bytes: styles.css",
+      "passed": true,
+      "detail": "43522 bytes"
+    },
+    {
+      "name": "GET exact asset MIME: styles.css",
+      "passed": true,
+      "detail": "text/css"
+    },
+    {
+      "name": "GET exact asset not an HTML fallback: styles.css",
+      "passed": true,
+      "detail": "text/css"
+    },
+    {
+      "name": "GET exact asset no X-Frame DENY: styles.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset 200: styles.css",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "HEAD exact asset empty body: styles.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "HEAD exact asset length: styles.css",
+      "passed": true,
+      "detail": "43522"
+    },
+    {
+      "name": "root GET 200 HTML",
+      "passed": true,
+      "detail": "text/html"
+    },
+    {
+      "name": "root matches committed export",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html direct GET 200",
+      "passed": true,
+      "detail": "same bytes as root entry"
+    },
+    {
+      "name": "query parameter preserves entry",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "repeated render query preserves entry",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown query 404",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fragment ignored by HTTP entry",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "known content-type: .html",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "known content-type: .css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "known content-type: .js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "known content-type: .json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "known content-type: .png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "known content-type: .ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "initial HTML asset references present",
+      "passed": true,
+      "detail": "8 references"
+    },
+    {
+      "name": "initial HTML asset resolves 200: styles-flow.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "initial HTML asset resolves 200: styles-document.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "initial HTML asset resolves 200: styles-production.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "initial HTML asset resolves 200: navigation.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "initial HTML asset resolves 200: demo.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "initial HTML asset resolves 200: document.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "initial HTML asset resolves 200: benchmark-data.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "initial HTML asset resolves 200: production.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font asset resolves 200: /fonts/Inter.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font asset resolves 200: /fonts/IBM.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font asset resolves 200: /fonts/Source.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font asset resolves 200: /styles-ux.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font asset resolves 200: /styles.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font asset resolves 200: /styles-cost.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font asset resolves 200: /fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font asset resolves 200: /fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font asset resolves 200: /fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font asset resolves 200: /fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font asset resolves 200: /fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font asset resolves 200: /fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font asset resolves 200: /fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font asset resolves 200: /fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font asset resolves 200: /fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font asset resolves 200: /fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font asset resolves 200: /fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font asset resolves 200: /fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS font references present",
+      "passed": true,
+      "detail": "18 bundled font references"
+    },
+    {
+      "name": "unknown/non-export route 404: /missing-page",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "unknown route has no app document: /missing-page",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route HEAD 404: /missing-page",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown/non-export route 404: /unknown/deep/path",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "unknown route has no app document: /unknown/deep/path",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route HEAD 404: /unknown/deep/path",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown/non-export route 404: /missing.css",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "unknown route has no app document: /missing.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route HEAD 404: /missing.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown/non-export route 404: /missing.js",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "unknown route has no app document: /missing.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route HEAD 404: /missing.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown/non-export route 404: /missing.json",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "unknown route has no app document: /missing.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route HEAD 404: /missing.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown/non-export route 404: /missing.png",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "unknown route has no app document: /missing.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route HEAD 404: /missing.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown/non-export route 404: /missing.ttf",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "unknown route has no app document: /missing.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route HEAD 404: /missing.ttf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown/non-export route 404: /fonts/missing.woff2",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "unknown route has no app document: /fonts/missing.woff2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route HEAD 404: /fonts/missing.woff2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown/non-export route 404: /assets/missing.png",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "unknown route has no app document: /assets/missing.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route HEAD 404: /assets/missing.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown/non-export route 404: /index.html/",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "unknown route has no app document: /index.html/",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route HEAD 404: /index.html/",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown/non-export route 404: /404",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "unknown route has no app document: /404",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route HEAD 404: /404",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown/non-export route 404: /404/",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "unknown route has no app document: /404/",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route HEAD 404: /404/",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown/non-export route 404: /meridian/",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "unknown route has no app document: /meridian/",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route HEAD 404: /meridian/",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown/non-export route 404: /health",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "unknown route has no app document: /health",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route HEAD 404: /health",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown/non-export route 404: /robots.txt",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "unknown route has no app document: /robots.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route HEAD 404: /robots.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown/non-export route 404: /sitemap.xml",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "unknown route has no app document: /sitemap.xml",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route HEAD 404: /sitemap.xml",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown/non-export route 404: /manus-oauth/callback",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "unknown route has no app document: /manus-oauth/callback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route HEAD 404: /manus-oauth/callback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown/non-export route 404: /api/missing",
+      "passed": true,
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "unknown route has no app document: /api/missing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route HEAD 404: /api/missing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Googlebot staging root 200 initial HTML",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Googlebot unknown route 404",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Bingbot staging root 200 initial HTML",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Bingbot unknown route 404",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Twitterbot staging root 200 initial HTML",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Twitterbot unknown route 404",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Facebook staging root 200 initial HTML",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Facebook unknown route 404",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "traversal cannot expose outside-export source: /%2e%2e/meridian/README.md",
+      "passed": true,
+      "detail": "HTTP 404; safe export normalization=False"
+    },
+    {
+      "name": "traversal exposes no server source: /%2e%2e/meridian/README.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "traversal cannot expose outside-export source: /..%2fserver.py",
+      "passed": true,
+      "detail": "HTTP 404; safe export normalization=False"
+    },
+    {
+      "name": "traversal exposes no server source: /..%2fserver.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "traversal cannot expose outside-export source: /%2e%2e%2fREADME.md",
+      "passed": true,
+      "detail": "HTTP 200; safe export normalization=True"
+    },
+    {
+      "name": "traversal exposes no server source: /%2e%2e%2fREADME.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "traversal cannot expose outside-export source: /assets/%2e%2e%2f%2e%2e%2findex.html",
+      "passed": true,
+      "detail": "HTTP 200; safe export normalization=True"
+    },
+    {
+      "name": "traversal exposes no server source: /assets/%2e%2e%2f%2e%2e%2findex.html",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "traversal cannot expose outside-export source: /%5cserver.py",
+      "passed": true,
+      "detail": "HTTP 404; safe export normalization=False"
+    },
+    {
+      "name": "traversal exposes no server source: /%5cserver.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "traversal cannot expose outside-export source: /%2e%2e%5cREADME.md",
+      "passed": true,
+      "detail": "HTTP 404; safe export normalization=False"
+    },
+    {
+      "name": "traversal exposes no server source: /%2e%2e%5cREADME.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "non-GET method rejected: POST /",
+      "passed": true,
+      "detail": "HTTP 501"
+    },
+    {
+      "name": "non-GET method rejected: POST /manus-routes.json",
+      "passed": true,
+      "detail": "HTTP 501"
+    },
+    {
+      "name": "non-GET method rejected: POST /missing-page",
+      "passed": true,
+      "detail": "HTTP 501"
+    },
+    {
+      "name": "non-GET method rejected: PUT /",
+      "passed": true,
+      "detail": "HTTP 501"
+    },
+    {
+      "name": "non-GET method rejected: PUT /manus-routes.json",
+      "passed": true,
+      "detail": "HTTP 501"
+    },
+    {
+      "name": "non-GET method rejected: PUT /missing-page",
+      "passed": true,
+      "detail": "HTTP 501"
+    },
+    {
+      "name": "non-GET method rejected: PATCH /",
+      "passed": true,
+      "detail": "HTTP 501"
+    },
+    {
+      "name": "non-GET method rejected: PATCH /manus-routes.json",
+      "passed": true,
+      "detail": "HTTP 501"
+    },
+    {
+      "name": "non-GET method rejected: PATCH /missing-page",
+      "passed": true,
+      "detail": "HTTP 501"
+    },
+    {
+      "name": "non-GET method rejected: DELETE /",
+      "passed": true,
+      "detail": "HTTP 501"
+    },
+    {
+      "name": "non-GET method rejected: DELETE /manus-routes.json",
+      "passed": true,
+      "detail": "HTTP 501"
+    },
+    {
+      "name": "non-GET method rejected: DELETE /missing-page",
+      "passed": true,
+      "detail": "HTTP 501"
+    },
+    {
+      "name": "title platform threshold 30\u201360",
+      "passed": true,
+      "detail": "35 characters"
+    },
+    {
+      "name": "description platform threshold 50\u2013160",
+      "passed": true,
+      "detail": "122 characters"
+    },
+    {
+      "name": "keywords platform threshold 3\u20138",
+      "passed": true,
+      "detail": "6 keywords"
+    },
+    {
+      "name": "metadata heading H1/H2 present",
+      "passed": true,
+      "detail": "['h1', 'h1', 'h2', 'h2', 'h1', 'h1', 'h2']"
+    },
+    {
+      "name": "OG type/title/site name present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "OG and Twitter description match",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Twitter large-image card present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "absolute image tags omitted until deployed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "initial body contains substantive prototype content",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "initial HTML body is not an empty mount",
+      "passed": true,
+      "detail": "80624 bytes"
+    },
+    {
+      "name": "runtime manifest 200 JSON",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "runtime manifest matches source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest only lists one root page route",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metadata title matches manifest and HTML",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "canonical and OG URL use confirmed origin",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pending image URL remains explicit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "social preview exact 1200\u00d7630 PNG",
+      "passed": true,
+      "detail": "(1200, 630)"
+    },
+    {
+      "name": "staging has no denied framing header",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Chromium staging root response 200",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Chromium staging asset requests succeed",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Chromium staging has no JavaScript errors",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "bundled font loaded: Inter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bundled font loaded: IBM Plex Mono",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bundled font loaded: Source Serif 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "four client-state surfaces available",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "frame width preserved at 1600",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "staging render mode does not seed writes",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

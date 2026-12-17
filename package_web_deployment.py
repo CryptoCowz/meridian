@@ -149,7 +149,7 @@ Meridian is a synthetic, document-first legal-operations prototype with four loc
 
 The application uses local browser storage keys `meridian.matter.v1` and `meridian.production.v1`. Users control this local demo state; it is not durable server evidence. `?render=1` ignores saved state and suppresses writes. Do not enter real client documents or sensitive information into this concept demo.
 
-The isolated staging export passed 441 route checks and 186 browser checks. The test surface is desktop Chromium; mobile and Safari remain untested. Hosted route matching, generated sitemap/robots documents, caching, HTML enrichment and any new domain still need checks on the actual deployment.
+All 33 left-rail controls on the four screens open existing local destinations. The workspace and an independent clean-checkpoint staging export each passed 244 navigation checks. The original 186-check browser regression also passed on both. The isolated staging export passed 450 route checks. The test surface is desktop Chromium; mobile and Safari remain untested. Hosted route matching, generated sitemap/robots documents, caching, HTML enrichment and any new domain still need checks on the actual deployment.
 
 ## Verify the archive
 
@@ -214,9 +214,10 @@ def main() -> None:
             'stored_features': {'server': False, 'database': False},
             'stored_auto_publish': False,
             'canonical_origin': CANONICAL_ORIGIN,
-            'staging_route_checks': {'passed': 441, 'failed': 0},
+            'staging_route_checks': {'passed': 450, 'failed': 0},
             'staging_browser_checks': {'passed': 186, 'failed': 0},
-            'evidence': 'STAGING_VERIFICATION_2026-12-16.md',
+            'navigation_checks': {'workspace_passed': 244, 'staging_passed': 244, 'failed': 0},
+            'evidence': ['NAVIGATION_VERIFICATION_2026-12-17.md', 'STAGING_VERIFICATION_2026-12-16.md'],
             'hosted_deployment_verified': False,
         }
         manifest_path = output / 'package-manifest.json'

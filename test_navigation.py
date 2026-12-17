@@ -188,8 +188,12 @@ def main():
         check('browser has no failed asset requests', not failed_requests, str(failed_requests))
         browser_version = browser.version
         browser.close()
+    try:
+        source_commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip()
+    except (OSError, subprocess.CalledProcessError):
+        source_commit = os.environ.get('MERIDIAN_SOURCE_COMMIT', 'independent export; source identity not supplied')
     results = {
-        'source_commit': subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip(),
+        'source_commit': source_commit,
         'environment': 'local browser navigation audit; synthetic data only',
         'base_url': BASE,
         'browser': 'Chromium ' + browser_version,

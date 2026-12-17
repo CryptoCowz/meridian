@@ -1,0 +1,453 @@
+PASS staging export contains files 37 files
+PASS GET exact asset 200: README.md HTTP 200
+PASS GET exact asset bytes: README.md 10322 bytes
+PASS GET exact asset MIME: README.md text/markdown
+PASS GET exact asset not an HTML fallback: README.md text/markdown
+PASS HEAD exact asset 200: README.md HTTP 200
+PASS HEAD exact asset empty body: README.md
+PASS HEAD exact asset length: README.md 10322
+PASS GET exact asset 200: assets/images/icon.png HTTP 200
+PASS GET exact asset bytes: assets/images/icon.png 880 bytes
+PASS GET exact asset MIME: assets/images/icon.png image/png
+PASS GET exact asset not an HTML fallback: assets/images/icon.png image/png
+PASS GET exact asset no X-Frame DENY: assets/images/icon.png
+PASS HEAD exact asset 200: assets/images/icon.png HTTP 200
+PASS HEAD exact asset empty body: assets/images/icon.png
+PASS HEAD exact asset length: assets/images/icon.png 880
+PASS GET exact asset 200: benchmark-data.csv HTTP 200
+PASS GET exact asset bytes: benchmark-data.csv 2731 bytes
+PASS GET exact asset MIME: benchmark-data.csv text/csv
+PASS GET exact asset not an HTML fallback: benchmark-data.csv text/csv
+PASS GET exact asset no X-Frame DENY: benchmark-data.csv
+PASS HEAD exact asset 200: benchmark-data.csv HTTP 200
+PASS HEAD exact asset empty body: benchmark-data.csv
+PASS HEAD exact asset length: benchmark-data.csv 2731
+PASS GET exact asset 200: benchmark-data.js HTTP 200
+PASS GET exact asset bytes: benchmark-data.js 14018 bytes
+PASS GET exact asset MIME: benchmark-data.js text/javascript
+PASS GET exact asset not an HTML fallback: benchmark-data.js text/javascript
+PASS GET exact asset no X-Frame DENY: benchmark-data.js
+PASS HEAD exact asset 200: benchmark-data.js HTTP 200
+PASS HEAD exact asset empty body: benchmark-data.js
+PASS HEAD exact asset length: benchmark-data.js 14018
+PASS GET exact asset 200: benchmark-data.json HTTP 200
+PASS GET exact asset bytes: benchmark-data.json 9505 bytes
+PASS GET exact asset MIME: benchmark-data.json application/json
+PASS GET exact asset not an HTML fallback: benchmark-data.json application/json
+PASS GET exact asset no X-Frame DENY: benchmark-data.json
+PASS HEAD exact asset 200: benchmark-data.json HTTP 200
+PASS HEAD exact asset empty body: benchmark-data.json
+PASS HEAD exact asset length: benchmark-data.json 9505
+PASS GET exact asset 200: benchmark-summary.json HTTP 200
+PASS GET exact asset bytes: benchmark-summary.json 4057 bytes
+PASS GET exact asset MIME: benchmark-summary.json application/json
+PASS GET exact asset not an HTML fallback: benchmark-summary.json application/json
+PASS GET exact asset no X-Frame DENY: benchmark-summary.json
+PASS HEAD exact asset 200: benchmark-summary.json HTTP 200
+PASS HEAD exact asset empty body: benchmark-summary.json
+PASS HEAD exact asset length: benchmark-summary.json 4057
+PASS GET exact asset 200: build_benchmark.py HTTP 200
+PASS GET exact asset bytes: build_benchmark.py 4439 bytes
+PASS GET exact asset MIME: build_benchmark.py text/x-python
+PASS GET exact asset not an HTML fallback: build_benchmark.py text/x-python
+PASS GET exact asset no X-Frame DENY: build_benchmark.py
+PASS HEAD exact asset 200: build_benchmark.py HTTP 200
+PASS HEAD exact asset empty body: build_benchmark.py
+PASS HEAD exact asset length: build_benchmark.py 4439
+PASS GET exact asset 200: demo.js HTTP 200
+PASS GET exact asset bytes: demo.js 19738 bytes
+PASS GET exact asset MIME: demo.js text/javascript
+PASS GET exact asset not an HTML fallback: demo.js text/javascript
+PASS GET exact asset no X-Frame DENY: demo.js
+PASS HEAD exact asset 200: demo.js HTTP 200
+PASS HEAD exact asset empty body: demo.js
+PASS HEAD exact asset length: demo.js 19738
+PASS GET exact asset 200: document.js HTTP 200
+PASS GET exact asset bytes: document.js 49592 bytes
+PASS GET exact asset MIME: document.js text/javascript
+PASS GET exact asset not an HTML fallback: document.js text/javascript
+PASS GET exact asset no X-Frame DENY: document.js
+PASS HEAD exact asset 200: document.js HTTP 200
+PASS HEAD exact asset empty body: document.js
+PASS HEAD exact asset length: document.js 49592
+PASS GET exact asset 200: fonts/IBM.css HTTP 200
+PASS GET exact asset bytes: fonts/IBM.css 792 bytes
+PASS GET exact asset MIME: fonts/IBM.css text/css
+PASS GET exact asset not an HTML fallback: fonts/IBM.css text/css
+PASS GET exact asset no X-Frame DENY: fonts/IBM.css
+PASS HEAD exact asset 200: fonts/IBM.css HTTP 200
+PASS HEAD exact asset empty body: fonts/IBM.css
+PASS HEAD exact asset length: fonts/IBM.css 792
+PASS GET exact asset 200: fonts/Inter.css HTTP 200
+PASS GET exact asset bytes: fonts/Inter.css 1025 bytes
+PASS GET exact asset MIME: fonts/Inter.css text/css
+PASS GET exact asset not an HTML fallback: fonts/Inter.css text/css
+PASS GET exact asset no X-Frame DENY: fonts/Inter.css
+PASS HEAD exact asset 200: fonts/Inter.css HTTP 200
+PASS HEAD exact asset empty body: fonts/Inter.css
+PASS HEAD exact asset length: fonts/Inter.css 1025
+PASS GET exact asset 200: fonts/Source.css HTTP 200
+PASS GET exact asset bytes: fonts/Source.css 699 bytes
+PASS GET exact asset MIME: fonts/Source.css text/css
+PASS GET exact asset not an HTML fallback: fonts/Source.css text/css
+PASS GET exact asset no X-Frame DENY: fonts/Source.css
+PASS HEAD exact asset 200: fonts/Source.css HTTP 200
+PASS HEAD exact asset empty body: fonts/Source.css
+PASS HEAD exact asset length: fonts/Source.css 699
+PASS GET exact asset 200: fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf HTTP 200
+PASS GET exact asset bytes: fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf 128692 bytes
+PASS GET exact asset MIME: fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf font/ttf
+PASS GET exact asset not an HTML fallback: fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf font/ttf
+PASS GET exact asset no X-Frame DENY: fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf
+PASS HEAD exact asset 200: fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf HTTP 200
+PASS HEAD exact asset empty body: fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf
+PASS HEAD exact asset length: fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf 128692
+PASS GET exact asset 200: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf HTTP 200
+PASS GET exact asset bytes: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf 128336 bytes
+PASS GET exact asset MIME: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf font/ttf
+PASS GET exact asset not an HTML fallback: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf font/ttf
+PASS GET exact asset no X-Frame DENY: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf
+PASS HEAD exact asset 200: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf HTTP 200
+PASS HEAD exact asset empty body: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf
+PASS HEAD exact asset length: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf 128336
+PASS GET exact asset 200: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf HTTP 200
+PASS GET exact asset bytes: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf 129796 bytes
+PASS GET exact asset MIME: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf font/ttf
+PASS GET exact asset not an HTML fallback: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf font/ttf
+PASS GET exact asset no X-Frame DENY: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf
+PASS HEAD exact asset 200: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf HTTP 200
+PASS HEAD exact asset empty body: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf
+PASS HEAD exact asset length: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf 129796
+PASS GET exact asset 200: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf HTTP 200
+PASS GET exact asset bytes: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf 133324 bytes
+PASS GET exact asset MIME: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf font/ttf
+PASS GET exact asset not an HTML fallback: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf font/ttf
+PASS GET exact asset no X-Frame DENY: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf
+PASS HEAD exact asset 200: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf HTTP 200
+PASS HEAD exact asset empty body: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf
+PASS HEAD exact asset length: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf 133324
+PASS GET exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf HTTP 200
+PASS GET exact asset bytes: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf 326468 bytes
+PASS GET exact asset MIME: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf font/ttf
+PASS GET exact asset not an HTML fallback: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf font/ttf
+PASS GET exact asset no X-Frame DENY: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf
+PASS HEAD exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf HTTP 200
+PASS HEAD exact asset empty body: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf
+PASS HEAD exact asset length: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf 326468
+PASS GET exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf HTTP 200
+PASS GET exact asset bytes: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf 326048 bytes
+PASS GET exact asset MIME: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf font/ttf
+PASS GET exact asset not an HTML fallback: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf font/ttf
+PASS GET exact asset no X-Frame DENY: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf
+PASS HEAD exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf HTTP 200
+PASS HEAD exact asset empty body: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf
+PASS HEAD exact asset length: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf 326048
+PASS GET exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf HTTP 200
+PASS GET exact asset bytes: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf 325304 bytes
+PASS GET exact asset MIME: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf font/ttf
+PASS GET exact asset not an HTML fallback: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf font/ttf
+PASS GET exact asset no X-Frame DENY: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf
+PASS HEAD exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf HTTP 200
+PASS HEAD exact asset empty body: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf
+PASS HEAD exact asset length: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf 325304
+PASS GET exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf HTTP 200
+PASS GET exact asset bytes: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf 324820 bytes
+PASS GET exact asset MIME: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf font/ttf
+PASS GET exact asset not an HTML fallback: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf font/ttf
+PASS GET exact asset no X-Frame DENY: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf
+PASS HEAD exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf HTTP 200
+PASS HEAD exact asset empty body: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf
+PASS HEAD exact asset length: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf 324820
+PASS GET exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf HTTP 200
+PASS GET exact asset bytes: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf 325748 bytes
+PASS GET exact asset MIME: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf font/ttf
+PASS GET exact asset not an HTML fallback: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf font/ttf
+PASS GET exact asset no X-Frame DENY: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf
+PASS HEAD exact asset 200: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf HTTP 200
+PASS HEAD exact asset empty body: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf
+PASS HEAD exact asset length: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf 325748
+PASS GET exact asset 200: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf HTTP 200
+PASS GET exact asset bytes: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf 194464 bytes
+PASS GET exact asset MIME: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf font/ttf
+PASS GET exact asset not an HTML fallback: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf font/ttf
+PASS GET exact asset no X-Frame DENY: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf
+PASS HEAD exact asset 200: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf HTTP 200
+PASS HEAD exact asset empty body: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf
+PASS HEAD exact asset length: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf 194464
+PASS GET exact asset 200: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf HTTP 200
+PASS GET exact asset bytes: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf 194716 bytes
+PASS GET exact asset MIME: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf font/ttf
+PASS GET exact asset not an HTML fallback: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf font/ttf
+PASS GET exact asset no X-Frame DENY: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf
+PASS HEAD exact asset 200: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf HTTP 200
+PASS HEAD exact asset empty body: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf
+PASS HEAD exact asset length: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf 194716
+PASS GET exact asset 200: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf HTTP 200
+PASS GET exact asset bytes: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf 194800 bytes
+PASS GET exact asset MIME: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf font/ttf
+PASS GET exact asset not an HTML fallback: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf font/ttf
+PASS GET exact asset no X-Frame DENY: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf
+PASS HEAD exact asset 200: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf HTTP 200
+PASS HEAD exact asset empty body: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf
+PASS HEAD exact asset length: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf 194800
+PASS GET exact asset 200: index.html HTTP 200
+PASS GET exact asset bytes: index.html 80624 bytes
+PASS GET exact asset MIME: index.html text/html
+PASS GET exact asset not an HTML fallback: index.html text/html
+PASS GET exact asset no X-Frame DENY: index.html
+PASS HEAD exact asset 200: index.html HTTP 200
+PASS HEAD exact asset empty body: index.html
+PASS HEAD exact asset length: index.html 80624
+PASS GET exact asset 200: manus-routes.json HTTP 200
+PASS GET exact asset bytes: manus-routes.json 72 bytes
+PASS GET exact asset MIME: manus-routes.json application/json
+PASS GET exact asset not an HTML fallback: manus-routes.json application/json
+PASS GET exact asset no X-Frame DENY: manus-routes.json
+PASS HEAD exact asset 200: manus-routes.json HTTP 200
+PASS HEAD exact asset empty body: manus-routes.json
+PASS HEAD exact asset length: manus-routes.json 72
+PASS GET exact asset 200: navigation.js HTTP 200
+PASS GET exact asset bytes: navigation.js 3675 bytes
+PASS GET exact asset MIME: navigation.js text/javascript
+PASS GET exact asset not an HTML fallback: navigation.js text/javascript
+PASS GET exact asset no X-Frame DENY: navigation.js
+PASS HEAD exact asset 200: navigation.js HTTP 200
+PASS HEAD exact asset empty body: navigation.js
+PASS HEAD exact asset length: navigation.js 3675
+PASS GET exact asset 200: production.js HTTP 200
+PASS GET exact asset bytes: production.js 34115 bytes
+PASS GET exact asset MIME: production.js text/javascript
+PASS GET exact asset not an HTML fallback: production.js text/javascript
+PASS GET exact asset no X-Frame DENY: production.js
+PASS HEAD exact asset 200: production.js HTTP 200
+PASS HEAD exact asset empty body: production.js
+PASS HEAD exact asset length: production.js 34115
+PASS GET exact asset 200: public/manus-routes.json HTTP 200
+PASS GET exact asset bytes: public/manus-routes.json 72 bytes
+PASS GET exact asset MIME: public/manus-routes.json application/json
+PASS GET exact asset not an HTML fallback: public/manus-routes.json application/json
+PASS GET exact asset no X-Frame DENY: public/manus-routes.json
+PASS HEAD exact asset 200: public/manus-routes.json HTTP 200
+PASS HEAD exact asset empty body: public/manus-routes.json
+PASS HEAD exact asset length: public/manus-routes.json 72
+PASS GET exact asset 200: publishing-metadata.json HTTP 200
+PASS GET exact asset bytes: publishing-metadata.json 6806 bytes
+PASS GET exact asset MIME: publishing-metadata.json application/json
+PASS GET exact asset not an HTML fallback: publishing-metadata.json application/json
+PASS GET exact asset no X-Frame DENY: publishing-metadata.json
+PASS HEAD exact asset 200: publishing-metadata.json HTTP 200
+PASS HEAD exact asset empty body: publishing-metadata.json
+PASS HEAD exact asset length: publishing-metadata.json 6806
+PASS GET exact asset 200: social-preview.png HTTP 200
+PASS GET exact asset bytes: social-preview.png 217797 bytes
+PASS GET exact asset MIME: social-preview.png image/png
+PASS GET exact asset not an HTML fallback: social-preview.png image/png
+PASS GET exact asset no X-Frame DENY: social-preview.png
+PASS HEAD exact asset 200: social-preview.png HTTP 200
+PASS HEAD exact asset empty body: social-preview.png
+PASS HEAD exact asset length: social-preview.png 217797
+PASS GET exact asset 200: styles-cost.css HTTP 200
+PASS GET exact asset bytes: styles-cost.css 25413 bytes
+PASS GET exact asset MIME: styles-cost.css text/css
+PASS GET exact asset not an HTML fallback: styles-cost.css text/css
+PASS GET exact asset no X-Frame DENY: styles-cost.css
+PASS HEAD exact asset 200: styles-cost.css HTTP 200
+PASS HEAD exact asset empty body: styles-cost.css
+PASS HEAD exact asset length: styles-cost.css 25413
+PASS GET exact asset 200: styles-document.css HTTP 200
+PASS GET exact asset bytes: styles-document.css 27345 bytes
+PASS GET exact asset MIME: styles-document.css text/css
+PASS GET exact asset not an HTML fallback: styles-document.css text/css
+PASS GET exact asset no X-Frame DENY: styles-document.css
+PASS HEAD exact asset 200: styles-document.css HTTP 200
+PASS HEAD exact asset empty body: styles-document.css
+PASS HEAD exact asset length: styles-document.css 27345
+PASS GET exact asset 200: styles-flow.css HTTP 200
+PASS GET exact asset bytes: styles-flow.css 15951 bytes
+PASS GET exact asset MIME: styles-flow.css text/css
+PASS GET exact asset not an HTML fallback: styles-flow.css text/css
+PASS GET exact asset no X-Frame DENY: styles-flow.css
+PASS HEAD exact asset 200: styles-flow.css HTTP 200
+PASS HEAD exact asset empty body: styles-flow.css
+PASS HEAD exact asset length: styles-flow.css 15951
+PASS GET exact asset 200: styles-production.css HTTP 200
+PASS GET exact asset bytes: styles-production.css 12447 bytes
+PASS GET exact asset MIME: styles-production.css text/css
+PASS GET exact asset not an HTML fallback: styles-production.css text/css
+PASS GET exact asset no X-Frame DENY: styles-production.css
+PASS HEAD exact asset 200: styles-production.css HTTP 200
+PASS HEAD exact asset empty body: styles-production.css
+PASS HEAD exact asset length: styles-production.css 12447
+PASS GET exact asset 200: styles-ux.css HTTP 200
+PASS GET exact asset bytes: styles-ux.css 30314 bytes
+PASS GET exact asset MIME: styles-ux.css text/css
+PASS GET exact asset not an HTML fallback: styles-ux.css text/css
+PASS GET exact asset no X-Frame DENY: styles-ux.css
+PASS HEAD exact asset 200: styles-ux.css HTTP 200
+PASS HEAD exact asset empty body: styles-ux.css
+PASS HEAD exact asset length: styles-ux.css 30314
+PASS GET exact asset 200: styles.css HTTP 200
+PASS GET exact asset bytes: styles.css 43522 bytes
+PASS GET exact asset MIME: styles.css text/css
+PASS GET exact asset not an HTML fallback: styles.css text/css
+PASS GET exact asset no X-Frame DENY: styles.css
+PASS HEAD exact asset 200: styles.css HTTP 200
+PASS HEAD exact asset empty body: styles.css
+PASS HEAD exact asset length: styles.css 43522
+PASS root GET 200 HTML text/html
+PASS root matches committed export
+PASS index.html direct GET 200 same bytes as root entry
+PASS query parameter preserves entry
+PASS repeated render query preserves entry
+PASS unknown query 404
+PASS fragment ignored by HTTP entry
+PASS known content-type: .html
+PASS known content-type: .css
+PASS known content-type: .js
+PASS known content-type: .json
+PASS known content-type: .png
+PASS known content-type: .ttf
+PASS initial HTML asset references present 8 references
+PASS initial HTML asset resolves 200: styles-flow.css
+PASS initial HTML asset resolves 200: styles-document.css
+PASS initial HTML asset resolves 200: styles-production.css
+PASS initial HTML asset resolves 200: navigation.js
+PASS initial HTML asset resolves 200: demo.js
+PASS initial HTML asset resolves 200: document.js
+PASS initial HTML asset resolves 200: benchmark-data.js
+PASS initial HTML asset resolves 200: production.js
+PASS CSS font asset resolves 200: /fonts/Inter.css
+PASS CSS font asset resolves 200: /fonts/IBM.css
+PASS CSS font asset resolves 200: /fonts/Source.css
+PASS CSS font asset resolves 200: /styles-ux.css
+PASS CSS font asset resolves 200: /styles.css
+PASS CSS font asset resolves 200: /styles-cost.css
+PASS CSS font asset resolves 200: /fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf
+PASS CSS font asset resolves 200: /fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf
+PASS CSS font asset resolves 200: /fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf
+PASS CSS font asset resolves 200: /fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf
+PASS CSS font asset resolves 200: /fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf
+PASS CSS font asset resolves 200: /fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf
+PASS CSS font asset resolves 200: /fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf
+PASS CSS font asset resolves 200: /fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf
+PASS CSS font asset resolves 200: /fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf
+PASS CSS font asset resolves 200: /fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf
+PASS CSS font asset resolves 200: /fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf
+PASS CSS font asset resolves 200: /fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf
+PASS CSS font references present 18 bundled font references
+PASS unknown/non-export route 404: /missing-page HTTP 404
+PASS unknown route has no app document: /missing-page
+PASS unknown route HEAD 404: /missing-page
+PASS unknown/non-export route 404: /unknown/deep/path HTTP 404
+PASS unknown route has no app document: /unknown/deep/path
+PASS unknown route HEAD 404: /unknown/deep/path
+PASS unknown/non-export route 404: /missing.css HTTP 404
+PASS unknown route has no app document: /missing.css
+PASS unknown route HEAD 404: /missing.css
+PASS unknown/non-export route 404: /missing.js HTTP 404
+PASS unknown route has no app document: /missing.js
+PASS unknown route HEAD 404: /missing.js
+PASS unknown/non-export route 404: /missing.json HTTP 404
+PASS unknown route has no app document: /missing.json
+PASS unknown route HEAD 404: /missing.json
+PASS unknown/non-export route 404: /missing.png HTTP 404
+PASS unknown route has no app document: /missing.png
+PASS unknown route HEAD 404: /missing.png
+PASS unknown/non-export route 404: /missing.ttf HTTP 404
+PASS unknown route has no app document: /missing.ttf
+PASS unknown route HEAD 404: /missing.ttf
+PASS unknown/non-export route 404: /fonts/missing.woff2 HTTP 404
+PASS unknown route has no app document: /fonts/missing.woff2
+PASS unknown route HEAD 404: /fonts/missing.woff2
+PASS unknown/non-export route 404: /assets/missing.png HTTP 404
+PASS unknown route has no app document: /assets/missing.png
+PASS unknown route HEAD 404: /assets/missing.png
+PASS unknown/non-export route 404: /index.html/ HTTP 404
+PASS unknown route has no app document: /index.html/
+PASS unknown route HEAD 404: /index.html/
+PASS unknown/non-export route 404: /404 HTTP 404
+PASS unknown route has no app document: /404
+PASS unknown route HEAD 404: /404
+PASS unknown/non-export route 404: /404/ HTTP 404
+PASS unknown route has no app document: /404/
+PASS unknown route HEAD 404: /404/
+PASS unknown/non-export route 404: /meridian/ HTTP 404
+PASS unknown route has no app document: /meridian/
+PASS unknown route HEAD 404: /meridian/
+PASS unknown/non-export route 404: /health HTTP 404
+PASS unknown route has no app document: /health
+PASS unknown route HEAD 404: /health
+PASS unknown/non-export route 404: /robots.txt HTTP 404
+PASS unknown route has no app document: /robots.txt
+PASS unknown route HEAD 404: /robots.txt
+PASS unknown/non-export route 404: /sitemap.xml HTTP 404
+PASS unknown route has no app document: /sitemap.xml
+PASS unknown route HEAD 404: /sitemap.xml
+PASS unknown/non-export route 404: /manus-oauth/callback HTTP 404
+PASS unknown route has no app document: /manus-oauth/callback
+PASS unknown route HEAD 404: /manus-oauth/callback
+PASS unknown/non-export route 404: /api/missing HTTP 404
+PASS unknown route has no app document: /api/missing
+PASS unknown route HEAD 404: /api/missing
+PASS Googlebot staging root 200 initial HTML
+PASS Googlebot unknown route 404
+PASS Bingbot staging root 200 initial HTML
+PASS Bingbot unknown route 404
+PASS Twitterbot staging root 200 initial HTML
+PASS Twitterbot unknown route 404
+PASS Facebook staging root 200 initial HTML
+PASS Facebook unknown route 404
+PASS traversal cannot expose outside-export source: /%2e%2e/meridian/README.md HTTP 404; safe export normalization=False
+PASS traversal exposes no server source: /%2e%2e/meridian/README.md
+PASS traversal cannot expose outside-export source: /..%2fserver.py HTTP 404; safe export normalization=False
+PASS traversal exposes no server source: /..%2fserver.py
+PASS traversal cannot expose outside-export source: /%2e%2e%2fREADME.md HTTP 200; safe export normalization=True
+PASS traversal exposes no server source: /%2e%2e%2fREADME.md
+PASS traversal cannot expose outside-export source: /assets/%2e%2e%2f%2e%2e%2findex.html HTTP 200; safe export normalization=True
+PASS traversal exposes no server source: /assets/%2e%2e%2f%2e%2e%2findex.html
+PASS traversal cannot expose outside-export source: /%5cserver.py HTTP 404; safe export normalization=False
+PASS traversal exposes no server source: /%5cserver.py
+PASS traversal cannot expose outside-export source: /%2e%2e%5cREADME.md HTTP 404; safe export normalization=False
+PASS traversal exposes no server source: /%2e%2e%5cREADME.md
+PASS non-GET method rejected: POST / HTTP 501
+PASS non-GET method rejected: POST /manus-routes.json HTTP 501
+PASS non-GET method rejected: POST /missing-page HTTP 501
+PASS non-GET method rejected: PUT / HTTP 501
+PASS non-GET method rejected: PUT /manus-routes.json HTTP 501
+PASS non-GET method rejected: PUT /missing-page HTTP 501
+PASS non-GET method rejected: PATCH / HTTP 501
+PASS non-GET method rejected: PATCH /manus-routes.json HTTP 501
+PASS non-GET method rejected: PATCH /missing-page HTTP 501
+PASS non-GET method rejected: DELETE / HTTP 501
+PASS non-GET method rejected: DELETE /manus-routes.json HTTP 501
+PASS non-GET method rejected: DELETE /missing-page HTTP 501
+PASS title platform threshold 30–60 35 characters
+PASS description platform threshold 50–160 122 characters
+PASS keywords platform threshold 3–8 6 keywords
+PASS metadata heading H1/H2 present ['h1', 'h1', 'h2', 'h2', 'h1', 'h1', 'h2']
+PASS OG type/title/site name present
+PASS OG and Twitter description match
+PASS Twitter large-image card present
+PASS absolute image tags omitted until deployed
+PASS initial body contains substantive prototype content
+PASS initial HTML body is not an empty mount 80624 bytes
+PASS runtime manifest 200 JSON
+PASS runtime manifest matches source
+PASS manifest only lists one root page route
+PASS metadata title matches manifest and HTML
+PASS canonical and OG URL use confirmed origin
+PASS pending image URL remains explicit
+PASS social preview exact 1200×630 PNG (1200, 630)
+PASS staging has no denied framing header
+PASS Chromium staging root response 200
+PASS Chromium staging asset requests succeed []
+PASS Chromium staging has no JavaScript errors []
+PASS bundled font loaded: Inter
+PASS bundled font loaded: IBM Plex Mono
+PASS bundled font loaded: Source Serif 4
+PASS four client-state surfaces available
+PASS frame width preserved at 1600
+PASS staging render mode does not seed writes
+
+450/450 route checks passed; 0 failed
+Hosted routing remains unverified; no publication was performed.

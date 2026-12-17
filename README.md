@@ -28,7 +28,7 @@ Every left-rail item is a native button, on all four screens. Shared `navigation
 
 ## What is implemented
 
-The source/access, version/consent, validated-answer and benchmark-uncertainty harnesses work locally. The project includes the original **186-check Playwright regression suite**, a dedicated `test_navigation.py` browser suite and a deterministic benchmark generator. The original workspace and its independent portable extraction both passed 186/186 checks in the December 16 checkpoint. The navigation repair is verified separately in `NAVIGATION_VERIFICATION_2026-12-17.md`.
+The source/access, version/consent, validated-answer and benchmark-uncertainty harnesses work locally. The project includes the original **186-check Playwright regression suite**, a dedicated `test_navigation.py` browser suite and a deterministic benchmark generator. The December 16 checkpoint passed 186/186 on both workspace and portable extraction. The repaired navigation now passes **244/244 checks on both the workspace and an independent clean-checkpoint export**. The original 186 checks also pass on both, and the refreshed 37-file staging export passes 450/450 route checks. Details are in `NAVIGATION_VERIFICATION_2026-12-17.md` and `verification/`.
 
 ```bash
 # Requires Playwright and Chromium.
