@@ -64,6 +64,18 @@ The current four-screen flow is tested in desktop Chromium. Safari and mobile la
 
 `build_static.py` exports only the browser application and dependencies to `dist/`. `server.py` provides a dependency-free preview. `app.config.ts` sets committed project branding. `public/manus-routes.json` declares the single entry route.
 
+## Deployable web archive
+
+Build a clean browser-only ZIP from the saved HEAD checkpoint, without changing or publishing the hosted site:
+
+```bash
+python3 package_web_deployment.py --output-dir /home/ubuntu/meridian-delivery
+```
+
+The delivery directory receives `meridian-web-deployment.zip`, a SHA-256 checksum, a deployment guide and a package manifest. The ZIP contains 36 browser files at the website root, including `index.html`, the manifest, bundled fonts and the social image. Git history, test scripts, evidence logs and local state are not in the web archive. The script verifies clean-checkpoint export identity, ZIP CRC and extracted bytes.
+
+Use a static host with missing routes returning 404 and no SPA fallback. The saved Manus build exports `dist/` with `python3 build_static.py`; its routes are `/*` → `static`. Publishing remains disabled and requires an owner action or a new explicit request. The archive targets the confirmed Manus canonical origin; a different domain requires matching canonical/Open Graph URL updates. Deployed responses still require verification on the actual host.
+
 ## Publishing copy
 
 `publishing-metadata.json` contains the product description, audience and boundary, title, short description, tagline, six keywords, social-preview copy and review results. The title is 35 characters, the description is 122 characters, and all six keywords meet the platform SEO panel's pass range. `social-preview.png` is a 1200 × 630 composition using the existing actual Command and Matter Control screenshots; it does not depict a newly implemented production service. The HTML includes descriptive title/description and Open Graph/Twitter text metadata.

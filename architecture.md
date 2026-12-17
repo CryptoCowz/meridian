@@ -10,10 +10,10 @@ The entry point is `index.html`, an unchanged functional port of the verified `m
 
 - Serve `/` and the four in-page screens through one HTML entry; keep navigation in the existing client-side state.
 - Serve `public/manus-routes.json` at `/manus-routes.json` with HTTP 200 JSON.
-- Serve `/health` with HTTP 200 for preview readiness checks.
+- Serve `/health` with HTTP 200 in the development preview server only. It is not exported or part of the published website; the strict static host returns 404 for that missing route.
 - Use relative asset URLs and locally bundled fonts; do not build URLs from the proxy host.
 - Do not add X-Frame-Options or restrictive frame-ancestors headers.
-- Declare a no-build static output for publishing; use `python3 server.py` for the managed preview command.
+- Declare the static publish build as `python3 build_static.py` with output `dist/`; use `python3 server.py` for the managed preview command. The hosted build copies committed browser files and does not install runtime dependencies.
 - Configure the published catch-all as `/*` → `static` without `spaFallback`. Unknown routes must return 404 rather than the application document. The static platform contract supplies an empty error body, not a styled 404 page; no server capability or production backend is enabled by this change. Verify root and representative asset paths after the routing policy is published.
 - Keep automatic publishing disabled. Agent work saves checkpoints; owner-controlled publication and visibility changes remain separate. A public deployment serves an earlier checkpoint until a new release is published.
 
@@ -47,3 +47,5 @@ Keep the approved near-black launch-control interface, restrained cyan/amber/gre
 Retain the original 186-check Playwright regression suite. Run it against the workspace copy and an independent static export after packaging. Verify assets, route manifest, HTTP readiness and diagnostics before delivery. The current four-screen flow is tested in desktop Chromium; mobile/Safari and production performance are not validated.
 
 `verify_staging_routes.py` checks an isolated strict-static export and loopback server without changing runtime features. It tests every exported file, GET/HEAD, MIME/body identity, HTML/CSS/font dependencies, missing routes, crawler agents, query handling, unsupported methods and traversal safety. Encoded dot segments may normalize to a safe export-owned file; the suite accepts those only when the response is one of the known exported bodies. A staging pass verifies the static files and expected 404 contract, not hosted route matching, platform-generated SEO documents, cache headers or CDN enrichment. Those remain release checks after explicit publication.
+
+`package_web_deployment.py` rebuilds `git archive HEAD` in a temporary checkout using the stored build command, verifies its 36 browser files match the reviewed workspace export, and writes a deterministic root-level ZIP. The adjacent guide, checksum and package manifest are deployment handoff files, not browser routes or files uploaded to the public website root. Packaging does not modify configuration or publish. A different deployment domain needs matching canonical/Open Graph URL updates; the existing archive targets the confirmed Manus origin.

@@ -22,6 +22,8 @@ Preserve the approved four-screen desktop workflow at 1600 × 1000, with Command
 
 Use the published static catch-all without SPA fallback so unknown routes return 404. Preserve the single-root-page manifest and real canonical origin. Test all exported files and missing-route behaviors against an isolated staging export; label those results as local staging verification, not proof of hosted route matching or generated platform SEO behavior. Hosted verification remains a separate step after an explicitly authorized publication.
 
+Provide a clean browser-only web deployment ZIP with bundled dependencies, a deployment guide, integrity checksum and build manifest. Package from the saved checkpoint without changing hosted routing or publishing the site. Preserve strict static 404 behavior and document that a different domain requires matching canonical/Open Graph URL updates. Actual deployment response checks remain separate from the archive verification.
+
 Retain the 186-check Playwright suite and benchmark generator. Validate the application locally, then save a checkpoint to the managed project. Publishing is not requested. No extra PDF, DOCX or PPTX export is required. Desktop Chromium is the supported test surface; mobile/Safari and live production capabilities remain outside this build.
 
 ## Source provenance
