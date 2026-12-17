@@ -45,3 +45,5 @@ Keep the approved near-black launch-control interface, restrained cyan/amber/gre
 ## Persistent project checks
 
 Retain the original 186-check Playwright regression suite. Run it against the workspace copy and an independent static export after packaging. Verify assets, route manifest, HTTP readiness and diagnostics before delivery. The current four-screen flow is tested in desktop Chromium; mobile/Safari and production performance are not validated.
+
+`verify_staging_routes.py` checks an isolated strict-static export and loopback server without changing runtime features. It tests every exported file, GET/HEAD, MIME/body identity, HTML/CSS/font dependencies, missing routes, crawler agents, query handling, unsupported methods and traversal safety. Encoded dot segments may normalize to a safe export-owned file; the suite accepts those only when the response is one of the known exported bodies. A staging pass verifies the static files and expected 404 contract, not hosted route matching, platform-generated SEO documents, cache headers or CDN enrichment. Those remain release checks after explicit publication.

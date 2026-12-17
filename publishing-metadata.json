@@ -1,5 +1,5 @@
 {
-  "status": "awaiting-routing-publication-approval",
+  "status": "staging-verified-awaiting-publication",
   "public_origin": "https://meridian-zez4kldj.manus.space/",
   "product": {
     "name": "Meridian",
@@ -41,6 +41,34 @@
   ],
   "review": {
     "date": "2026-12-16",
+    "staging_verification": {
+      "date": "2026-12-16",
+      "environment": "Isolated loopback strict-static export; not a hosted deployment.",
+      "source_commit": "615304fa0bffab3be0ce18d478daf8e1edb79e83",
+      "build_command": "python3 build_static.py",
+      "export_file_count": 36,
+      "all_export_bytes_match_workspace": true,
+      "route_checks": {"passed": 441, "failed": 0},
+      "workspace_browser_regression": {"passed": 186, "failed": 0},
+      "isolated_export_browser_regression": {"passed": 186, "failed": 0},
+      "browser": "Chromium 156.0.8078.114",
+      "hosted_route_verified": false,
+      "publication_performed": false,
+      "evidence": "verification/staging-route-results.json",
+      "report": "STAGING_VERIFICATION_2026-12-16.md",
+      "scope": [
+        "Every exported file tested with GET and HEAD, byte identity and applicable MIME types.",
+        "Initial HTML and CSS dependencies, bundled fonts, query handling, missing routes and four crawler user agents tested.",
+        "Unsupported methods and traversal requests tested; only safe export-owned normalization may return 200.",
+        "Known deployed-policy record remains /* to static without spaFallback; hosted matcher is not verified by staging."
+      ],
+      "not_verified": [
+        "Hosted route matching after publication",
+        "Platform-generated sitemap and robots documents",
+        "Published CDN/cache behavior and HTML/badge enrichment",
+        "Mobile/Safari behavior"
+      ]
+    },
     "scope": "Publishing copy, metadata thresholds, static export and public-origin checks; not a production legal-service or security certification.",
     "passed": [
       "Title: 35 characters; description: 122 characters; six keywords. All fall within the platform SEO thresholds.",
@@ -55,6 +83,7 @@
     ],
     "pending_or_open": [
       "The existing public deployment serves an earlier checkpoint with the previous title and no published social-preview image. Revised metadata appears only after an explicit new publication.",
+      "The existing public site still returned 200 for an unknown route during the live baseline check. The 441-check staging pass verifies an isolated strict-static environment, not the live platform route matcher.",
       "Absolute social-image URL and matching image tags remain unset until the image is verified on a public deployment.",
       "The prior public deployment still returns 200 for unknown routes. Strict static routing is saved but requires a new publication; verify unknown-route 404 and root/asset availability on that deployment. Static 404 responses have no custom page body.",
       "Platform analytics is enabled. Confirm the owner's privacy/consent decision before any further external promotion; the application adds no external legal-service or model-call integration.",

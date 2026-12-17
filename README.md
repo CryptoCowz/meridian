@@ -34,6 +34,20 @@ python3 test-final.py
 python3 build_benchmark.py
 ```
 
+For strict-static staging checks, export to a separate directory and serve only that export on a loopback port:
+
+```bash
+python3 build_static.py
+cp -a dist /tmp/meridian-staging-site
+python3 -m http.server 3100 --bind 127.0.0.1 --directory /tmp/meridian-staging-site
+# In another terminal:
+python3 verify_staging_routes.py --base-url http://127.0.0.1:3100 \
+  --export-dir /tmp/meridian-staging-site \
+  --output /tmp/meridian-staging-verification/route-results.json
+```
+
+The route suite tests all exported files with GET/HEAD, body identity, MIME types, initial HTML/CSS dependencies, bundled font loading, missing-route 404s, crawler user agents, query handling, unsupported methods and traversal rejection. It uses Chromium and requires the application's existing Python dependencies. This isolated static server models strict 404 semantics; it does not verify the hosted platform's route matcher, generated sitemap/robots, published cache headers or HTML enrichment. Those checks require a published deployment. Local Python 404 pages are not asserted empty.
+
 Benchmark calibration is synthetic: 32 records, default NY cohort n=24, median $455K, interval $401K–$497K, 3,000 deterministic bootstrap draws. The $512K and $498K scenarios are local guided scenarios, not live-model retraining or billing evidence. Full source/access controls remain the original measured synthetic cohort workflow, not a market-fee guarantee.
 
 ## Production boundary
@@ -59,6 +73,8 @@ The project has an existing public deployment at `https://meridian-zez4kldj.manu
 Platform analytics is enabled. Confirm the privacy/consent decision before further external promotion; the app adds no external legal-service or model-call integration.
 
 Published routing is configured as `/*` → `static` without `spaFallback`. This removes the application-document fallback for unknown routes and makes them return 404. Static routing supplies an empty error body, not a styled error page; a styled page or clean directory URLs would require a separately approved server upgrade. The routing configuration and checkpoint are saved, but the live public deployment must be checked after publication for root and asset availability as well as missing-route status. Check the sitemap/robots and social preview after release. Desktop Chromium remains the tested surface, not a validated mobile/Safari release.
+
+The December 16 staging run passed **441/441 route checks** and **186/186 browser checks on both the workspace and an independent clean-checkpoint export**. The report and machine-readable evidence are in `STAGING_VERIFICATION_2026-12-16.md` and `verification/`. These results apply to the isolated strict-static staging environment, not the existing hosted deployment. No publication was performed.
 
 Keep the synthetic-data and interactive-concept boundaries in the publishing description. The image file is not a claim of certified security or production enforcement.
 

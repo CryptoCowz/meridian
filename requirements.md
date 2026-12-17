@@ -20,6 +20,8 @@ Build a self-contained, interactive browser prototype from the verified local Me
 
 Preserve the approved four-screen desktop workflow at 1600 × 1000, with Command → Matter Control → Flight Deck → Client Room. Bundle all fonts and synthetic datasets. Use no live legal-service connectors, authenticated permission service, external writes or real model calls. Do not implement production authorization or claim to have replaced it with the local fixtures.
 
+Use the published static catch-all without SPA fallback so unknown routes return 404. Preserve the single-root-page manifest and real canonical origin. Test all exported files and missing-route behaviors against an isolated staging export; label those results as local staging verification, not proof of hosted route matching or generated platform SEO behavior. Hosted verification remains a separate step after an explicitly authorized publication.
+
 Retain the 186-check Playwright suite and benchmark generator. Validate the application locally, then save a checkpoint to the managed project. Publishing is not requested. No extra PDF, DOCX or PPTX export is required. Desktop Chromium is the supported test surface; mobile/Safari and live production capabilities remain outside this build.
 
 ## Source provenance

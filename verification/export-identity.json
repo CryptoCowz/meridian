@@ -1,0 +1,7 @@
+{
+  "source_commit": "615304fa0bffab3be0ce18d478daf8e1edb79e83",
+  "build_command": "python3 build_static.py",
+  "file_count": 36,
+  "content_list_sha256": "80253c3842420234c2bab1cbb17bbc0aa0f5a3fa20c63cf5c03f261b12901ea0",
+  "all_staging_files_match_workspace_export": true
+}

@@ -1,0 +1,36 @@
+{
+  "base_url": "https://meridian-zez4kldj.manus.space",
+  "publication_performed": false,
+  "checks": [
+    {
+      "name": "live public root remains reachable",
+      "passed": true,
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "name": "live public robots reachable",
+      "passed": true,
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "name": "live public sitemap reachable",
+      "passed": true,
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "name": "live public previous unknown-route behavior",
+      "passed": true,
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "name": "live public new social-preview asset absent",
+      "passed": true,
+      "status": 404,
+      "expected": 404
+    }
+  ]
+}
