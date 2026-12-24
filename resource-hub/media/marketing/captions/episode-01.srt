@@ -1,0 +1,31 @@
+1
+00:00:00,400 --> 00:00:05,433
+Five of eight signatures. A changed clause. A consent restart.
+
+2
+00:00:05,433 --> 00:00:16,500
+You approved the amendment. But the board record still points to the old
+version. Now the client needs an answer, and your team is searching for the
+truth across folders and email.
+
+3
+00:00:16,500 --> 00:00:22,167
+Meridian starts somewhere different: the agreement is the workspace.
+
+4
+00:00:22,167 --> 00:00:38,900
+Command shows the matter at a glance. Matter Control brings clauses, related
+materials and client-safe views together. Flight Deck puts review and human
+approval beside the source. Client Room makes readiness visible, without
+exposing privileged material.
+
+5
+00:00:38,900 --> 00:00:46,933
+When the agreement changes, the review changes with it. Signing is a separate
+checklist. Consent is a separate decision.
+
+6
+00:00:46,933 --> 00:01:07,567
+This is a different lens on legal work, not just another place to store
+documents. Explore the Meridian prototype, and request a conversation about a
+design-partner pilot.

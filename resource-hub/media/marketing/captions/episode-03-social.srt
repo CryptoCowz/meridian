@@ -1,0 +1,17 @@
+1
+00:00:00,053 --> 00:00:13,680
+Meridian is designed around four questions. Can this person see the source?
+Which version is being reviewed? Has a human approved the change? Do we know
+what happened before we retry?
+
+2
+00:00:00,073 --> 00:00:14,440
+The interface can feel like mission control. The underlying work still needs
+governed data, secure identity, durable receipts and a production-grade audit
+trail. That is why the local harness matters.
+
+3
+00:00:00,100 --> 00:00:13,360
+Meridian is a preview of a more useful legal workspace, and an invitation to
+build the production path together. Beyond documents. Toward command. Explore
+the prototype today.
