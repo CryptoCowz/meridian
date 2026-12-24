@@ -88,7 +88,7 @@ def write_zip(files: list[tuple[str, bytes]], output: Path) -> None:
     with ZipFile(output) as bundle:
         if bundle.testzip() is not None:
             raise SystemExit('ZIP CRC check failed')
-        if sorted(bundle.namelist()) != [name for name, _ in files]:
+        if sorted(bundle.namelist()) != sorted(name for name, _ in files):
             raise SystemExit('ZIP file inventory differs from the clean export')
         for name, data in files:
             if bundle.read(name) != data:
