@@ -6,8 +6,10 @@ import html
 import json
 import re
 import shutil
+import sys
 from pathlib import Path
 from urllib.parse import unquote
+sys.path.insert(0, str(Path(__file__).resolve().parent / "vendor"))
 import markdown
 
 ROOT = Path(__file__).resolve().parent
@@ -74,7 +76,7 @@ def reader_page(item, files, docs):
             return f'<a href="{docs[name]["reader"]}">{label}</a>'
         return f'<span class="plain-reference">{label}</span>'
     raw = re.sub(r'\[([^\]]+)\]\(([^)]+)\)', link, raw)
-    body = markdown.markdown(raw, extensions=['tables', 'fenced_code', 'toc', 'sane_lists'])
+    body = markdown.markdown(raw, extensions=['markdown.extensions.tables', 'markdown.extensions.fenced_code', 'markdown.extensions.toc', 'markdown.extensions.sane_lists'])
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escaped(item['title'])} | Meridian Resources</title><meta name="description" content="{escaped(item['description'])}">
 <link rel="canonical" href="{ORIGIN}{item['reader']}"><link rel="stylesheet" href="../styles.css"></head>
