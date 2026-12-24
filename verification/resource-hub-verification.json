@@ -1,0 +1,835 @@
+{
+  "total_checks": 165,
+  "passed": 165,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "resource export file responds with verified identity: app.js",
+      "passed": true,
+      "detail": "200 2716"
+    },
+    {
+      "name": "resource export file responds with verified identity: downloads/meridian-legal-community-video-series.zip",
+      "passed": true,
+      "detail": "200 32122020"
+    },
+    {
+      "name": "resource export file responds with verified identity: downloads/meridian-private-test-harness.zip",
+      "passed": true,
+      "detail": "200 2048345"
+    },
+    {
+      "name": "resource export file responds with verified identity: downloads/meridian-web-deployment.zip",
+      "passed": true,
+      "detail": "200 1567780"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/01-core-ux.md",
+      "passed": true,
+      "detail": "200 11445"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/02-performance-search.md",
+      "passed": true,
+      "detail": "200 12139"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/03-security-ai.md",
+      "passed": true,
+      "detail": "200 10778"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/04-integration-versions.md",
+      "passed": true,
+      "detail": "200 10159"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/05-mobile-admin-migration.md",
+      "passed": true,
+      "detail": "200 10680"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/06-public-cases.md",
+      "passed": true,
+      "detail": "200 20710"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/ai-governance.md",
+      "passed": true,
+      "detail": "200 2675"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/blueprint.md",
+      "passed": true,
+      "detail": "200 73723"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/citation-access-specification.md",
+      "passed": true,
+      "detail": "200 29434"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/competitive-ux.md",
+      "passed": true,
+      "detail": "200 54694"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/deployment.md",
+      "passed": true,
+      "detail": "200 6198"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/four-screen-build-notes.md",
+      "passed": true,
+      "detail": "200 11850"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/imanage-research.md",
+      "passed": true,
+      "detail": "200 129517"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/instructional-server-setup.md",
+      "passed": true,
+      "detail": "200 6838"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/instructional-storyboard.md",
+      "passed": true,
+      "detail": "200 4770"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/marketing-playbook.md",
+      "passed": true,
+      "detail": "200 3882"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/marketing-production-brief.md",
+      "passed": true,
+      "detail": "200 3694"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/marketing-script.md",
+      "passed": true,
+      "detail": "200 3941"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/marketing-storyboard.md",
+      "passed": true,
+      "detail": "200 6325"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/marketing-video-series.md",
+      "passed": true,
+      "detail": "200 5485"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/matter-cards.md",
+      "passed": true,
+      "detail": "200 3413"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/navigation-booklet.md",
+      "passed": true,
+      "detail": "200 14180"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/private-harness-architecture.md",
+      "passed": true,
+      "detail": "200 6005"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/private-harness-run.md",
+      "passed": true,
+      "detail": "200 4679"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/product-overview.md",
+      "passed": true,
+      "detail": "200 4035"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/01-core-ux.html",
+      "passed": true,
+      "detail": "200 17167"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/02-performance-search.html",
+      "passed": true,
+      "detail": "200 16154"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/03-security-ai.html",
+      "passed": true,
+      "detail": "200 15043"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/04-integration-versions.html",
+      "passed": true,
+      "detail": "200 15228"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/05-mobile-admin-migration.html",
+      "passed": true,
+      "detail": "200 15379"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/06-public-cases.html",
+      "passed": true,
+      "detail": "200 28660"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/ai-governance.html",
+      "passed": true,
+      "detail": "200 4771"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/blueprint.html",
+      "passed": true,
+      "detail": "200 85285"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/citation-access-specification.html",
+      "passed": true,
+      "detail": "200 37547"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/competitive-ux.html",
+      "passed": true,
+      "detail": "200 65812"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/deployment.html",
+      "passed": true,
+      "detail": "200 9124"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/four-screen-build-notes.html",
+      "passed": true,
+      "detail": "200 14919"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/imanage-research.html",
+      "passed": true,
+      "detail": "200 147108"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/instructional-server-setup.html",
+      "passed": true,
+      "detail": "200 9913"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/instructional-storyboard.html",
+      "passed": true,
+      "detail": "200 7918"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/marketing-playbook.html",
+      "passed": true,
+      "detail": "200 6387"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/marketing-production-brief.html",
+      "passed": true,
+      "detail": "200 5871"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/marketing-script.html",
+      "passed": true,
+      "detail": "200 6198"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/marketing-storyboard.html",
+      "passed": true,
+      "detail": "200 9336"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/marketing-video-series.html",
+      "passed": true,
+      "detail": "200 8415"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/matter-cards.html",
+      "passed": true,
+      "detail": "200 5998"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/navigation-booklet.html",
+      "passed": true,
+      "detail": "200 18853"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/private-harness-architecture.html",
+      "passed": true,
+      "detail": "200 9654"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/private-harness-run.html",
+      "passed": true,
+      "detail": "200 7399"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/product-overview.html",
+      "passed": true,
+      "detail": "200 6338"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/responsive.html",
+      "passed": true,
+      "detail": "200 4658"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/start-here.html",
+      "passed": true,
+      "detail": "200 5713"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/ux-audit.html",
+      "passed": true,
+      "detail": "200 11258"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/ux-gaps.html",
+      "passed": true,
+      "detail": "200 15458"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/viewing-guide.html",
+      "passed": true,
+      "detail": "200 7584"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/webserver-manual.html",
+      "passed": true,
+      "detail": "200 9961"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/responsive.md",
+      "passed": true,
+      "detail": "200 2480"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/start-here.md",
+      "passed": true,
+      "detail": "200 3166"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/ux-audit.md",
+      "passed": true,
+      "detail": "200 8418"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/ux-gaps.md",
+      "passed": true,
+      "detail": "200 12366"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/viewing-guide.md",
+      "passed": true,
+      "detail": "200 4883"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/webserver-manual.md",
+      "passed": true,
+      "detail": "200 6838"
+    },
+    {
+      "name": "resource export file responds with verified identity: index.html",
+      "passed": true,
+      "detail": "200 58091"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/blueprint/imanage-product-blueprint.pdf",
+      "passed": true,
+      "detail": "200 2875398"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/instructional/02-version-and-consent.mp4",
+      "passed": true,
+      "detail": "200 2828973"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/instructional/03-validated-answers.mp4",
+      "passed": true,
+      "detail": "200 3209764"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/instructional/04-benchmark-uncertainty.mp4",
+      "passed": true,
+      "detail": "200 3205498"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/instructional/captions/02-version-and-consent.srt",
+      "passed": true,
+      "detail": "200 1938"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/instructional/captions/02-version-and-consent.vtt",
+      "passed": true,
+      "detail": "200 1946"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/instructional/captions/03-validated-answers.srt",
+      "passed": true,
+      "detail": "200 2022"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/instructional/captions/03-validated-answers.vtt",
+      "passed": true,
+      "detail": "200 2030"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/instructional/captions/04-benchmark-uncertainty.srt",
+      "passed": true,
+      "detail": "200 2098"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/instructional/captions/04-benchmark-uncertainty.vtt",
+      "passed": true,
+      "detail": "200 2106"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/Meridian-Episode-01-Full.mp4",
+      "passed": true,
+      "detail": "200 5107569"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/Meridian-Episode-01-Social-45s.mp4",
+      "passed": true,
+      "detail": "200 3371149"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/Meridian-Episode-02-Full.mp4",
+      "passed": true,
+      "detail": "200 6474063"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/Meridian-Episode-02-Social-45s.mp4",
+      "passed": true,
+      "detail": "200 3241094"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/Meridian-Episode-03-Full.mp4",
+      "passed": true,
+      "detail": "200 5822891"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/Meridian-Episode-03-Social-45s.mp4",
+      "passed": true,
+      "detail": "200 2958260"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/captions/episode-01-social.srt",
+      "passed": true,
+      "detail": "200 803"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/captions/episode-01-social.vtt",
+      "passed": true,
+      "detail": "200 880"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/captions/episode-01.srt",
+      "passed": true,
+      "detail": "200 1059"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/captions/episode-01.vtt",
+      "passed": true,
+      "detail": "200 1155"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/captions/episode-02-social.srt",
+      "passed": true,
+      "detail": "200 647"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/captions/episode-02-social.vtt",
+      "passed": true,
+      "detail": "200 724"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/captions/episode-02.srt",
+      "passed": true,
+      "detail": "200 1395"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/captions/episode-02.vtt",
+      "passed": true,
+      "detail": "200 1479"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/captions/episode-03-social.srt",
+      "passed": true,
+      "detail": "200 659"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/captions/episode-03-social.vtt",
+      "passed": true,
+      "detail": "200 736"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/captions/episode-03.srt",
+      "passed": true,
+      "detail": "200 1252"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/captions/episode-03.vtt",
+      "passed": true,
+      "detail": "200 1345"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/screenshots/ai-controls-desktop.png",
+      "passed": true,
+      "detail": "200 359723"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/screenshots/evidence-desktop.png",
+      "passed": true,
+      "detail": "200 382596"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/storyboard/episode-01-opening.png",
+      "passed": true,
+      "detail": "200 348539"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/storyboard/episode-02-opening.png",
+      "passed": true,
+      "detail": "200 366881"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/storyboard/episode-03-opening.png",
+      "passed": true,
+      "detail": "200 367386"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/storyboard/instructional-contact-sheet.png",
+      "passed": true,
+      "detail": "200 500275"
+    },
+    {
+      "name": "resource export file responds with verified identity: styles.css",
+      "passed": true,
+      "detail": "200 10665"
+    },
+    {
+      "name": "missing hub path returns 404: missing-resource",
+      "passed": true,
+      "detail": "404"
+    },
+    {
+      "name": "missing hub path returns 404: files/missing.md",
+      "passed": true,
+      "detail": "404"
+    },
+    {
+      "name": "missing hub path returns 404: media/missing.mp4",
+      "passed": true,
+      "detail": "404"
+    },
+    {
+      "name": "route manifest declares prototype and resource directory",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resource hub returns 200",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resource hub has a clear title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all explained resource cards render",
+      "passed": true,
+      "detail": "40"
+    },
+    {
+      "name": "nine playable masters appear",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all six major sections render",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resource count is explicit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "prototype is one click away",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "the resource hub has category navigation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "governance filter narrows the resource list",
+      "passed": true,
+      "detail": "2"
+    },
+    {
+      "name": "filter status is announced",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "search works inside governance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "search URL can be shared",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no-match state is reachable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "reset restores all resources",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "hub has no desktop horizontal overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "every relative hub link resolves",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "every guide has a rendered reader",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: start-here",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: product-overview",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: navigation-booklet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: matter-cards",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: responsive",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: deployment",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: webserver-manual",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: private-harness-run",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: private-harness-architecture",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: ux-audit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: blueprint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: competitive-ux",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: ux-gaps",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: imanage-research",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: four-screen-build-notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: citation-access-specification",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: ai-governance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: 01-core-ux",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: 02-performance-search",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: 03-security-ai",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: 04-integration-versions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: 05-mobile-admin-migration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: 06-public-cases",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: viewing-guide",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: instructional-storyboard",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: instructional-server-setup",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: marketing-playbook",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: marketing-video-series",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: marketing-script",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: marketing-production-brief",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: marketing-storyboard",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "lesson has a native MP4 source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "lesson has burned-in-caption download links",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "shared search query is applied",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "phone hub has no horizontal overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "phone header remains usable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all phone resources remain in DOM",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "phone reader has no horizontal overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all six screens link to the resource hub",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no external runtime requests occur",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no JavaScript errors occur",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no failed non-media runtime requests occur",
+      "passed": true,
+      "detail": "['http://127.0.0.1:3002/guides/media/instructional/04-benchmark-uncertainty.mp4', 'http://127.0.0.1:3002/guides/media/instructional/02-version-and-consent.mp4', 'http://127.0.0.1:3002/guides/media/instructional/03-validated-answers.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-01-Full.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-01-Social-45s.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-02-Full.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-02-Social-45s.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-03-Full.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-03-Social-45s.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-01-Social-45s.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-02-Full.mp4', 'http://127.0.0.1:3002/guides/media/instructional/03-validated-answers.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-01-Full.mp4', 'http://127.0.0.1:3002/guides/media/instructional/04-benchmark-uncertainty.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-02-Social-45s.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-03-Full.mp4', 'http://127.0.0.1:3002/guides/media/instructional/02-version-and-consent.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-03-Social-45s.mp4']"
+    }
+  ],
+  "base_url": "http://127.0.0.1:3002",
+  "environment": "Local Chromium + loopback strict static HTTP; not hosted verification",
+  "hosted_verified": false
+}

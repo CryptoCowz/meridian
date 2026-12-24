@@ -1,0 +1,707 @@
+{
+  "sections": [
+    {
+      "id": "guides",
+      "kicker": "GUIDES / <span>OPERATE &amp; EXPLORE</span>",
+      "title": "Start here, then go deeper.",
+      "description": "Practical manuals for exploring, navigating and preparing the prototype."
+    },
+    {
+      "id": "research",
+      "kicker": "RESEARCH / <span>THE DESIGN EVIDENCE</span>",
+      "title": "The case for a different lens.",
+      "description": "Public user evidence, verified court opinions and proposed production contracts. Read the audit first, then follow its sources."
+    },
+    {
+      "id": "videos",
+      "kicker": "MEDIA / <span>WATCH &amp; FOLLOW ALONG</span>",
+      "title": "See the experience in motion.",
+      "description": "Three real-UI training lessons and three legal-community episodes, with editable captions. Videos document the synthetic concept—not production connectors."
+    },
+    {
+      "id": "marketing",
+      "kicker": "MARKETING / <span>TELL THE STORY ACCURATELY</span>",
+      "title": "Assets that invite a conversation.",
+      "description": "Audience-specific framing, claims guardrails, scripts and production visuals for sharing the idea with the legal community."
+    },
+    {
+      "id": "packages",
+      "kicker": "DOWNLOADS / <span>TAKE THE WORK FURTHER</span>",
+      "title": "Source packages and the current release.",
+      "description": "Reproducible artifacts for firm review. These are not production certifications or proof that a live legal-service connector exists."
+    },
+    {
+      "id": "packages",
+      "kicker": "DOWNLOADS / <span>TAKE THE WORK FURTHER</span>",
+      "title": "Source packages and the current release.",
+      "description": "Reproducible artifacts for firm review. These are not production certifications or proof that a live legal-service connector exists."
+    }
+  ],
+  "documents": [
+    {
+      "id": "start-here",
+      "source": "start-here.md",
+      "title": "Start here: a 15-minute walkthrough",
+      "description": "Seven steps from the Command decision queue to the Evidence Library and governed AI Controls. Includes keyboard use, phone navigation and demo limits.",
+      "audience": "Anyone trying Meridian for the first time.",
+      "category": "start",
+      "section": "guides",
+      "date": "24 December 2026",
+      "type": "Quickstart",
+      "tags": "getting started demo keyboard mobile walkthrough",
+      "historical": false
+    },
+    {
+      "id": "product-overview",
+      "source": "product-overview.md",
+      "title": "Product overview and current evidence",
+      "description": "The six-screen product story, iManage opportunity, BYO-AI concept and current local acceptance snapshot in one concise overview.",
+      "audience": "Partners, legal operations, product evaluators and procurement reviewers.",
+      "category": "start",
+      "section": "guides",
+      "date": "24 December 2026",
+      "type": "Overview",
+      "tags": "six screens BYO AI legal operations evidence",
+      "historical": false
+    },
+    {
+      "id": "navigation-booklet",
+      "source": "navigation-booklet.md",
+      "title": "Navigation and keyboard companion booklet",
+      "description": "Explains native-button navigation, focus, selection, Escape and screen shortcuts. Originally written for the four-screen build; its counts are a historical snapshot, not today’s inventory.",
+      "audience": "Demonstrators, keyboard users and interaction reviewers.",
+      "category": "start",
+      "section": "guides",
+      "date": "December 2026",
+      "type": "Companion manual",
+      "tags": "keyboard accessibility navigation focus",
+      "historical": true
+    },
+    {
+      "id": "matter-cards",
+      "source": "matter-cards.md",
+      "title": "Mobile matter-card design and integration",
+      "description": "Replaces the compressed six-column matter table with identity, stage, status, deadline and owner. Includes acceptance tests and integration notes.",
+      "audience": "Mobile readers and front-end integrators.",
+      "category": "start",
+      "section": "guides",
+      "date": "December 2026",
+      "type": "Guide",
+      "tags": "mobile responsive cards deadline owner",
+      "historical": false
+    },
+    {
+      "id": "responsive",
+      "source": "responsive.md",
+      "title": "Responsive implementation and acceptance guide",
+      "description": "Phone/tablet navigation, accessible overlays, responsive tables and video-player checks. Explains the tested Chromium surfaces and remaining device limits.",
+      "audience": "QA reviewers and front-end teams.",
+      "category": "start",
+      "section": "guides",
+      "date": "December 2026",
+      "type": "Guide",
+      "tags": "responsive phone tablet video accessibility",
+      "historical": false
+    },
+    {
+      "id": "deployment",
+      "source": "deployment.md",
+      "title": "Deploy the current six-screen website",
+      "description": "The current clean-browser archive, installation instructions, strict-404 requirements, metadata and verification commands. This describes the December 24 six-screen build.",
+      "audience": "Firm administrators, IT and website operators.",
+      "category": "operations",
+      "section": "guides",
+      "date": "24 December 2026",
+      "type": "Deployment manual",
+      "tags": "deployment static hosting nginx apache routes",
+      "historical": false
+    },
+    {
+      "id": "webserver-manual",
+      "source": "webserver-manual.md",
+      "title": "Complete webserver setup: earlier package",
+      "description": "Historical manual for the four-screen website plus instructional videos. Useful for Apache/Nginx, video MIME, upload limits and playback considerations; do not treat its old paths or counts as current.",
+      "audience": "Website operators adapting the prototype to their own server.",
+      "category": "operations",
+      "section": "guides",
+      "date": "22 December 2026",
+      "type": "Operations manual",
+      "tags": "webserver video MIME Nginx Apache upload",
+      "historical": true
+    },
+    {
+      "id": "private-harness-run",
+      "source": "private-harness-run.md",
+      "title": "Private test-harness: run guide",
+      "description": "Four synthetic stages: read-only retrieval, adversarial permissions, document fixtures and controlled writes/reconciliation. Step-by-step run instructions and fixture identities.",
+      "audience": "Technical reviewers preparing a governed integration pilot.",
+      "category": "operations",
+      "section": "guides",
+      "date": "December 2026",
+      "type": "Test manual",
+      "tags": "iManage harness permissions source checksum reconciliation",
+      "historical": false
+    },
+    {
+      "id": "private-harness-architecture",
+      "source": "private-harness-architecture.md",
+      "title": "Private test-harness: architecture and limits",
+      "description": "Explains the permission matrix, synthetic adapter boundary, approval expiry/single-use behavior, reconciliation and audit evidence. No live tenant is accessed.",
+      "audience": "IT, security and integration architects.",
+      "category": "operations",
+      "section": "guides",
+      "date": "December 2026",
+      "type": "Architecture note",
+      "tags": "permissions architecture security audit",
+      "historical": false
+    },
+    {
+      "id": "ux-audit",
+      "source": "ux-audit.md",
+      "title": "iManage UX audit: 14 actionable issues",
+      "description": "Distilled first-hand complaints, vendor evidence and verified cases mapped to Meridian improvements and remaining production dependencies.",
+      "audience": "Product strategy, partners and legal-operations leaders.",
+      "category": "research",
+      "section": "research",
+      "date": "24 December 2026",
+      "type": "Audit",
+      "tags": "iManage UX audit action priorities",
+      "historical": false
+    },
+    {
+      "id": "blueprint",
+      "source": "blueprint.md",
+      "title": "Meridian product blueprint",
+      "description": "The original product strategy and design rationale: launch-control experience, matter-as-document concept, opportunity map and production constraints.",
+      "audience": "Product designers, partners and investors reviewing the concept.",
+      "category": "research",
+      "section": "research",
+      "date": "December 2026",
+      "type": "Product blueprint",
+      "tags": "SpaceX blueprint design vision",
+      "historical": false,
+      "pdf": {
+        "path": "/guides/media/blueprint/imanage-product-blueprint.pdf"
+      }
+    },
+    {
+      "id": "competitive-ux",
+      "source": "competitive-ux.md",
+      "title": "Competitive UX opportunities",
+      "description": "Research on iManage and legal-workspace friction, competing UX patterns and opportunities Meridian can test. Includes source-based observations rather than a prevalence claim.",
+      "audience": "Competitive analysis, product discovery and design research.",
+      "category": "research",
+      "section": "research",
+      "date": "December 2026",
+      "type": "Research report",
+      "tags": "iManage competitors UX benchmark",
+      "historical": false
+    },
+    {
+      "id": "ux-gaps",
+      "source": "ux-gaps.md",
+      "title": "The four UX gaps and competitor benchmark",
+      "description": "Concise extract of the initial twelve gaps and competitor comparisons. A historical discovery snapshot supporting the current UX audit.",
+      "audience": "Readers who want the short research summary.",
+      "category": "research",
+      "section": "research",
+      "date": "December 2026",
+      "type": "Research extract",
+      "tags": "twelve gaps benchmark competitor",
+      "historical": false
+    },
+    {
+      "id": "imanage-research",
+      "source": "imanage-research.md",
+      "title": "iManage and Meridian: full research report",
+      "description": "Long-form research foundation with public-forum evidence, requirements, weaknesses, opportunities and the reasoning behind the alternative workspace concept.",
+      "audience": "Product researchers and reviewers seeking source detail.",
+      "category": "research",
+      "section": "research",
+      "date": "December 2026",
+      "type": "Research report",
+      "tags": "iManage weaknesses public forum legal operations",
+      "historical": false
+    },
+    {
+      "id": "four-screen-build-notes",
+      "source": "four-screen-build-notes.md",
+      "title": "Four-screen flow: build and design notes",
+      "description": "Historical design/build decisions behind the original prototype, validated-answer abstention, readiness and implementation boundaries.",
+      "audience": "Designers and developers following the concept history.",
+      "category": "research",
+      "section": "research",
+      "date": "December 2026",
+      "type": "Build notes",
+      "tags": "four screen abstention build history",
+      "historical": true
+    },
+    {
+      "id": "citation-access-specification",
+      "source": "citation-access-specification.md",
+      "title": "Citation provenance and authorized evidence",
+      "description": "Proposed technical specification for canonical excerpts, authorization before retrieval, claim validation and review freshness. Explicitly not an implemented production backend.",
+      "audience": "Security architects, engineering and legal-ops production planning.",
+      "category": "governance",
+      "section": "research",
+      "date": "15 December 2026",
+      "type": "Technical specification",
+      "tags": "citation permission evidence source review",
+      "historical": false
+    },
+    {
+      "id": "ai-governance",
+      "source": "ai-governance.md",
+      "title": "BYO AI: enterprise architecture and firm rules",
+      "description": "Verified provider terms, no-training versus zero-data-retention distinctions and the proposed firm-owned policy, consent and human-review architecture.",
+      "audience": "Firm administrators, IT, security and AI governance reviewers.",
+      "category": "governance",
+      "section": "research",
+      "date": "24 December 2026",
+      "type": "Architecture note",
+      "tags": "BYO AI enterprise policy retention consent",
+      "historical": false
+    },
+    {
+      "id": "01-core-ux",
+      "source": "01-core-ux.md",
+      "title": "Core UX research: first-hand complaints",
+      "description": "Capterra, Reddit and G2 accounts on retrieval, ownership, navigation and click burden with attribution.",
+      "audience": "Researchers and reviewers checking public-source provenance.",
+      "category": "research",
+      "section": "research",
+      "date": "24 December 2026",
+      "type": "Evidence note",
+      "tags": "iManage UX complaints navigation check-out",
+      "historical": false
+    },
+    {
+      "id": "02-performance-search",
+      "source": "02-performance-search.md",
+      "title": "Performance and search research",
+      "description": "Dated user accounts and vendor documentation on indexing freshness, Office/desktop latency and search behavior.",
+      "audience": "Researchers and reviewers checking public-source provenance.",
+      "category": "research",
+      "section": "research",
+      "date": "24 December 2026",
+      "type": "Evidence note",
+      "tags": "iManage performance search indexing",
+      "historical": false
+    },
+    {
+      "id": "03-security-ai",
+      "source": "03-security-ai.md",
+      "title": "Security, sharing and AI research",
+      "description": "Verified permission/security guidance, sharing friction, ABA Opinion 512 and Mata. No unverified breach or hallucination incident is asserted.",
+      "audience": "Researchers and reviewers checking public-source provenance.",
+      "category": "research",
+      "section": "research",
+      "date": "24 December 2026",
+      "type": "Evidence note",
+      "tags": "security sharing AI Mata permissions",
+      "historical": false
+    },
+    {
+      "id": "04-integration-versions",
+      "source": "04-integration-versions.md",
+      "title": "Integration and version research",
+      "description": "Outlook COM/Mapi failure accounts, filing friction, sync expectations and version-selection risks.",
+      "audience": "Researchers and reviewers checking public-source provenance.",
+      "category": "research",
+      "section": "research",
+      "date": "24 December 2026",
+      "type": "Evidence note",
+      "tags": "Outlook Office integration version sync",
+      "historical": false
+    },
+    {
+      "id": "05-mobile-admin-migration",
+      "source": "05-mobile-admin-migration.md",
+      "title": "Mobile, administration and migration research",
+      "description": "Offline dependence, migration disruption, onboarding friction and distinctions between vendor Mobility claims and tested behavior.",
+      "audience": "Researchers and reviewers checking public-source provenance.",
+      "category": "research",
+      "section": "research",
+      "date": "24 December 2026",
+      "type": "Evidence note",
+      "tags": "mobile migration onboarding administration",
+      "historical": false
+    },
+    {
+      "id": "06-public-cases",
+      "source": "06-public-cases.md",
+      "title": "Verified public cases and corrected assumptions",
+      "description": "Six research candidates with court/docket/date locators, partial-source limits and exclusions. Four cases are included in the app library.",
+      "audience": "Researchers and reviewers checking public-source provenance.",
+      "category": "research",
+      "section": "research",
+      "date": "24 December 2026",
+      "type": "Evidence note",
+      "tags": "court cases authority citations public records",
+      "historical": false
+    },
+    {
+      "id": "viewing-guide",
+      "source": "viewing-guide.md",
+      "title": "Instructional videos: viewing and follow-along guide",
+      "description": "Chapters and prerequisite steps for lessons 02–04: version/consent, validated answers and benchmark uncertainty.",
+      "audience": "Demonstrators and evaluators using the training walkthroughs.",
+      "category": "start",
+      "section": "videos",
+      "date": "18 December 2026",
+      "type": "Viewing guide",
+      "tags": "videos viewing version answers benchmark",
+      "historical": false
+    },
+    {
+      "id": "instructional-storyboard",
+      "source": "instructional-storyboard.md",
+      "title": "Instructional video storyboard and capture plan",
+      "description": "Twenty-three real interface holds, narration and scene timing for the three training lessons.",
+      "audience": "Video producers, demonstrators and QA teams.",
+      "category": "operations",
+      "section": "videos",
+      "date": "18 December 2026",
+      "type": "Storyboard",
+      "tags": "video storyboard narration UI states",
+      "historical": false
+    },
+    {
+      "id": "instructional-server-setup",
+      "source": "instructional-server-setup.md",
+      "title": "Instructional video server setup (earlier)",
+      "description": "Historical MIME and upload guide for the original video library; the current hub is nested at /guides/ and uses relative assets.",
+      "audience": "Operators adapting older instructional-video packages.",
+      "category": "operations",
+      "section": "videos",
+      "date": "18 December 2026",
+      "type": "Setup note",
+      "tags": "video server MIME legacy",
+      "historical": true
+    },
+    {
+      "id": "marketing-playbook",
+      "source": "marketing-playbook.md",
+      "title": "Marketing playbook and claims guardrails",
+      "description": "Audience-specific positioning, safe copy, claims to avoid, asset selection and pre-promotion boundaries for legal-community sharing.",
+      "audience": "Marketing, partnerships and firm business-development teams.",
+      "category": "marketing",
+      "section": "marketing",
+      "date": "24 December 2026",
+      "type": "Playbook",
+      "tags": "marketing copy claims social assets",
+      "historical": false
+    },
+    {
+      "id": "marketing-video-series",
+      "source": "marketing-video-series.md",
+      "title": "Marketing video series: package guide",
+      "description": "Three stories, six masters, social cut-downs, native captions and production reproduction. Historical evidence counts are labeled, not current guarantees.",
+      "audience": "Marketing teams distributing the legal-community concept.",
+      "category": "marketing",
+      "section": "marketing",
+      "date": "22 December 2026",
+      "type": "Media guide",
+      "tags": "marketing videos social 45 seconds",
+      "historical": false
+    },
+    {
+      "id": "marketing-script",
+      "source": "marketing-script.md",
+      "title": "Marketing series: narration and script",
+      "description": "The approved three-episode narration and storyline for trust, command and the governed pilot invitation.",
+      "audience": "Narrators, video editors and marketing reviewers.",
+      "category": "marketing",
+      "section": "marketing",
+      "date": "December 2026",
+      "type": "Script",
+      "tags": "marketing narration script story",
+      "historical": false
+    },
+    {
+      "id": "marketing-production-brief",
+      "source": "marketing-production-brief.md",
+      "title": "Marketing series: production brief",
+      "description": "Visual direction, launch-control aesthetic, audio plan and synthetic-product constraints for the three episodes.",
+      "audience": "Creative producers and designers.",
+      "category": "marketing",
+      "section": "marketing",
+      "date": "December 2026",
+      "type": "Production brief",
+      "tags": "production visual creative brief",
+      "historical": false
+    },
+    {
+      "id": "marketing-storyboard",
+      "source": "marketing-storyboard.md",
+      "title": "Marketing series: storyboard",
+      "description": "Shot-by-shot visual story and 45-second social edits.",
+      "audience": "Video producers and social distribution teams.",
+      "category": "marketing",
+      "section": "marketing",
+      "date": "December 2026",
+      "type": "Storyboard",
+      "tags": "storyboard social scenes marketing",
+      "historical": false
+    }
+  ],
+  "media": [
+    {
+      "source": "media/storyboard/instructional-contact-sheet.png",
+      "title": "Instructional video storyboard contact sheet",
+      "description": "Actual UI holds from the three training lessons, with narration chapters, version/consent and source-review states on one review sheet.",
+      "section": "marketing",
+      "type": "Still image",
+      "kind": "Visual asset"
+    },
+    {
+      "source": "media/storyboard/episode-01-opening.png",
+      "title": "Marketing episode 01: opening frame",
+      "description": "Launch-control opening still for review, thumbnails and social planning.",
+      "section": "marketing",
+      "type": "Still image",
+      "kind": "Visual asset"
+    },
+    {
+      "source": "media/storyboard/episode-02-opening.png",
+      "title": "Marketing episode 02: opening frame",
+      "description": "Launch-control opening still for review, thumbnails and social planning.",
+      "section": "marketing",
+      "type": "Still image",
+      "kind": "Visual asset"
+    },
+    {
+      "source": "media/storyboard/episode-03-opening.png",
+      "title": "Marketing episode 03: opening frame",
+      "description": "Launch-control opening still for review, thumbnails and social planning.",
+      "section": "marketing",
+      "type": "Still image",
+      "kind": "Visual asset"
+    },
+    {
+      "source": "media/screenshots/evidence-desktop.png",
+      "title": "Evidence Library preview",
+      "description": "Desktop preview of the four attributed public cases and research reader.",
+      "section": "videos",
+      "type": "Still image",
+      "kind": "Visual asset"
+    },
+    {
+      "source": "media/screenshots/ai-controls-desktop.png",
+      "title": "AI Controls preview",
+      "description": "Desktop preview of the firm-owned policy and simulated enterprise AI configuration.",
+      "section": "videos",
+      "type": "Still image",
+      "kind": "Visual asset"
+    },
+    {
+      "source": "media/marketing/Meridian-Episode-01-Full.mp4",
+      "title": "Episode 01 — The matter moves. Your workspace should.",
+      "description": "The agreement as workspace, four views and version/consent decisions.",
+      "section": "videos",
+      "type": "MP4",
+      "kind": "Marketing story",
+      "video": true,
+      "landscape": false,
+      "duration": "67.17 seconds",
+      "captions": [
+        {
+          "path": "/guides/media/marketing/captions/episode-01.srt",
+          "type": "SRT"
+        },
+        {
+          "path": "/guides/media/marketing/captions/episode-01.vtt",
+          "type": "VTT"
+        }
+      ]
+    },
+    {
+      "source": "media/marketing/Meridian-Episode-01-Social-45s.mp4",
+      "title": "Episode 01 — The matter moves. Your workspace should. · 45-second social cut",
+      "description": "The agreement as workspace, four views and version/consent decisions.",
+      "section": "videos",
+      "type": "MP4",
+      "kind": "Marketing story",
+      "video": true,
+      "landscape": false,
+      "duration": "45.00 seconds",
+      "captions": [
+        {
+          "path": "/guides/media/marketing/captions/episode-01-social.srt",
+          "type": "SRT"
+        },
+        {
+          "path": "/guides/media/marketing/captions/episode-01-social.vtt",
+          "type": "VTT"
+        }
+      ]
+    },
+    {
+      "source": "media/marketing/Meridian-Episode-02-Full.mp4",
+      "title": "Episode 02 — Trust before speed.",
+      "description": "Source identity, abstention, role boundaries and synthetic private testing.",
+      "section": "videos",
+      "type": "MP4",
+      "kind": "Marketing story",
+      "video": true,
+      "landscape": false,
+      "duration": "92.13 seconds",
+      "captions": [
+        {
+          "path": "/guides/media/marketing/captions/episode-02.srt",
+          "type": "SRT"
+        },
+        {
+          "path": "/guides/media/marketing/captions/episode-02.vtt",
+          "type": "VTT"
+        }
+      ]
+    },
+    {
+      "source": "media/marketing/Meridian-Episode-02-Social-45s.mp4",
+      "title": "Episode 02 — Trust before speed. · 45-second social cut",
+      "description": "Source identity, abstention, role boundaries and synthetic private testing.",
+      "section": "videos",
+      "type": "MP4",
+      "kind": "Marketing story",
+      "video": true,
+      "landscape": false,
+      "duration": "45.00 seconds",
+      "captions": [
+        {
+          "path": "/guides/media/marketing/captions/episode-02-social.srt",
+          "type": "SRT"
+        },
+        {
+          "path": "/guides/media/marketing/captions/episode-02-social.vtt",
+          "type": "VTT"
+        }
+      ]
+    },
+    {
+      "source": "media/marketing/Meridian-Episode-03-Full.mp4",
+      "title": "Episode 03 — Beyond documents. Toward command.",
+      "description": "Human approvals, governed production and a design-partner pilot invitation.",
+      "section": "videos",
+      "type": "MP4",
+      "kind": "Marketing story",
+      "video": true,
+      "landscape": false,
+      "duration": "88.17 seconds",
+      "captions": [
+        {
+          "path": "/guides/media/marketing/captions/episode-03.srt",
+          "type": "SRT"
+        },
+        {
+          "path": "/guides/media/marketing/captions/episode-03.vtt",
+          "type": "VTT"
+        }
+      ]
+    },
+    {
+      "source": "media/marketing/Meridian-Episode-03-Social-45s.mp4",
+      "title": "Episode 03 — Beyond documents. Toward command. · 45-second social cut",
+      "description": "Human approvals, governed production and a design-partner pilot invitation.",
+      "section": "videos",
+      "type": "MP4",
+      "kind": "Marketing story",
+      "video": true,
+      "landscape": false,
+      "duration": "45.00 seconds",
+      "captions": [
+        {
+          "path": "/guides/media/marketing/captions/episode-03-social.srt",
+          "type": "SRT"
+        },
+        {
+          "path": "/guides/media/marketing/captions/episode-03-social.vtt",
+          "type": "VTT"
+        }
+      ]
+    },
+    {
+      "source": "media/instructional/02-version-and-consent.mp4",
+      "title": "Lesson 02 — Version and consent",
+      "description": "Distinguish the agreement, board record, consent and the fresh signing set.",
+      "section": "videos",
+      "type": "MP4",
+      "kind": "Walkthrough",
+      "video": true,
+      "landscape": true,
+      "duration": "86.23 seconds",
+      "captions": [
+        {
+          "path": "/guides/media/instructional/captions/02-version-and-consent.srt",
+          "type": "SRT"
+        },
+        {
+          "path": "/guides/media/instructional/captions/02-version-and-consent.vtt",
+          "type": "VTT"
+        }
+      ]
+    },
+    {
+      "source": "media/instructional/03-validated-answers.mp4",
+      "title": "Lesson 03 — Validated source-bound answers",
+      "description": "Inspect citations and distinguish missing, unknown and unauthorized evidence from a generated answer.",
+      "section": "videos",
+      "type": "MP4",
+      "kind": "Walkthrough",
+      "video": true,
+      "landscape": true,
+      "duration": "90.75 seconds",
+      "captions": [
+        {
+          "path": "/guides/media/instructional/captions/03-validated-answers.srt",
+          "type": "SRT"
+        },
+        {
+          "path": "/guides/media/instructional/captions/03-validated-answers.vtt",
+          "type": "VTT"
+        }
+      ]
+    },
+    {
+      "source": "media/instructional/04-benchmark-uncertainty.mp4",
+      "title": "Lesson 04 — Benchmark uncertainty",
+      "description": "Inspect intervals, cohort exclusions and the effect of changing inclusion rules.",
+      "section": "videos",
+      "type": "MP4",
+      "kind": "Walkthrough",
+      "video": true,
+      "landscape": true,
+      "duration": "95.83 seconds",
+      "captions": [
+        {
+          "path": "/guides/media/instructional/captions/04-benchmark-uncertainty.srt",
+          "type": "SRT"
+        },
+        {
+          "path": "/guides/media/instructional/captions/04-benchmark-uncertainty.vtt",
+          "type": "VTT"
+        }
+      ]
+    }
+  ],
+  "downloads": [
+    {
+      "source": "downloads/meridian-web-deployment.zip",
+      "title": "Current browser deployment archive",
+      "description": "Six-screen static prototype, bundled assets and strict-404 deployment notes. This is the current December 24 release; unzip at the site root.",
+      "type": "Current release"
+    },
+    {
+      "source": "downloads/meridian-private-test-harness.zip",
+      "title": "Private synthetic test harness",
+      "description": "Four-stage local harness, realistic fixtures, tests, run/architecture guides and evidence. No live iManage tenant or credentials.",
+      "type": "Technical package"
+    },
+    {
+      "source": "downloads/meridian-legal-community-video-series.zip",
+      "title": "Complete legal-community video package",
+      "description": "Full and 45-second masters, captions, storyboard, scripts, production references and verification.",
+      "type": "Marketing package"
+    }
+  ]
+}

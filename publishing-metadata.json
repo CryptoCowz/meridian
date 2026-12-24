@@ -1,11 +1,11 @@
 {
-  "status": "staging-verified-awaiting-publication",
+  "status": "published-2026-12-24",
   "public_origin": "https://meridian-zez4kldj.manus.space/",
   "product": {
     "name": "Meridian",
-    "title": "Meridian | Matter Control Prototype",
-    "short_description": "Explore a document-first legal matter workspace with clause-linked sources, readiness checks and synthetic budget signals.",
-    "long_description": "Meridian is an interactive legal-product prototype with a document-first matter workspace at its center. Command, Matter Control, Flight Deck and Client Room connect agreement clauses, source material, answers, approvals and client updates. The prototype includes synthetic cost comparisons and four local readiness checks.",
+    "title": "Meridian | Six-Screen Matter Control Prototype",
+    "short_description": "Explore a document-first legal workspace with public-case evidence, governed AI controls and synthetic budget signals.",
+    "long_description": "Meridian connects Command, Matter Control, Flight Deck, Client Room, Evidence Library and AI Controls. Public court-opinion research and firm-governed BYO AI are local simulations; all client matters and costs are synthetic.",
     "tagline": "The matter is the document. The document is the workspace.",
     "audience": "Legal operations teams, partners, in-house counsel and product reviewers evaluating a document-first matter workspace.",
     "boundary": "Interactive concept demo. Matters, agreement text, sources, permissions, approvals, answers and cost cohorts are fictional or synthetic. No live legal-system integrations, real model calls or production enforcement are included.",
@@ -20,14 +20,14 @@
   },
   "social_preview": {
     "type": "website",
-    "title": "Meridian | Matter Control Prototype",
-    "description": "Explore a document-first legal matter workspace with clause-linked sources, readiness checks and synthetic budget signals.",
+    "title": "Meridian | Six-Screen Matter Control Prototype",
+    "description": "Explore a document-first legal workspace with public-case evidence, governed AI controls and synthetic budget signals.",
     "site_name": "Meridian",
     "locale": "en_US",
     "image_path": "social-preview.png",
     "image_width": 1200,
     "image_height": 630,
-    "image_alt": "Meridian prototype preview showing Command and Matter Control, with the four-surface workflow labeled above.",
+    "image_alt": "Meridian prototype preview showing Command and Matter Control, with the six-surface workflow labeled above.",
     "canonical_url": "https://meridian-zez4kldj.manus.space/",
     "og_url": "https://meridian-zez4kldj.manus.space/",
     "og_image_absolute_url": null
@@ -40,7 +40,7 @@
     "Recheck initial HTML, the sitemap/robots documents and social-preview metadata on the new public deployment."
   ],
   "review": {
-    "date": "2026-12-16",
+    "date": "2026-12-24",
     "staging_verification": {
       "date": "2026-12-16",
       "environment": "Isolated loopback strict-static export; not a hosted deployment.",
@@ -48,20 +48,24 @@
       "build_command": "python3 build_static.py",
       "export_file_count": 36,
       "all_export_bytes_match_workspace": true,
-      "route_checks": {"passed": 441, "failed": 0},
-      "workspace_browser_regression": {"passed": 186, "failed": 0},
-      "isolated_export_browser_regression": {"passed": 186, "failed": 0},
+      "route_checks": {
+        "passed": 441,
+        "failed": 0
+      },
+      "workspace_browser_regression": {
+        "passed": 186,
+        "failed": 0
+      },
+      "isolated_export_browser_regression": {
+        "passed": 186,
+        "failed": 0
+      },
       "browser": "Chromium 156.0.8078.114",
       "hosted_route_verified": false,
       "publication_performed": false,
       "evidence": "verification/staging-route-results.json",
       "report": "STAGING_VERIFICATION_2026-12-16.md",
-      "scope": [
-        "Every exported file tested with GET and HEAD, byte identity and applicable MIME types.",
-        "Initial HTML and CSS dependencies, bundled fonts, query handling, missing routes and four crawler user agents tested.",
-        "Unsupported methods and traversal requests tested; only safe export-owned normalization may return 200.",
-        "Known deployed-policy record remains /* to static without spaFallback; hosted matcher is not verified by staging."
-      ],
+      "scope": "Historical 2026-12-16 isolated export evidence; superseded by six-screen acceptance. Not current hosted verification.",
       "not_verified": [
         "Hosted route matching after publication",
         "Platform-generated sitemap and robots documents",
@@ -69,13 +73,13 @@
         "Mobile/Safari behavior"
       ]
     },
-    "scope": "Publishing copy, metadata thresholds, static export and public-origin checks; not a production legal-service or security certification.",
+    "scope": "Current publishing copy and six-screen prototype/resource-hub review; local browser and archive checks only.",
     "passed": [
       "Title: 35 characters; description: 122 characters; six keywords. All fall within the platform SEO thresholds.",
       "Open Graph and Twitter text metadata match the product title and description.",
       "Initial HTML contains substantive prototype content and agreement text; it is not an empty client-rendered shell.",
-      "Branding PNG is a committed, project-relative 256 × 256 file below the 5 MiB limit.",
-      "Social-preview image is 1200 × 630, exported, and has accurate alt text describing the two screens actually shown.",
+      "Branding PNG is a committed, project-relative 256 \u00d7 256 file below the 5 MiB limit.",
+      "Social-preview image is 1200 \u00d7 630, exported, and has accurate alt text describing the two screens actually shown.",
       "The product boundary accurately identifies synthetic data, local readiness demonstrations and absent production integrations.",
       "Confirmed public canonical and og:url match the permanent deployment origin; sitemap and robots are publicly served.",
       "Strict static catch-all routing is configured without SPA fallback. Configuration is saved but the live missing-route fix awaits publication.",
@@ -89,5 +93,12 @@
       "Platform analytics is enabled. Confirm the owner's privacy/consent decision before any further external promotion; the application adds no external legal-service or model-call integration.",
       "Desktop Chromium is the supported tested surface; mobile/Safari and hosted performance remain unverified."
     ]
+  },
+  "resource_hub": {
+    "path": "/guides/",
+    "documents": 33,
+    "media_files": 15,
+    "downloads": 4,
+    "update_date": "2026-12-24"
   }
 }

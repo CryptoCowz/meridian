@@ -2,6 +2,7 @@
 """Export only browser assets and app documentation for static publication."""
 from pathlib import Path
 import shutil
+from build_resources import main as build_resources_main
 from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parent
@@ -36,15 +37,17 @@ def main():
         dest.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(src, dest)
     shutil.copy2(OUT / 'public/manus-routes.json', OUT / 'manus-routes.json')
+    build_resources_main()
+    browser_files = sorted(p for p in OUT.rglob('*') if p.is_file() and not p.is_symlink())
     archive = ROOT / 'meridian-prototype.zip'
     with ZipFile(archive, 'w', ZIP_DEFLATED, compresslevel=9) as z:
-        for name in entries:
-            z.write(OUT / name, name)
+        for path in browser_files:
+            z.write(path, path.relative_to(OUT).as_posix())
     with ZipFile(archive) as z:
         bad = z.testzip()
         if bad:
             raise SystemExit(f'Export CRC failure: {bad}')
-    print(f'Static export: {OUT} ({len(entries) + 1} files, including root manifest)')
+    print(f'Static export: {OUT} ({len(browser_files)} files, including root manifest)')
     print(f'Portable archive: {archive} ({archive.stat().st_size:,} bytes)')
 
 

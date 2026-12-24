@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-24T18:51:14.448225+00:00",
+  "checked_at": "2026-12-24T19:21:40.088386+00:00",
   "base_url": "http://127.0.0.1:3000",
   "environment": "local browser acceptance; synthetic evidence; no live model or legal connectors",
-  "total_checks": 53,
-  "passed": 53,
+  "total_checks": 58,
+  "passed": 58,
   "failed": 0,
   "checks": [
     {
@@ -217,9 +217,24 @@
       "detail": ""
     },
     {
+      "name": "task change invalidates an existing reviewed approval",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "discard removes current draft pair and preserves reviewed history",
+      "passed": true,
+      "detail": "{'current': 0, 'approval_hidden': True}"
+    },
+    {
+      "name": "render-mode review suppresses all session writes",
+      "passed": true,
+      "detail": ""
+    },
+    {
       "name": "session review record is explicitly unsigned and undelivered",
       "passed": true,
-      "detail": "{'time': '2026-12-24T18:51:12.719Z', 'policyVersion': 1, 'provider': 'OpenAI Enterprise', 'reviewer': 'Maya Chen', 'action': 'local_review_only', 'signed': False, 'delivered': False}"
+      "detail": "{'time': '2026-12-24T19:21:35.130Z', 'policyVersion': 1, 'provider': 'OpenAI Enterprise', 'reviewer': 'Maya Chen', 'action': 'local_review_only', 'signed': False, 'delivered': False}"
     },
     {
       "name": "local AI changes no client matter state",
@@ -233,6 +248,11 @@
     },
     {
       "name": "rail AI-to-Evidence navigation preserves research",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "X-button close clears modal lock and inert states",
       "passed": true,
       "detail": ""
     },
@@ -258,6 +278,11 @@
     },
     {
       "name": "deep link opens Evidence Library",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "render-mode review preserves existing record without any session write",
       "passed": true,
       "detail": ""
     },

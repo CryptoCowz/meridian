@@ -1,0 +1,1429 @@
+{
+  "resource_path": "/guides/",
+  "documents": 31,
+  "media": 15,
+  "downloads": 3,
+  "browser_files": 102,
+  "catalog": {
+    "sections": [
+      {
+        "id": "guides",
+        "kicker": "GUIDES / <span>OPERATE &amp; EXPLORE</span>",
+        "title": "Start here, then go deeper.",
+        "description": "Practical manuals for exploring, navigating and preparing the prototype."
+      },
+      {
+        "id": "research",
+        "kicker": "RESEARCH / <span>THE DESIGN EVIDENCE</span>",
+        "title": "The case for a different lens.",
+        "description": "Public user evidence, verified court opinions and proposed production contracts. Read the audit first, then follow its sources."
+      },
+      {
+        "id": "videos",
+        "kicker": "MEDIA / <span>WATCH &amp; FOLLOW ALONG</span>",
+        "title": "See the experience in motion.",
+        "description": "Three real-UI training lessons and three legal-community episodes, with editable captions. Videos document the synthetic concept\u2014not production connectors."
+      },
+      {
+        "id": "marketing",
+        "kicker": "MARKETING / <span>TELL THE STORY ACCURATELY</span>",
+        "title": "Assets that invite a conversation.",
+        "description": "Audience-specific framing, claims guardrails, scripts and production visuals for sharing the idea with the legal community."
+      },
+      {
+        "id": "packages",
+        "kicker": "DOWNLOADS / <span>TAKE THE WORK FURTHER</span>",
+        "title": "Source packages and the current release.",
+        "description": "Reproducible artifacts for firm review. These are not production certifications or proof that a live legal-service connector exists."
+      }
+    ],
+    "documents": [
+      {
+        "id": "start-here",
+        "source": "start-here.md",
+        "title": "Start here: a 15-minute walkthrough",
+        "description": "Seven steps from the Command decision queue to the Evidence Library and governed AI Controls. Includes keyboard use, phone navigation and demo limits.",
+        "audience": "Anyone trying Meridian for the first time.",
+        "category": "start",
+        "section": "guides",
+        "date": "24 December 2026",
+        "type": "Quickstart",
+        "tags": "getting started demo keyboard mobile walkthrough",
+        "historical": false,
+        "reader": "/guides/files/read/start-here.html",
+        "download": "/guides/files/start-here.md",
+        "bytes": 3166,
+        "size": "3 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "product-overview",
+        "source": "product-overview.md",
+        "title": "Product overview and current evidence",
+        "description": "The six-screen product story, iManage opportunity, BYO-AI concept and current local acceptance snapshot in one concise overview.",
+        "audience": "Partners, legal operations, product evaluators and procurement reviewers.",
+        "category": "start",
+        "section": "guides",
+        "date": "24 December 2026",
+        "type": "Overview",
+        "tags": "six screens BYO AI legal operations evidence",
+        "historical": false,
+        "reader": "/guides/files/read/product-overview.html",
+        "download": "/guides/files/product-overview.md",
+        "bytes": 4035,
+        "size": "4 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "navigation-booklet",
+        "source": "navigation-booklet.md",
+        "title": "Navigation and keyboard companion booklet",
+        "description": "Explains native-button navigation, focus, selection, Escape and screen shortcuts. Originally written for the four-screen build; its counts are a historical snapshot, not today\u2019s inventory.",
+        "audience": "Demonstrators, keyboard users and interaction reviewers.",
+        "category": "start",
+        "section": "guides",
+        "date": "December 2026",
+        "type": "Companion manual",
+        "tags": "keyboard accessibility navigation focus",
+        "historical": true,
+        "reader": "/guides/files/read/navigation-booklet.html",
+        "download": "/guides/files/navigation-booklet.md",
+        "bytes": 14180,
+        "size": "14 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "matter-cards",
+        "source": "matter-cards.md",
+        "title": "Mobile matter-card design and integration",
+        "description": "Replaces the compressed six-column matter table with identity, stage, status, deadline and owner. Includes acceptance tests and integration notes.",
+        "audience": "Mobile readers and front-end integrators.",
+        "category": "start",
+        "section": "guides",
+        "date": "December 2026",
+        "type": "Guide",
+        "tags": "mobile responsive cards deadline owner",
+        "historical": false,
+        "reader": "/guides/files/read/matter-cards.html",
+        "download": "/guides/files/matter-cards.md",
+        "bytes": 3413,
+        "size": "3 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "responsive",
+        "source": "responsive.md",
+        "title": "Responsive implementation and acceptance guide",
+        "description": "Phone/tablet navigation, accessible overlays, responsive tables and video-player checks. Explains the tested Chromium surfaces and remaining device limits.",
+        "audience": "QA reviewers and front-end teams.",
+        "category": "start",
+        "section": "guides",
+        "date": "December 2026",
+        "type": "Guide",
+        "tags": "responsive phone tablet video accessibility",
+        "historical": false,
+        "reader": "/guides/files/read/responsive.html",
+        "download": "/guides/files/responsive.md",
+        "bytes": 2480,
+        "size": "2 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "deployment",
+        "source": "deployment.md",
+        "title": "Deploy the current six-screen website",
+        "description": "The current clean-browser archive, installation instructions, strict-404 requirements, metadata and verification commands. This describes the December 24 six-screen build.",
+        "audience": "Firm administrators, IT and website operators.",
+        "category": "operations",
+        "section": "guides",
+        "date": "24 December 2026",
+        "type": "Deployment manual",
+        "tags": "deployment static hosting nginx apache routes",
+        "historical": false,
+        "reader": "/guides/files/read/deployment.html",
+        "download": "/guides/files/deployment.md",
+        "bytes": 6198,
+        "size": "6 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "webserver-manual",
+        "source": "webserver-manual.md",
+        "title": "Complete webserver setup: earlier package",
+        "description": "Historical manual for the four-screen website plus instructional videos. Useful for Apache/Nginx, video MIME, upload limits and playback considerations; do not treat its old paths or counts as current.",
+        "audience": "Website operators adapting the prototype to their own server.",
+        "category": "operations",
+        "section": "guides",
+        "date": "22 December 2026",
+        "type": "Operations manual",
+        "tags": "webserver video MIME Nginx Apache upload",
+        "historical": true,
+        "reader": "/guides/files/read/webserver-manual.html",
+        "download": "/guides/files/webserver-manual.md",
+        "bytes": 6838,
+        "size": "7 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "private-harness-run",
+        "source": "private-harness-run.md",
+        "title": "Private test-harness: run guide",
+        "description": "Four synthetic stages: read-only retrieval, adversarial permissions, document fixtures and controlled writes/reconciliation. Step-by-step run instructions and fixture identities.",
+        "audience": "Technical reviewers preparing a governed integration pilot.",
+        "category": "operations",
+        "section": "guides",
+        "date": "December 2026",
+        "type": "Test manual",
+        "tags": "iManage harness permissions source checksum reconciliation",
+        "historical": false,
+        "reader": "/guides/files/read/private-harness-run.html",
+        "download": "/guides/files/private-harness-run.md",
+        "bytes": 4679,
+        "size": "5 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "private-harness-architecture",
+        "source": "private-harness-architecture.md",
+        "title": "Private test-harness: architecture and limits",
+        "description": "Explains the permission matrix, synthetic adapter boundary, approval expiry/single-use behavior, reconciliation and audit evidence. No live tenant is accessed.",
+        "audience": "IT, security and integration architects.",
+        "category": "operations",
+        "section": "guides",
+        "date": "December 2026",
+        "type": "Architecture note",
+        "tags": "permissions architecture security audit",
+        "historical": false,
+        "reader": "/guides/files/read/private-harness-architecture.html",
+        "download": "/guides/files/private-harness-architecture.md",
+        "bytes": 6005,
+        "size": "6 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "ux-audit",
+        "source": "ux-audit.md",
+        "title": "iManage UX audit: 14 actionable issues",
+        "description": "Distilled first-hand complaints, vendor evidence and verified cases mapped to Meridian improvements and remaining production dependencies.",
+        "audience": "Product strategy, partners and legal-operations leaders.",
+        "category": "research",
+        "section": "research",
+        "date": "24 December 2026",
+        "type": "Audit",
+        "tags": "iManage UX audit action priorities",
+        "historical": false,
+        "reader": "/guides/files/read/ux-audit.html",
+        "download": "/guides/files/ux-audit.md",
+        "bytes": 8418,
+        "size": "8 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "blueprint",
+        "source": "blueprint.md",
+        "title": "Meridian product blueprint",
+        "description": "The original product strategy and design rationale: launch-control experience, matter-as-document concept, opportunity map and production constraints.",
+        "audience": "Product designers, partners and investors reviewing the concept.",
+        "category": "research",
+        "section": "research",
+        "date": "December 2026",
+        "type": "Product blueprint",
+        "tags": "SpaceX blueprint design vision",
+        "historical": false,
+        "pdf": {
+          "path": "/guides/media/blueprint/imanage-product-blueprint.pdf"
+        },
+        "reader": "/guides/files/read/blueprint.html",
+        "download": "/guides/files/blueprint.md",
+        "bytes": 73723,
+        "size": "72 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "competitive-ux",
+        "source": "competitive-ux.md",
+        "title": "Competitive UX opportunities",
+        "description": "Research on iManage and legal-workspace friction, competing UX patterns and opportunities Meridian can test. Includes source-based observations rather than a prevalence claim.",
+        "audience": "Competitive analysis, product discovery and design research.",
+        "category": "research",
+        "section": "research",
+        "date": "December 2026",
+        "type": "Research report",
+        "tags": "iManage competitors UX benchmark",
+        "historical": false,
+        "reader": "/guides/files/read/competitive-ux.html",
+        "download": "/guides/files/competitive-ux.md",
+        "bytes": 54694,
+        "size": "53 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "ux-gaps",
+        "source": "ux-gaps.md",
+        "title": "The four UX gaps and competitor benchmark",
+        "description": "Concise extract of the initial twelve gaps and competitor comparisons. A historical discovery snapshot supporting the current UX audit.",
+        "audience": "Readers who want the short research summary.",
+        "category": "research",
+        "section": "research",
+        "date": "December 2026",
+        "type": "Research extract",
+        "tags": "twelve gaps benchmark competitor",
+        "historical": false,
+        "reader": "/guides/files/read/ux-gaps.html",
+        "download": "/guides/files/ux-gaps.md",
+        "bytes": 12366,
+        "size": "12 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "imanage-research",
+        "source": "imanage-research.md",
+        "title": "iManage and Meridian: full research report",
+        "description": "Long-form research foundation with public-forum evidence, requirements, weaknesses, opportunities and the reasoning behind the alternative workspace concept.",
+        "audience": "Product researchers and reviewers seeking source detail.",
+        "category": "research",
+        "section": "research",
+        "date": "December 2026",
+        "type": "Research report",
+        "tags": "iManage weaknesses public forum legal operations",
+        "historical": false,
+        "reader": "/guides/files/read/imanage-research.html",
+        "download": "/guides/files/imanage-research.md",
+        "bytes": 129517,
+        "size": "126 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "four-screen-build-notes",
+        "source": "four-screen-build-notes.md",
+        "title": "Four-screen flow: build and design notes",
+        "description": "Historical design/build decisions behind the original prototype, validated-answer abstention, readiness and implementation boundaries.",
+        "audience": "Designers and developers following the concept history.",
+        "category": "research",
+        "section": "research",
+        "date": "December 2026",
+        "type": "Build notes",
+        "tags": "four screen abstention build history",
+        "historical": true,
+        "reader": "/guides/files/read/four-screen-build-notes.html",
+        "download": "/guides/files/four-screen-build-notes.md",
+        "bytes": 11850,
+        "size": "12 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "citation-access-specification",
+        "source": "citation-access-specification.md",
+        "title": "Citation provenance and authorized evidence",
+        "description": "Proposed technical specification for canonical excerpts, authorization before retrieval, claim validation and review freshness. Explicitly not an implemented production backend.",
+        "audience": "Security architects, engineering and legal-ops production planning.",
+        "category": "governance",
+        "section": "research",
+        "date": "15 December 2026",
+        "type": "Technical specification",
+        "tags": "citation permission evidence source review",
+        "historical": false,
+        "reader": "/guides/files/read/citation-access-specification.html",
+        "download": "/guides/files/citation-access-specification.md",
+        "bytes": 29434,
+        "size": "29 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "ai-governance",
+        "source": "ai-governance.md",
+        "title": "BYO AI: enterprise architecture and firm rules",
+        "description": "Verified provider terms, no-training versus zero-data-retention distinctions and the proposed firm-owned policy, consent and human-review architecture.",
+        "audience": "Firm administrators, IT, security and AI governance reviewers.",
+        "category": "governance",
+        "section": "research",
+        "date": "24 December 2026",
+        "type": "Architecture note",
+        "tags": "BYO AI enterprise policy retention consent",
+        "historical": false,
+        "reader": "/guides/files/read/ai-governance.html",
+        "download": "/guides/files/ai-governance.md",
+        "bytes": 2675,
+        "size": "3 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "01-core-ux",
+        "source": "01-core-ux.md",
+        "title": "Core UX research: first-hand complaints",
+        "description": "Capterra, Reddit and G2 accounts on retrieval, ownership, navigation and click burden with attribution.",
+        "audience": "Researchers and reviewers checking public-source provenance.",
+        "category": "research",
+        "section": "research",
+        "date": "24 December 2026",
+        "type": "Evidence note",
+        "tags": "iManage UX complaints navigation check-out",
+        "historical": false,
+        "reader": "/guides/files/read/01-core-ux.html",
+        "download": "/guides/files/01-core-ux.md",
+        "bytes": 11445,
+        "size": "11 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "02-performance-search",
+        "source": "02-performance-search.md",
+        "title": "Performance and search research",
+        "description": "Dated user accounts and vendor documentation on indexing freshness, Office/desktop latency and search behavior.",
+        "audience": "Researchers and reviewers checking public-source provenance.",
+        "category": "research",
+        "section": "research",
+        "date": "24 December 2026",
+        "type": "Evidence note",
+        "tags": "iManage performance search indexing",
+        "historical": false,
+        "reader": "/guides/files/read/02-performance-search.html",
+        "download": "/guides/files/02-performance-search.md",
+        "bytes": 12139,
+        "size": "12 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "03-security-ai",
+        "source": "03-security-ai.md",
+        "title": "Security, sharing and AI research",
+        "description": "Verified permission/security guidance, sharing friction, ABA Opinion 512 and Mata. No unverified breach or hallucination incident is asserted.",
+        "audience": "Researchers and reviewers checking public-source provenance.",
+        "category": "research",
+        "section": "research",
+        "date": "24 December 2026",
+        "type": "Evidence note",
+        "tags": "security sharing AI Mata permissions",
+        "historical": false,
+        "reader": "/guides/files/read/03-security-ai.html",
+        "download": "/guides/files/03-security-ai.md",
+        "bytes": 10778,
+        "size": "11 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "04-integration-versions",
+        "source": "04-integration-versions.md",
+        "title": "Integration and version research",
+        "description": "Outlook COM/Mapi failure accounts, filing friction, sync expectations and version-selection risks.",
+        "audience": "Researchers and reviewers checking public-source provenance.",
+        "category": "research",
+        "section": "research",
+        "date": "24 December 2026",
+        "type": "Evidence note",
+        "tags": "Outlook Office integration version sync",
+        "historical": false,
+        "reader": "/guides/files/read/04-integration-versions.html",
+        "download": "/guides/files/04-integration-versions.md",
+        "bytes": 10159,
+        "size": "10 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "05-mobile-admin-migration",
+        "source": "05-mobile-admin-migration.md",
+        "title": "Mobile, administration and migration research",
+        "description": "Offline dependence, migration disruption, onboarding friction and distinctions between vendor Mobility claims and tested behavior.",
+        "audience": "Researchers and reviewers checking public-source provenance.",
+        "category": "research",
+        "section": "research",
+        "date": "24 December 2026",
+        "type": "Evidence note",
+        "tags": "mobile migration onboarding administration",
+        "historical": false,
+        "reader": "/guides/files/read/05-mobile-admin-migration.html",
+        "download": "/guides/files/05-mobile-admin-migration.md",
+        "bytes": 10680,
+        "size": "10 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "06-public-cases",
+        "source": "06-public-cases.md",
+        "title": "Verified public cases and corrected assumptions",
+        "description": "Six research candidates with court/docket/date locators, partial-source limits and exclusions. Four cases are included in the app library.",
+        "audience": "Researchers and reviewers checking public-source provenance.",
+        "category": "research",
+        "section": "research",
+        "date": "24 December 2026",
+        "type": "Evidence note",
+        "tags": "court cases authority citations public records",
+        "historical": false,
+        "reader": "/guides/files/read/06-public-cases.html",
+        "download": "/guides/files/06-public-cases.md",
+        "bytes": 20710,
+        "size": "20 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "viewing-guide",
+        "source": "viewing-guide.md",
+        "title": "Instructional videos: viewing and follow-along guide",
+        "description": "Chapters and prerequisite steps for lessons 02\u201304: version/consent, validated answers and benchmark uncertainty.",
+        "audience": "Demonstrators and evaluators using the training walkthroughs.",
+        "category": "start",
+        "section": "videos",
+        "date": "18 December 2026",
+        "type": "Viewing guide",
+        "tags": "videos viewing version answers benchmark",
+        "historical": false,
+        "reader": "/guides/files/read/viewing-guide.html",
+        "download": "/guides/files/viewing-guide.md",
+        "bytes": 4883,
+        "size": "5 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "instructional-storyboard",
+        "source": "instructional-storyboard.md",
+        "title": "Instructional video storyboard and capture plan",
+        "description": "Twenty-three real interface holds, narration and scene timing for the three training lessons.",
+        "audience": "Video producers, demonstrators and QA teams.",
+        "category": "operations",
+        "section": "videos",
+        "date": "18 December 2026",
+        "type": "Storyboard",
+        "tags": "video storyboard narration UI states",
+        "historical": false,
+        "reader": "/guides/files/read/instructional-storyboard.html",
+        "download": "/guides/files/instructional-storyboard.md",
+        "bytes": 4770,
+        "size": "5 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "instructional-server-setup",
+        "source": "instructional-server-setup.md",
+        "title": "Instructional video server setup (earlier)",
+        "description": "Historical MIME and upload guide for the original video library; the current hub is nested at /guides/ and uses relative assets.",
+        "audience": "Operators adapting older instructional-video packages.",
+        "category": "operations",
+        "section": "videos",
+        "date": "18 December 2026",
+        "type": "Setup note",
+        "tags": "video server MIME legacy",
+        "historical": true,
+        "reader": "/guides/files/read/instructional-server-setup.html",
+        "download": "/guides/files/instructional-server-setup.md",
+        "bytes": 6838,
+        "size": "7 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "marketing-playbook",
+        "source": "marketing-playbook.md",
+        "title": "Marketing playbook and claims guardrails",
+        "description": "Audience-specific positioning, safe copy, claims to avoid, asset selection and pre-promotion boundaries for legal-community sharing.",
+        "audience": "Marketing, partnerships and firm business-development teams.",
+        "category": "marketing",
+        "section": "marketing",
+        "date": "24 December 2026",
+        "type": "Playbook",
+        "tags": "marketing copy claims social assets",
+        "historical": false,
+        "reader": "/guides/files/read/marketing-playbook.html",
+        "download": "/guides/files/marketing-playbook.md",
+        "bytes": 3882,
+        "size": "4 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "marketing-video-series",
+        "source": "marketing-video-series.md",
+        "title": "Marketing video series: package guide",
+        "description": "Three stories, six masters, social cut-downs, native captions and production reproduction. Historical evidence counts are labeled, not current guarantees.",
+        "audience": "Marketing teams distributing the legal-community concept.",
+        "category": "marketing",
+        "section": "marketing",
+        "date": "22 December 2026",
+        "type": "Media guide",
+        "tags": "marketing videos social 45 seconds",
+        "historical": false,
+        "reader": "/guides/files/read/marketing-video-series.html",
+        "download": "/guides/files/marketing-video-series.md",
+        "bytes": 5485,
+        "size": "5 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "marketing-script",
+        "source": "marketing-script.md",
+        "title": "Marketing series: narration and script",
+        "description": "The approved three-episode narration and storyline for trust, command and the governed pilot invitation.",
+        "audience": "Narrators, video editors and marketing reviewers.",
+        "category": "marketing",
+        "section": "marketing",
+        "date": "December 2026",
+        "type": "Script",
+        "tags": "marketing narration script story",
+        "historical": false,
+        "reader": "/guides/files/read/marketing-script.html",
+        "download": "/guides/files/marketing-script.md",
+        "bytes": 3941,
+        "size": "4 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "marketing-production-brief",
+        "source": "marketing-production-brief.md",
+        "title": "Marketing series: production brief",
+        "description": "Visual direction, launch-control aesthetic, audio plan and synthetic-product constraints for the three episodes.",
+        "audience": "Creative producers and designers.",
+        "category": "marketing",
+        "section": "marketing",
+        "date": "December 2026",
+        "type": "Production brief",
+        "tags": "production visual creative brief",
+        "historical": false,
+        "reader": "/guides/files/read/marketing-production-brief.html",
+        "download": "/guides/files/marketing-production-brief.md",
+        "bytes": 3694,
+        "size": "4 KB",
+        "format": "Markdown / web reader"
+      },
+      {
+        "id": "marketing-storyboard",
+        "source": "marketing-storyboard.md",
+        "title": "Marketing series: storyboard",
+        "description": "Shot-by-shot visual story and 45-second social edits.",
+        "audience": "Video producers and social distribution teams.",
+        "category": "marketing",
+        "section": "marketing",
+        "date": "December 2026",
+        "type": "Storyboard",
+        "tags": "storyboard social scenes marketing",
+        "historical": false,
+        "reader": "/guides/files/read/marketing-storyboard.html",
+        "download": "/guides/files/marketing-storyboard.md",
+        "bytes": 6325,
+        "size": "6 KB",
+        "format": "Markdown / web reader"
+      }
+    ],
+    "media": [
+      {
+        "source": "media/storyboard/instructional-contact-sheet.png",
+        "title": "Instructional video storyboard contact sheet",
+        "description": "Actual UI holds from the three training lessons, with narration chapters, version/consent and source-review states on one review sheet.",
+        "section": "marketing",
+        "type": "Still image",
+        "kind": "Visual asset",
+        "download": "/guides/media/storyboard/instructional-contact-sheet.png",
+        "bytes": 500275,
+        "size": "489 KB"
+      },
+      {
+        "source": "media/storyboard/episode-01-opening.png",
+        "title": "Marketing episode 01: opening frame",
+        "description": "Launch-control opening still for review, thumbnails and social planning.",
+        "section": "marketing",
+        "type": "Still image",
+        "kind": "Visual asset",
+        "download": "/guides/media/storyboard/episode-01-opening.png",
+        "bytes": 348539,
+        "size": "340 KB"
+      },
+      {
+        "source": "media/storyboard/episode-02-opening.png",
+        "title": "Marketing episode 02: opening frame",
+        "description": "Launch-control opening still for review, thumbnails and social planning.",
+        "section": "marketing",
+        "type": "Still image",
+        "kind": "Visual asset",
+        "download": "/guides/media/storyboard/episode-02-opening.png",
+        "bytes": 366881,
+        "size": "358 KB"
+      },
+      {
+        "source": "media/storyboard/episode-03-opening.png",
+        "title": "Marketing episode 03: opening frame",
+        "description": "Launch-control opening still for review, thumbnails and social planning.",
+        "section": "marketing",
+        "type": "Still image",
+        "kind": "Visual asset",
+        "download": "/guides/media/storyboard/episode-03-opening.png",
+        "bytes": 367386,
+        "size": "359 KB"
+      },
+      {
+        "source": "media/screenshots/evidence-desktop.png",
+        "title": "Evidence Library preview",
+        "description": "Desktop preview of the four attributed public cases and research reader.",
+        "section": "videos",
+        "type": "Still image",
+        "kind": "Visual asset",
+        "download": "/guides/media/screenshots/evidence-desktop.png",
+        "bytes": 382596,
+        "size": "374 KB"
+      },
+      {
+        "source": "media/screenshots/ai-controls-desktop.png",
+        "title": "AI Controls preview",
+        "description": "Desktop preview of the firm-owned policy and simulated enterprise AI configuration.",
+        "section": "videos",
+        "type": "Still image",
+        "kind": "Visual asset",
+        "download": "/guides/media/screenshots/ai-controls-desktop.png",
+        "bytes": 359723,
+        "size": "351 KB"
+      },
+      {
+        "source": "media/marketing/Meridian-Episode-01-Full.mp4",
+        "title": "Episode 01 \u2014 The matter moves. Your workspace should.",
+        "description": "The agreement as workspace, four views and version/consent decisions.",
+        "section": "videos",
+        "type": "MP4",
+        "kind": "Marketing story",
+        "video": true,
+        "landscape": false,
+        "duration": "67.17 seconds",
+        "captions": [
+          {
+            "path": "/guides/media/marketing/captions/episode-01.srt",
+            "type": "SRT"
+          },
+          {
+            "path": "/guides/media/marketing/captions/episode-01.vtt",
+            "type": "VTT"
+          }
+        ],
+        "download": "/guides/media/marketing/Meridian-Episode-01-Full.mp4",
+        "bytes": 5107569,
+        "size": "4.9 MB"
+      },
+      {
+        "source": "media/marketing/Meridian-Episode-01-Social-45s.mp4",
+        "title": "Episode 01 \u2014 The matter moves. Your workspace should. \u00b7 45-second social cut",
+        "description": "The agreement as workspace, four views and version/consent decisions.",
+        "section": "videos",
+        "type": "MP4",
+        "kind": "Marketing story",
+        "video": true,
+        "landscape": false,
+        "duration": "45.00 seconds",
+        "captions": [
+          {
+            "path": "/guides/media/marketing/captions/episode-01-social.srt",
+            "type": "SRT"
+          },
+          {
+            "path": "/guides/media/marketing/captions/episode-01-social.vtt",
+            "type": "VTT"
+          }
+        ],
+        "download": "/guides/media/marketing/Meridian-Episode-01-Social-45s.mp4",
+        "bytes": 3371149,
+        "size": "3.2 MB"
+      },
+      {
+        "source": "media/marketing/Meridian-Episode-02-Full.mp4",
+        "title": "Episode 02 \u2014 Trust before speed.",
+        "description": "Source identity, abstention, role boundaries and synthetic private testing.",
+        "section": "videos",
+        "type": "MP4",
+        "kind": "Marketing story",
+        "video": true,
+        "landscape": false,
+        "duration": "92.13 seconds",
+        "captions": [
+          {
+            "path": "/guides/media/marketing/captions/episode-02.srt",
+            "type": "SRT"
+          },
+          {
+            "path": "/guides/media/marketing/captions/episode-02.vtt",
+            "type": "VTT"
+          }
+        ],
+        "download": "/guides/media/marketing/Meridian-Episode-02-Full.mp4",
+        "bytes": 6474063,
+        "size": "6.2 MB"
+      },
+      {
+        "source": "media/marketing/Meridian-Episode-02-Social-45s.mp4",
+        "title": "Episode 02 \u2014 Trust before speed. \u00b7 45-second social cut",
+        "description": "Source identity, abstention, role boundaries and synthetic private testing.",
+        "section": "videos",
+        "type": "MP4",
+        "kind": "Marketing story",
+        "video": true,
+        "landscape": false,
+        "duration": "45.00 seconds",
+        "captions": [
+          {
+            "path": "/guides/media/marketing/captions/episode-02-social.srt",
+            "type": "SRT"
+          },
+          {
+            "path": "/guides/media/marketing/captions/episode-02-social.vtt",
+            "type": "VTT"
+          }
+        ],
+        "download": "/guides/media/marketing/Meridian-Episode-02-Social-45s.mp4",
+        "bytes": 3241094,
+        "size": "3.1 MB"
+      },
+      {
+        "source": "media/marketing/Meridian-Episode-03-Full.mp4",
+        "title": "Episode 03 \u2014 Beyond documents. Toward command.",
+        "description": "Human approvals, governed production and a design-partner pilot invitation.",
+        "section": "videos",
+        "type": "MP4",
+        "kind": "Marketing story",
+        "video": true,
+        "landscape": false,
+        "duration": "88.17 seconds",
+        "captions": [
+          {
+            "path": "/guides/media/marketing/captions/episode-03.srt",
+            "type": "SRT"
+          },
+          {
+            "path": "/guides/media/marketing/captions/episode-03.vtt",
+            "type": "VTT"
+          }
+        ],
+        "download": "/guides/media/marketing/Meridian-Episode-03-Full.mp4",
+        "bytes": 5822891,
+        "size": "5.6 MB"
+      },
+      {
+        "source": "media/marketing/Meridian-Episode-03-Social-45s.mp4",
+        "title": "Episode 03 \u2014 Beyond documents. Toward command. \u00b7 45-second social cut",
+        "description": "Human approvals, governed production and a design-partner pilot invitation.",
+        "section": "videos",
+        "type": "MP4",
+        "kind": "Marketing story",
+        "video": true,
+        "landscape": false,
+        "duration": "45.00 seconds",
+        "captions": [
+          {
+            "path": "/guides/media/marketing/captions/episode-03-social.srt",
+            "type": "SRT"
+          },
+          {
+            "path": "/guides/media/marketing/captions/episode-03-social.vtt",
+            "type": "VTT"
+          }
+        ],
+        "download": "/guides/media/marketing/Meridian-Episode-03-Social-45s.mp4",
+        "bytes": 2958260,
+        "size": "2.8 MB"
+      },
+      {
+        "source": "media/instructional/02-version-and-consent.mp4",
+        "title": "Lesson 02 \u2014 Version and consent",
+        "description": "Distinguish the agreement, board record, consent and the fresh signing set.",
+        "section": "videos",
+        "type": "MP4",
+        "kind": "Walkthrough",
+        "video": true,
+        "landscape": true,
+        "duration": "86.23 seconds",
+        "captions": [
+          {
+            "path": "/guides/media/instructional/captions/02-version-and-consent.srt",
+            "type": "SRT"
+          },
+          {
+            "path": "/guides/media/instructional/captions/02-version-and-consent.vtt",
+            "type": "VTT"
+          }
+        ],
+        "download": "/guides/media/instructional/02-version-and-consent.mp4",
+        "bytes": 2828973,
+        "size": "2.7 MB"
+      },
+      {
+        "source": "media/instructional/03-validated-answers.mp4",
+        "title": "Lesson 03 \u2014 Validated source-bound answers",
+        "description": "Inspect citations and distinguish missing, unknown and unauthorized evidence from a generated answer.",
+        "section": "videos",
+        "type": "MP4",
+        "kind": "Walkthrough",
+        "video": true,
+        "landscape": true,
+        "duration": "90.75 seconds",
+        "captions": [
+          {
+            "path": "/guides/media/instructional/captions/03-validated-answers.srt",
+            "type": "SRT"
+          },
+          {
+            "path": "/guides/media/instructional/captions/03-validated-answers.vtt",
+            "type": "VTT"
+          }
+        ],
+        "download": "/guides/media/instructional/03-validated-answers.mp4",
+        "bytes": 3209764,
+        "size": "3.1 MB"
+      },
+      {
+        "source": "media/instructional/04-benchmark-uncertainty.mp4",
+        "title": "Lesson 04 \u2014 Benchmark uncertainty",
+        "description": "Inspect intervals, cohort exclusions and the effect of changing inclusion rules.",
+        "section": "videos",
+        "type": "MP4",
+        "kind": "Walkthrough",
+        "video": true,
+        "landscape": true,
+        "duration": "95.83 seconds",
+        "captions": [
+          {
+            "path": "/guides/media/instructional/captions/04-benchmark-uncertainty.srt",
+            "type": "SRT"
+          },
+          {
+            "path": "/guides/media/instructional/captions/04-benchmark-uncertainty.vtt",
+            "type": "VTT"
+          }
+        ],
+        "download": "/guides/media/instructional/04-benchmark-uncertainty.mp4",
+        "bytes": 3205498,
+        "size": "3.1 MB"
+      }
+    ],
+    "downloads": [
+      {
+        "source": "downloads/meridian-web-deployment.zip",
+        "title": "Current browser deployment archive",
+        "description": "Six-screen static prototype, bundled assets and strict-404 deployment notes. This is the current December 24 release; unzip at the site root.",
+        "type": "Current release",
+        "download": "/guides/downloads/meridian-web-deployment.zip",
+        "bytes": 1567780,
+        "size": "1.5 MB"
+      },
+      {
+        "source": "downloads/meridian-private-test-harness.zip",
+        "title": "Private synthetic test harness",
+        "description": "Four-stage local harness, realistic fixtures, tests, run/architecture guides and evidence. No live iManage tenant or credentials.",
+        "type": "Technical package",
+        "download": "/guides/downloads/meridian-private-test-harness.zip",
+        "bytes": 2048345,
+        "size": "2.0 MB"
+      },
+      {
+        "source": "downloads/meridian-legal-community-video-series.zip",
+        "title": "Complete legal-community video package",
+        "description": "Full and 45-second masters, captions, storyboard, scripts, production references and verification.",
+        "type": "Marketing package",
+        "download": "/guides/downloads/meridian-legal-community-video-series.zip",
+        "bytes": 32122020,
+        "size": "30.6 MB"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "app.js",
+      "bytes": 2716,
+      "sha256": "e53548244a173704390e4721cacc0576d860d2b66c190d85cec73b5f26ebb6ce"
+    },
+    {
+      "path": "downloads/meridian-legal-community-video-series.zip",
+      "bytes": 32122020,
+      "sha256": "4f5ea601d916bd99c0ef19bd91872094599030940b7bac61a189281d91b652dd"
+    },
+    {
+      "path": "downloads/meridian-private-test-harness.zip",
+      "bytes": 2048345,
+      "sha256": "08f2356a172856fe1d2e3916b99872f86a44a17502e5b6ac53abc5734b803822"
+    },
+    {
+      "path": "downloads/meridian-web-deployment.zip",
+      "bytes": 1567780,
+      "sha256": "23da0d052474ab87d42754da7a3e30595daeaec525b7dc90f42476dc54528df8"
+    },
+    {
+      "path": "files/01-core-ux.md",
+      "bytes": 11445,
+      "sha256": "56670cfd20c45a598539b748a6081f77bfe67dc074261b842e7ba4c7ce84f88d"
+    },
+    {
+      "path": "files/02-performance-search.md",
+      "bytes": 12139,
+      "sha256": "ee0c2ed13117c1446550925db456888502148b029e4a777fe2b395351a5069f9"
+    },
+    {
+      "path": "files/03-security-ai.md",
+      "bytes": 10778,
+      "sha256": "6fc777c1043883295be6d805b79be7a75ad456d7a1d18faf0e35e4ecf0779218"
+    },
+    {
+      "path": "files/04-integration-versions.md",
+      "bytes": 10159,
+      "sha256": "d98d5f07de54328e5be054e41a4d8793b5362fa959ba6e19383312febea93093"
+    },
+    {
+      "path": "files/05-mobile-admin-migration.md",
+      "bytes": 10680,
+      "sha256": "faee2f96d7b0683250388ad4080c49c8f105f1e075bf56c44bdd7cd76b7e3f42"
+    },
+    {
+      "path": "files/06-public-cases.md",
+      "bytes": 20710,
+      "sha256": "42472a78bed814abaa35fada7d07ef690dbfff2ed2c4a030c17720bbb15bd27f"
+    },
+    {
+      "path": "files/ai-governance.md",
+      "bytes": 2675,
+      "sha256": "743ab5fe72a2055aec0f4f2313a8e1ae8e9a412685ea76220363da381c68ad62"
+    },
+    {
+      "path": "files/blueprint.md",
+      "bytes": 73723,
+      "sha256": "f7b37ce98db2c266f909da9e975ca0c792aeda89092d274bb5ba9158a2c03cd5"
+    },
+    {
+      "path": "files/citation-access-specification.md",
+      "bytes": 29434,
+      "sha256": "71d76d2c9a838b7a984b514f83674786be79268c63a488bbe2b1fc56217a88a1"
+    },
+    {
+      "path": "files/competitive-ux.md",
+      "bytes": 54694,
+      "sha256": "ba95fbcba99f2fa90c753809555113dbdfc68bcef4d222c55a15667165debc0e"
+    },
+    {
+      "path": "files/deployment.md",
+      "bytes": 6198,
+      "sha256": "ee677a7264abbc9dfe35592bc51778875d687ea31ec1136757c29c189ff41879"
+    },
+    {
+      "path": "files/four-screen-build-notes.md",
+      "bytes": 11850,
+      "sha256": "8b66efbbf0b0064e0fa516556add123239c79c2894402b204d7adb4cf8228d19"
+    },
+    {
+      "path": "files/imanage-research.md",
+      "bytes": 129517,
+      "sha256": "cd33806d3202135e7be903cb00ec8cef01cd43d8304f39c2c20e081857891af9"
+    },
+    {
+      "path": "files/instructional-server-setup.md",
+      "bytes": 6838,
+      "sha256": "65d8e245740d5650c6c4bd301cb84a5064ed6f95a7c68f347dcf46f624bd1e33"
+    },
+    {
+      "path": "files/instructional-storyboard.md",
+      "bytes": 4770,
+      "sha256": "21ae8e997a3b4d60b5824dc4ca3eabb3c61d29b53fd7af24ddc04b0b23bdb381"
+    },
+    {
+      "path": "files/marketing-playbook.md",
+      "bytes": 3882,
+      "sha256": "2acbd56107ce1903d67d8f0c1c780f98b54040c1ddee41f8b305a09c02f515b5"
+    },
+    {
+      "path": "files/marketing-production-brief.md",
+      "bytes": 3694,
+      "sha256": "42588407b429a93dbe848ef6d0b058ab838dbef3719e0ee5af12b9174bc8a40a"
+    },
+    {
+      "path": "files/marketing-script.md",
+      "bytes": 3941,
+      "sha256": "e4055148a9b55e84b0efb72b7c12ddcc275bd601ffd7e79db6ffc26b86a655b6"
+    },
+    {
+      "path": "files/marketing-storyboard.md",
+      "bytes": 6325,
+      "sha256": "db7f4be9c3135ed757a1e44f9a3de1368d47f49feb752f71d143cb73508050d7"
+    },
+    {
+      "path": "files/marketing-video-series.md",
+      "bytes": 5485,
+      "sha256": "661cca4e945b67537acb579eb42f71c255345941fc0d4da64380c8bd592e7f3c"
+    },
+    {
+      "path": "files/matter-cards.md",
+      "bytes": 3413,
+      "sha256": "79e5ed8d9ad9582ad4c12e0b85125173584899db25a2f54c39df43aebff4453e"
+    },
+    {
+      "path": "files/navigation-booklet.md",
+      "bytes": 14180,
+      "sha256": "e1331f098015e2d22d532d511eae77425ab337eb24d342b2c33cf1e78bb58c03"
+    },
+    {
+      "path": "files/private-harness-architecture.md",
+      "bytes": 6005,
+      "sha256": "d0d83bacf9871fbe42d70672ec31c2375709d9d6edaf94888cd371a8fa3f51f4"
+    },
+    {
+      "path": "files/private-harness-run.md",
+      "bytes": 4679,
+      "sha256": "ddcf36866224722f5c7b4d3c4701935686d36f4780ec18a9d8e929d037d96717"
+    },
+    {
+      "path": "files/product-overview.md",
+      "bytes": 4035,
+      "sha256": "5e0fe726fc438908b1946285659c3226c59d80df7304885c4d102503435e1e4c"
+    },
+    {
+      "path": "files/read/01-core-ux.html",
+      "bytes": 17167,
+      "sha256": "8b0eac9b2e59e4aa0c4e6b8c2672e14fb850f0b4bcb7d72b797580486131d6d9"
+    },
+    {
+      "path": "files/read/02-performance-search.html",
+      "bytes": 16154,
+      "sha256": "230ffe3808d2683059f76e12197b5144db1a67f5732c9f6deb89ca2a97fd9ff0"
+    },
+    {
+      "path": "files/read/03-security-ai.html",
+      "bytes": 15043,
+      "sha256": "2a94ee4158fbe7cb87a91455dfa09270d5ed7a3ea8515bb143e1a170a2c11725"
+    },
+    {
+      "path": "files/read/04-integration-versions.html",
+      "bytes": 15228,
+      "sha256": "212732f68e3a066fbeb7bf19e8bed81a337c3fe9951c9396b196700c9043f398"
+    },
+    {
+      "path": "files/read/05-mobile-admin-migration.html",
+      "bytes": 15379,
+      "sha256": "008b5441427dd3f62dd8c9e2f133d4e8ba4685c7ad997275ab7184cedfa4d0ba"
+    },
+    {
+      "path": "files/read/06-public-cases.html",
+      "bytes": 28660,
+      "sha256": "9221dc836bd3155147539cb2f7abaa6314ef9a47d5b3547632139cbc6777cff8"
+    },
+    {
+      "path": "files/read/ai-governance.html",
+      "bytes": 4771,
+      "sha256": "033dc5c457da8d62b2b152d955483e61db07d0393547a0fd1b6ef76e09b95096"
+    },
+    {
+      "path": "files/read/blueprint.html",
+      "bytes": 85285,
+      "sha256": "25559c159e8bf0ab2bef8947fa6f25a80363de23b3c8df2d77f9d982c8d9389d"
+    },
+    {
+      "path": "files/read/citation-access-specification.html",
+      "bytes": 37547,
+      "sha256": "25633487a54a129bee163cf588f04c22c80321683e91ac7cb6499cec5d726761"
+    },
+    {
+      "path": "files/read/competitive-ux.html",
+      "bytes": 65812,
+      "sha256": "83bd9817e977a0752268f11fcf2ebdf75f27a215d278a079b46ce40403e87221"
+    },
+    {
+      "path": "files/read/deployment.html",
+      "bytes": 9124,
+      "sha256": "6d9db02be04a9cdbc58634b3f0f5bbd8ffb5b8306f48b823ed7261e40af95c6f"
+    },
+    {
+      "path": "files/read/four-screen-build-notes.html",
+      "bytes": 14919,
+      "sha256": "6385ada3dd00c447dbb4df190e6e5989bedb0b8307dcca8140110321242bedc7"
+    },
+    {
+      "path": "files/read/imanage-research.html",
+      "bytes": 147108,
+      "sha256": "25e6d9c403a6a97d058de5fc8e744fb9d847bf55caee8ffded08a34a7e4d7662"
+    },
+    {
+      "path": "files/read/instructional-server-setup.html",
+      "bytes": 9913,
+      "sha256": "e00d03be8a425e2039e6e7b2f517d4005674da65f099280a9664f7359d83b2d5"
+    },
+    {
+      "path": "files/read/instructional-storyboard.html",
+      "bytes": 7918,
+      "sha256": "d6b6026bc09b8808c5c9b776bf6da4c5f8177fe181d436dfbda408a4bf0907e7"
+    },
+    {
+      "path": "files/read/marketing-playbook.html",
+      "bytes": 6387,
+      "sha256": "fb76ec4c2c4858b8d1676f02345b10da4eabe5855adcd71df1b72b1dc929b631"
+    },
+    {
+      "path": "files/read/marketing-production-brief.html",
+      "bytes": 5871,
+      "sha256": "7cf92eee38ddd23b8857e2edc035410e542faf9c149788edde2cf88333bb0e2d"
+    },
+    {
+      "path": "files/read/marketing-script.html",
+      "bytes": 6198,
+      "sha256": "1ccd6f376ead607ae63c1bbe4aba73dd498ed0f090e448b9ea1662ef2273406b"
+    },
+    {
+      "path": "files/read/marketing-storyboard.html",
+      "bytes": 9336,
+      "sha256": "9e91e50bc18099c22314f018521e4458c96d65988dd09cebec785d3c20212769"
+    },
+    {
+      "path": "files/read/marketing-video-series.html",
+      "bytes": 8415,
+      "sha256": "0877790161d0e3c7282e183a4ffed83c6efcc949b866000bd0a1fa01fb89090d"
+    },
+    {
+      "path": "files/read/matter-cards.html",
+      "bytes": 5998,
+      "sha256": "b47cca517cbdeb6c84dc35f879e12f1c8c8a4b700fb64b5ab485d51cabc571e0"
+    },
+    {
+      "path": "files/read/navigation-booklet.html",
+      "bytes": 18853,
+      "sha256": "a84a44ed1bf1965c833e2d1ac71403989052fcf1b3ad9a156e0ba2c02007534b"
+    },
+    {
+      "path": "files/read/private-harness-architecture.html",
+      "bytes": 9654,
+      "sha256": "a4f9c71f072c0fb5e52a51f95dac5f174d5220f7682d137d5531d999bab64e08"
+    },
+    {
+      "path": "files/read/private-harness-run.html",
+      "bytes": 7399,
+      "sha256": "628f14f397930bc1701a60a1a25e1917da674fd9b366560cf750bb0923bcd7eb"
+    },
+    {
+      "path": "files/read/product-overview.html",
+      "bytes": 6338,
+      "sha256": "35055aad81cb6178f2f11f33e25cb60f1b80a79eb9d74cb2423b3e33650a3cd6"
+    },
+    {
+      "path": "files/read/responsive.html",
+      "bytes": 4658,
+      "sha256": "647a05aca2e5dedd6056149800d5d59f073e42cafdb22d82a3977ae693151729"
+    },
+    {
+      "path": "files/read/start-here.html",
+      "bytes": 5713,
+      "sha256": "99fcf335d05da8c77cdbc6782a6afd58d88cdcc05e4e76c506a3cf3113ece87f"
+    },
+    {
+      "path": "files/read/ux-audit.html",
+      "bytes": 11258,
+      "sha256": "e309e06fd5f6b0c73b64cb1726fccdc7c47dd65704b305ed297fbb8c41a7263e"
+    },
+    {
+      "path": "files/read/ux-gaps.html",
+      "bytes": 15458,
+      "sha256": "5d1406603fa184b7003d91d91c68df74cfab6664f9ea192b9ae60f41364f2dc0"
+    },
+    {
+      "path": "files/read/viewing-guide.html",
+      "bytes": 7584,
+      "sha256": "ae67c35058e2d8451897f764a3e06738d6dce82fd0a2946ff07ff44ce4aaf088"
+    },
+    {
+      "path": "files/read/webserver-manual.html",
+      "bytes": 9961,
+      "sha256": "56e221453982ae9c1f5e311abcc2c246484e316db0ef687ba994c7f2669d17c6"
+    },
+    {
+      "path": "files/responsive.md",
+      "bytes": 2480,
+      "sha256": "6eb4f188cc687e8b58e6f7ca846a0cdac513c65e30c4239573f8d1f4bee41afa"
+    },
+    {
+      "path": "files/start-here.md",
+      "bytes": 3166,
+      "sha256": "6090aa9db3c31707ffc79f53d2fe4fa011a4ecade2143f247c6e23bda06f5448"
+    },
+    {
+      "path": "files/ux-audit.md",
+      "bytes": 8418,
+      "sha256": "987ee20812a9a8bcc9d169841edd6c4fc83c3266baaab1dad01db432afeff225"
+    },
+    {
+      "path": "files/ux-gaps.md",
+      "bytes": 12366,
+      "sha256": "6e857a4b961968ea8e7dfcf64905c8c8495748237cff8c161dc3e14a997229e7"
+    },
+    {
+      "path": "files/viewing-guide.md",
+      "bytes": 4883,
+      "sha256": "cc263aa4854e7a2c5acbcb377401145aa0a2fd9ee7cfe8d6ca1f7381758d180b"
+    },
+    {
+      "path": "files/webserver-manual.md",
+      "bytes": 6838,
+      "sha256": "65d8e245740d5650c6c4bd301cb84a5064ed6f95a7c68f347dcf46f624bd1e33"
+    },
+    {
+      "path": "index.html",
+      "bytes": 58091,
+      "sha256": "f57e7c34a7355e302b3a3210e13a8765dce85744fd62bb4e3cc18284df792dd9"
+    },
+    {
+      "path": "media/blueprint/imanage-product-blueprint.pdf",
+      "bytes": 2875398,
+      "sha256": "68495d8e210c3534be97fd951a7b22404d5b08ed57e3d3bfd78d0175c306f55c"
+    },
+    {
+      "path": "media/instructional/02-version-and-consent.mp4",
+      "bytes": 2828973,
+      "sha256": "29661f9165c9905118e6093fca96117957ee078c95917433cf942caf6fca3b22"
+    },
+    {
+      "path": "media/instructional/03-validated-answers.mp4",
+      "bytes": 3209764,
+      "sha256": "7d803ff1b1c83e572abbe2496879729458a8b55a6ff2cd4ac609d88fdc75f1da"
+    },
+    {
+      "path": "media/instructional/04-benchmark-uncertainty.mp4",
+      "bytes": 3205498,
+      "sha256": "5e84f8799968548b3cc024a71fc123663ed03b32951ed023f8f5602f9502f0b9"
+    },
+    {
+      "path": "media/instructional/captions/02-version-and-consent.srt",
+      "bytes": 1938,
+      "sha256": "849098b6f3caf4eb5c873d0f811d257c6677ec4902b6bc5e087a30b06181b7a7"
+    },
+    {
+      "path": "media/instructional/captions/02-version-and-consent.vtt",
+      "bytes": 1946,
+      "sha256": "8321776d35ee3abfa700f97498f4e8f3a8087e5b1a0745c9b4d5e9d121406a19"
+    },
+    {
+      "path": "media/instructional/captions/03-validated-answers.srt",
+      "bytes": 2022,
+      "sha256": "d994a09741dc69dacdb7e70c09c2e87e1f68a4f8ba786a7464611123b28d07da"
+    },
+    {
+      "path": "media/instructional/captions/03-validated-answers.vtt",
+      "bytes": 2030,
+      "sha256": "930ca3482d77bdf4b2ebb16048f71cbf4a7b5941b730641440bbb98e42f8a25f"
+    },
+    {
+      "path": "media/instructional/captions/04-benchmark-uncertainty.srt",
+      "bytes": 2098,
+      "sha256": "ac2f9f3f0a189d510badcecf3785cfebfd6daab5b642ed6b48690d69fc76d417"
+    },
+    {
+      "path": "media/instructional/captions/04-benchmark-uncertainty.vtt",
+      "bytes": 2106,
+      "sha256": "018c371c4819759c27b63f67254f9ca572a4fd27a8824c1145b4c11fba5d400a"
+    },
+    {
+      "path": "media/marketing/Meridian-Episode-01-Full.mp4",
+      "bytes": 5107569,
+      "sha256": "ca085598c0340a59e09f4206a3599907fa1e2c3e749cf717d6f338d8ad7c790b"
+    },
+    {
+      "path": "media/marketing/Meridian-Episode-01-Social-45s.mp4",
+      "bytes": 3371149,
+      "sha256": "d7c2ba7aa5201c234693be05f4be006ec740114e87a5b97a2a8384bfeacc46fb"
+    },
+    {
+      "path": "media/marketing/Meridian-Episode-02-Full.mp4",
+      "bytes": 6474063,
+      "sha256": "8a6a3d23fe96026f7742a4ae23c7e7f743791cbe4ab19b9caf758ce4e89de286"
+    },
+    {
+      "path": "media/marketing/Meridian-Episode-02-Social-45s.mp4",
+      "bytes": 3241094,
+      "sha256": "502193057f1d3f615ba978559a235add3a2ae667f51b4eff4a74f4a1dccefe54"
+    },
+    {
+      "path": "media/marketing/Meridian-Episode-03-Full.mp4",
+      "bytes": 5822891,
+      "sha256": "40338c5d1a98ab171e362d778eb544697a8bea3811d608ca4961cf4c27e17c9e"
+    },
+    {
+      "path": "media/marketing/Meridian-Episode-03-Social-45s.mp4",
+      "bytes": 2958260,
+      "sha256": "e17885e826b222e1d2b9a9bbdfa24abe3d9ed84f5aefaadcec35879306ef910b"
+    },
+    {
+      "path": "media/marketing/captions/episode-01-social.srt",
+      "bytes": 803,
+      "sha256": "46281d99128587bf6855b1aa7686bda06c9ae4f04e6422960c2e9639648f6dc7"
+    },
+    {
+      "path": "media/marketing/captions/episode-01-social.vtt",
+      "bytes": 880,
+      "sha256": "127567570b12f227c98bc8b5f8cf11d09e01ca0d6147c2436e020cf6e285cd28"
+    },
+    {
+      "path": "media/marketing/captions/episode-01.srt",
+      "bytes": 1059,
+      "sha256": "faec6735cb88b5659f1f4b05a9e29ca55de7ea123e1740180882ca6e0082e6dc"
+    },
+    {
+      "path": "media/marketing/captions/episode-01.vtt",
+      "bytes": 1155,
+      "sha256": "6218438c27c28a25e5354234b6790d64b343ab4baa260c93397f458c90610174"
+    },
+    {
+      "path": "media/marketing/captions/episode-02-social.srt",
+      "bytes": 647,
+      "sha256": "76fc9cf06e13645b69f6e754dc156669ae94fb60154b541a826b366cba93a621"
+    },
+    {
+      "path": "media/marketing/captions/episode-02-social.vtt",
+      "bytes": 724,
+      "sha256": "b35ec3bde4b23f81ee46c11e0a04250a8ca7a10382047f95b202bf94b97c3ab0"
+    },
+    {
+      "path": "media/marketing/captions/episode-02.srt",
+      "bytes": 1395,
+      "sha256": "98b19da08891625c5b710d72fb20279098eca4da9d26513fa3b70002fdc6e709"
+    },
+    {
+      "path": "media/marketing/captions/episode-02.vtt",
+      "bytes": 1479,
+      "sha256": "e4f009d24347f4a6d69418b8af5422fbab6cb891feca63ac69ec1f1bd3e8a405"
+    },
+    {
+      "path": "media/marketing/captions/episode-03-social.srt",
+      "bytes": 659,
+      "sha256": "f0b4da959087d0fe8436db1d20d664f4abbd6d6e9f75769c73cc079c75bab10c"
+    },
+    {
+      "path": "media/marketing/captions/episode-03-social.vtt",
+      "bytes": 736,
+      "sha256": "79dd30db5750268e0d675e65b549bed273050fa5862b425a61b923bb0e794931"
+    },
+    {
+      "path": "media/marketing/captions/episode-03.srt",
+      "bytes": 1252,
+      "sha256": "75cc2c6fed7b05b3700bf2500a692b03e4d781cf07b311b1f35da665a974d4fa"
+    },
+    {
+      "path": "media/marketing/captions/episode-03.vtt",
+      "bytes": 1345,
+      "sha256": "d23922e94a757270158b8d08759d29abae8ea6e52df0fedfd14f2d2424ee4408"
+    },
+    {
+      "path": "media/screenshots/ai-controls-desktop.png",
+      "bytes": 359723,
+      "sha256": "901f181205da0f090ecc63cf5a7f67d7a7f02f6304209383529a7f1c66cdd11c"
+    },
+    {
+      "path": "media/screenshots/evidence-desktop.png",
+      "bytes": 382596,
+      "sha256": "fa942ded594932f3a8b74acf75bec315b18af9be3ca78ec002c8a3fc5dd37d00"
+    },
+    {
+      "path": "media/storyboard/episode-01-opening.png",
+      "bytes": 348539,
+      "sha256": "136590834e48d1996090baa94e8aef9c140d8293c1f51dba9ca35a9218b67c64"
+    },
+    {
+      "path": "media/storyboard/episode-02-opening.png",
+      "bytes": 366881,
+      "sha256": "f5c2c2b0273a11b3c8045196a7e4277ab53d6de8553881a486a9adc8f4712a62"
+    },
+    {
+      "path": "media/storyboard/episode-03-opening.png",
+      "bytes": 367386,
+      "sha256": "27a9b4acb17808eab8fe68535ba31127edb42b0aed85ca164beb166f60edb4ba"
+    },
+    {
+      "path": "media/storyboard/instructional-contact-sheet.png",
+      "bytes": 500275,
+      "sha256": "289f5f3ffc8ce14112851e06dceb3e2f42eb4f11c86bfa39f23f66bc0261c5f0"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 10665,
+      "sha256": "3b93dc4656a902ee35fb64a13d4fcdab51cf6e8b22e6a7a707818338e5899eb4"
+    }
+  ]
+}

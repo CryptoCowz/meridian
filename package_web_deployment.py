@@ -55,15 +55,15 @@ def extract_checkpoint(destination: Path) -> str:
 def load_export(checkout: Path) -> list[tuple[str, bytes]]:
     export = checkout / OUTPUT_DIRECTORY
     files = sorted(p for p in export.rglob('*') if p.is_file())
-    if len(files) != 46:
-        raise SystemExit(f'Unexpected browser export file count: {len(files)}')
+    if len(files) < 130 or not (export / 'guides' / 'index.html').is_file():
+        raise SystemExit(f'Incomplete browser export: {len(files)} files')
     if not (export / 'index.html').is_file():
         raise SystemExit('Export is missing its root index.html')
     if (export / 'manus-routes.json').read_bytes() != (export / 'public/manus-routes.json').read_bytes():
         raise SystemExit('Root and source route manifests differ')
     routes = json.loads((export / 'manus-routes.json').read_text())
-    if routes != {'routes': [{'path': '/', 'title': 'Meridian | Matter Control Prototype'}]}:
-        raise SystemExit('Export manifest is not the expected single-root-page manifest')
+    if [r['path'] for r in routes.get('routes', [])] != ['/', '/guides/']:
+        raise SystemExit('Export manifest is missing the resource hub route')
     result = []
     for path in files:
         if path.is_symlink():
@@ -138,10 +138,11 @@ For the existing Manus project, that build already exports these browser files. 
 ## Confirm the deployed responses
 
 1. `/` and `/index.html` must return 200 with the application HTML. Open the root URL and exercise Command → Matter Control → Flight Deck → Client Room → Evidence Library → AI Controls.
-2. `/manus-routes.json` must return 200 JSON, not HTML. `/social-preview.png` must return the 1200 × 630 PNG. Confirm a representative CSS file and bundled font also return 200 with their expected MIME types.
-3. `/missing-page` and `/missing.json` must return 404 without the application HTML. Check a generated sitemap/robots document against the new host rather than assuming its contents.
-4. The existing canonical and `og:url` tags target `{CANONICAL_ORIGIN}`. Keep them consistent with the permanent production origin. If the site moves to a different domain, update those tags in `index.html` and the metadata record before public use.
-5. After a deployment containing the preview image, verify its absolute public URL and matching Open Graph/Twitter image tags. The packaged image exists, but those absolute image tags are intentionally unset until public availability is verified.
+2. `/guides/` must return 200 with the resource hub. It contains 31 explained guides and readers, nine videos, six visual assets and three downloadable packages. Confirm guide readers, MP4 sources and VTT captions return their correct MIME types. Video delivery should support byte ranges on the production host.
+3. `/manus-routes.json` must return 200 JSON, not HTML. `/social-preview.png` must return the 1200 × 630 PNG. Confirm a representative CSS file and bundled font also return 200 with their expected MIME types.
+4. `/missing-page` and `/missing.json` must return 404 without the application HTML. Check a generated sitemap/robots document against the new host rather than assuming its contents.
+5. The existing canonical and `og:url` tags target `{CANONICAL_ORIGIN}`. Keep them consistent with the permanent production origin. If the site moves to a different domain, update those tags in `index.html`, the guide hub and the metadata record before public use.
+6. After a deployment containing the preview image, verify its absolute public URL and matching Open Graph/Twitter image tags. The packaged image exists, but those absolute image tags are intentionally unset until public availability is verified.
 
 ## What the application does and stores
 
@@ -149,7 +150,7 @@ Meridian is a synthetic, document-first legal-operations prototype with six scre
 
 The application uses local browser storage keys `meridian.matter.v1` and `meridian.production.v1`. A normal local draft review can write `meridian-demo-review` to this tab's session storage; that record is explicitly unsigned, undelivered and not durable evidence. Users control their local demo state. `?render=1` ignores saved state and suppresses writes. Do not enter real client documents or sensitive information into this concept demo.
 
-The current source has 59 left-rail controls and 15 destinations across six screens. Local Chromium acceptance passed 390 navigation checks, 53 evidence/policy checks, 186 original browser checks, 261 matter-card checks and 93 responsive checks. These are local checks, not newly executed checks of the public host. Mobile layout was checked in Chromium; Safari and screen-reader behavior remain untested. Hosted route matching, generated sitemap/robots documents, caching, HTML enrichment and any new domain still need checks on the actual deployment. The public host remains the earlier checkpoint until an explicitly authorized publication.
+The current source has 59 left-rail controls and 15 destinations across six screens. Local Chromium acceptance passed 390 navigation checks, 58 evidence/policy checks, 186 original browser checks, 261 matter-card checks, 93 responsive checks and 165 resource-hub checks. These are local checks, not newly executed checks of the public host. Mobile layout was checked in Chromium; Safari and screen-reader behavior remain untested. Hosted route matching, video byte-range delivery, generated sitemap/robots documents, caching, HTML enrichment and any new domain still need checks on the actual deployment. The current ZIP describes this December 24 six-screen/resource-hub build; an archived guide is a dated snapshot, not a new public-deployment receipt.
 
 ## Verify the archive
 
@@ -214,8 +215,8 @@ def main() -> None:
             'stored_features': {'server': False, 'database': False},
             'stored_auto_publish': False,
             'canonical_origin': CANONICAL_ORIGIN,
-            'local_browser_checks': {'navigation_passed': 390, 'expansion_passed': 53, 'original_passed': 186, 'matter_cards_passed': 261, 'responsive_passed': 93, 'failed': 0},
-            'evidence': ['verification/navigation-baseline.json', 'verification/expansion-verification.json', 'verification/matter-cards-verification.json', 'research/2026-12-24/07-ux-audit-actions.md'],
+            'local_browser_checks': {'navigation_passed': 390, 'expansion_passed': 58, 'original_passed': 186, 'matter_cards_passed': 261, 'responsive_passed': 93, 'resource_hub_passed': 165, 'failed': 0},
+            'evidence': ['verification/navigation-baseline.json', 'verification/expansion-verification.json', 'verification/matter-cards-verification.json', 'verification/resource-hub-verification.json', 'research/2026-12-24/07-ux-audit-actions.md'],
             'hosted_deployment_verified': False,
         }
         manifest_path = output / 'package-manifest.json'

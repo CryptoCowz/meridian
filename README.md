@@ -1,6 +1,6 @@
 # Meridian — Matter Control
 
-An interactive launch-style matter-operations prototype with **Command → Matter Control → Flight Deck → Client Room**. The agreement itself is the workspace, not a document image behind a dashboard.
+An interactive launch-style matter-operations prototype with **Command → Matter Control → Flight Deck → Client Room → Evidence Library → AI Controls**. The agreement itself is the workspace, not a document image behind a dashboard.
 
 Open Preview or run the local server. No database, model API, API key or live legal-service connection is required. The preview server uses Python's standard library; it serves static files and health/manifest endpoints only.
 
@@ -28,7 +28,7 @@ Every left-rail item is a native button, on all four screens. Shared `navigation
 
 ## What is implemented
 
-The source/access, version/consent, validated-answer and benchmark-uncertainty harnesses work locally. The project includes the original **186-check Playwright regression suite**, a dedicated `test_navigation.py` browser suite and a deterministic benchmark generator. The December 16 checkpoint passed 186/186 on both workspace and portable extraction. The repaired navigation now passes **244/244 checks on both the workspace and an independent clean-checkpoint export**. The original 186 checks also pass on both, and the refreshed 37-file staging export passes 450/450 route checks. Details are in `NAVIGATION_VERIFICATION_2026-12-17.md` and `verification/`.
+The source/access, version/consent, validated-answer and benchmark-uncertainty harnesses work locally. The project includes the original **186-check Playwright regression suite**, a dedicated `test_navigation.py` browser suite and a deterministic benchmark generator. The December 16 checkpoint passed 186/186 on both workspace and portable extraction. The current navigation suite passes 390/390 checks; the original 186 checks and evidence/AI acceptance 53/53 also pass. See `verification/` and `resource-hub-manifest.json`. Historical December 16/17 verification reports are superseded, not current publication evidence.
 
 ```bash
 # Requires Playwright and Chromium.
@@ -60,11 +60,15 @@ All parties, agreement clauses, source excerpts, permissions, board/signature re
 
 Production requires server-side permissions before retrieval, canonical source/revision/excerpt identity, explicit atomic claim validation, freshness-bound review invalidation, durable signed append-only audit and governed historical cohort data. No live iManage/Outlook/Teams/Billing/SPM/Client Room connection, real model call, external write or production backend is implemented by this prototype. The citation/access specification is a proposed contract, not an implemented backend.
 
-The four-screen flow is tested in desktop Chromium. A responsive reader layout is validated at 390, 768 and 1440 px; the phone/tablet regression covers all 13 mobile destinations, overlays, keyboard focus and video playback. Safari is not yet validated. Pocket Console 05 and System 06 are outside this four-screen build.
+Chromium acceptance covers six screens, 59 rail controls, 15 destinations and responsive layouts at 320–1440px, including overlays and the public resource hub. Safari and screen-reader behavior are not validated. See resource-hub-manifest.json and verification/ for the latest evidence.
+
+## Public resource hub
+
+Visit `/guides/` for 31 guides with on-page readers, nine videos, six visual assets and three source/download packages. The hub provides native search and purpose filters, role-specific starting paths, captions and clearly explained demo/production boundaries. Its source is curated in `resource-hub/`; `build_resources.py` renders the readers and export catalog. The latest local checks and hashes are in `resource-hub-manifest.json` and `verification/resource-hub-verification.json`.
 
 ## Project files
 
-`requirements.md` records the approved product scope; `architecture.md` records serving, architecture and design. `index.html` is the port of the verified standalone `meridian-flow.html`. `navigation.js` maps the 13 distinct left-rail destinations to existing local views. `demo.js`, `document.js`, `production.js`, CSS, fonts, datasets and benchmark utilities retain the verified behavior.
+`requirements.md` records the approved product scope; `architecture.md` records serving, architecture and design. `index.html` is the port of the verified standalone `meridian-flow.html`. `navigation.js` maps the 15 distinct left-rail destinations to existing local views. `demo.js`, `document.js`, `production.js`, CSS, fonts, datasets and benchmark utilities retain the verified behavior.
 
 `build_static.py` exports only the browser application and dependencies to `dist/`. `server.py` provides a dependency-free preview. `app.config.ts` sets committed project branding. `public/manus-routes.json` declares the single entry route.
 
@@ -76,7 +80,7 @@ Build a clean browser-only ZIP from the saved HEAD checkpoint, without changing 
 python3 package_web_deployment.py --output-dir /home/ubuntu/meridian-delivery
 ```
 
-The delivery directory receives `meridian-web-deployment.zip`, a SHA-256 checksum, a deployment guide and a package manifest. The ZIP contains 37 browser files at the website root, including `index.html`, `navigation.js`, the manifest, bundled fonts and the social image. Git history, test scripts, evidence logs and local state are not in the web archive. The script verifies clean-checkpoint export identity, ZIP CRC and extracted bytes.
+The delivery directory receives `meridian-web-deployment.zip`, a SHA-256 checksum, a deployment guide and a package manifest. The ZIP contains 148 browser files including /guides/, its documentation, videos and download packages at the website root, including `index.html`, `navigation.js`, the manifest, bundled fonts and the social image. Git history, test scripts, evidence logs and local state are not in the web archive. The script verifies clean-checkpoint export identity, ZIP CRC and extracted bytes.
 
 Use a static host with missing routes returning 404 and no SPA fallback. The saved Manus build exports `dist/` with `python3 build_static.py`; its routes are `/*` → `static`. Publishing remains disabled and requires an owner action or a new explicit request. The archive targets the confirmed Manus canonical origin; a different domain requires matching canonical/Open Graph URL updates. Deployed responses still require verification on the actual host.
 
@@ -84,7 +88,7 @@ Use a static host with missing routes returning 404 and no SPA fallback. The sav
 
 `publishing-metadata.json` contains the product description, audience and boundary, title, short description, tagline, six keywords, social-preview copy and review results. The title is 35 characters, the description is 122 characters, and all six keywords meet the platform SEO panel's pass range. `social-preview.png` is a 1200 × 630 composition using the existing actual Command and Matter Control screenshots; it does not depict a newly implemented production service. The HTML includes descriptive title/description and Open Graph/Twitter text metadata.
 
-The project has an existing public deployment at `https://meridian-zez4kldj.manus.space/`, serving an earlier checkpoint. The initial published HTML supplies matching canonical and `og:url` tags; the metadata record uses that confirmed permanent origin, not the local or embedded Preview address. Revised copy and the social image appear publicly only after a new publication. Absolute social-image URLs remain pending until the image is publicly reachable and matching `og:image`/`twitter:image` tags can be verified. Do not point those tags at a missing asset.
+The project has an existing public deployment at `https://meridian-zez4kldj.manus.space/`, serving the December 24 six-screen checkpoint after publication. The initial published HTML supplies matching canonical and `og:url` tags; the metadata record uses that confirmed permanent origin, not the local or embedded Preview address. The six-screen update was published December 24; public response checks follow the resource-hub release. Absolute social-image URLs remain pending until the image is publicly reachable and matching `og:image`/`twitter:image` tags can be verified. Do not point those tags at a missing asset.
 
 Platform analytics is enabled. Confirm the privacy/consent decision before further external promotion; the app adds no external legal-service or model-call integration.
 
