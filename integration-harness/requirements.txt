@@ -1,0 +1,5 @@
+# Optional: only needed to regenerate the synthetic fixtures.
+reportlab>=4.0,<5
+Pillow>=10,<12
+# Runtime harness and standard-library tests have no third-party dependencies.
+# Browser acceptance additionally uses an existing Playwright/Chromium installation.

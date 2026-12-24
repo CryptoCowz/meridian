@@ -1,0 +1,280 @@
+{
+  "checked_at": "2026-12-24T18:51:14.448225+00:00",
+  "base_url": "http://127.0.0.1:3000",
+  "environment": "local browser acceptance; synthetic evidence; no live model or legal connectors",
+  "total_checks": 53,
+  "passed": 53,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "verified public dataset contains four records",
+      "passed": true,
+      "detail": "4"
+    },
+    {
+      "name": "all four public cards rendered",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "reader starts with Akorn attributed opinion",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "reader identifies court and docket",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "public source URL is HTTPS: akorn-fresenius",
+      "passed": true,
+      "detail": "https://courts.delaware.gov/Opinions/Download.aspx?id=279250"
+    },
+    {
+      "name": "public record has passage and locator: akorn-fresenius",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "public source URL is HTTPS: ab-stable",
+      "passed": true,
+      "detail": "https://courts.delaware.gov/Opinions/Download.aspx?id=313600"
+    },
+    {
+      "name": "public record has passage and locator: ab-stable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "public source URL is HTTPS: mata-avianca",
+      "passed": true,
+      "detail": "https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1:2022cv01461/575368/54/0.pdf"
+    },
+    {
+      "name": "public record has passage and locator: mata-avianca",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "public source URL is HTTPS: lola-skadden",
+      "passed": true,
+      "detail": "https://law.justia.com/cases/federal/appellate-courts/ca2/14-3845/14-3845-2015-07-23.html"
+    },
+    {
+      "name": "public record has passage and locator: lola-skadden",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unsupported merger-financing/NuVasive claim excluded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "research state does not alter client matter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Mata sanctions passage correctly attributed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "selected card has native pressed state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "research does not alter client matter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "court filter shows only New York records",
+      "passed": true,
+      "detail": "2"
+    },
+    {
+      "name": "issue filter combined with court narrows to Lola",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "empty state is announced",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "empty-state reset restores all four records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source-policy modal opens",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "three public guidance documents rendered",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "modal has dialog semantics",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "focus contained inside source-policy modal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Tab keeps focus within modal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape closes policy modal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape restores opener focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "modal closure keeps public research screen",
+      "passed": true,
+      "detail": "{'screen': 5, 'active': '5'}"
+    },
+    {
+      "name": "research does not alter client matter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "research brief opens AI Controls",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "research brief pre-fills explicit public-record task",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "local AI cannot run before demo policy approval",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "saved policy still requires client-use approval",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "saved policy plus consent allows local preview",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "local draft is generated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "draft is explicitly human-review gated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "review action becomes available only after draft",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "provider change invalidates draft approval",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "stale draft cannot be approved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "provider return still requires fresh review",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "review records a named local action only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "session review record is explicitly unsigned and undelivered",
+      "passed": true,
+      "detail": "{'time': '2026-12-24T18:51:12.719Z', 'policyVersion': 1, 'provider': 'OpenAI Enterprise', 'reviewer': 'Maya Chen', 'action': 'local_review_only', 'signed': False, 'delivered': False}"
+    },
+    {
+      "name": "local AI changes no client matter state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no external network request occurs in this test",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "rail AI-to-Evidence navigation preserves research",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "deployment guide distinguishes training and retention",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "flow step 6 has restart rather than an empty seventh screen",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Restart returns to Command",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "six-screen controller rejects screen 7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "deep link opens Evidence Library",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "browser has no JavaScript errors",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "browser has no failed asset requests",
+      "passed": true,
+      "detail": "[]"
+    }
+  ],
+  "javascript_errors": [],
+  "failed_requests": [],
+  "external_requests": [],
+  "publication_performed": false,
+  "live_ai_connected": false
+}

@@ -60,7 +60,7 @@ All parties, agreement clauses, source excerpts, permissions, board/signature re
 
 Production requires server-side permissions before retrieval, canonical source/revision/excerpt identity, explicit atomic claim validation, freshness-bound review invalidation, durable signed append-only audit and governed historical cohort data. No live iManage/Outlook/Teams/Billing/SPM/Client Room connection, real model call, external write or production backend is implemented by this prototype. The citation/access specification is a proposed contract, not an implemented backend.
 
-The current four-screen flow is tested in desktop Chromium. Safari and mobile layouts are not validated. Pocket Console 05 and System 06 are outside this four-screen build.
+The four-screen flow is tested in desktop Chromium. A responsive reader layout is validated at 390, 768 and 1440 px; the phone/tablet regression covers all 13 mobile destinations, overlays, keyboard focus and video playback. Safari is not yet validated. Pocket Console 05 and System 06 are outside this four-screen build.
 
 ## Project files
 
@@ -88,7 +88,7 @@ The project has an existing public deployment at `https://meridian-zez4kldj.manu
 
 Platform analytics is enabled. Confirm the privacy/consent decision before further external promotion; the app adds no external legal-service or model-call integration.
 
-Published routing is configured as `/*` → `static` without `spaFallback`. This removes the application-document fallback for unknown routes and makes them return 404. Static routing supplies an empty error body, not a styled error page; a styled page or clean directory URLs would require a separately approved server upgrade. The routing configuration and checkpoint are saved, but the live public deployment must be checked after publication for root and asset availability as well as missing-route status. Check the sitemap/robots and social preview after release. Desktop Chromium remains the tested surface, not a validated mobile/Safari release.
+Published routing is configured as `/*` → `static` without `spaFallback`. This removes the application-document fallback for unknown routes and makes them return 404. Static routing supplies an empty error body, not a styled error page; a styled page or clean directory URLs would require a separately approved server upgrade. The routing configuration and checkpoint are saved, but the live public deployment must be checked after publication for root and asset availability as well as missing-route status. Check the sitemap/robots and social preview after release. Desktop and phone/tablet Chromium are locally validated; Safari remains unvalidated. The separate semajhtims.com Meridian subfolder can be refreshed independently of Manus routing and publication settings.
 
 The December 16 staging run passed **441/441 route checks** and **186/186 browser checks on both the workspace and an independent clean-checkpoint export**. The report and machine-readable evidence are in `STAGING_VERIFICATION_2026-12-16.md` and `verification/`. These results apply to the isolated strict-static staging environment, not the existing hosted deployment. No publication was performed.
 

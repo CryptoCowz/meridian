@@ -50,7 +50,7 @@ def run():
         # 01 Command and the unchanged external surfaces.
         check('command baseline HOLD', 'HOLD' in text('.queue-title .chip'))
         check('command matter row linked', page.locator('.matter-row[data-goto="2"]').count() == 1)
-        check('four flow steps', page.locator('.flow-step').count() == 4)
+        check('six flow steps', page.locator('.flow-step').count() == 6)
         check('step 2 document label', 'Matter Control' in text('[data-step="2"]') and 'document' in text('[data-step="2"]').lower())
         check('baseline client progress', '42 / 47' in text('.progress-meta'))
         check('baseline client signatures', '3 OF 8' in text('.bundle-row:nth-child(3) .bundle-meta'))
@@ -426,7 +426,7 @@ def run():
         page.wait_for_timeout(450)
         check('render mode hides demo controls', page.locator('#demoToggle').evaluate("e => getComputedStyle(e).display") == 'none')
         check('render mode renders baseline document', text('#mdClauseTitle') == 'Data Breach Indemnity' and '$512K' in text('#mdCostStrip'))
-        check('render mode four frames', page.locator('.flow-screen').count() == 4)
+        check('render mode six frames', page.locator('.flow-screen').count() == 6)
         check('frame width 1600', page.locator('#screen-mission-control').evaluate('e => e.getBoundingClientRect().width') == 1600)
         check('render mode source-bound answer', visible('#mdAnswerBox') and 'SOURCE-BOUND' in text('#mdAnswerKicker'))
         check('render mode ignores saved state', state()['signatures'] == 3 and page.evaluate('MeridianProduction.summary().checks') == 0)

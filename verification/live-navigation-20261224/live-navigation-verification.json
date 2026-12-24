@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-12-24T16:54:53.889563+00:00",
+  "public_url": "https://semajhtims.com/meridian/",
+  "status": "success",
+  "navigation_checks": 244,
+  "navigation_total": 244,
+  "interaction_checks": 133,
+  "interaction_total": 133,
+  "checks_passed": 377,
+  "checks_total": 377,
+  "browser": "Chromium",
+  "viewports": [
+    [
+      1440,
+      1000
+    ],
+    [
+      390,
+      900
+    ],
+    [
+      600,
+      900
+    ]
+  ],
+  "javascript_errors": [],
+  "failed_requests": [],
+  "live_http_statuses": [
+    200
+  ],
+  "deployed_file_identity": [
+    {
+      "name": "index.html",
+      "bytes": 82094,
+      "sha256": "92a2391ccf558667132840261de122f2e2b5442d2c2f11bfdf1ebb8055ad318e"
+    },
+    {
+      "name": "styles-matter-cards.css",
+      "bytes": 4378,
+      "sha256": "7aa91830bf96e052d9a7227b8edbe3e40c25f68ff5da18afb538ec3e58a99f39"
+    },
+    {
+      "name": "matter-cards.js",
+      "bytes": 1723,
+      "sha256": "9a075b083694c2910f8cf00a825c44fc8056dba52750924e44477410f59a6eed"
+    }
+  ],
+  "website_modified": false,
+  "publication_performed": false,
+  "publishing_configuration_modified": false,
+  "live_connected": false,
+  "scope": "Live public HTTPS browser acceptance of synthetic local prototype; not full cross-browser, assistive-technology or production-backend certification."
+}

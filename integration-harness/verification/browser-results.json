@@ -1,0 +1,353 @@
+{
+  "passed": 69,
+  "total": 69,
+  "failed": 0,
+  "live_connected": false,
+  "checks": [
+    {
+      "name": "Banner states private synthetic no live connection",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "No browser exceptions during load",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Stage 1 panel activates",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Stage 2 panel activates",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Stage 3 panel activates",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Stage 4 panel activates",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Stage audit panel activates",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Partner search returns permitted fixture sources",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Read output explicitly filters permissions",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Indemnity text is source-backed",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "SHA-256 source citation is visible",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Historical version v11 is explicitly retrievable",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Scanned source requires OCR abstention",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Unchanged review remains current",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Synthetic PDF download preserves bytes",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Partner workspace boundary denies client-room access",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Client sees exactly two client-safe fixtures",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Associate search contains no privileged notes",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Permission matrix covers all five identities",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Associate probes record API denials",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Revoked fixture identity is refused",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Fixture inventory reports 13 unique documents",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Fixture inventory includes 14 version rows",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Large appendix is over 1 MB",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Write gate starts read-only",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Write mode is explicitly scoped to mock",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Human approval dialog opens",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Approval refuses an empty human reason",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Comment commit exposes job and approval IDs",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Controlled new version has a receipt",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "New version invalidates the pinned review",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Lost response requires reconciliation before retry",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Original lost commit is reconciled",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Audit dashboard verifies checksum chain",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Audit records actor and source version",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Write gate returns to read-only",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "No browser exceptions during all stages",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "desktop has no horizontal overflow",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "desktop all five stage destinations are visible",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "desktop banner remains visible",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "desktop lab heading is not covered by navigation",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "desktop Meridian brand is not covered by navigation",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "desktop stage 1 fits viewport",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "desktop stage 2 fits viewport",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "desktop stage 3 fits viewport",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "desktop stage 4 fits viewport",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "desktop stage audit fits viewport",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "tablet has no horizontal overflow",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "tablet all five stage destinations are visible",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "tablet banner remains visible",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "tablet lab heading is not covered by navigation",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "tablet Meridian brand is not covered by navigation",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "tablet stage 1 fits viewport",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "tablet stage 2 fits viewport",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "tablet stage 3 fits viewport",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "tablet stage 4 fits viewport",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "tablet stage audit fits viewport",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "phone has no horizontal overflow",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "phone all five stage destinations are visible",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "phone banner remains visible",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "phone lab heading is not covered by navigation",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "phone Meridian brand is not covered by navigation",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "phone stage 1 fits viewport",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "phone stage 2 fits viewport",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "phone stage 3 fits viewport",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "phone stage 4 fits viewport",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "phone stage audit fits viewport",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Browser invokes all 55 private acceptance checks",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "Browser acceptance disclaims live certification",
+      "passed": true,
+      "detail": "True"
+    }
+  ]
+}

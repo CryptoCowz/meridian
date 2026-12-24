@@ -1,0 +1,1580 @@
+{
+  "checks_passed": 261,
+  "checks_total": 261,
+  "results": [
+    {
+      "viewport": [
+        320,
+        844
+      ],
+      "mode": "mobile-cards",
+      "checks": [
+        {
+          "name": "six cards",
+          "passed": true,
+          "actual": 6
+        },
+        {
+          "name": "no horizontal overflow",
+          "passed": true,
+          "actual": false
+        },
+        {
+          "name": "table header mode",
+          "passed": true,
+          "actual": "none"
+        },
+        {
+          "name": "Project Atlas reference present",
+          "passed": true,
+          "actual": "2026-0418"
+        },
+        {
+          "name": "Project Atlas client separate",
+          "passed": true,
+          "actual": "NORTHSTAR ROBOTICS"
+        },
+        {
+          "name": "Project Atlas deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "18 Dec 2026",
+            "owner": "You"
+          }
+        },
+        {
+          "name": "Project Atlas accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Project Atlas descriptive label",
+          "passed": true,
+          "actual": "Open Project Atlas in Matter Control. Client: NORTHSTAR ROBOTICS. Stage: Signing. Status: HOLD. Next external event: 18 Dec 2026. Owner: You."
+        },
+        {
+          "name": "Project Atlas card layout",
+          "passed": true,
+          "actual": "27.3906px 166.609px"
+        },
+        {
+          "name": "Project Atlas readable title",
+          "passed": true,
+          "actual": "19px"
+        },
+        {
+          "name": "Project Atlas readable deadline",
+          "passed": true,
+          "actual": "15px"
+        },
+        {
+          "name": "Project Atlas separate identity lines",
+          "passed": true,
+          "actual": {
+            "client": "block",
+            "reference": "block"
+          }
+        },
+        {
+          "name": "Project Atlas usable card target",
+          "passed": true,
+          "actual": {
+            "height": 433.234375,
+            "width": 244
+          }
+        },
+        {
+          "name": "Halloway v. Kestrel reference present",
+          "passed": true,
+          "actual": "2025-1192"
+        },
+        {
+          "name": "Halloway v. Kestrel client separate",
+          "passed": true,
+          "actual": "HALLOWAY INDUSTRIES"
+        },
+        {
+          "name": "Halloway v. Kestrel deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "12 Dec 2026",
+            "owner": "J. Okafor"
+          }
+        },
+        {
+          "name": "Halloway v. Kestrel accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Halloway v. Kestrel descriptive label",
+          "passed": true,
+          "actual": "Open Halloway v. Kestrel in Matter Control. Client: HALLOWAY INDUSTRIES. Stage: Privilege review. Status: WATCH. Next external event: 12 Dec 2026. Owner: J. Okafor."
+        },
+        {
+          "name": "Halloway v. Kestrel card layout",
+          "passed": true,
+          "actual": "27.3906px 166.609px"
+        },
+        {
+          "name": "Halloway v. Kestrel readable title",
+          "passed": true,
+          "actual": "19px"
+        },
+        {
+          "name": "Halloway v. Kestrel readable deadline",
+          "passed": true,
+          "actual": "15px"
+        },
+        {
+          "name": "Halloway v. Kestrel separate identity lines",
+          "passed": true,
+          "actual": {
+            "client": "block",
+            "reference": "block"
+          }
+        },
+        {
+          "name": "Halloway v. Kestrel usable card target",
+          "passed": true,
+          "actual": {
+            "height": 489.828125,
+            "width": 244
+          }
+        },
+        {
+          "name": "Meridian vendor DPA reference present",
+          "passed": true,
+          "actual": "2026-0421"
+        },
+        {
+          "name": "Meridian vendor DPA client separate",
+          "passed": true,
+          "actual": "INTERNAL"
+        },
+        {
+          "name": "Meridian vendor DPA deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "09 Dec \u00b7 10:15 ET",
+            "owner": "You"
+          }
+        },
+        {
+          "name": "Meridian vendor DPA accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Meridian vendor DPA descriptive label",
+          "passed": true,
+          "actual": "Open Meridian vendor DPA in Matter Control. Client: INTERNAL. Stage: Approval. Status: GO. Next external event: 09 Dec \u00b7 10:15 ET. Owner: You."
+        },
+        {
+          "name": "Meridian vendor DPA card layout",
+          "passed": true,
+          "actual": "27.3906px 166.609px"
+        },
+        {
+          "name": "Meridian vendor DPA readable title",
+          "passed": true,
+          "actual": "19px"
+        },
+        {
+          "name": "Meridian vendor DPA readable deadline",
+          "passed": true,
+          "actual": "15px"
+        },
+        {
+          "name": "Meridian vendor DPA separate identity lines",
+          "passed": true,
+          "actual": {
+            "client": "block",
+            "reference": "block"
+          }
+        },
+        {
+          "name": "Meridian vendor DPA usable card target",
+          "passed": true,
+          "actual": {
+            "height": 452.734375,
+            "width": 244
+          }
+        },
+        {
+          "name": "Cobalt \u00b7 Series A reference present",
+          "passed": true,
+          "actual": "2026-0397"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A client separate",
+          "passed": true,
+          "actual": "COBALT LABS"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "11 Dec 2026",
+            "owner": "A. Singh"
+          }
+        },
+        {
+          "name": "Cobalt \u00b7 Series A accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A descriptive label",
+          "passed": true,
+          "actual": "Open Cobalt \u00b7 Series A in Matter Control. Client: COBALT LABS. Stage: Diligence. Status: HOLD. Next external event: 11 Dec 2026. Owner: A. Singh."
+        },
+        {
+          "name": "Cobalt \u00b7 Series A card layout",
+          "passed": true,
+          "actual": "20.7969px 173.203px"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A readable title",
+          "passed": true,
+          "actual": "19px"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A readable deadline",
+          "passed": true,
+          "actual": "15px"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A separate identity lines",
+          "passed": true,
+          "actual": {
+            "client": "block",
+            "reference": "block"
+          }
+        },
+        {
+          "name": "Cobalt \u00b7 Series A usable card target",
+          "passed": true,
+          "actual": {
+            "height": 489.828125,
+            "width": 244
+          }
+        },
+        {
+          "name": "Redwood \u00b7 lease reference present",
+          "passed": true,
+          "actual": "2026-0356"
+        },
+        {
+          "name": "Redwood \u00b7 lease client separate",
+          "passed": true,
+          "actual": "REDWOOD REALTY"
+        },
+        {
+          "name": "Redwood \u00b7 lease deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "15 Dec 2026",
+            "owner": "L. Park"
+          }
+        },
+        {
+          "name": "Redwood \u00b7 lease accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Redwood \u00b7 lease descriptive label",
+          "passed": true,
+          "actual": "Open Redwood \u00b7 lease in Matter Control. Client: REDWOOD REALTY. Stage: Closing. Status: GO. Next external event: 15 Dec 2026. Owner: L. Park."
+        },
+        {
+          "name": "Redwood \u00b7 lease card layout",
+          "passed": true,
+          "actual": "27.3906px 166.609px"
+        },
+        {
+          "name": "Redwood \u00b7 lease readable title",
+          "passed": true,
+          "actual": "19px"
+        },
+        {
+          "name": "Redwood \u00b7 lease readable deadline",
+          "passed": true,
+          "actual": "15px"
+        },
+        {
+          "name": "Redwood \u00b7 lease separate identity lines",
+          "passed": true,
+          "actual": {
+            "client": "block",
+            "reference": "block"
+          }
+        },
+        {
+          "name": "Redwood \u00b7 lease usable card target",
+          "passed": true,
+          "actual": {
+            "height": 433.234375,
+            "width": 244
+          }
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio reference present",
+          "passed": true,
+          "actual": "2026-0311"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio client separate",
+          "passed": true,
+          "actual": "SABLE SYSTEMS"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "14 Dec 2026",
+            "owner": "You"
+          }
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio descriptive label",
+          "passed": true,
+          "actual": "Open Sable \u00b7 IP portfolio in Matter Control. Client: SABLE SYSTEMS. Stage: Filing. Status: WATCH. Next external event: 14 Dec 2026. Owner: You."
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio card layout",
+          "passed": true,
+          "actual": "27.3906px 166.609px"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio readable title",
+          "passed": true,
+          "actual": "19px"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio readable deadline",
+          "passed": true,
+          "actual": "15px"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio separate identity lines",
+          "passed": true,
+          "actual": {
+            "client": "block",
+            "reference": "block"
+          }
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio usable card target",
+          "passed": true,
+          "actual": {
+            "height": 433.234375,
+            "width": 244
+          }
+        },
+        {
+          "name": "Enter opens matter",
+          "passed": true,
+          "actual": "flow-screen active"
+        },
+        {
+          "name": "Space opens matter",
+          "passed": true,
+          "actual": "flow-screen active"
+        }
+      ],
+      "passed": true,
+      "screenshots": [
+        "/home/ubuntu/meridian/verification/matter-cards/320-command.png",
+        "/home/ubuntu/meridian/verification/matter-cards/320-matter-cards.png"
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "mobile-cards",
+      "checks": [
+        {
+          "name": "six cards",
+          "passed": true,
+          "actual": 6
+        },
+        {
+          "name": "no horizontal overflow",
+          "passed": true,
+          "actual": false
+        },
+        {
+          "name": "table header mode",
+          "passed": true,
+          "actual": "none"
+        },
+        {
+          "name": "Project Atlas reference present",
+          "passed": true,
+          "actual": "2026-0418"
+        },
+        {
+          "name": "Project Atlas client separate",
+          "passed": true,
+          "actual": "NORTHSTAR ROBOTICS"
+        },
+        {
+          "name": "Project Atlas deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "18 Dec 2026",
+            "owner": "You"
+          }
+        },
+        {
+          "name": "Project Atlas accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Project Atlas descriptive label",
+          "passed": true,
+          "actual": "Open Project Atlas in Matter Control. Client: NORTHSTAR ROBOTICS. Stage: Signing. Status: HOLD. Next external event: 18 Dec 2026. Owner: You."
+        },
+        {
+          "name": "Project Atlas card layout",
+          "passed": true,
+          "actual": "97.3906px 166.609px"
+        },
+        {
+          "name": "Project Atlas readable title",
+          "passed": true,
+          "actual": "19px"
+        },
+        {
+          "name": "Project Atlas readable deadline",
+          "passed": true,
+          "actual": "15px"
+        },
+        {
+          "name": "Project Atlas separate identity lines",
+          "passed": true,
+          "actual": {
+            "client": "block",
+            "reference": "block"
+          }
+        },
+        {
+          "name": "Project Atlas usable card target",
+          "passed": true,
+          "actual": {
+            "height": 335.234375,
+            "width": 314
+          }
+        },
+        {
+          "name": "Halloway v. Kestrel reference present",
+          "passed": true,
+          "actual": "2025-1192"
+        },
+        {
+          "name": "Halloway v. Kestrel client separate",
+          "passed": true,
+          "actual": "HALLOWAY INDUSTRIES"
+        },
+        {
+          "name": "Halloway v. Kestrel deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "12 Dec 2026",
+            "owner": "J. Okafor"
+          }
+        },
+        {
+          "name": "Halloway v. Kestrel accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Halloway v. Kestrel descriptive label",
+          "passed": true,
+          "actual": "Open Halloway v. Kestrel in Matter Control. Client: HALLOWAY INDUSTRIES. Stage: Privilege review. Status: WATCH. Next external event: 12 Dec 2026. Owner: J. Okafor."
+        },
+        {
+          "name": "Halloway v. Kestrel card layout",
+          "passed": true,
+          "actual": "97.3906px 166.609px"
+        },
+        {
+          "name": "Halloway v. Kestrel readable title",
+          "passed": true,
+          "actual": "19px"
+        },
+        {
+          "name": "Halloway v. Kestrel readable deadline",
+          "passed": true,
+          "actual": "15px"
+        },
+        {
+          "name": "Halloway v. Kestrel separate identity lines",
+          "passed": true,
+          "actual": {
+            "client": "block",
+            "reference": "block"
+          }
+        },
+        {
+          "name": "Halloway v. Kestrel usable card target",
+          "passed": true,
+          "actual": {
+            "height": 349.234375,
+            "width": 314
+          }
+        },
+        {
+          "name": "Meridian vendor DPA reference present",
+          "passed": true,
+          "actual": "2026-0421"
+        },
+        {
+          "name": "Meridian vendor DPA client separate",
+          "passed": true,
+          "actual": "INTERNAL"
+        },
+        {
+          "name": "Meridian vendor DPA deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "09 Dec \u00b7 10:15 ET",
+            "owner": "You"
+          }
+        },
+        {
+          "name": "Meridian vendor DPA accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Meridian vendor DPA descriptive label",
+          "passed": true,
+          "actual": "Open Meridian vendor DPA in Matter Control. Client: INTERNAL. Stage: Approval. Status: GO. Next external event: 09 Dec \u00b7 10:15 ET. Owner: You."
+        },
+        {
+          "name": "Meridian vendor DPA card layout",
+          "passed": true,
+          "actual": "97.3906px 166.609px"
+        },
+        {
+          "name": "Meridian vendor DPA readable title",
+          "passed": true,
+          "actual": "19px"
+        },
+        {
+          "name": "Meridian vendor DPA readable deadline",
+          "passed": true,
+          "actual": "15px"
+        },
+        {
+          "name": "Meridian vendor DPA separate identity lines",
+          "passed": true,
+          "actual": {
+            "client": "block",
+            "reference": "block"
+          }
+        },
+        {
+          "name": "Meridian vendor DPA usable card target",
+          "passed": true,
+          "actual": {
+            "height": 335.234375,
+            "width": 314
+          }
+        },
+        {
+          "name": "Cobalt \u00b7 Series A reference present",
+          "passed": true,
+          "actual": "2026-0397"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A client separate",
+          "passed": true,
+          "actual": "COBALT LABS"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "11 Dec 2026",
+            "owner": "A. Singh"
+          }
+        },
+        {
+          "name": "Cobalt \u00b7 Series A accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A descriptive label",
+          "passed": true,
+          "actual": "Open Cobalt \u00b7 Series A in Matter Control. Client: COBALT LABS. Stage: Diligence. Status: HOLD. Next external event: 11 Dec 2026. Owner: A. Singh."
+        },
+        {
+          "name": "Cobalt \u00b7 Series A card layout",
+          "passed": true,
+          "actual": "90.7969px 173.203px"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A readable title",
+          "passed": true,
+          "actual": "19px"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A readable deadline",
+          "passed": true,
+          "actual": "15px"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A separate identity lines",
+          "passed": true,
+          "actual": {
+            "client": "block",
+            "reference": "block"
+          }
+        },
+        {
+          "name": "Cobalt \u00b7 Series A usable card target",
+          "passed": true,
+          "actual": {
+            "height": 349.234375,
+            "width": 314
+          }
+        },
+        {
+          "name": "Redwood \u00b7 lease reference present",
+          "passed": true,
+          "actual": "2026-0356"
+        },
+        {
+          "name": "Redwood \u00b7 lease client separate",
+          "passed": true,
+          "actual": "REDWOOD REALTY"
+        },
+        {
+          "name": "Redwood \u00b7 lease deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "15 Dec 2026",
+            "owner": "L. Park"
+          }
+        },
+        {
+          "name": "Redwood \u00b7 lease accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Redwood \u00b7 lease descriptive label",
+          "passed": true,
+          "actual": "Open Redwood \u00b7 lease in Matter Control. Client: REDWOOD REALTY. Stage: Closing. Status: GO. Next external event: 15 Dec 2026. Owner: L. Park."
+        },
+        {
+          "name": "Redwood \u00b7 lease card layout",
+          "passed": true,
+          "actual": "97.3906px 166.609px"
+        },
+        {
+          "name": "Redwood \u00b7 lease readable title",
+          "passed": true,
+          "actual": "19px"
+        },
+        {
+          "name": "Redwood \u00b7 lease readable deadline",
+          "passed": true,
+          "actual": "15px"
+        },
+        {
+          "name": "Redwood \u00b7 lease separate identity lines",
+          "passed": true,
+          "actual": {
+            "client": "block",
+            "reference": "block"
+          }
+        },
+        {
+          "name": "Redwood \u00b7 lease usable card target",
+          "passed": true,
+          "actual": {
+            "height": 335.234375,
+            "width": 314
+          }
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio reference present",
+          "passed": true,
+          "actual": "2026-0311"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio client separate",
+          "passed": true,
+          "actual": "SABLE SYSTEMS"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "14 Dec 2026",
+            "owner": "You"
+          }
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio descriptive label",
+          "passed": true,
+          "actual": "Open Sable \u00b7 IP portfolio in Matter Control. Client: SABLE SYSTEMS. Stage: Filing. Status: WATCH. Next external event: 14 Dec 2026. Owner: You."
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio card layout",
+          "passed": true,
+          "actual": "97.3906px 166.609px"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio readable title",
+          "passed": true,
+          "actual": "19px"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio readable deadline",
+          "passed": true,
+          "actual": "15px"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio separate identity lines",
+          "passed": true,
+          "actual": {
+            "client": "block",
+            "reference": "block"
+          }
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio usable card target",
+          "passed": true,
+          "actual": {
+            "height": 335.234375,
+            "width": 314
+          }
+        },
+        {
+          "name": "Enter opens matter",
+          "passed": true,
+          "actual": "flow-screen active"
+        },
+        {
+          "name": "Space opens matter",
+          "passed": true,
+          "actual": "flow-screen active"
+        }
+      ],
+      "passed": true,
+      "screenshots": [
+        "/home/ubuntu/meridian/verification/matter-cards/390-command.png",
+        "/home/ubuntu/meridian/verification/matter-cards/390-matter-cards.png"
+      ]
+    },
+    {
+      "viewport": [
+        600,
+        900
+      ],
+      "mode": "mobile-cards",
+      "checks": [
+        {
+          "name": "six cards",
+          "passed": true,
+          "actual": 6
+        },
+        {
+          "name": "no horizontal overflow",
+          "passed": true,
+          "actual": false
+        },
+        {
+          "name": "table header mode",
+          "passed": true,
+          "actual": "none"
+        },
+        {
+          "name": "Project Atlas reference present",
+          "passed": true,
+          "actual": "2026-0418"
+        },
+        {
+          "name": "Project Atlas client separate",
+          "passed": true,
+          "actual": "NORTHSTAR ROBOTICS"
+        },
+        {
+          "name": "Project Atlas deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "18 Dec 2026",
+            "owner": "You"
+          }
+        },
+        {
+          "name": "Project Atlas accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Project Atlas descriptive label",
+          "passed": true,
+          "actual": "Open Project Atlas in Matter Control. Client: NORTHSTAR ROBOTICS. Stage: Signing. Status: HOLD. Next external event: 18 Dec 2026. Owner: You."
+        },
+        {
+          "name": "Project Atlas card layout",
+          "passed": true,
+          "actual": "307.391px 166.609px"
+        },
+        {
+          "name": "Project Atlas readable title",
+          "passed": true,
+          "actual": "19px"
+        },
+        {
+          "name": "Project Atlas readable deadline",
+          "passed": true,
+          "actual": "15px"
+        },
+        {
+          "name": "Project Atlas separate identity lines",
+          "passed": true,
+          "actual": {
+            "client": "block",
+            "reference": "block"
+          }
+        },
+        {
+          "name": "Project Atlas usable card target",
+          "passed": true,
+          "actual": {
+            "height": 335.234375,
+            "width": 524
+          }
+        },
+        {
+          "name": "Halloway v. Kestrel reference present",
+          "passed": true,
+          "actual": "2025-1192"
+        },
+        {
+          "name": "Halloway v. Kestrel client separate",
+          "passed": true,
+          "actual": "HALLOWAY INDUSTRIES"
+        },
+        {
+          "name": "Halloway v. Kestrel deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "12 Dec 2026",
+            "owner": "J. Okafor"
+          }
+        },
+        {
+          "name": "Halloway v. Kestrel accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Halloway v. Kestrel descriptive label",
+          "passed": true,
+          "actual": "Open Halloway v. Kestrel in Matter Control. Client: HALLOWAY INDUSTRIES. Stage: Privilege review. Status: WATCH. Next external event: 12 Dec 2026. Owner: J. Okafor."
+        },
+        {
+          "name": "Halloway v. Kestrel card layout",
+          "passed": true,
+          "actual": "307.391px 166.609px"
+        },
+        {
+          "name": "Halloway v. Kestrel readable title",
+          "passed": true,
+          "actual": "19px"
+        },
+        {
+          "name": "Halloway v. Kestrel readable deadline",
+          "passed": true,
+          "actual": "15px"
+        },
+        {
+          "name": "Halloway v. Kestrel separate identity lines",
+          "passed": true,
+          "actual": {
+            "client": "block",
+            "reference": "block"
+          }
+        },
+        {
+          "name": "Halloway v. Kestrel usable card target",
+          "passed": true,
+          "actual": {
+            "height": 335.234375,
+            "width": 524
+          }
+        },
+        {
+          "name": "Meridian vendor DPA reference present",
+          "passed": true,
+          "actual": "2026-0421"
+        },
+        {
+          "name": "Meridian vendor DPA client separate",
+          "passed": true,
+          "actual": "INTERNAL"
+        },
+        {
+          "name": "Meridian vendor DPA deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "09 Dec \u00b7 10:15 ET",
+            "owner": "You"
+          }
+        },
+        {
+          "name": "Meridian vendor DPA accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Meridian vendor DPA descriptive label",
+          "passed": true,
+          "actual": "Open Meridian vendor DPA in Matter Control. Client: INTERNAL. Stage: Approval. Status: GO. Next external event: 09 Dec \u00b7 10:15 ET. Owner: You."
+        },
+        {
+          "name": "Meridian vendor DPA card layout",
+          "passed": true,
+          "actual": "307.391px 166.609px"
+        },
+        {
+          "name": "Meridian vendor DPA readable title",
+          "passed": true,
+          "actual": "19px"
+        },
+        {
+          "name": "Meridian vendor DPA readable deadline",
+          "passed": true,
+          "actual": "15px"
+        },
+        {
+          "name": "Meridian vendor DPA separate identity lines",
+          "passed": true,
+          "actual": {
+            "client": "block",
+            "reference": "block"
+          }
+        },
+        {
+          "name": "Meridian vendor DPA usable card target",
+          "passed": true,
+          "actual": {
+            "height": 335.234375,
+            "width": 524
+          }
+        },
+        {
+          "name": "Cobalt \u00b7 Series A reference present",
+          "passed": true,
+          "actual": "2026-0397"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A client separate",
+          "passed": true,
+          "actual": "COBALT LABS"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "11 Dec 2026",
+            "owner": "A. Singh"
+          }
+        },
+        {
+          "name": "Cobalt \u00b7 Series A accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A descriptive label",
+          "passed": true,
+          "actual": "Open Cobalt \u00b7 Series A in Matter Control. Client: COBALT LABS. Stage: Diligence. Status: HOLD. Next external event: 11 Dec 2026. Owner: A. Singh."
+        },
+        {
+          "name": "Cobalt \u00b7 Series A card layout",
+          "passed": true,
+          "actual": "300.797px 173.203px"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A readable title",
+          "passed": true,
+          "actual": "19px"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A readable deadline",
+          "passed": true,
+          "actual": "15px"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A separate identity lines",
+          "passed": true,
+          "actual": {
+            "client": "block",
+            "reference": "block"
+          }
+        },
+        {
+          "name": "Cobalt \u00b7 Series A usable card target",
+          "passed": true,
+          "actual": {
+            "height": 335.234375,
+            "width": 524
+          }
+        },
+        {
+          "name": "Redwood \u00b7 lease reference present",
+          "passed": true,
+          "actual": "2026-0356"
+        },
+        {
+          "name": "Redwood \u00b7 lease client separate",
+          "passed": true,
+          "actual": "REDWOOD REALTY"
+        },
+        {
+          "name": "Redwood \u00b7 lease deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "15 Dec 2026",
+            "owner": "L. Park"
+          }
+        },
+        {
+          "name": "Redwood \u00b7 lease accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Redwood \u00b7 lease descriptive label",
+          "passed": true,
+          "actual": "Open Redwood \u00b7 lease in Matter Control. Client: REDWOOD REALTY. Stage: Closing. Status: GO. Next external event: 15 Dec 2026. Owner: L. Park."
+        },
+        {
+          "name": "Redwood \u00b7 lease card layout",
+          "passed": true,
+          "actual": "307.391px 166.609px"
+        },
+        {
+          "name": "Redwood \u00b7 lease readable title",
+          "passed": true,
+          "actual": "19px"
+        },
+        {
+          "name": "Redwood \u00b7 lease readable deadline",
+          "passed": true,
+          "actual": "15px"
+        },
+        {
+          "name": "Redwood \u00b7 lease separate identity lines",
+          "passed": true,
+          "actual": {
+            "client": "block",
+            "reference": "block"
+          }
+        },
+        {
+          "name": "Redwood \u00b7 lease usable card target",
+          "passed": true,
+          "actual": {
+            "height": 335.234375,
+            "width": 524
+          }
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio reference present",
+          "passed": true,
+          "actual": "2026-0311"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio client separate",
+          "passed": true,
+          "actual": "SABLE SYSTEMS"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "14 Dec 2026",
+            "owner": "You"
+          }
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio descriptive label",
+          "passed": true,
+          "actual": "Open Sable \u00b7 IP portfolio in Matter Control. Client: SABLE SYSTEMS. Stage: Filing. Status: WATCH. Next external event: 14 Dec 2026. Owner: You."
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio card layout",
+          "passed": true,
+          "actual": "307.391px 166.609px"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio readable title",
+          "passed": true,
+          "actual": "19px"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio readable deadline",
+          "passed": true,
+          "actual": "15px"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio separate identity lines",
+          "passed": true,
+          "actual": {
+            "client": "block",
+            "reference": "block"
+          }
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio usable card target",
+          "passed": true,
+          "actual": {
+            "height": 335.234375,
+            "width": 524
+          }
+        },
+        {
+          "name": "Enter opens matter",
+          "passed": true,
+          "actual": "flow-screen active"
+        },
+        {
+          "name": "Space opens matter",
+          "passed": true,
+          "actual": "flow-screen active"
+        }
+      ],
+      "passed": true,
+      "screenshots": [
+        "/home/ubuntu/meridian/verification/matter-cards/600-command.png",
+        "/home/ubuntu/meridian/verification/matter-cards/600-matter-cards.png"
+      ]
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "mode": "desktop-table",
+      "checks": [
+        {
+          "name": "six cards",
+          "passed": true,
+          "actual": 6
+        },
+        {
+          "name": "no horizontal overflow",
+          "passed": true,
+          "actual": false
+        },
+        {
+          "name": "table header mode",
+          "passed": true,
+          "actual": "grid"
+        },
+        {
+          "name": "Project Atlas reference present",
+          "passed": true,
+          "actual": "2026-0418"
+        },
+        {
+          "name": "Project Atlas client separate",
+          "passed": true,
+          "actual": "NORTHSTAR ROBOTICS"
+        },
+        {
+          "name": "Project Atlas deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "18 Dec 2026",
+            "owner": "You"
+          }
+        },
+        {
+          "name": "Project Atlas accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Project Atlas descriptive label",
+          "passed": true,
+          "actual": "Open Project Atlas in Matter Control. Client: NORTHSTAR ROBOTICS. Stage: Signing. Status: HOLD. Next external event: 18 Dec 2026. Owner: You."
+        },
+        {
+          "name": "Halloway v. Kestrel reference present",
+          "passed": true,
+          "actual": "2025-1192"
+        },
+        {
+          "name": "Halloway v. Kestrel client separate",
+          "passed": true,
+          "actual": "HALLOWAY INDUSTRIES"
+        },
+        {
+          "name": "Halloway v. Kestrel deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "12 Dec 2026",
+            "owner": "J. Okafor"
+          }
+        },
+        {
+          "name": "Halloway v. Kestrel accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Halloway v. Kestrel descriptive label",
+          "passed": true,
+          "actual": "Open Halloway v. Kestrel in Matter Control. Client: HALLOWAY INDUSTRIES. Stage: Privilege review. Status: WATCH. Next external event: 12 Dec 2026. Owner: J. Okafor."
+        },
+        {
+          "name": "Meridian vendor DPA reference present",
+          "passed": true,
+          "actual": "2026-0421"
+        },
+        {
+          "name": "Meridian vendor DPA client separate",
+          "passed": true,
+          "actual": "INTERNAL"
+        },
+        {
+          "name": "Meridian vendor DPA deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "09 Dec \u00b7 10:15 ET",
+            "owner": "You"
+          }
+        },
+        {
+          "name": "Meridian vendor DPA accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Meridian vendor DPA descriptive label",
+          "passed": true,
+          "actual": "Open Meridian vendor DPA in Matter Control. Client: INTERNAL. Stage: Approval. Status: GO. Next external event: 09 Dec \u00b7 10:15 ET. Owner: You."
+        },
+        {
+          "name": "Cobalt \u00b7 Series A reference present",
+          "passed": true,
+          "actual": "2026-0397"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A client separate",
+          "passed": true,
+          "actual": "COBALT LABS"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "11 Dec 2026",
+            "owner": "A. Singh"
+          }
+        },
+        {
+          "name": "Cobalt \u00b7 Series A accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A descriptive label",
+          "passed": true,
+          "actual": "Open Cobalt \u00b7 Series A in Matter Control. Client: COBALT LABS. Stage: Diligence. Status: HOLD. Next external event: 11 Dec 2026. Owner: A. Singh."
+        },
+        {
+          "name": "Redwood \u00b7 lease reference present",
+          "passed": true,
+          "actual": "2026-0356"
+        },
+        {
+          "name": "Redwood \u00b7 lease client separate",
+          "passed": true,
+          "actual": "REDWOOD REALTY"
+        },
+        {
+          "name": "Redwood \u00b7 lease deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "15 Dec 2026",
+            "owner": "L. Park"
+          }
+        },
+        {
+          "name": "Redwood \u00b7 lease accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Redwood \u00b7 lease descriptive label",
+          "passed": true,
+          "actual": "Open Redwood \u00b7 lease in Matter Control. Client: REDWOOD REALTY. Stage: Closing. Status: GO. Next external event: 15 Dec 2026. Owner: L. Park."
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio reference present",
+          "passed": true,
+          "actual": "2026-0311"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio client separate",
+          "passed": true,
+          "actual": "SABLE SYSTEMS"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "14 Dec 2026",
+            "owner": "You"
+          }
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio descriptive label",
+          "passed": true,
+          "actual": "Open Sable \u00b7 IP portfolio in Matter Control. Client: SABLE SYSTEMS. Stage: Filing. Status: WATCH. Next external event: 14 Dec 2026. Owner: You."
+        }
+      ],
+      "passed": true,
+      "screenshots": [
+        "/home/ubuntu/meridian/verification/matter-cards/768-command.png"
+      ]
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "mode": "desktop-table",
+      "checks": [
+        {
+          "name": "six cards",
+          "passed": true,
+          "actual": 6
+        },
+        {
+          "name": "no horizontal overflow",
+          "passed": true,
+          "actual": false
+        },
+        {
+          "name": "table header mode",
+          "passed": true,
+          "actual": "grid"
+        },
+        {
+          "name": "Project Atlas reference present",
+          "passed": true,
+          "actual": "2026-0418"
+        },
+        {
+          "name": "Project Atlas client separate",
+          "passed": true,
+          "actual": "NORTHSTAR ROBOTICS"
+        },
+        {
+          "name": "Project Atlas deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "18 Dec 2026",
+            "owner": "You"
+          }
+        },
+        {
+          "name": "Project Atlas accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Project Atlas descriptive label",
+          "passed": true,
+          "actual": "Open Project Atlas in Matter Control. Client: NORTHSTAR ROBOTICS. Stage: Signing. Status: HOLD. Next external event: 18 Dec 2026. Owner: You."
+        },
+        {
+          "name": "Halloway v. Kestrel reference present",
+          "passed": true,
+          "actual": "2025-1192"
+        },
+        {
+          "name": "Halloway v. Kestrel client separate",
+          "passed": true,
+          "actual": "HALLOWAY INDUSTRIES"
+        },
+        {
+          "name": "Halloway v. Kestrel deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "12 Dec 2026",
+            "owner": "J. Okafor"
+          }
+        },
+        {
+          "name": "Halloway v. Kestrel accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Halloway v. Kestrel descriptive label",
+          "passed": true,
+          "actual": "Open Halloway v. Kestrel in Matter Control. Client: HALLOWAY INDUSTRIES. Stage: Privilege review. Status: WATCH. Next external event: 12 Dec 2026. Owner: J. Okafor."
+        },
+        {
+          "name": "Meridian vendor DPA reference present",
+          "passed": true,
+          "actual": "2026-0421"
+        },
+        {
+          "name": "Meridian vendor DPA client separate",
+          "passed": true,
+          "actual": "INTERNAL"
+        },
+        {
+          "name": "Meridian vendor DPA deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "09 Dec \u00b7 10:15 ET",
+            "owner": "You"
+          }
+        },
+        {
+          "name": "Meridian vendor DPA accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Meridian vendor DPA descriptive label",
+          "passed": true,
+          "actual": "Open Meridian vendor DPA in Matter Control. Client: INTERNAL. Stage: Approval. Status: GO. Next external event: 09 Dec \u00b7 10:15 ET. Owner: You."
+        },
+        {
+          "name": "Cobalt \u00b7 Series A reference present",
+          "passed": true,
+          "actual": "2026-0397"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A client separate",
+          "passed": true,
+          "actual": "COBALT LABS"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "11 Dec 2026",
+            "owner": "A. Singh"
+          }
+        },
+        {
+          "name": "Cobalt \u00b7 Series A accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Cobalt \u00b7 Series A descriptive label",
+          "passed": true,
+          "actual": "Open Cobalt \u00b7 Series A in Matter Control. Client: COBALT LABS. Stage: Diligence. Status: HOLD. Next external event: 11 Dec 2026. Owner: A. Singh."
+        },
+        {
+          "name": "Redwood \u00b7 lease reference present",
+          "passed": true,
+          "actual": "2026-0356"
+        },
+        {
+          "name": "Redwood \u00b7 lease client separate",
+          "passed": true,
+          "actual": "REDWOOD REALTY"
+        },
+        {
+          "name": "Redwood \u00b7 lease deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "15 Dec 2026",
+            "owner": "L. Park"
+          }
+        },
+        {
+          "name": "Redwood \u00b7 lease accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Redwood \u00b7 lease descriptive label",
+          "passed": true,
+          "actual": "Open Redwood \u00b7 lease in Matter Control. Client: REDWOOD REALTY. Stage: Closing. Status: GO. Next external event: 15 Dec 2026. Owner: L. Park."
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio reference present",
+          "passed": true,
+          "actual": "2026-0311"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio client separate",
+          "passed": true,
+          "actual": "SABLE SYSTEMS"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio deadline owner present",
+          "passed": true,
+          "actual": {
+            "next": "14 Dec 2026",
+            "owner": "You"
+          }
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio accessible role",
+          "passed": true,
+          "actual": "button"
+        },
+        {
+          "name": "Sable \u00b7 IP portfolio descriptive label",
+          "passed": true,
+          "actual": "Open Sable \u00b7 IP portfolio in Matter Control. Client: SABLE SYSTEMS. Stage: Filing. Status: WATCH. Next external event: 14 Dec 2026. Owner: You."
+        }
+      ],
+      "passed": true,
+      "screenshots": [
+        "/home/ubuntu/meridian/verification/matter-cards/1440-command.png"
+      ]
+    }
+  ],
+  "live_connected": false,
+  "public_website_modified": false,
+  "publishing_configuration_modified": false
+}

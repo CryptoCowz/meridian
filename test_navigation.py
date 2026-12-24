@@ -26,12 +26,16 @@ EXPECTED = {
     'economics': {'screen': 2, 'modal': 'cost'},
     'deadlines': {'screen': 1, 'focus': '.queue'},
     'security': {'screen': 2, 'material': 'spm'},
+    'evidence': {'screen': 5, 'focus': '#caseSearch'},
+    'ai-controls': {'screen': 6, 'focus': '#screen-ai-controls h1'},
 }
 ACTIVE = {
     1: ['command', 'matters', 'work-inbox', 'deadlines'],
     2: ['documents', 'approvals', 'sources', 'access', 'economics', 'security'],
     3: ['documents'],
     4: ['clients', 'client-rooms'],
+    5: ['evidence'],
+    6: ['ai-controls'],
 }
 BASELINE = json.loads((ROOT / 'verification/navigation-baseline.json').read_text())
 checks, errors, failed_requests = [], [], []
@@ -57,23 +61,25 @@ def main():
         baseline_state = page.evaluate('MeridianDemo.getState()')
         nav = page.locator('.rail .nav-item[data-nav]')
         count = nav.count()
-        check('all 33 primary navigation controls exist', count == 33, str(count))
+        check('all 59 primary navigation controls exist', count == 59, str(count))
         check('all navigation controls are native buttons', nav.evaluate_all('(els) => els.every(e => e.tagName === "BUTTON")'))
         check('all navigation buttons have an explicit button type', nav.evaluate_all('(els) => els.every(e => e.type === "button")'))
         check('all navigation buttons have accessible labels', nav.evaluate_all('(els) => els.every(e => !!e.getAttribute("aria-label"))'))
         check('all navigation buttons have destination tooltips', nav.evaluate_all('(els) => els.every(e => !!e.title)'))
         labels = nav.evaluate_all('(els) => [...new Set(els.map(e => e.getAttribute("aria-label")))].sort()')
         keys = nav.evaluate_all('(els) => [...new Set(els.map(e => e.dataset.nav))].sort()')
-        check('13 distinct destination labels are mapped', len(labels) == 13, str(labels))
-        check('13 distinct destinations cover every button', len(keys) == 13 and set(keys) == set(EXPECTED), str(keys))
+        check('15 distinct destination labels are mapped', len(labels) == 15, str(labels))
+        check('15 distinct destinations cover every button', len(keys) == 15 and set(keys) == set(EXPECTED), str(keys))
         check('no legacy non-interactive navigation items remain', page.locator('.rail .nav-item:not(button)').count() == 0)
-        check('all four rails expose navigation landmarks', page.get_by_role('navigation', name='Primary navigation', exact=True).count() == 4)
-        check('every navigation button exposes the button role', page.get_by_role('button').filter(has=page.locator('svg')).count() >= 33)
-        assert page.locator('.rail .nav-item[data-nav]').count() == 33
+        check('all six rails expose navigation landmarks', page.get_by_role('navigation', name='Primary navigation', exact=True).count() == 6)
+        check('every navigation button exposes the button role', page.get_by_role('button').filter(has=page.locator('svg')).count() >= 35)
+        assert page.locator('.rail .nav-item[data-nav]').count() == 59
         destinations = page.evaluate('MeridianNavigation.getDestinations()')
         check('navigation controller destinations match acceptance mapping', destinations == EXPECTED, str(destinations))
 
+        active_source = 1
         def reset_overlays():
+            page.evaluate('(n) => showScreen(n, false)', active_source)
             page.evaluate('MeridianDocument.closeDrawer(); closeModals();')
             page.wait_for_timeout(30)
 
@@ -85,7 +91,7 @@ def main():
             check(f'{source_screen:02d} {label}: selected destination is visible and current', selected == sorted(ACTIVE[destination['screen']]), str(selected))
             target = page.locator(f'.flow-screen.active [data-screen="{destination["screen"]}"]')
             # Screen content is checked by an unambiguous actual section, not by current alone.
-            section = {1: '.command-header', 2: '.md-reader', 3: '.deck-header', 4: '.dock-header'}[destination['screen']]
+            section = {1: '.command-header', 2: '.md-reader', 3: '.deck-header', 4: '.dock-header', 5: '.research-header', 6: '.controls-header'}[destination['screen']]
             check(f'{source_screen:02d} {label}: target section is visible', page.locator('.flow-screen.active ' + section).is_visible())
             if 'material' in destination:
                 title = {'board': 'Board Consent', 'spm': 'SPM Security Wall'}[destination['material']]
@@ -103,7 +109,8 @@ def main():
                 check(f'{source_screen:02d} {label}: focus lands on the destination', page.evaluate('(selector) => document.activeElement === document.querySelector(".flow-screen.active " + selector)', selector))
             reset_overlays()
 
-        for source_screen in range(1, 5):
+        for source_screen in range(1, 7):
+            active_source = source_screen
             page.evaluate('(n) => showScreen(n, false)', source_screen)
             rail_labels = BASELINE[source_screen - 1]['labels']
             buttons = page.locator('.flow-screen.active .rail .nav-item[data-nav]')
@@ -197,8 +204,8 @@ def main():
         'environment': 'local browser navigation audit; synthetic data only',
         'base_url': BASE,
         'browser': 'Chromium ' + browser_version,
-        'baseline_navigation_controls': 33,
-        'distinct_destinations': 13,
+        'baseline_navigation_controls': 59,
+        'distinct_destinations': 15,
         'total_checks': len(checks),
         'passed': sum(row['passed'] for row in checks),
         'failed': sum(not row['passed'] for row in checks),

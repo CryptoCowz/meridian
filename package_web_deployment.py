@@ -55,7 +55,7 @@ def extract_checkpoint(destination: Path) -> str:
 def load_export(checkout: Path) -> list[tuple[str, bytes]]:
     export = checkout / OUTPUT_DIRECTORY
     files = sorted(p for p in export.rglob('*') if p.is_file())
-    if len(files) != 37:
+    if len(files) != 46:
         raise SystemExit(f'Unexpected browser export file count: {len(files)}')
     if not (export / 'index.html').is_file():
         raise SystemExit('Export is missing its root index.html')
@@ -100,7 +100,7 @@ def write_guide(output: Path, *, commit: str, files: list[tuple[str, bytes]],
     digest = archive_digest(files)
     guide = f'''# Meridian web deployment
 
-The deployment archive contains the complete browser application in 37 files. Its ZIP SHA-256 is:
+The deployment archive contains the complete browser application in {len(files)} files. Its ZIP SHA-256 is:
 
 ```text
 {zip_hash}
@@ -137,7 +137,7 @@ For the existing Manus project, that build already exports these browser files. 
 
 ## Confirm the deployed responses
 
-1. `/` and `/index.html` must return 200 with the application HTML. Open the root URL and exercise Command → Matter Control → Flight Deck → Client Room.
+1. `/` and `/index.html` must return 200 with the application HTML. Open the root URL and exercise Command → Matter Control → Flight Deck → Client Room → Evidence Library → AI Controls.
 2. `/manus-routes.json` must return 200 JSON, not HTML. `/social-preview.png` must return the 1200 × 630 PNG. Confirm a representative CSS file and bundled font also return 200 with their expected MIME types.
 3. `/missing-page` and `/missing.json` must return 404 without the application HTML. Check a generated sitemap/robots document against the new host rather than assuming its contents.
 4. The existing canonical and `og:url` tags target `{CANONICAL_ORIGIN}`. Keep them consistent with the permanent production origin. If the site moves to a different domain, update those tags in `index.html` and the metadata record before public use.
@@ -145,11 +145,11 @@ For the existing Manus project, that build already exports these browser files. 
 
 ## What the application does and stores
 
-Meridian is a synthetic, document-first legal-operations prototype with four local readiness controls and a launch-style interface. All matters, clauses, source excerpts, permissions, signatures, messages and cost cohorts are fictional or synthetic. There are no live iManage, Outlook, Teams, Billing, SPM or Client Room connections, real model calls or production permission service.
+Meridian is a synthetic, document-first legal-operations prototype with six screens, four local readiness controls and a launch-style interface. All client matters, clauses, synthetic source excerpts, permissions, signatures, messages and cost cohorts are fictional or synthetic. Four attributed public court opinions and three public guidance documents are research evidence, not client records or legal advice. There are no live iManage, Outlook, Teams, Billing, SPM or Client Room connections, real model calls or production permission service. The AI Controls workspace and local draft reviewer simulate firm policy; they do not authenticate, configure or call a provider.
 
-The application uses local browser storage keys `meridian.matter.v1` and `meridian.production.v1`. Users control this local demo state; it is not durable server evidence. `?render=1` ignores saved state and suppresses writes. Do not enter real client documents or sensitive information into this concept demo.
+The application uses local browser storage keys `meridian.matter.v1` and `meridian.production.v1`. A normal local draft review can write `meridian-demo-review` to this tab's session storage; that record is explicitly unsigned, undelivered and not durable evidence. Users control their local demo state. `?render=1` ignores saved state and suppresses writes. Do not enter real client documents or sensitive information into this concept demo.
 
-All 33 left-rail controls on the four screens open existing local destinations. The workspace and an independent clean-checkpoint staging export each passed 244 navigation checks. The original 186-check browser regression also passed on both. The isolated staging export passed 450 route checks. The test surface is desktop Chromium; mobile and Safari remain untested. Hosted route matching, generated sitemap/robots documents, caching, HTML enrichment and any new domain still need checks on the actual deployment.
+The current source has 59 left-rail controls and 15 destinations across six screens. Local Chromium acceptance passed 390 navigation checks, 53 evidence/policy checks, 186 original browser checks, 261 matter-card checks and 93 responsive checks. These are local checks, not newly executed checks of the public host. Mobile layout was checked in Chromium; Safari and screen-reader behavior remain untested. Hosted route matching, generated sitemap/robots documents, caching, HTML enrichment and any new domain still need checks on the actual deployment. The public host remains the earlier checkpoint until an explicitly authorized publication.
 
 ## Verify the archive
 
@@ -214,10 +214,8 @@ def main() -> None:
             'stored_features': {'server': False, 'database': False},
             'stored_auto_publish': False,
             'canonical_origin': CANONICAL_ORIGIN,
-            'staging_route_checks': {'passed': 450, 'failed': 0},
-            'staging_browser_checks': {'passed': 186, 'failed': 0},
-            'navigation_checks': {'workspace_passed': 244, 'staging_passed': 244, 'failed': 0},
-            'evidence': ['NAVIGATION_VERIFICATION_2026-12-17.md', 'STAGING_VERIFICATION_2026-12-16.md'],
+            'local_browser_checks': {'navigation_passed': 390, 'expansion_passed': 53, 'original_passed': 186, 'matter_cards_passed': 261, 'responsive_passed': 93, 'failed': 0},
+            'evidence': ['verification/navigation-baseline.json', 'verification/expansion-verification.json', 'verification/matter-cards-verification.json', 'research/2026-12-24/07-ux-audit-actions.md'],
             'hosted_deployment_verified': False,
         }
         manifest_path = output / 'package-manifest.json'

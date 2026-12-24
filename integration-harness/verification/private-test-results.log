@@ -1,0 +1,114 @@
+PRIVATE LOCAL SYNTHETIC HARNESS
+PASS 55 / 55
+
+PASS | 1 · Fixture version checksums match | True
+PASS | 1 · Current agreement retrieves version 12 | True
+PASS | 1 · Historical version remains version 11 | True
+PASS | 1 · Indemnity clause source is retrieved | True
+PASS | 1 · Download bytes match citation checksum | True
+PASS | 1 · Old citation remains pinned to old checksum | True
+PASS | 1 · DOCX text is extractable | True
+PASS | 1 · XLSX disclosure text is extractable | True
+PASS | 1 · Scanned PDF explicitly requires OCR abstention | True
+PASS | 1 · Missing metadata is not silently inferred | True
+PASS | 1 · Duplicate titles have distinct identifiers | True
+PASS | 1 · Large appendix has realistic multi-page size | True
+PASS | 1 · Cursor pages have no duplicates or gaps | True
+PASS | 1 · Unchanged review remains current | True
+PASS | 1 · Revision change invalidates review | True
+PASS | 1 · Checksum mismatch blocks content return | True
+PASS | 2 · Restricted associate cannot read privileged notes | True
+PASS | 2 · Partner can retrieve simulated SPM material | True
+PASS | 2 · Associate without SPM entitlement is denied | True
+PASS | 2 · Client cannot enter internal Atlas workspace | True
+PASS | 2 · Client receives only client-safe documents | True
+PASS | 2 · Client cannot fetch internal summary by guessed identifier | True
+PASS | 2 · Administrator entitlement is separate from content access | True
+PASS | 2 · Revoked identity cannot establish a session | True
+PASS | 2 · HTTP denial exposes no title, passage or bytes | True
+PASS | 2 · Permission filtering occurs before search results | True
+PASS | 3 · Four real fixture formats are included | True
+PASS | 3 · Every source carries a synthetic watermark | True
+PASS | 3 · Version lineage identifies the base version | True
+PASS | 3 · DOCX is a valid OOXML ZIP package | True
+PASS | 3 · XLSX is a valid OOXML ZIP package | True
+PASS | 3 · Scanned exhibit is an actual PDF image fixture | True
+PASS | 3 · Signature checklist records the missing pages | True
+PASS | 3 · Consent restart requires fresh versions and human confirmation | True
+PASS | 4 · Writes are denied while the test library is read-only | True
+PASS | 4 · Read-only to controlled-write test mode is explicit | True
+PASS | 4 · Unsigned human approval is rejected | True
+PASS | 4 · Human approval requires a reason | True
+PASS | 4 · Administrator does not become a content-write approver | True
+PASS | 4 · Duplicate delivery returns the original write receipt | True
+PASS | 4 · Approval cannot be replayed | True
+PASS | 4 · Duplicate idempotency key requires no second approval | True
+PASS | 4 · Approved new version preserves the original version | True
+PASS | 4 · New version has a distinct checksum and revision lineage | True
+PASS | 4 · New version invalidates the pinned review | True
+PASS | 4 · Stale approval cannot create another version | True
+PASS | 4 · Lost response reconciles without a second version | True
+PASS | 4 · Reconciliation does not append a second commit event | True
+PASS | 4 · Bounded retries respect a fixture rate-limit response | True
+PASS | 4 · Original reconciliation job can be located by key | True
+PASS | 4 · Audit chain verifies after writes and reconciliation | True
+PEvidence: /home/ubuntu/meridian/integration-harness/verification/private-test-results.json
+PRIVATE LOCAL SYNTHETIC HARNESS
+PASS 55 / 55
+
+PASS | 1 · Fixture version checksums match | True
+PASS | 1 · Current agreement retrieves version 12 | True
+PASS | 1 · Historical version remains version 11 | True
+PASS | 1 · Indemnity clause source is retrieved | True
+PASS | 1 · Download bytes match citation checksum | True
+PASS | 1 · Old citation remains pinned to old checksum | True
+PASS | 1 · DOCX text is extractable | True
+PASS | 1 · XLSX disclosure text is extractable | True
+PASS | 1 · Scanned PDF explicitly requires OCR abstention | True
+PASS | 1 · Missing metadata is not silently inferred | True
+PASS | 1 · Duplicate titles have distinct identifiers | True
+PASS | 1 · Large appendix has realistic multi-page size | True
+PASS | 1 · Cursor pages have no duplicates or gaps | True
+PASS | 1 · Unchanged review remains current | True
+PASS | 1 · Revision change invalidates review | True
+PASS | 1 · Checksum mismatch blocks content return | True
+PASS | 2 · Restricted associate cannot read privileged notes | True
+PASS | 2 · Partner can retrieve simulated SPM material | True
+PASS | 2 · Associate without SPM entitlement is denied | True
+PASS | 2 · Client cannot enter internal Atlas workspace | True
+PASS | 2 · Client receives only client-safe documents | True
+PASS | 2 · Client cannot fetch internal summary by guessed identifier | True
+PASS | 2 · Administrator entitlement is separate from content access | True
+PASS | 2 · Revoked identity cannot establish a session | True
+PASS | 2 · HTTP denial exposes no title, passage or bytes | True
+PASS | 2 · Permission filtering occurs before search results | True
+PASS | 3 · Four real fixture formats are included | True
+PASS | 3 · Every source carries a synthetic watermark | True
+PASS | 3 · Version lineage identifies the base version | True
+PASS | 3 · DOCX is a valid OOXML ZIP package | True
+PASS | 3 · XLSX is a valid OOXML ZIP package | True
+PASS | 3 · Scanned exhibit is an actual PDF image fixture | True
+PASS | 3 · Signature checklist records the missing pages | True
+PASS | 3 · Consent restart requires fresh versions and human confirmation | True
+PASS | 4 · Writes are denied while the test library is read-only | True
+PASS | 4 · Read-only to controlled-write test mode is explicit | True
+PASS | 4 · Unsigned human approval is rejected | True
+PASS | 4 · Human approval requires a reason | True
+PASS | 4 · Administrator does not become a content-write approver | True
+PASS | 4 · Duplicate delivery returns the original write receipt | True
+PASS | 4 · Approval cannot be replayed | True
+PASS | 4 · Duplicate idempotency key requires no second approval | True
+PASS | 4 · Approved new version preserves the original version | True
+PASS | 4 · New version has a distinct checksum and revision lineage | True
+PASS | 4 · New version invalidates the pinned review | True
+PASS | 4 · Stale approval cannot create another version | True
+PASS | 4 · Lost response reconciles without a second version | True
+PASS | 4 · Reconciliation does not append a second commit event | True
+PASS | 4 · Bounded retries respect a fixture rate-limit response | True
+PASS | 4 · Original reconciliation job can be located by key | True
+PASS | 4 · Audit chain verifies after writes and reconciliation | True
+PASS | 4 · Audit events correlate actor, document, version and job | True
+PASS | 4 · Audit-chain tampering is detectable | True
+PASS | 4 · Live connector remains disabled by default | True
+PASS | 4 · Even test opt-in does not fabricate live document calls | True
+

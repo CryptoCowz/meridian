@@ -7,11 +7,13 @@ from zipfile import ZIP_DEFLATED, ZipFile
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'dist'
 FILES = [
-    'index.html', 'README.md',
+    'index.html', 'README.md', 'RESPONSIVE.md',
     'publishing-metadata.json', 'social-preview.png',
     'styles.css', 'styles-cost.css', 'styles-ux.css', 'styles-flow.css',
-    'styles-document.css', 'styles-production.css',
-    'navigation.js', 'demo.js', 'document.js', 'production.js',
+    'styles-document.css', 'styles-production.css', 'styles-responsive.css',
+    'styles-matter-cards.css', 'styles-expansion.css', 'matter-cards.js', 'modal-guardrails.js',
+    'public-case-data.js', 'extension.js',
+    'responsive.js', 'navigation.js', 'demo.js', 'document.js', 'production.js',
     'benchmark-data.js', 'benchmark-data.json', 'benchmark-data.csv',
     'benchmark-summary.json', 'build_benchmark.py',
     'assets/images/icon.png', 'public/manus-routes.json',

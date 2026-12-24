@@ -15,13 +15,17 @@
     access: { screen: 2, readiness: 'sources' },
     economics: { screen: 2, modal: 'cost' },
     deadlines: { screen: 1, focus: '.queue' },
-    security: { screen: 2, material: 'spm' }
+    security: { screen: 2, material: 'spm' },
+    evidence: { screen: 5, focus: '#caseSearch' },
+    'ai-controls': { screen: 6, focus: '#screen-ai-controls h1' }
   };
   var ACTIVE_TARGETS = {
     1: ['command', 'matters', 'work-inbox', 'deadlines'],
     2: ['documents', 'approvals', 'sources', 'access', 'economics', 'security'],
     3: ['documents'],
-    4: ['clients', 'client-rooms']
+    4: ['clients', 'client-rooms'],
+    5: ['evidence'],
+    6: ['ai-controls']
   };
 
   function items() {

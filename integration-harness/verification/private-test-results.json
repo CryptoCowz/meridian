@@ -1,0 +1,285 @@
+{
+  "scope": "Private local synthetic iManage-shaped integration tests; no live iManage connection",
+  "stages": 4,
+  "passed": 55,
+  "total": 55,
+  "failed": 0,
+  "live_connected": false,
+  "checks": [
+    {
+      "name": "1 \u00b7 Fixture version checksums match",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "1 \u00b7 Current agreement retrieves version 12",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "1 \u00b7 Historical version remains version 11",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "1 \u00b7 Indemnity clause source is retrieved",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "1 \u00b7 Download bytes match citation checksum",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "1 \u00b7 Old citation remains pinned to old checksum",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "1 \u00b7 DOCX text is extractable",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "1 \u00b7 XLSX disclosure text is extractable",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "1 \u00b7 Scanned PDF explicitly requires OCR abstention",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "1 \u00b7 Missing metadata is not silently inferred",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "1 \u00b7 Duplicate titles have distinct identifiers",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "1 \u00b7 Large appendix has realistic multi-page size",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "1 \u00b7 Cursor pages have no duplicates or gaps",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "1 \u00b7 Unchanged review remains current",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "1 \u00b7 Revision change invalidates review",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "1 \u00b7 Checksum mismatch blocks content return",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "2 \u00b7 Restricted associate cannot read privileged notes",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "2 \u00b7 Partner can retrieve simulated SPM material",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "2 \u00b7 Associate without SPM entitlement is denied",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "2 \u00b7 Client cannot enter internal Atlas workspace",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "2 \u00b7 Client receives only client-safe documents",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "2 \u00b7 Client cannot fetch internal summary by guessed identifier",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "2 \u00b7 Administrator entitlement is separate from content access",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "2 \u00b7 Revoked identity cannot establish a session",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "2 \u00b7 HTTP denial exposes no title, passage or bytes",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "2 \u00b7 Permission filtering occurs before search results",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "3 \u00b7 Four real fixture formats are included",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "3 \u00b7 Every source carries a synthetic watermark",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "3 \u00b7 Version lineage identifies the base version",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "3 \u00b7 DOCX is a valid OOXML ZIP package",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "3 \u00b7 XLSX is a valid OOXML ZIP package",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "3 \u00b7 Scanned exhibit is an actual PDF image fixture",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "3 \u00b7 Signature checklist records the missing pages",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "3 \u00b7 Consent restart requires fresh versions and human confirmation",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Writes are denied while the test library is read-only",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Read-only to controlled-write test mode is explicit",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Unsigned human approval is rejected",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Human approval requires a reason",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Administrator does not become a content-write approver",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Duplicate delivery returns the original write receipt",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Approval cannot be replayed",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Duplicate idempotency key requires no second approval",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Approved new version preserves the original version",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 New version has a distinct checksum and revision lineage",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 New version invalidates the pinned review",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Stale approval cannot create another version",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Lost response reconciles without a second version",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Reconciliation does not append a second commit event",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Bounded retries respect a fixture rate-limit response",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Original reconciliation job can be located by key",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Audit chain verifies after writes and reconciliation",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Audit events correlate actor, document, version and job",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Audit-chain tampering is detectable",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Live connector remains disabled by default",
+      "passed": true,
+      "detail": "True"
+    },
+    {
+      "name": "4 \u00b7 Even test opt-in does not fabricate live document calls",
+      "passed": true,
+      "detail": "True"
+    }
+  ]
+}

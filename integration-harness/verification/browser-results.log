@@ -1,0 +1,73 @@
+PRIVATE LAB CHROMIUM ACCEPTANCE
+PASS 69 / 69
+
+PASS | Banner states private synthetic no live connection | True
+PASS | No browser exceptions during load | True
+PASS | Stage 1 panel activates | True
+PASS | Stage 2 panel activates | True
+PASS | Stage 3 panel activates | True
+PASS | Stage 4 panel activates | True
+PASS | Stage audit panel activates | True
+PASS | Partner search returns permitted fixture sources | True
+PASS | Read output explicitly filters permissions | True
+PASS | Indemnity text is source-backed | True
+PASS | SHA-256 source citation is visible | True
+PASS | Historical version v11 is explicitly retrievable | True
+PASS | Scanned source requires OCR abstention | True
+PASS | Unchanged review remains current | True
+PASS | Synthetic PDF download preserves bytes | True
+PASS | Partner workspace boundary denies client-room access | True
+PASS | Client sees exactly two client-safe fixtures | True
+PASS | Associate search contains no privileged notes | True
+PASS | Permission matrix covers all five identities | True
+PASS | Associate probes record API denials | True
+PASS | Revoked fixture identity is refused | True
+PASS | Fixture inventory reports 13 unique documents | True
+PASS | Fixture inventory includes 14 version rows | True
+PASS | Large appendix is over 1 MB | True
+PASS | Write gate starts read-only | True
+PASS | Write mode is explicitly scoped to mock | True
+PASS | Human approval dialog opens | True
+PASS | Approval refuses an empty human reason | True
+PASS | Comment commit exposes job and approval IDs | True
+PASS | Controlled new version has a receipt | True
+PASS | New version invalidates the pinned review | True
+PASS | Lost response requires reconciliation before retry | True
+PASS | Original lost commit is reconciled | True
+PASS | Audit dashboard verifies checksum chain | True
+PASS | Audit records actor and source version | True
+PASS | Write gate returns to read-only | True
+PASS | No browser exceptions during all stages | True
+PASS | desktop has no horizontal overflow | True
+PASS | desktop all five stage destinations are visible | True
+PASS | desktop banner remains visible | True
+PASS | desktop lab heading is not covered by navigation | True
+PASS | desktop Meridian brand is not covered by navigation | True
+PASS | desktop stage 1 fits viewport | True
+PASS | desktop stage 2 fits viewport | True
+PASS | desktop stage 3 fits viewport | True
+PASS | desktop stage 4 fits viewport | True
+PASS | desktop stage audit fits viewport | True
+PASS | tablet has no horizontal overflow | True
+PASS | tablet all five stage destinations are visible | True
+PASS | tablet banner remains visible | True
+PASS | tablet lab heading is not covered by navigation | True
+PASS | tablet Meridian brand is not covered by navigation | True
+PASS | tablet stage 1 fits viewport | True
+PASS | tablet stage 2 fits viewport | True
+PASS | tablet stage 3 fits viewport | True
+PASS | tablet stage 4 fits viewport | True
+PASS | tablet stage audit fits viewport | True
+PASS | phone has no horizontal overflow | True
+PASS | phone all five stage destinations are visible | True
+PASS | phone banner remains visible | True
+PASS | phone lab heading is not covered by navigation | True
+PASS | phone Meridian brand is not covered by navigation | True
+PASS | phone stagTOTAL 69 / 69
+ort | True
+PASS | phone stage 2 fits viewport | True
+PASS | phone stage 3 fits viewport | True
+PASS | phone stage 4 fits viewport | True
+PASS | phone stage audit fits viewport | True
+PASS | Browser invokes all 55 private acceptance checks | True
+PASS | Browser acceptance disclaims live certification | True

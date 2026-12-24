@@ -1,0 +1,147 @@
+/* Mobile portfolio cards. Desktop keeps the approved six-column constellation. */
+.matter-name .matter-reference,
+.matter-name .matter-client { display: inline; }
+.matter-name .matter-client::before { content: ' · '; }
+.matter-owner-name { white-space: nowrap; }
+
+@media screen and (max-width: 600px) {
+  .command-left .matter-table .table-head { display: none; }
+  .command-left .matter-table { margin: 16px -12px 0; }
+  .command-left .matter-table .panel-head { gap: 8px 12px; align-items: center; }
+  .command-left .matter-table .panel-link { min-height: 44px; display: inline-flex; align-items: center; margin-left: auto; }
+  .command-left .matter-list { display: grid; gap: 14px; }
+  .command-left .matter-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "identity identity"
+      "stage status"
+      "next next"
+      "owner coverage";
+    align-items: start;
+    gap: 14px 12px;
+    padding: 20px 18px;
+    border: 1px solid #29404c;
+    border-radius: 4px;
+    background: #08151f;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .12);
+    cursor: pointer;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .command-left .matter-row:active { background: #102530; border-color: #527f91; }
+  .command-left .matter-row:focus-visible { outline: 3px solid #6adcf7; outline-offset: 4px; }
+  .command-left .matter-name {
+    grid-area: identity;
+    gap: 5px;
+    padding-bottom: 2px;
+  }
+  .command-left .matter-title {
+    display: block;
+    font-size: 19px;
+    font-weight: 500 !important;
+    line-height: 1.35;
+    letter-spacing: -.02em;
+    color: #edf5fa;
+  }
+  .command-left .matter-reference {
+    display: block;
+    font-family: var(--mono);
+    font-size: 11px;
+    line-height: 1.5;
+    color: #91a8b8;
+  }
+  .command-left .matter-client {
+    display: block;
+    font-family: var(--mono);
+    font-size: 12px;
+    line-height: 1.5;
+    color: #b0c4d0;
+  }
+  .command-left .matter-client::before { content: none; }
+  .command-left .matter-phase {
+    grid-area: stage;
+    padding-top: 3px;
+    color: #c0d0d9;
+    font-size: 13px;
+  }
+  .command-left .matter-phase::before {
+    content: 'Stage · ';
+    color: #91a8b8;
+    font-size: 11px;
+  }
+  .command-left .matter-row > div:nth-child(3) { grid-area: status; }
+  .command-left .matter-row .chip { min-height: 28px; font-size: 11px; }
+  .command-left .matter-next {
+    grid-area: next;
+    padding: 13px 0 12px;
+    border-top: 1px solid #243d4b;
+    border-bottom: 1px solid #243d4b;
+    font-family: inherit;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .command-left [data-label="Next external event"]::before,
+  .command-left [data-label="Source coverage"]::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 5px;
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: #91a8b8;
+  }
+  .command-left .matter-next strong {
+    display: block;
+    font-weight: 500;
+    color: #edf5fa;
+  }
+  .command-left .matter-next small {
+    margin-top: 5px;
+    font-size: 11px;
+    line-height: 1.6;
+    color: #a9bdc9;
+  }
+  .command-left .matter-owner {
+    grid-area: owner;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+    color: #edf5fa;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .command-left .matter-owner::before {
+    content: 'Owner';
+    display: block;
+    margin-bottom: 5px;
+    width: 100%;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: #91a8b8;
+  }
+  .command-left .matter-owner { flex-wrap: wrap; }
+  .command-left .matter-owner .avatar { width: 30px; height: 30px; font-size: 9px; flex: 0 0 auto; }
+  .command-left .matter-owner-name { font-size: 14px; }
+  .command-left .proof-mini {
+    grid-area: coverage;
+    align-self: end;
+    font-size: 11px;
+    line-height: 1.5;
+  }
+  .command-left .proof-mini::before { margin-bottom: 5px; }
+  .command-left .proof-mini .i { width: 15px; height: 15px; flex: 0 0 auto; }
+}
+
+@media screen and (min-width: 375px) and (max-width: 600px) {
+  .command-left .matter-owner { display: grid; grid-template-columns: 30px minmax(0, 1fr); }
+  .command-left .matter-owner::before { grid-column: 1 / -1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .command-left .matter-row { transition: none; }
+}

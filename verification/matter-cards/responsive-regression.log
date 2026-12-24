@@ -1,0 +1,94 @@
+PASS 390×844 has no document-level horizontal overflow 
+PASS 390×844 screen 1 has rendered text and no horizontal overflow 
+PASS 390×844 screen 1 uses a single-column frame 
+PASS 390×844 screen 2 has rendered text and no horizontal overflow 
+PASS 390×844 screen 2 uses a single-column frame 
+PASS 390×844 screen 3 has rendered text and no horizontal overflow 
+PASS 390×844 screen 3 uses a single-column frame 
+PASS 390×844 screen 4 has rendered text and no horizontal overflow 
+PASS 390×844 screen 4 uses a single-column frame 
+PASS 390×844 desktop rails are hidden in reader mode 
+PASS 390×844 mobile quick navigation has four buttons 
+PASS 390×844 mobile menu includes all 13 destinations 
+PASS 390×844 mobile menu starts closed 
+PASS 390×844 mobile menu opens and reports expanded 
+PASS 390×844 Escape closes mobile menu and restores button focus 
+PASS 390×844 Tab focus remains inside mobile menu 
+PASS 390×844 reverse Tab focus remains inside mobile menu 
+PASS 390×844 menu destination command 
+PASS 390×844 menu destination work-inbox 
+PASS 390×844 menu destination matters 
+PASS 390×844 menu destination documents 
+PASS 390×844 menu destination approvals 
+PASS 390×844 menu destination sources 
+PASS 390×844 menu destination clients 
+PASS 390×844 menu destination client-rooms 
+PASS 390×844 menu destination flight-deck 
+PASS 390×844 menu destination access 
+PASS 390×844 menu destination economics 
+PASS 390×844 menu destination deadlines 
+PASS 390×844 menu destination security 
+PASS 390×844 material drawer opens 
+PASS 390×844 material drawer fits the viewport {'x': 12, 'y': 12, 'width': 366, 'height': 820}
+PASS 390×844 Escape closes material drawer 
+PASS 390×844 security material is readable 
+PASS 390×844 material drawer has no horizontal text clipping 
+PASS 390×844 readiness view fits viewport 
+PASS 390×844 economics modal fits viewport and is readable 
+PASS 390×844 no JavaScript errors []
+PASS 390×844 no failed local assets []
+PASS 768×1024 has no document-level horizontal overflow 
+PASS 768×1024 screen 1 has rendered text and no horizontal overflow 
+PASS 768×1024 screen 1 uses a single-column frame 
+PASS 768×1024 screen 2 has rendered text and no horizontal overflow 
+PASS 768×1024 screen 2 uses a single-column frame 
+PASS 768×1024 screen 3 has rendered text and no horizontal overflow 
+PASS 768×1024 screen 3 uses a single-column frame 
+PASS 768×1024 screen 4 has rendered text and no horizontal overflow 
+PASS 768×1024 screen 4 uses a single-column frame 
+PASS 768×1024 desktop rails are hidden in reader mode 
+PASS 768×1024 mobile quick navigation has four buttons 
+PASS 768×1024 mobile menu includes all 13 destinations 
+PASS 768×1024 mobile menu starts closed 
+PASS 768×1024 mobile menu opens and reports expanded 
+PASS 768×1024 Escape closes mobile menu and restores button focus 
+PASS 768×1024 Tab focus remains inside mobile menu 
+PASS 768×1024 reverse Tab focus remains inside mobile menu 
+PASS 768×1024 menu destination command 
+PASS 768×1024 menu destination work-inbox 
+PASS 768×1024 menu destination matters 
+PASS 768×1024 menu destination documents 
+PASS 768×1024 menu destination approvals 
+PASS 768×1024 menu destination sources 
+PASS 768×1024 menu destination clients 
+PASS 768×1024 menu destination client-rooms 
+PASS 768×1024 menu destination flight-deck 
+PASS 768×1024 menu destination access 
+PASS 768×1024 menu destination economics 
+PASS 768×1024 menu destination deadlines 
+PASS 768×1024 menu destination security 
+PASS 768×1024 material drawer opens 
+PASS 768×1024 material drawer fits the viewport {'x': 12, 'y': 12, 'width': 744, 'height': 1000}
+PASS 768×1024 Escape closes material drawer 
+PASS 768×1024 security material is readable 
+PASS 768×1024 material drawer has no horizontal text clipping 
+PASS 768×1024 readiness view fits viewport 
+PASS 768×1024 economics modal fits viewport and is readable 
+PASS 768×1024 no JavaScript errors []
+PASS 768×1024 no failed local assets []
+PASS 1440×900 has no document-level horizontal overflow 
+PASS 1440×900 screen 1 has rendered text and no horizontal overflow 
+PASS 1440×900 screen 2 has rendered text and no horizontal overflow 
+PASS 1440×900 screen 3 has rendered text and no horizontal overflow 
+PASS 1440×900 screen 4 has rendered text and no horizontal overflow 
+PASS 1440×900 material drawer opens 
+PASS 1440×900 material drawer fits the viewport {'x': 728.1840209960938, 'y': 194.73599243164062, 'width': 565.4400024414062, 'height': 578.8320007324219}
+PASS 1440×900 Escape closes material drawer 
+PASS 1440×900 no JavaScript errors []
+PASS 1440×900 no failed local assets []
+PASS video library has three players 
+PASS video players are inline and responsive 
+FAIL first lesson plays on phone 
+PASS video captions have editable SRT and VTT downloads 
+PASS video library has no horizontal overflow 
+92/93 checks passed; 1 failed

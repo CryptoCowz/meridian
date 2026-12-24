@@ -1,0 +1,16 @@
+test_no_cross_actor_idempotency (test_harness.ApprovalTests.test_no_cross_actor_idempotency) ... ok
+test_nonhuman_admin_and_forged_tokens (test_harness.ApprovalTests.test_nonhuman_admin_and_forged_tokens) ... ok
+test_owner_expiry_scope_and_replay (test_harness.ApprovalTests.test_owner_expiry_scope_and_replay) ... ok
+test_single_use_and_idempotency (test_harness.ApprovalTests.test_single_use_and_idempotency) ... ok
+test_write_gate_default (test_harness.ApprovalTests.test_write_gate_default) ... ok
+test_all_files_checksummed (test_harness.FixtureTests.test_all_files_checksummed) ... ok
+test_large_pdf (test_harness.FixtureTests.test_large_pdf) ... ok
+test_manifest_counts (test_harness.FixtureTests.test_manifest_counts) ... ok
+test_original_not_overwritten (test_harness.FixtureTests.test_original_not_overwritten) ... ok
+test_matrix (test_harness.IdentityTests.test_matrix) ... ok
+test_workspace_entitlement (test_harness.IdentityTests.test_workspace_entitlement) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.019s
+
+OK

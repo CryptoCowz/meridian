@@ -9,7 +9,9 @@
       "Sources",
       "Clients",
       "Deadlines",
-      "Security"
+      "Security",
+      "Evidence",
+      "AI Controls"
     ]
   },
   {
@@ -36,7 +38,9 @@
       "Sources",
       "Clients",
       "Deadlines",
-      "Security"
+      "Security",
+      "Evidence",
+      "AI Controls"
     ]
   },
   {
@@ -49,7 +53,39 @@
       "Sources",
       "Clients",
       "Deadlines",
-      "Security"
+      "Security",
+      "Evidence",
+      "AI Controls"
+    ]
+  },
+  {
+    "screen": 5,
+    "labels": [
+      "Command",
+      "Matters",
+      "Documents",
+      "Approvals",
+      "Sources",
+      "Clients",
+      "Deadlines",
+      "Security",
+      "Evidence",
+      "AI Controls"
+    ]
+  },
+  {
+    "screen": 6,
+    "labels": [
+      "Command",
+      "Matters",
+      "Documents",
+      "Approvals",
+      "Sources",
+      "Clients",
+      "Deadlines",
+      "Security",
+      "Evidence",
+      "AI Controls"
     ]
   }
 ]

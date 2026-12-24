@@ -1,0 +1,135 @@
+PASS live page loads with HTTP 200 200
+PASS keyboard shortcut ArrowRight opens screen 2 2
+PASS keyboard shortcut ArrowRight opens screen 3 3
+PASS keyboard shortcut ArrowRight opens screen 4 4
+PASS keyboard shortcut ArrowRight opens screen 4 4
+PASS keyboard shortcut ArrowLeft opens screen 3 3
+PASS keyboard shortcut ArrowLeft opens screen 2 2
+PASS keyboard shortcut ArrowLeft opens screen 1 1
+PASS keyboard shortcut ArrowLeft opens screen 1 1
+PASS keyboard shortcut 1 opens screen 1 1
+PASS keyboard shortcut 2 opens screen 2 2
+PASS keyboard shortcut 3 opens screen 3 3
+PASS keyboard shortcut 4 opens screen 4 4
+PASS pointer flow-step 1 opens correct screen
+PASS pointer flow-step 1 updates visible selection
+PASS pointer flow-step 1 updates URL hash https://semajhtims.com/meridian/?interaction-acceptance=20261224T1146#screen-1
+PASS pointer flow-step 2 opens correct screen
+PASS pointer flow-step 2 updates visible selection
+PASS pointer flow-step 2 updates URL hash https://semajhtims.com/meridian/?interaction-acceptance=20261224T1146#screen-2
+PASS pointer flow-step 3 opens correct screen
+PASS pointer flow-step 3 updates visible selection
+PASS pointer flow-step 3 updates URL hash https://semajhtims.com/meridian/?interaction-acceptance=20261224T1146#screen-3
+PASS pointer flow-step 4 opens correct screen
+PASS pointer flow-step 4 updates visible selection
+PASS pointer flow-step 4 updates URL hash https://semajhtims.com/meridian/?interaction-acceptance=20261224T1146#screen-4
+PASS Next pointer navigation reaches screen 1
+PASS Next pointer navigation reaches screen 2
+PASS Next pointer navigation reaches screen 3
+PASS Next pointer navigation reaches screen 4
+PASS Next pointer navigation reaches screen 1
+PASS Previous pointer navigation reaches screen 3
+PASS Previous pointer navigation reaches screen 2
+PASS Previous pointer navigation reaches screen 1
+PASS Previous at first screen stays on Command
+PASS Command hotspot 1: pointer opens Matter Control
+PASS Command hotspot 2: pointer opens Matter Control
+PASS Command hotspot 3: pointer opens sources explanation
+PASS Command hotspot 3: Escape closes explanation
+PASS Flight Deck: pointer hotspots are exposed 2
+PASS Flight Deck hotspot 1: pointer opens ai
+PASS Flight Deck hotspot 1: keyboard Escape closes modal
+PASS Flight Deck hotspot 2: pointer opens sources
+PASS Flight Deck hotspot 2: keyboard Escape closes modal
+PASS Client Room: pointer hotspots are exposed 3
+PASS Client Room hotspot 1: pointer shows local action message Upload request sent · client notified · due 10:30 ET
+PASS Client Room hotspot 2: pointer shows local action message Message sent · client room updated · no email required
+PASS Client Room hotspot 3: pointer opens budget
+PASS Client Room hotspot 3: keyboard Escape closes modal
+PASS Keyboard Escape closes cost modal
+PASS Keyboard Escape closes ai modal
+PASS Keyboard Escape closes sources modal
+PASS Keyboard Escape closes budget modal
+PASS pointer outline selects clause 7.3
+PASS keyboard Enter selects clause 7.2
+PASS pointer outline selects clause 7.4
+PASS pointer opens material: Board Consent
+PASS Escape closes material: Board Consent
+PASS pointer opens material: Signature Pages
+PASS Escape closes material: Signature Pages
+PASS pointer opens material: Disclosure Schedule
+PASS Escape closes material: Disclosure Schedule
+PASS pointer opens material: Matter Economics
+PASS Escape closes material: Matter Economics
+PASS keyboard Space opens Board Consent
+PASS pointer closes material drawer
+PASS pointer document view: redline
+PASS pointer document view: client
+PASS pointer document view: draft
+PASS keyboard search Enter selects first matching clause
+PASS keyboard Escape clears focused document search
+PASS 390px: keyboard bottom-bar command opens screen 1
+PASS 390px: keyboard bottom-bar documents opens screen 2
+PASS 390px: keyboard bottom-bar flight-deck opens screen 3
+PASS 390px: keyboard bottom-bar client-rooms opens screen 4
+PASS 390px: pointer bottom-bar client-rooms opens screen 4
+PASS 390px: pointer bottom-bar flight-deck opens screen 3
+PASS 390px: pointer bottom-bar documents opens screen 2
+PASS 390px: pointer bottom-bar command opens screen 1
+PASS 390px: keyboard Enter opens all-navigation menu
+PASS 390px: opening menu moves focus to Close navigation
+PASS 390px: Escape closes menu and returns focus to Menu
+PASS 390px: pointer Menu opens drawer
+PASS 390px: Shift+Tab wraps to last drawer destination
+PASS 390px: Tab wraps back to Close navigation
+PASS 390px: pointer drawer destination command opens screen 1 and closes menu
+PASS 390px: pointer drawer destination work-inbox opens screen 1 and closes menu
+PASS 390px: pointer drawer destination matters opens screen 2 and closes menu
+PASS 390px: pointer drawer destination documents opens screen 2 and closes menu
+PASS 390px: pointer drawer destination approvals opens screen 2 and closes menu
+PASS 390px: pointer drawer destination sources opens screen 2 and closes menu
+PASS 390px: pointer drawer destination clients opens screen 4 and closes menu
+PASS 390px: pointer drawer destination client-rooms opens screen 4 and closes menu
+PASS 390px: pointer drawer destination flight-deck opens screen 3 and closes menu
+PASS 390px: pointer drawer destination access opens screen 2 and closes menu
+PASS 390px: pointer drawer destination economics opens screen 2 and closes menu
+PASS 390px: pointer drawer destination deadlines opens screen 1 and closes menu
+PASS 390px: pointer drawer destination security opens screen 2 and closes menu
+PASS 390px: pointer-card opens Project Atlas
+PASS 390px: keyboard-card opens Project Atlas
+PASS 390px: pointer matter-card opens Project Atlas
+PASS 600px: keyboard bottom-bar command opens screen 1
+PASS 600px: keyboard bottom-bar documents opens screen 2
+PASS 600px: keyboard bottom-bar flight-deck opens screen 3
+PASS 600px: keyboard bottom-bar client-rooms opens screen 4
+PASS 600px: pointer bottom-bar client-rooms opens screen 4
+PASS 600px: pointer bottom-bar flight-deck opens screen 3
+PASS 600px: pointer bottom-bar documents opens screen 2
+PASS 600px: pointer bottom-bar command opens screen 1
+PASS 600px: keyboard Enter opens all-navigation menu
+PASS 600px: opening menu moves focus to Close navigation
+PASS 600px: Escape closes menu and returns focus to Menu
+PASS 600px: pointer Menu opens drawer
+PASS 600px: Shift+Tab wraps to last drawer destination
+PASS 600px: Tab wraps back to Close navigation
+PASS 600px: pointer drawer destination command opens screen 1 and closes menu
+PASS 600px: pointer drawer destination work-inbox opens screen 1 and closes menu
+PASS 600px: pointer drawer destination matters opens screen 2 and closes menu
+PASS 600px: pointer drawer destination documents opens screen 2 and closes menu
+PASS 600px: pointer drawer destination approvals opens screen 2 and closes menu
+PASS 600px: pointer drawer destination sources opens screen 2 and closes menu
+PASS 600px: pointer drawer destination clients opens screen 4 and closes menu
+PASS 600px: pointer drawer destination client-rooms opens screen 4 and closes menu
+PASS 600px: pointer drawer destination flight-deck opens screen 3 and closes menu
+PASS 600px: pointer drawer destination access opens screen 2 and closes menu
+PASS 600px: pointer drawer destination economics opens screen 2 and closes menu
+PASS 600px: pointer drawer destination deadlines opens screen 1 and closes menu
+PASS 600px: pointer drawer destination security opens screen 2 and closes menu
+PASS 600px: pointer-card opens Project Atlas
+PASS 600px: keyboard-card opens Project Atlas
+PASS 600px: pointer matter-card opens Project Atlas
+PASS live responses are successful HTTP statuses [200]
+PASS no JavaScript errors during live interaction []
+PASS no failed asset requests during live interaction []
+
+133/133 checks passed
