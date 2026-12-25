@@ -37,6 +37,10 @@ def main():
         dest.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(src, dest)
     shutil.copy2(OUT / 'public/manus-routes.json', OUT / 'manus-routes.json')
+    legacy = OUT / 'guides/index.html'
+    legacy.parent.mkdir(parents=True, exist_ok=True)
+    legacy.write_text(r'''<!doctype html><html lang="en"><meta charset="utf-8"><title>Meridian Resources — moved</title><meta name="robots" content="noindex"><script>(()=>{const path=location.pathname.replace(/^.*\/guides\/?/, "");location.replace("../resources/" + path + location.search + location.hash)})()</script><body><h1>Meridian Resources has moved.</h1><p><a href="../resources/">Open the resource library</a>.</p></body></html>
+''')
     build_resources_main()
     browser_files = sorted(p for p in OUT.rglob('*') if p.is_file() and not p.is_symlink())
     archive = ROOT / 'meridian-prototype.zip'

@@ -1,0 +1,92 @@
+Starting Speech-to-Text conversion...
+Transcribing audio file: instructional-videos/audio/v2-01.wav, file size: 0.78 MB
+Transcription may take some time depending on file size and audio length...
+Transcription completed successfully!
+
+TRANSCRIPTION RESULT:
+Total Duration: 17.0 seconds
+Language: eng
+Timestamped words:
+[00:00.4 - 00:00.8] Version
+[00:00.8 - 00:00.9] and
+[00:01.0 - 00:01.6] consent
+[00:01.7 - 00:01.9] is
+[00:01.9 - 00:02.3] Readiness
+[00:02.4 - 00:02.6] Gap
+[00:02.7 - 00:02.9] two.
+[00:03.7 - 00:03.9] This
+[00:04.0 - 00:04.4] walkthrough
+[00:04.5 - 00:04.7] uses
+[00:04.8 - 00:05.3] synthetic
+[00:05.3 - 00:05.8] Project
+[00:05.9 - 00:06.2] Atlas
+[00:06.2 - 00:06.5] data.
+[00:07.5 - 00:07.6] In
+[00:07.6 - 00:08.0] Readiness,
+[00:08.4 - 00:08.7] open
+[00:08.8 - 00:09.2] Version
+[00:09.2 - 00:09.3] and
+[00:09.4 - 00:09.8] Consent.
+[00:10.6 - 00:10.7] The
+[00:10.7 - 00:11.0] goal
+[00:11.1 - 00:11.3] is
+[00:11.5 - 00:11.6] one
+[00:11.7 - 00:12.1] approved
+[00:12.1 - 00:12.5] agreement
+[00:12.5 - 00:12.8] version,
+[00:13.5 - 00:13.8] one
+[00:13.9 - 00:14.2] aligned
+[00:14.3 - 00:14.5] board
+[00:14.5 - 00:14.8] record,
+[00:15.2 - 00:15.3] and
+[00:15.4 - 00:15.6] one
+[00:15.7 - 00:16.1] matching
+[00:16.2 - 00:16.5] signing
+[00:16.5 - 00:16.8] set
+Complete transcription result saved to: /home/ubuntu/meridian/instructional-videos/audio/v2-01_transcription_20261218_011551.json
+Plain text transcription saved to: /home/ubuntu/meridian/instructional-videos/audio/v2-01_transcription_20261218_011551.txt
+[2J[H[3Jmanus-speech-to-text instructional-videos/audio/v2-01.wav -g word
+Starting Speech-to-Text conversion...
+Transcribing audio file: instructional-videos/audio/v2-01.wav, file size: 0.78 MB
+Transcription may take some time depending on file size and audio length...
+
+Snippet of transcribed content:
+[00:00.4 - 00:00.8] Version
+[00:00.8 - 00:00.9] and
+[00:01.0 - 00:01.6] consent
+[00:01.7 - 00:01.9] is
+[00:01.9 - 00:02.3] Readiness
+[00:02.4 - 00:02.6] Gap
+[00:02.7 - 00:02.9] two.
+[00:03.7 - 00:03.9] This
+[00:04.0 - 00:04.4] walkthrough
+[00:04.5 - 00:04.7] uses
+[00:04.8 - 00:05.3] synthetic
+[00:05.3 - 00:05.8] Project
+[00:05.9 - 00:06.2] Atlas
+[00:06.2 - 00:06.5] data.
+[00:07.5 - 00:07.6] In
+[00:07.6 - 00:08.0] Readiness,
+[00:08.4 - 00:08.7] open
+[00:08.8 - 00:09.2] Version
+[00:09.2 - 00:09.3] and
+[00:09.4 - 00:09.8] Consent.
+[00:10.6 - 00:10.7] The
+[00:10.7 - 00:11.0] goal
+[00:11.1 - 00:11.3] is
+[00:11.5 - 00:11.6] one
+[00:11.7 - 00:12.1] approved
+[00:12.1 - 00:12.5] agreement
+[00:12.5 - 00:12.8] version,
+[00:13.5 - 00:13.8] one
+[00:13.9 - 00:14.2] aligned
+[00:14.3 - 00:14.5] board
+[00:14.5 - 00:14.8] record,
+[00:15.2 - 00:15.3] and
+[00:15.4 - 00:15.6] one
+[00:15.7 - 00:16.1] matching
+[00:16.2 - 00:16.5] signing
+[00:16.5 - 00:16.8] set
+
+Completed transcription, JSON saved to /home/ubuntu/meridian/instructional-videos/audio/v2-01_transcription_20261218_011551.json
+Plain text transcription saved to /home/ubuntu/meridian/instructional-videos/audio/v2-01_transcription_20261218_011551.txt

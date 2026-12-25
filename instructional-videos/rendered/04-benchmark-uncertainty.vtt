@@ -1,0 +1,110 @@
+WEBVTT
+
+1
+00:00:00.640 --> 00:00:04.070
+Benchmark uncertainty is readiness 4.
+
+2
+00:00:04.560 --> 00:00:07.950
+This walkthrough uses a synthetic closed matter cohort.
+
+3
+00:00:08.520 --> 00:00:11.450
+In readiness, open benchmark uncertainty.
+
+4
+00:00:11.900 --> 00:00:16.090
+These costs are illustrative calibration, not measured legal market data.
+
+5
+00:00:16.690 --> 00:00:19.280
+The default cohort matches New York,
+
+6
+00:00:19.550 --> 00:00:21.640
+Series B preferred financing,
+
+7
+00:00:21.830 --> 00:00:23.440
+a share purchase agreement,
+
+8
+00:00:23.550 --> 00:00:28.900
+the $250 to $750,000 fee band, and closed status.
+
+9
+00:00:29.290 --> 00:00:33.059
+Thirty-two records produced twenty-four matches after exclusions.
+
+10
+00:00:33.640 --> 00:00:35.670
+Run the uncertainty analysis.
+
+11
+00:00:36.240 --> 00:00:40.150
+Median fee is $455,000
+
+12
+00:00:40.300 --> 00:00:43.880
+with a ninety-five percent interval from four hundred one to
+
+13
+00:00:43.880 --> 00:00:45.870
+four hundred ninety-seven thousand.
+
+14
+00:00:46.360 --> 00:00:49.970
+The five hundred twelve thousand forecast is 83
+
+15
+00:00:50.180 --> 00:00:53.150
+with interval 65 to ninety-six.
+
+16
+00:00:53.780 --> 00:00:57.410
+The four hundred ninety-eight thousand scenario is 70
+
+17
+00:00:57.520 --> 00:01:00.550
+with interval 52 to eighty-seven.
+
+18
+00:01:01.010 --> 00:01:06.110
+Open cohort audit to inspect matched identifiers, removed outliers,
+
+19
+00:01:06.110 --> 00:01:07.620
+and the bootstrap method.
+
+20
+00:01:07.890 --> 00:01:10.780
+Switch to include outliers and rerun.
+
+21
+00:01:11.270 --> 00:01:13.340
+The previous review is invalidated.
+
+22
+00:01:13.470 --> 00:01:17.620
+Return to default, rerun, and record the uncertainty review
+
+23
+00:01:18.180 --> 00:01:20.410
+4 is now verified.
+
+24
+00:01:20.680 --> 00:01:26.030
+These percentile bootstrap intervals describe uncertainty in this synthetic sample,
+
+25
+00:01:26.140 --> 00:01:28.330
+not a guarantee of future fees.
+
+26
+00:01:28.840 --> 00:01:31.570
+Production requires governed cohort data,
+
+27
+00:01:31.800 --> 00:01:34.850
+real cost categories, and monitored coverage
+

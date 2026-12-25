@@ -1,0 +1,102 @@
+Created directory: resources/files
+Created directory: resources/media
+Created directory: resources/files/read
+Created directory: resources/media/blueprint
+Created directory: resources/media/instructional
+Created directory: resources/media/marketing
+Created directory: resources/media/screenshots
+Created directory: resources/media/storyboard
+Created directory: resources/media/instructional/captions
+Created directory: resources/media/marketing/captions
+Uploading 152 reviewed files to /semajhtims.com/meridian/
+Processed 3/152 files; 0 failed
+Processed 6/152 files; 0 failed
+Processed 9/152 files; 0 failed
+Processed 12/152 files; 0 failed
+Processed 15/152 files; 0 failed
+Processed 18/152 files; 0 failed
+Processed 21/152 files; 0 failed
+Processed 24/152 files; 0 failed
+Processed 27/152 files; 0 failed
+Processed 30/152 files; 0 failed
+Processed 33/152 files; 0 failed
+Processed 36/152 files; 0 failed
+Processed 39/152 files; 0 failed
+RETRY resources/downloads/meridian-legal-community-video-series.zip attempt 1: curl: (55) Send failure: Broken pipe
+RETRY resources/downloads/meridian-legal-community-video-series.zip attempt 2: curl: (28) server response timeout
+RETRY resources/downloads/meridian-legal-community-video-series.zip attempt 3: curl: (28) server response timeout
+FAILED resources/downloads/meridian-legal-community-video-series.zip: Upload failed after 3 attempts: resources/downloads/meridian-legal-community-video-series.zip
+RETRY resources/downloads/meridian-private-test-harness.zip attempt 1: curl: (28) server response timeout
+FAILED resources/downloads/meridian-private-test-harness.zip: 
+RETRY resources/downloads/meridian-web-deployment.zip attempt 1: curl: (28) server response timeout
+RETRY resources/downloads/meridian-web-deployment.zip attempt 2: curl: (28) server response timeout
+FAILED resources/downloads/meridian-web-deployment.zip: [Errno 32] Broken pipe
+Processed 42/152 files; 3 failed
+FAILED resources/files/01-core-ux.md: [Errno 32] Broken pipe
+FAILED resources/files/02-performance-search.md: [Errno 32] Broken pipe
+FAILED resources/files/03-security-ai.md: [Errno 32] Broken pipe
+Processed 45/152 files; 6 failed
+FAILED resources/files/04-integration-versions.md: [Errno 32] Broken pipe
+FAILED resources/files/05-mobile-admin-migration.md: [Errno 32] Broken pipe
+RETRY resources/files/06-public-cases.md attempt 1: curl: (28) server response timeout
+RETRY resources/files/06-public-cases.md attempt 2: curl: (28) server response timeout
+FAILED resources/files/06-public-cases.md: [Errno 32] Broken pipe
+Processed 48/152 files; 9 failed
+FAILED resources/files/ai-governance.md: [Errno 32] Broken pipe
+RETRY resources/files/blueprint.md attempt 1: curl: (28) server response timeout
+RETRY resources/files/blueprint.md attempt 2: curl: (28) server response timeout
+RETRY resources/files/blueprint.md attempt 3: curl: (28) server response timeout
+FAILED resources/files/blueprint.md: Upload failed after 3 attempts: resources/files/blueprint.md
+RETRY resources/files/citation-access-specification.md attempt 1: curl: (28) server response timeout
+RETRY resources/files/citation-access-specification.md attempt 2: curl: (28) server response timeout
+FAILED resources/files/citation-access-specification.md: [Errno 32] Broken pipe
+Processed 51/152 files; 12 failed
+RETRY resources/files/competitive-ux.md attempt 1: curl: (28) server response timeout
+RETRY resources/files/competitive-ux.md attempt 2: curl: (28) server response timeout
+FAILED resources/files/competitive-ux.md: [Errno 32] Broken pipe
+FAILED resources/files/deployment.md: [Errno 32] Broken pipe
+FAILED resources/files/four-screen-build-notes.md: [Errno 32] Broken pipe
+Processed 54/152 files; 15 failed
+FAILED resources/files/imanage-research.md: [Errno 32] Broken pipe
+FAILED resources/files/instructional-server-setup.md: [Errno 32] Broken pipe
+FAILED resources/files/instructional-storyboard.md: [Errno 32] Broken pipe
+Processed 57/152 files; 18 failed
+FAILED resources/files/marketing-playbook.md: [Errno 32] Broken pipe
+FAILED resources/files/marketing-production-brief.md: [Errno 32] Broken pipe
+FAILED resources/files/marketing-script.md: [Errno 32] Broken pipe
+Processed 60/152 files; 21 failed
+FAILED resources/files/marketing-storyboard.md: [Errno 32] Broken pipe
+FAILED resources/files/marketing-video-series.md: [Errno 32] Broken pipe
+RETRY resources/files/matter-cards.md attempt 1: curl: (28) server response timeout
+RETRY resources/files/matter-cards.md attempt 2: curl: (28) server response timeout
+FAILED resources/files/matter-cards.md: [Errno 32] Broken pipe
+Processed 63/152 files; 24 failed
+FAILED resources/files/navigation-booklet.md: [Errno 32] Broken pipe
+FAILED resources/files/private-harness-architecture.md: [Errno 32] Broken pipe
+FAILED resources/files/private-harness-run.md: [Errno 32] Broken pipe
+Processed 66/152 files; 27 failed
+RETRY resources/files/product-overview.md attempt 1: curl: (28) server response timeout
+RETRY resources/files/product-overview.md attempt 2: curl: (28) server response timeout
+FAILED resources/files/product-overview.md: [Errno 32] Broken pipe
+FAILED resources/files/read/01-core-ux.html: [Errno 32] Broken pipe
+FAILED resources/files/read/02-performance-search.html: [Errno 32] Broken pipe
+Processed 69/152 files; 30 failed
+FAILED resources/files/read/03-security-ai.html: [Errno 32] Broken pipe
+FAILED resources/files/read/04-integration-versions.html: [Errno 32] Broken pipe
+FAILED resources/files/read/05-mobile-admin-migration.html: [Errno 32] Broken pipe
+Processed 72/152 files; 33 failed
+FAILED resources/files/read/06-public-cases.html: [Errno 32] Broken pipe
+FAILED resources/files/read/ai-governance.html: [Errno 32] Broken pipe
+RETRY resources/files/read/blueprint.html attempt 1: curl: (28) server response timeout
+FAILED resources/files/read/blueprint.html: [Errno 32] Broken pipe
+Processed 75/152 files; 36 failed
+FAILED resources/files/read/citation-access-specification.html: [Errno 32] Broken pipe
+FAILED resources/files/read/competitive-ux.html: [Errno 32] Broken pipe
+FAILED resources/files/read/deployment.html: [Errno 32] Broken pipe
+Processed 78/152 files; 39 failed
+RETRY resources/files/read/four-screen-build-notes.html attempt 1: curl: (28) server response timeout
+FAILED resources/files/read/four-screen-build-notes.html: [Errno 32] Broken pipe
+RETRY resources/files/read/imanage-research.html attempt 1: curl: (28) server response timeout
+RETRY resources/files/read/imanage-research.html attempt 2: curl: (28) server response timeout
+RETRY resources/files/read/imanage-research.html attempt 3: curl: (28) server response timeout
+FAILED resources/files/read/imanage-research.html: Upload failed after 3 attempts: resources/files/read/imanage-research.html

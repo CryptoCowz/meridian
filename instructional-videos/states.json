@@ -1,0 +1,1466 @@
+{
+  "source_commit": "e3f9a9e1d10136e1e5da745959a0be58524cc366",
+  "synthetic": true,
+  "videos": [
+    {
+      "video": 2,
+      "name": "conflicts",
+      "title": "02 \u00b7 Version and consent",
+      "subtitle": "The board reference and signing set start behind the staged amendment.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v2-01-conflicts.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": false,
+          "answers": false,
+          "benchmark": false,
+          "checks": 0,
+          "closingReady": false,
+          "conflicts": [
+            {
+              "code": "CONSENT_MISMATCH",
+              "text": "Board record references v11 \u00b7 execution set v12"
+            }
+          ],
+          "persistent": false,
+          "auditCount": 0
+        },
+        "answer": null,
+        "benchmark": null
+      }
+    },
+    {
+      "video": 2,
+      "name": "clause",
+      "title": "Approve \u00a77.3 in the document",
+      "subtitle": "The agreement is the decision surface. This local approval stages v13; it does not rewrite the v12 body.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v2-02-clause.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": false,
+          "answers": false,
+          "benchmark": false,
+          "checks": 0,
+          "closingReady": false,
+          "conflicts": [
+            {
+              "code": "CONSENT_MISMATCH",
+              "text": "Board record references v11 \u00b7 execution set v13"
+            },
+            {
+              "code": "SIGNATURE_SET_STALE",
+              "text": "Signature set is v12 \u00b7 execution set v13"
+            }
+          ],
+          "persistent": false,
+          "auditCount": 1
+        },
+        "answer": null,
+        "benchmark": null
+      }
+    },
+    {
+      "video": 2,
+      "name": "alignment",
+      "title": "Execution-set mapping",
+      "subtitle": "v11 is the old board reference. v12 is the current body. v13 stages the 3\u00d7 cap.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v2-03-alignment.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": false,
+          "answers": false,
+          "benchmark": false,
+          "checks": 0,
+          "closingReady": false,
+          "conflicts": [
+            {
+              "code": "CONSENT_MISMATCH",
+              "text": "Board record references v11 \u00b7 execution set v13"
+            },
+            {
+              "code": "SIGNATURE_SET_STALE",
+              "text": "Signature set is v12 \u00b7 execution set v13"
+            }
+          ],
+          "persistent": false,
+          "auditCount": 1
+        },
+        "answer": null,
+        "benchmark": null
+      }
+    },
+    {
+      "video": 2,
+      "name": "stage",
+      "title": "Stage the approved change",
+      "subtitle": "Approving \u00a77.3 stages v13. It does not rewrite the v12 body.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v2-04-stage.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": false,
+          "answers": false,
+          "benchmark": false,
+          "checks": 0,
+          "closingReady": false,
+          "conflicts": [
+            {
+              "code": "CONSENT_MISMATCH",
+              "text": "Board record references v11 \u00b7 execution set v13"
+            },
+            {
+              "code": "SIGNATURE_SET_STALE",
+              "text": "Signature set is v12 \u00b7 execution set v13"
+            }
+          ],
+          "persistent": false,
+          "auditCount": 1
+        },
+        "answer": null,
+        "benchmark": null
+      }
+    },
+    {
+      "video": 2,
+      "name": "aligned",
+      "title": "Align the board record",
+      "subtitle": "Alignment updates BC-003 to v13. Board approval is still required.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v2-05-aligned.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": false,
+          "answers": false,
+          "benchmark": false,
+          "checks": 0,
+          "closingReady": false,
+          "conflicts": [
+            {
+              "code": "CONSENT_MISMATCH",
+              "text": "Board record references v13 \u00b7 execution set v13"
+            },
+            {
+              "code": "SIGNATURE_SET_STALE",
+              "text": "Signature set is v12 \u00b7 execution set v13"
+            }
+          ],
+          "persistent": false,
+          "auditCount": 2
+        },
+        "answer": null,
+        "benchmark": null
+      }
+    },
+    {
+      "video": 2,
+      "name": "approved",
+      "title": "Record board approval",
+      "subtitle": "Consent approval is local. The signature set is still stale.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v2-06-approved.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": false,
+          "answers": false,
+          "benchmark": false,
+          "checks": 0,
+          "closingReady": false,
+          "conflicts": [
+            {
+              "code": "SIGNATURE_SET_STALE",
+              "text": "Signature set is v12 \u00b7 execution set v13"
+            }
+          ],
+          "persistent": false,
+          "auditCount": 3
+        },
+        "answer": null,
+        "benchmark": null
+      }
+    },
+    {
+      "video": 2,
+      "name": "confirm",
+      "title": "Confirm the new signing set",
+      "subtitle": "A second click is required. Prior local signature pages will be superseded.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v2-07-confirm.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": false,
+          "answers": false,
+          "benchmark": false,
+          "checks": 0,
+          "closingReady": false,
+          "conflicts": [
+            {
+              "code": "SIGNATURE_SET_STALE",
+              "text": "Signature set is v12 \u00b7 execution set v13"
+            }
+          ],
+          "persistent": false,
+          "auditCount": 3
+        },
+        "answer": null,
+        "benchmark": null
+      }
+    },
+    {
+      "video": 2,
+      "name": "reset",
+      "title": "Eight fresh v13 uploads",
+      "subtitle": "The counter resets to zero. Upload new pages; do not reuse the old set.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v2-08-reset.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": false,
+          "answers": false,
+          "benchmark": false,
+          "checks": 0,
+          "closingReady": false,
+          "conflicts": [],
+          "persistent": false,
+          "auditCount": 5
+        },
+        "answer": null,
+        "benchmark": null
+      }
+    },
+    {
+      "video": 2,
+      "name": "verified",
+      "title": "Version and consent verified",
+      "subtitle": "All eight pages belong to v13. No conflict remains in the local execution set.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v2-09-verified.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": true,
+          "answers": false,
+          "benchmark": false,
+          "checks": 1,
+          "closingReady": false,
+          "conflicts": [],
+          "persistent": false,
+          "auditCount": 13
+        },
+        "answer": null,
+        "benchmark": null
+      }
+    },
+    {
+      "video": 3,
+      "name": "questions",
+      "title": "03 \u00b7 Validated answers",
+      "subtitle": "Choose an example or enter a question. Retrieval is a local deterministic evaluator.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v3-01-questions.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": true,
+          "answers": false,
+          "benchmark": false,
+          "checks": 1,
+          "closingReady": false,
+          "conflicts": [],
+          "persistent": false,
+          "auditCount": 13
+        },
+        "answer": null,
+        "benchmark": null
+      }
+    },
+    {
+      "video": 3,
+      "name": "supported",
+      "title": "A supported local answer",
+      "subtitle": "Three synthetic sources checked. Three valid. No unsupported claims.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v3-02-supported.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": true,
+          "answers": false,
+          "benchmark": false,
+          "checks": 1,
+          "closingReady": false,
+          "conflicts": [],
+          "persistent": false,
+          "auditCount": 14
+        },
+        "answer": {
+          "question": "Does the playbook allow uncapped data-breach liability?",
+          "status": "SUPPORTED",
+          "reason": "",
+          "answer": "The Series B playbook supports a 3\u00d7 annual-fee cap for data-breach liability. SPA v12 \u00a77.3 instead includes an uncapped exception and consequential damages. The local decision is approved; v13 stages the cap while the v12 body remains unchanged.",
+          "citations": [
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "evidence": [
+            {
+              "id": "S1",
+              "title": "SPA v12 \u00a77.3",
+              "role": "internal",
+              "text": "Data breach liability is uncapped and includes consequential damages without regard to the general limitation. v11 had a three times annual fee cap."
+            },
+            {
+              "id": "S2",
+              "title": "Series B playbook \u00a77.2",
+              "role": "internal",
+              "text": "The playbook requires a three times annual fee cap for data breach liability. Uncapped exceptions require partner approval."
+            },
+            {
+              "id": "S3",
+              "title": "SPA v12 \u00a77.4",
+              "role": "internal",
+              "text": "General liability is limited to the Purchase Price except the data breach exception in section 7.3."
+            }
+          ],
+          "validation": {
+            "sourcesChecked": 3,
+            "sourcesValid": 3,
+            "unsupported": 0,
+            "role": "internal",
+            "method": "Keyword overlap; explicit source templates; local evaluator only",
+            "retrieved": [
+              {
+                "id": "S1",
+                "score": 4
+              },
+              {
+                "id": "S2",
+                "score": 5
+              },
+              {
+                "id": "S3",
+                "score": 3
+              },
+              {
+                "id": "S6",
+                "score": 1
+              }
+            ]
+          },
+          "provider": "local-evaluator \u00b7 no network call",
+          "reviewed": false,
+          "at": "2026-12-18T01:24:13.202Z"
+        },
+        "benchmark": null
+      }
+    },
+    {
+      "video": 3,
+      "name": "citation",
+      "title": "A citation calls its material",
+      "subtitle": "S3 opens the economics material as local context. Production needs an exact authorized evidence excerpt.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v3-03-citation.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": true,
+          "answers": false,
+          "benchmark": false,
+          "checks": 1,
+          "closingReady": false,
+          "conflicts": [],
+          "persistent": false,
+          "auditCount": 14
+        },
+        "answer": {
+          "question": "Does the playbook allow uncapped data-breach liability?",
+          "status": "SUPPORTED",
+          "reason": "",
+          "answer": "The Series B playbook supports a 3\u00d7 annual-fee cap for data-breach liability. SPA v12 \u00a77.3 instead includes an uncapped exception and consequential damages. The local decision is approved; v13 stages the cap while the v12 body remains unchanged.",
+          "citations": [
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "evidence": [
+            {
+              "id": "S1",
+              "title": "SPA v12 \u00a77.3",
+              "role": "internal",
+              "text": "Data breach liability is uncapped and includes consequential damages without regard to the general limitation. v11 had a three times annual fee cap."
+            },
+            {
+              "id": "S2",
+              "title": "Series B playbook \u00a77.2",
+              "role": "internal",
+              "text": "The playbook requires a three times annual fee cap for data breach liability. Uncapped exceptions require partner approval."
+            },
+            {
+              "id": "S3",
+              "title": "SPA v12 \u00a77.4",
+              "role": "internal",
+              "text": "General liability is limited to the Purchase Price except the data breach exception in section 7.3."
+            }
+          ],
+          "validation": {
+            "sourcesChecked": 3,
+            "sourcesValid": 3,
+            "unsupported": 0,
+            "role": "internal",
+            "method": "Keyword overlap; explicit source templates; local evaluator only",
+            "retrieved": [
+              {
+                "id": "S1",
+                "score": 4
+              },
+              {
+                "id": "S2",
+                "score": 5
+              },
+              {
+                "id": "S3",
+                "score": 3
+              },
+              {
+                "id": "S6",
+                "score": 1
+              }
+            ]
+          },
+          "provider": "local-evaluator \u00b7 no network call",
+          "reviewed": false,
+          "at": "2026-12-18T01:24:13.202Z"
+        },
+        "benchmark": null
+      }
+    },
+    {
+      "video": 3,
+      "name": "missing",
+      "title": "Incomplete evidence: abstain",
+      "subtitle": "The linked \u00a79.1 excerpt has no outside date. Absence here does not prove absence elsewhere.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v3-04-missing.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": true,
+          "answers": false,
+          "benchmark": false,
+          "checks": 1,
+          "closingReady": false,
+          "conflicts": [],
+          "persistent": false,
+          "auditCount": 15
+        },
+        "answer": {
+          "question": "What is the regulatory outside date?",
+          "status": "ABSTAIN",
+          "reason": "INCOMPLETE_SOURCE",
+          "answer": "The linked excerpt does not specify an outside date for regulatory approval. The absence in this excerpt does not establish the absence of a deadline elsewhere in the agreement.",
+          "citations": [
+            "S6"
+          ],
+          "evidence": [
+            {
+              "id": "S6",
+              "title": "SPA v12 \u00a79.1",
+              "role": "internal",
+              "text": "Closing conditions include board consent and regulatory approval. This excerpt does not specify an outside date for regulatory approval."
+            }
+          ],
+          "validation": {
+            "sourcesChecked": 1,
+            "sourcesValid": 1,
+            "unsupported": 0,
+            "role": "internal",
+            "method": "Keyword overlap; explicit source templates; local evaluator only",
+            "retrieved": [
+              {
+                "id": "S6",
+                "score": 3
+              }
+            ]
+          },
+          "provider": "local-evaluator \u00b7 no network call",
+          "reviewed": false,
+          "at": "2026-12-18T01:24:15.174Z"
+        },
+        "benchmark": null
+      }
+    },
+    {
+      "video": 3,
+      "name": "unknown",
+      "title": "Unknown question: abstain",
+      "subtitle": "NO_VALIDATED_SOURCE. Meridian does not invent a legal conclusion.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v3-05-unknown.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": true,
+          "answers": false,
+          "benchmark": false,
+          "checks": 1,
+          "closingReady": false,
+          "conflicts": [],
+          "persistent": false,
+          "auditCount": 16
+        },
+        "answer": {
+          "question": "What is the certified color of the lunar launch pad?",
+          "status": "ABSTAIN",
+          "reason": "NO_VALIDATED_SOURCE",
+          "answer": "No supported answer was found in the linked source set. Rephrase the question or provide the missing record.",
+          "citations": [],
+          "evidence": [],
+          "validation": {
+            "sourcesChecked": 0,
+            "sourcesValid": 0,
+            "unsupported": 0,
+            "role": "internal",
+            "method": "Keyword overlap; explicit source templates; local evaluator only",
+            "retrieved": []
+          },
+          "provider": "local-evaluator \u00b7 no network call",
+          "reviewed": false,
+          "at": "2026-12-18T01:24:16.148Z"
+        },
+        "benchmark": null
+      }
+    },
+    {
+      "video": 3,
+      "name": "client",
+      "title": "Client-safe evidence boundary",
+      "subtitle": "The local client request returns NO_CLIENT_SOURCE. Client visibility must be authorized, not inferred from a UI role.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v3-06-client.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": true,
+          "answers": false,
+          "benchmark": false,
+          "checks": 1,
+          "closingReady": false,
+          "conflicts": [],
+          "persistent": false,
+          "auditCount": 17
+        },
+        "answer": {
+          "question": "Does the playbook allow uncapped liability?",
+          "status": "ABSTAIN",
+          "reason": "NO_CLIENT_SOURCE",
+          "answer": "This source set is not available in the client-safe view. A client answer requires approved, client-authorized evidence.",
+          "citations": [],
+          "evidence": [],
+          "validation": {
+            "sourcesChecked": 0,
+            "sourcesValid": 0,
+            "unsupported": 0,
+            "role": "client",
+            "method": "Keyword overlap; explicit source templates; local evaluator only",
+            "retrieved": [
+              {
+                "id": "S7",
+                "score": 1
+              }
+            ]
+          },
+          "provider": "local-evaluator \u00b7 no network call",
+          "reviewed": false,
+          "at": "2026-12-18T01:24:17.165Z"
+        },
+        "benchmark": null
+      }
+    },
+    {
+      "video": 3,
+      "name": "verified",
+      "title": "Human source review recorded",
+      "subtitle": "A local reviewed answer completes gap 03. Production needs authenticated retrieval and claim-level validation.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v3-07-verified.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": true,
+          "answers": true,
+          "benchmark": false,
+          "checks": 2,
+          "closingReady": false,
+          "conflicts": [],
+          "persistent": false,
+          "auditCount": 19
+        },
+        "answer": {
+          "question": "Does the playbook allow uncapped data-breach liability?",
+          "status": "SUPPORTED",
+          "reason": "",
+          "answer": "The Series B playbook supports a 3\u00d7 annual-fee cap for data-breach liability. SPA v12 \u00a77.3 instead includes an uncapped exception and consequential damages. The local decision is approved; v13 stages the cap while the v12 body remains unchanged.",
+          "citations": [
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "evidence": [
+            {
+              "id": "S1",
+              "title": "SPA v12 \u00a77.3",
+              "role": "internal",
+              "text": "Data breach liability is uncapped and includes consequential damages without regard to the general limitation. v11 had a three times annual fee cap."
+            },
+            {
+              "id": "S2",
+              "title": "Series B playbook \u00a77.2",
+              "role": "internal",
+              "text": "The playbook requires a three times annual fee cap for data breach liability. Uncapped exceptions require partner approval."
+            },
+            {
+              "id": "S3",
+              "title": "SPA v12 \u00a77.4",
+              "role": "internal",
+              "text": "General liability is limited to the Purchase Price except the data breach exception in section 7.3."
+            }
+          ],
+          "validation": {
+            "sourcesChecked": 3,
+            "sourcesValid": 3,
+            "unsupported": 0,
+            "role": "internal",
+            "method": "Keyword overlap; explicit source templates; local evaluator only",
+            "retrieved": [
+              {
+                "id": "S1",
+                "score": 4
+              },
+              {
+                "id": "S2",
+                "score": 5
+              },
+              {
+                "id": "S3",
+                "score": 3
+              },
+              {
+                "id": "S6",
+                "score": 1
+              }
+            ]
+          },
+          "provider": "local-evaluator \u00b7 no network call",
+          "reviewed": true,
+          "at": "2026-12-18T01:24:18.113Z"
+        },
+        "benchmark": null
+      }
+    },
+    {
+      "video": 4,
+      "name": "cohort",
+      "title": "04 \u00b7 Benchmark uncertainty",
+      "subtitle": "Default: New York, Series B financing, SPA, $250K\u2013$750K, closed matters, no 1.5\u00d7 IQR outliers.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v4-01-cohort.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": true,
+          "answers": true,
+          "benchmark": false,
+          "checks": 2,
+          "closingReady": false,
+          "conflicts": [],
+          "persistent": false,
+          "auditCount": 15
+        },
+        "answer": {
+          "question": "Does the playbook allow uncapped data-breach liability?",
+          "status": "SUPPORTED",
+          "reason": "",
+          "answer": "The Series B playbook supports a 3\u00d7 annual-fee cap for data-breach liability. SPA v12 \u00a77.3 instead includes an uncapped exception and consequential damages. The local decision is approved; v13 stages the cap while the v12 body remains unchanged.",
+          "citations": [
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "evidence": [
+            {
+              "id": "S1",
+              "title": "SPA v12 \u00a77.3",
+              "role": "internal",
+              "text": "Data breach liability is uncapped and includes consequential damages without regard to the general limitation. v11 had a three times annual fee cap."
+            },
+            {
+              "id": "S2",
+              "title": "Series B playbook \u00a77.2",
+              "role": "internal",
+              "text": "The playbook requires a three times annual fee cap for data breach liability. Uncapped exceptions require partner approval."
+            },
+            {
+              "id": "S3",
+              "title": "SPA v12 \u00a77.4",
+              "role": "internal",
+              "text": "General liability is limited to the Purchase Price except the data breach exception in section 7.3."
+            }
+          ],
+          "validation": {
+            "sourcesChecked": 3,
+            "sourcesValid": 3,
+            "unsupported": 0,
+            "role": "internal",
+            "method": "Keyword overlap; explicit source templates; local evaluator only",
+            "retrieved": [
+              {
+                "id": "S1",
+                "score": 4
+              },
+              {
+                "id": "S2",
+                "score": 5
+              },
+              {
+                "id": "S3",
+                "score": 3
+              },
+              {
+                "id": "S6",
+                "score": 1
+              }
+            ]
+          },
+          "provider": "local-evaluator \u00b7 no network call",
+          "reviewed": true,
+          "at": "2026-12-18T01:24:21.733Z"
+        },
+        "benchmark": null
+      }
+    },
+    {
+      "video": 4,
+      "name": "results",
+      "title": "Intervals, not certainty",
+      "subtitle": "Median $455K \u00b7 95% interval $401K\u2013$497K. Forecast $512K: P83 \u00b7 P65\u2013P96. Forecast $498K: P70 \u00b7 P52\u2013P87.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v4-02-results.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": true,
+          "answers": true,
+          "benchmark": false,
+          "checks": 2,
+          "closingReady": false,
+          "conflicts": [],
+          "persistent": false,
+          "auditCount": 16
+        },
+        "answer": {
+          "question": "Does the playbook allow uncapped data-breach liability?",
+          "status": "SUPPORTED",
+          "reason": "",
+          "answer": "The Series B playbook supports a 3\u00d7 annual-fee cap for data-breach liability. SPA v12 \u00a77.3 instead includes an uncapped exception and consequential damages. The local decision is approved; v13 stages the cap while the v12 body remains unchanged.",
+          "citations": [
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "evidence": [
+            {
+              "id": "S1",
+              "title": "SPA v12 \u00a77.3",
+              "role": "internal",
+              "text": "Data breach liability is uncapped and includes consequential damages without regard to the general limitation. v11 had a three times annual fee cap."
+            },
+            {
+              "id": "S2",
+              "title": "Series B playbook \u00a77.2",
+              "role": "internal",
+              "text": "The playbook requires a three times annual fee cap for data breach liability. Uncapped exceptions require partner approval."
+            },
+            {
+              "id": "S3",
+              "title": "SPA v12 \u00a77.4",
+              "role": "internal",
+              "text": "General liability is limited to the Purchase Price except the data breach exception in section 7.3."
+            }
+          ],
+          "validation": {
+            "sourcesChecked": 3,
+            "sourcesValid": 3,
+            "unsupported": 0,
+            "role": "internal",
+            "method": "Keyword overlap; explicit source templates; local evaluator only",
+            "retrieved": [
+              {
+                "id": "S1",
+                "score": 4
+              },
+              {
+                "id": "S2",
+                "score": 5
+              },
+              {
+                "id": "S3",
+                "score": 3
+              },
+              {
+                "id": "S6",
+                "score": 1
+              }
+            ]
+          },
+          "provider": "local-evaluator \u00b7 no network call",
+          "reviewed": true,
+          "at": "2026-12-18T01:24:21.733Z"
+        },
+        "benchmark": {
+          "matched_ids": [
+            "NY-SB-001",
+            "NY-SB-002",
+            "NY-SB-003",
+            "NY-SB-004",
+            "NY-SB-005",
+            "NY-SB-006",
+            "NY-SB-007",
+            "NY-SB-008",
+            "NY-SB-009",
+            "NY-SB-010",
+            "NY-SB-011",
+            "NY-SB-012",
+            "NY-SB-013",
+            "NY-SB-014",
+            "NY-SB-015",
+            "NY-SB-016",
+            "NY-SB-017",
+            "NY-SB-018",
+            "NY-SB-019",
+            "NY-SB-020",
+            "NY-SB-021",
+            "NY-SB-022",
+            "NY-SB-023",
+            "NY-SB-024"
+          ],
+          "n": 24,
+          "excluded_open": 3,
+          "excluded_outlier_ids": [
+            "NY-SB-025",
+            "NY-SB-026"
+          ],
+          "excluded_outside": 5,
+          "median_k": 455,
+          "p25_k": 387,
+          "p75_k": 506.25,
+          "iqr_k": 118.75,
+          "lower_fence": 214.625,
+          "upper_fence": 689.625,
+          "p83": 83,
+          "p70": 70,
+          "p83_ci95": [
+            65,
+            96
+          ],
+          "p70_ci95": [
+            52,
+            87
+          ],
+          "median_ci95": [
+            401,
+            497
+          ],
+          "delta512": 12.5,
+          "delta498": 9.5,
+          "matching": {
+            "jurisdiction": "NY",
+            "matter_type": "Series B preferred financing",
+            "agreement": "SPA",
+            "fee_bucket": "250-750",
+            "include_outliers": false
+          },
+          "bootstrap_draws": 3000,
+          "source": "SYNTHETIC",
+          "provisional": true
+        }
+      }
+    },
+    {
+      "video": 4,
+      "name": "audit",
+      "title": "Inspect cohort decisions",
+      "subtitle": "32 synthetic records \u2192 24 matched. Excluded: 3 open, 2 outliers, 5 outside match. Small samples and selection bias remain.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v4-03-audit.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": true,
+          "answers": true,
+          "benchmark": false,
+          "checks": 2,
+          "closingReady": false,
+          "conflicts": [],
+          "persistent": false,
+          "auditCount": 16
+        },
+        "answer": {
+          "question": "Does the playbook allow uncapped data-breach liability?",
+          "status": "SUPPORTED",
+          "reason": "",
+          "answer": "The Series B playbook supports a 3\u00d7 annual-fee cap for data-breach liability. SPA v12 \u00a77.3 instead includes an uncapped exception and consequential damages. The local decision is approved; v13 stages the cap while the v12 body remains unchanged.",
+          "citations": [
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "evidence": [
+            {
+              "id": "S1",
+              "title": "SPA v12 \u00a77.3",
+              "role": "internal",
+              "text": "Data breach liability is uncapped and includes consequential damages without regard to the general limitation. v11 had a three times annual fee cap."
+            },
+            {
+              "id": "S2",
+              "title": "Series B playbook \u00a77.2",
+              "role": "internal",
+              "text": "The playbook requires a three times annual fee cap for data breach liability. Uncapped exceptions require partner approval."
+            },
+            {
+              "id": "S3",
+              "title": "SPA v12 \u00a77.4",
+              "role": "internal",
+              "text": "General liability is limited to the Purchase Price except the data breach exception in section 7.3."
+            }
+          ],
+          "validation": {
+            "sourcesChecked": 3,
+            "sourcesValid": 3,
+            "unsupported": 0,
+            "role": "internal",
+            "method": "Keyword overlap; explicit source templates; local evaluator only",
+            "retrieved": [
+              {
+                "id": "S1",
+                "score": 4
+              },
+              {
+                "id": "S2",
+                "score": 5
+              },
+              {
+                "id": "S3",
+                "score": 3
+              },
+              {
+                "id": "S6",
+                "score": 1
+              }
+            ]
+          },
+          "provider": "local-evaluator \u00b7 no network call",
+          "reviewed": true,
+          "at": "2026-12-18T01:24:21.733Z"
+        },
+        "benchmark": {
+          "matched_ids": [
+            "NY-SB-001",
+            "NY-SB-002",
+            "NY-SB-003",
+            "NY-SB-004",
+            "NY-SB-005",
+            "NY-SB-006",
+            "NY-SB-007",
+            "NY-SB-008",
+            "NY-SB-009",
+            "NY-SB-010",
+            "NY-SB-011",
+            "NY-SB-012",
+            "NY-SB-013",
+            "NY-SB-014",
+            "NY-SB-015",
+            "NY-SB-016",
+            "NY-SB-017",
+            "NY-SB-018",
+            "NY-SB-019",
+            "NY-SB-020",
+            "NY-SB-021",
+            "NY-SB-022",
+            "NY-SB-023",
+            "NY-SB-024"
+          ],
+          "n": 24,
+          "excluded_open": 3,
+          "excluded_outlier_ids": [
+            "NY-SB-025",
+            "NY-SB-026"
+          ],
+          "excluded_outside": 5,
+          "median_k": 455,
+          "p25_k": 387,
+          "p75_k": 506.25,
+          "iqr_k": 118.75,
+          "lower_fence": 214.625,
+          "upper_fence": 689.625,
+          "p83": 83,
+          "p70": 70,
+          "p83_ci95": [
+            65,
+            96
+          ],
+          "p70_ci95": [
+            52,
+            87
+          ],
+          "median_ci95": [
+            401,
+            497
+          ],
+          "delta512": 12.5,
+          "delta498": 9.5,
+          "matching": {
+            "jurisdiction": "NY",
+            "matter_type": "Series B preferred financing",
+            "agreement": "SPA",
+            "fee_bucket": "250-750",
+            "include_outliers": false
+          },
+          "bootstrap_draws": 3000,
+          "source": "SYNTHETIC",
+          "provisional": true
+        }
+      }
+    },
+    {
+      "video": 4,
+      "name": "changed",
+      "title": "Changing the cohort resets review",
+      "subtitle": "Include outliers produces n=26. The prior uncertainty review is no longer valid.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v4-04-changed.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": true,
+          "answers": true,
+          "benchmark": false,
+          "checks": 2,
+          "closingReady": false,
+          "conflicts": [],
+          "persistent": false,
+          "auditCount": 17
+        },
+        "answer": {
+          "question": "Does the playbook allow uncapped data-breach liability?",
+          "status": "SUPPORTED",
+          "reason": "",
+          "answer": "The Series B playbook supports a 3\u00d7 annual-fee cap for data-breach liability. SPA v12 \u00a77.3 instead includes an uncapped exception and consequential damages. The local decision is approved; v13 stages the cap while the v12 body remains unchanged.",
+          "citations": [
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "evidence": [
+            {
+              "id": "S1",
+              "title": "SPA v12 \u00a77.3",
+              "role": "internal",
+              "text": "Data breach liability is uncapped and includes consequential damages without regard to the general limitation. v11 had a three times annual fee cap."
+            },
+            {
+              "id": "S2",
+              "title": "Series B playbook \u00a77.2",
+              "role": "internal",
+              "text": "The playbook requires a three times annual fee cap for data breach liability. Uncapped exceptions require partner approval."
+            },
+            {
+              "id": "S3",
+              "title": "SPA v12 \u00a77.4",
+              "role": "internal",
+              "text": "General liability is limited to the Purchase Price except the data breach exception in section 7.3."
+            }
+          ],
+          "validation": {
+            "sourcesChecked": 3,
+            "sourcesValid": 3,
+            "unsupported": 0,
+            "role": "internal",
+            "method": "Keyword overlap; explicit source templates; local evaluator only",
+            "retrieved": [
+              {
+                "id": "S1",
+                "score": 4
+              },
+              {
+                "id": "S2",
+                "score": 5
+              },
+              {
+                "id": "S3",
+                "score": 3
+              },
+              {
+                "id": "S6",
+                "score": 1
+              }
+            ]
+          },
+          "provider": "local-evaluator \u00b7 no network call",
+          "reviewed": true,
+          "at": "2026-12-18T01:24:21.733Z"
+        },
+        "benchmark": {
+          "matched_ids": [
+            "NY-SB-001",
+            "NY-SB-002",
+            "NY-SB-003",
+            "NY-SB-004",
+            "NY-SB-005",
+            "NY-SB-006",
+            "NY-SB-007",
+            "NY-SB-008",
+            "NY-SB-009",
+            "NY-SB-010",
+            "NY-SB-011",
+            "NY-SB-012",
+            "NY-SB-013",
+            "NY-SB-014",
+            "NY-SB-015",
+            "NY-SB-016",
+            "NY-SB-017",
+            "NY-SB-018",
+            "NY-SB-019",
+            "NY-SB-020",
+            "NY-SB-021",
+            "NY-SB-022",
+            "NY-SB-023",
+            "NY-SB-024",
+            "NY-SB-025",
+            "NY-SB-026"
+          ],
+          "n": 26,
+          "excluded_open": 3,
+          "excluded_outlier_ids": [],
+          "excluded_outside": 5,
+          "median_k": 466.5,
+          "p25_k": 392.75,
+          "p75_k": 511.5,
+          "iqr_k": 118.75,
+          "lower_fence": 214.625,
+          "upper_fence": 689.625,
+          "p83": 76,
+          "p70": 64,
+          "p83_ci95": [
+            60,
+            92
+          ],
+          "p70_ci95": [
+            44,
+            84
+          ],
+          "median_ci95": [
+            407,
+            505
+          ],
+          "delta512": 9.8,
+          "delta498": 6.8,
+          "matching": {
+            "jurisdiction": "NY",
+            "matter_type": "Series B preferred financing",
+            "agreement": "SPA",
+            "fee_bucket": "250-750",
+            "include_outliers": true
+          },
+          "bootstrap_draws": 3000,
+          "source": "SYNTHETIC",
+          "provisional": true
+        }
+      }
+    },
+    {
+      "video": 4,
+      "name": "returned",
+      "title": "Return to the default cohort",
+      "subtitle": "The previous outlier-mode review remains invalid. Review the current default result.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v4-05-returned.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": true,
+          "answers": true,
+          "benchmark": false,
+          "checks": 2,
+          "closingReady": false,
+          "conflicts": [],
+          "persistent": false,
+          "auditCount": 18
+        },
+        "answer": {
+          "question": "Does the playbook allow uncapped data-breach liability?",
+          "status": "SUPPORTED",
+          "reason": "",
+          "answer": "The Series B playbook supports a 3\u00d7 annual-fee cap for data-breach liability. SPA v12 \u00a77.3 instead includes an uncapped exception and consequential damages. The local decision is approved; v13 stages the cap while the v12 body remains unchanged.",
+          "citations": [
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "evidence": [
+            {
+              "id": "S1",
+              "title": "SPA v12 \u00a77.3",
+              "role": "internal",
+              "text": "Data breach liability is uncapped and includes consequential damages without regard to the general limitation. v11 had a three times annual fee cap."
+            },
+            {
+              "id": "S2",
+              "title": "Series B playbook \u00a77.2",
+              "role": "internal",
+              "text": "The playbook requires a three times annual fee cap for data breach liability. Uncapped exceptions require partner approval."
+            },
+            {
+              "id": "S3",
+              "title": "SPA v12 \u00a77.4",
+              "role": "internal",
+              "text": "General liability is limited to the Purchase Price except the data breach exception in section 7.3."
+            }
+          ],
+          "validation": {
+            "sourcesChecked": 3,
+            "sourcesValid": 3,
+            "unsupported": 0,
+            "role": "internal",
+            "method": "Keyword overlap; explicit source templates; local evaluator only",
+            "retrieved": [
+              {
+                "id": "S1",
+                "score": 4
+              },
+              {
+                "id": "S2",
+                "score": 5
+              },
+              {
+                "id": "S3",
+                "score": 3
+              },
+              {
+                "id": "S6",
+                "score": 1
+              }
+            ]
+          },
+          "provider": "local-evaluator \u00b7 no network call",
+          "reviewed": true,
+          "at": "2026-12-18T01:24:21.733Z"
+        },
+        "benchmark": {
+          "matched_ids": [
+            "NY-SB-001",
+            "NY-SB-002",
+            "NY-SB-003",
+            "NY-SB-004",
+            "NY-SB-005",
+            "NY-SB-006",
+            "NY-SB-007",
+            "NY-SB-008",
+            "NY-SB-009",
+            "NY-SB-010",
+            "NY-SB-011",
+            "NY-SB-012",
+            "NY-SB-013",
+            "NY-SB-014",
+            "NY-SB-015",
+            "NY-SB-016",
+            "NY-SB-017",
+            "NY-SB-018",
+            "NY-SB-019",
+            "NY-SB-020",
+            "NY-SB-021",
+            "NY-SB-022",
+            "NY-SB-023",
+            "NY-SB-024"
+          ],
+          "n": 24,
+          "excluded_open": 3,
+          "excluded_outlier_ids": [
+            "NY-SB-025",
+            "NY-SB-026"
+          ],
+          "excluded_outside": 5,
+          "median_k": 455,
+          "p25_k": 387,
+          "p75_k": 506.25,
+          "iqr_k": 118.75,
+          "lower_fence": 214.625,
+          "upper_fence": 689.625,
+          "p83": 83,
+          "p70": 70,
+          "p83_ci95": [
+            65,
+            96
+          ],
+          "p70_ci95": [
+            52,
+            87
+          ],
+          "median_ci95": [
+            401,
+            497
+          ],
+          "delta512": 12.5,
+          "delta498": 9.5,
+          "matching": {
+            "jurisdiction": "NY",
+            "matter_type": "Series B preferred financing",
+            "agreement": "SPA",
+            "fee_bucket": "250-750",
+            "include_outliers": false
+          },
+          "bootstrap_draws": 3000,
+          "source": "SYNTHETIC",
+          "provisional": true
+        }
+      }
+    },
+    {
+      "video": 4,
+      "name": "verified",
+      "title": "Record uncertainty review",
+      "subtitle": "The 3,000-draw bootstrap is synthetic calibration, not market data or a guarantee of fees.",
+      "path": "/home/ubuntu/meridian/instructional-videos/assets/v4-06-verified.png",
+      "state": {
+        "summary": {
+          "sources": false,
+          "versions": true,
+          "answers": true,
+          "benchmark": true,
+          "checks": 3,
+          "closingReady": false,
+          "conflicts": [],
+          "persistent": false,
+          "auditCount": 19
+        },
+        "answer": {
+          "question": "Does the playbook allow uncapped data-breach liability?",
+          "status": "SUPPORTED",
+          "reason": "",
+          "answer": "The Series B playbook supports a 3\u00d7 annual-fee cap for data-breach liability. SPA v12 \u00a77.3 instead includes an uncapped exception and consequential damages. The local decision is approved; v13 stages the cap while the v12 body remains unchanged.",
+          "citations": [
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "evidence": [
+            {
+              "id": "S1",
+              "title": "SPA v12 \u00a77.3",
+              "role": "internal",
+              "text": "Data breach liability is uncapped and includes consequential damages without regard to the general limitation. v11 had a three times annual fee cap."
+            },
+            {
+              "id": "S2",
+              "title": "Series B playbook \u00a77.2",
+              "role": "internal",
+              "text": "The playbook requires a three times annual fee cap for data breach liability. Uncapped exceptions require partner approval."
+            },
+            {
+              "id": "S3",
+              "title": "SPA v12 \u00a77.4",
+              "role": "internal",
+              "text": "General liability is limited to the Purchase Price except the data breach exception in section 7.3."
+            }
+          ],
+          "validation": {
+            "sourcesChecked": 3,
+            "sourcesValid": 3,
+            "unsupported": 0,
+            "role": "internal",
+            "method": "Keyword overlap; explicit source templates; local evaluator only",
+            "retrieved": [
+              {
+                "id": "S1",
+                "score": 4
+              },
+              {
+                "id": "S2",
+                "score": 5
+              },
+              {
+                "id": "S3",
+                "score": 3
+              },
+              {
+                "id": "S6",
+                "score": 1
+              }
+            ]
+          },
+          "provider": "local-evaluator \u00b7 no network call",
+          "reviewed": true,
+          "at": "2026-12-18T01:24:21.733Z"
+        },
+        "benchmark": {
+          "matched_ids": [
+            "NY-SB-001",
+            "NY-SB-002",
+            "NY-SB-003",
+            "NY-SB-004",
+            "NY-SB-005",
+            "NY-SB-006",
+            "NY-SB-007",
+            "NY-SB-008",
+            "NY-SB-009",
+            "NY-SB-010",
+            "NY-SB-011",
+            "NY-SB-012",
+            "NY-SB-013",
+            "NY-SB-014",
+            "NY-SB-015",
+            "NY-SB-016",
+            "NY-SB-017",
+            "NY-SB-018",
+            "NY-SB-019",
+            "NY-SB-020",
+            "NY-SB-021",
+            "NY-SB-022",
+            "NY-SB-023",
+            "NY-SB-024"
+          ],
+          "n": 24,
+          "excluded_open": 3,
+          "excluded_outlier_ids": [
+            "NY-SB-025",
+            "NY-SB-026"
+          ],
+          "excluded_outside": 5,
+          "median_k": 455,
+          "p25_k": 387,
+          "p75_k": 506.25,
+          "iqr_k": 118.75,
+          "lower_fence": 214.625,
+          "upper_fence": 689.625,
+          "p83": 83,
+          "p70": 70,
+          "p83_ci95": [
+            65,
+            96
+          ],
+          "p70_ci95": [
+            52,
+            87
+          ],
+          "median_ci95": [
+            401,
+            497
+          ],
+          "delta512": 12.5,
+          "delta498": 9.5,
+          "matching": {
+            "jurisdiction": "NY",
+            "matter_type": "Series B preferred financing",
+            "agreement": "SPA",
+            "fee_bucket": "250-750",
+            "include_outliers": false
+          },
+          "bootstrap_draws": 3000,
+          "source": "SYNTHETIC",
+          "provisional": true
+        }
+      }
+    }
+  ],
+  "errors": []
+}

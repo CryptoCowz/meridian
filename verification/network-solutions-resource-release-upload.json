@@ -1,0 +1,285 @@
+{
+  "destination": "https://semajhtims.com/meridian/",
+  "started_at_utc": "2026-12-25T09:48:34.500116+00:00",
+  "completed_at_utc": "2026-12-25T09:48:58.358570+00:00",
+  "files_uploaded": 39,
+  "failed": [],
+  "complete": false,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 11382,
+      "sha256": "eaae40ec6ca6929b12e643fd18c8373fd410574f5089e8a3ffaf331935737077",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "RESPONSIVE.md",
+      "bytes": 2480,
+      "sha256": "6eb4f188cc687e8b58e6f7ca846a0cdac513c65e30c4239573f8d1f4bee41afa",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "assets/images/icon.png",
+      "bytes": 880,
+      "sha256": "0edb779f6ca51d820ef284bdcb5377df2f2f3b29917c7cc6a287a1920110ca4b",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "audit.js",
+      "bytes": 20344,
+      "sha256": "1cc1e57fbce22057b93f8a4d220df1ca72251530952eac144768cb88f22bb209",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "benchmark-data.csv",
+      "bytes": 2731,
+      "sha256": "a49d5f4cc0639c06f743fd1fe38d2d0c1ff30b5249140fba6912c715f91c0609",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "benchmark-data.js",
+      "bytes": 14018,
+      "sha256": "52bcd6f2268da76283ac4a126c5638a52768d1264a8adfeda842dedef60eacb7",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "benchmark-data.json",
+      "bytes": 9505,
+      "sha256": "b58e09e4219551d0a2addd22d62885c0162a113136b83f76452abbe71118cd20",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "benchmark-summary.json",
+      "bytes": 4057,
+      "sha256": "6229797a965bdfd88f73313cfa48b3bdcd8334c357fa543dac63b5535602e365",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "build_benchmark.py",
+      "bytes": 4439,
+      "sha256": "f2f3c6dfad3050ece943754b3f0985581f0ebf57a79ba2af9d837fef56998895",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "demo.js",
+      "bytes": 19738,
+      "sha256": "3ff38f5d9e8b8d6d19e2c3e54d006a852eea7b253f69e51de9829528dadcd9e5",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "document.js",
+      "bytes": 49592,
+      "sha256": "746a40a34d5d1dafc5ea389c8a8711e29cc418c682a34d8f23bff031e2323e26",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "extension.js",
+      "bytes": 12621,
+      "sha256": "4024071af2f8ad75d698a29765b4b02ab3ef4230783f55c6d81485777368328c",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "fonts/IBM.css",
+      "bytes": 792,
+      "sha256": "c4cd3acff108a7cb16e09ff3715df1707517c79999fc178c103baa01abe0d950",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "fonts/Inter.css",
+      "bytes": 1025,
+      "sha256": "5c9f536ab567b0eb88e3a49c1b47227d5a1a0b93dd0b3106d69aa6c88ba666ef",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "fonts/Source.css",
+      "bytes": 699,
+      "sha256": "bd0172bcc6b98d7b58bfc39fa384736ae1742c943a400ab77bbeea882eb30904",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf",
+      "bytes": 128692,
+      "sha256": "5cbc4288c3489acb668caf9bb59fcab8767f961575ad74c1366c40bc43a8cde3",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf",
+      "bytes": 128336,
+      "sha256": "a1cf6ef8bf7b24aa7f08c8ed6c8ec8779b0286dc5b2cf384695e8e79a9ea56e8",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf",
+      "bytes": 129796,
+      "sha256": "249a8ba4a836742e86a7465dcfa30ea433a8c50b5d1ec7eaeecab28403409760",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf",
+      "bytes": 133324,
+      "sha256": "600ee36d62d930b6186ed561d233090aa5f0a3dc626e87973f9f2d72e7f68bd3",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+      "bytes": 326468,
+      "sha256": "b37284b5701b6b168dfc770aa1a4ac492106422fd3ba76bc7641e37434e8019c",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "bytes": 326048,
+      "sha256": "e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "bytes": 325304,
+      "sha256": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "bytes": 324820,
+      "sha256": "1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+      "bytes": 325748,
+      "sha256": "d0f4bc7faca468376e3db9b5e57afcdc2192134c9ac82a9511f32767b56853a4",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf",
+      "bytes": 194464,
+      "sha256": "f01900495012279f1e95d721c59363395eeffb79ef806eaa4dfa8bd923ccec0b",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf",
+      "bytes": 194716,
+      "sha256": "2e76f944e209d9af33d2420ec5b03db8676375aa73f55be489c6e5a8d0eabeff",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf",
+      "bytes": 194800,
+      "sha256": "0b03b227d7edf5addbf0094b88c3aa1d66d9448b2b501ed686eb4818b691c247",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "guides/index.html",
+      "bytes": 414,
+      "sha256": "89984aa352ff0968dd39f1567b49034288ce934fabeb1b3884af260ebad63840",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "index.html",
+      "bytes": 93147,
+      "sha256": "b0b9fb21b7b891c47b42755d18939df31953c15e7503c54b9dff1feaa7aca6ec",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "manus-routes.json",
+      "bytes": 429,
+      "sha256": "76310821918d5fa948f574463a114ef50311a1c4faf7d25638e74c8ca74fd80c",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "matter-cards.js",
+      "bytes": 1723,
+      "sha256": "9a075b083694c2910f8cf00a825c44fc8056dba52750924e44477410f59a6eed",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "modal-guardrails.js",
+      "bytes": 3881,
+      "sha256": "1208964b74a7c2901da25f3911c4c7aae0f7ba791d8aa5436039ae1a4069f477",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "navigation.js",
+      "bytes": 3838,
+      "sha256": "d73503a2c57f0292759f8abe5e9a0d05a6ab59a6e2dd0fbb36229f97c654f101",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "pilot.html",
+      "bytes": 14105,
+      "sha256": "173c7cbe4849999bbe956794d8ffbebce1959d67842bce459635c82a58391199",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "production.js",
+      "bytes": 34155,
+      "sha256": "6f9649e83f8c0b2dd74bc4c55a8cd4334132d2b2c794cdedbe89dd20ca872a03",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "public/manus-routes.json",
+      "bytes": 429,
+      "sha256": "76310821918d5fa948f574463a114ef50311a1c4faf7d25638e74c8ca74fd80c",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "public-case-data.js",
+      "bytes": 7218,
+      "sha256": "01d374574791772c40cb3186c2306d3a739aff8ae6d7eed5fccbf5989dbd9ebe",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "publishing-metadata.json",
+      "bytes": 6545,
+      "sha256": "c923e4f6953d41dae91188a6c45a2271b4ba79620354c5fd1490ecaf09303a02",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "resources/app.js",
+      "bytes": 3004,
+      "sha256": "93d7a8c649ec01e0c09a848c95ec15b544e39cf3d12b6d56b77008e2c91c0cc0",
+      "attempts": 0,
+      "size_verified": true
+    }
+  ],
+  "method": "Fresh passive FTP control connection per transfer; size verified remotely",
+  "scope": "Only /semajhtims.com/meridian/. Existing unrelated site content unchanged."
+}

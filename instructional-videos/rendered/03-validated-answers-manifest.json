@@ -1,0 +1,314 @@
+{
+  "video": 3,
+  "source_commit": "e3f9a9e1d10136e1e5da745959a0be58524cc366",
+  "synthetic": true,
+  "fps": 30,
+  "duration": 90.75,
+  "audio_passages": [
+    {
+      "id": "v3-01",
+      "text": "Validated answers is readiness gap three. This walkthrough uses synthetic Project Atlas data and the local deterministic evaluator. It does not call a live model. In Readiness, open Validated answers.",
+      "start": 0.35,
+      "speech_start": 0.73,
+      "end": 15.23,
+      "duration": 14.88
+    },
+    {
+      "id": "v3-02",
+      "text": "Run the default data-breach liability question. The result is supported, with S one, S two, and S three. Three sources were checked, three were valid, and no unsupported claims were recorded. That is not legal certification.",
+      "start": 15.48,
+      "speech_start": 15.84,
+      "end": 33.64,
+      "duration": 18.16
+    },
+    {
+      "id": "v3-03",
+      "text": "Select S three to call the linked economics material. Context helps navigation. In production, every citation must resolve to the exact authorized source revision and evidence excerpt. A UI role must never expand access.",
+      "start": 33.89,
+      "speech_start": 34.230000000000004,
+      "end": 51.93,
+      "duration": 18.04
+    },
+    {
+      "id": "v3-04",
+      "text": "Now ask for the regulatory outside date. The result abstains because the local excerpt is incomplete. An unknown question also abstains. A client-safe request without authorized evidence returns no client source. An abstention withholds an unsupported answer. It does not invent a missing legal answer.",
+      "start": 52.18,
+      "speech_start": 52.58,
+      "end": 75.46000000000001,
+      "duration": 23.28
+    },
+    {
+      "id": "v3-05",
+      "text": "Run the supported scenario again and approve source review. Gap three is now verified. Production still needs authenticated retrieval, a validated evaluation set, and claim-level evidence validation.",
+      "start": 75.71000000000001,
+      "speech_start": 76.09,
+      "end": 89.95,
+      "duration": 14.24
+    }
+  ],
+  "scene_holds": [
+    {
+      "start": 0,
+      "ui": "v3-01-questions.png"
+    },
+    {
+      "start": 15.84,
+      "ui": "v3-02-supported.png"
+    },
+    {
+      "start": 34.230000000000004,
+      "ui": "v3-03-citation.png"
+    },
+    {
+      "start": 52.58,
+      "ui": "v3-04-missing.png"
+    },
+    {
+      "start": 60.66,
+      "ui": "v3-05-unknown.png"
+    },
+    {
+      "start": 63.58,
+      "ui": "v3-06-client.png"
+    },
+    {
+      "start": 76.09,
+      "ui": "v3-02-supported.png"
+    },
+    {
+      "start": 80.45,
+      "ui": "v3-07-verified.png"
+    }
+  ],
+  "frames": [
+    {
+      "file": "frame-v3-opening.png",
+      "duration": 0.6666666666666666,
+      "caption": "Opening title",
+      "ui": "v3-01-questions.png"
+    },
+    {
+      "file": "frame-v3-000.png",
+      "duration": 3.066666666666667,
+      "caption": "Validated Answers is Readiness 3.",
+      "ui": "v3-01-questions.png",
+      "start": 0.6666666666666666
+    },
+    {
+      "file": "frame-v3-001.png",
+      "duration": 3.7666666666666666,
+      "caption": "This walkthrough uses synthetic Project Atlas data and the local",
+      "ui": "v3-01-questions.png",
+      "start": 4.2
+    },
+    {
+      "file": "frame-v3-002.png",
+      "duration": 1.7,
+      "caption": "deterministic evaluator.",
+      "ui": "v3-01-questions.png",
+      "start": 7.966666666666667
+    },
+    {
+      "file": "frame-v3-003.png",
+      "duration": 1.9,
+      "caption": "It does not call a live model.",
+      "ui": "v3-01-questions.png",
+      "start": 9.833333333333334
+    },
+    {
+      "file": "frame-v3-004.png",
+      "duration": 1.0,
+      "caption": "In Readiness,",
+      "ui": "v3-01-questions.png",
+      "start": 12.3
+    },
+    {
+      "file": "frame-v3-005.png",
+      "duration": 1.9,
+      "caption": "open Validated Answers",
+      "ui": "v3-01-questions.png",
+      "start": 13.4
+    },
+    {
+      "file": "frame-v3-006.png",
+      "duration": 3.3333333333333335,
+      "caption": "Run the default data-breach liability question.",
+      "ui": "v3-01-questions.png",
+      "start": 15.8
+    },
+    {
+      "file": "frame-v3-007.png",
+      "duration": 3.033333333333333,
+      "caption": "The result is supported with S1,",
+      "ui": "v3-02-supported.png",
+      "start": 20.1
+    },
+    {
+      "file": "frame-v3-008.png",
+      "duration": 2.066666666666667,
+      "caption": "S2, and S3.",
+      "ui": "v3-02-supported.png",
+      "start": 23.366666666666667
+    },
+    {
+      "file": "frame-v3-009.png",
+      "duration": 4.0,
+      "caption": "Three sources were checked, three were valid, and no unsupported",
+      "ui": "v3-02-supported.png",
+      "start": 25.866666666666667
+    },
+    {
+      "file": "frame-v3-010.png",
+      "duration": 1.4333333333333333,
+      "caption": "claims were recorded.",
+      "ui": "v3-02-supported.png",
+      "start": 29.866666666666667
+    },
+    {
+      "file": "frame-v3-011.png",
+      "duration": 2.2,
+      "caption": "That is not legal certification.",
+      "ui": "v3-02-supported.png",
+      "start": 31.466666666666665
+    },
+    {
+      "file": "frame-v3-012.png",
+      "duration": 4.066666666666666,
+      "caption": "Select S3 to call the linked economics material.",
+      "ui": "v3-02-supported.png",
+      "start": 34.166666666666664
+    },
+    {
+      "file": "frame-v3-013.png",
+      "duration": 2.033333333333333,
+      "caption": "Context helps navigation.",
+      "ui": "v3-03-citation.png",
+      "start": 38.7
+    },
+    {
+      "file": "frame-v3-014.png",
+      "duration": 4.533333333333333,
+      "caption": "In production, every citation must resolve to the exact authorized",
+      "ui": "v3-03-citation.png",
+      "start": 41.266666666666666
+    },
+    {
+      "file": "frame-v3-015.png",
+      "duration": 2.7666666666666666,
+      "caption": "source revision and evidence excerpt.",
+      "ui": "v3-03-citation.png",
+      "start": 45.8
+    },
+    {
+      "file": "frame-v3-016.png",
+      "duration": 3.066666666666667,
+      "caption": "A UI role must never expand access",
+      "ui": "v3-03-citation.png",
+      "start": 48.833333333333336
+    },
+    {
+      "file": "frame-v3-017.png",
+      "duration": 3.2333333333333334,
+      "caption": "Now ask for the regulatory outside-date.",
+      "ui": "v3-03-citation.png",
+      "start": 52.53333333333333
+    },
+    {
+      "file": "frame-v3-018.png",
+      "duration": 4.033333333333333,
+      "caption": "The result abstains because the local excerpt is incomplete.",
+      "ui": "v3-04-missing.png",
+      "start": 56.06666666666667
+    },
+    {
+      "file": "frame-v3-019.png",
+      "duration": 2.3666666666666667,
+      "caption": "An unknown question also abstains.",
+      "ui": "v3-04-missing.png",
+      "start": 60.6
+    },
+    {
+      "file": "frame-v3-020.png",
+      "duration": 5.366666666666666,
+      "caption": "A client-safe request without authorized evidence returns no client source.",
+      "ui": "v3-05-unknown.png",
+      "start": 63.53333333333333
+    },
+    {
+      "file": "frame-v3-021.png",
+      "duration": 3.1666666666666665,
+      "caption": "An abstention withholds an unsupported answer.",
+      "ui": "v3-06-client.png",
+      "start": 69.4
+    },
+    {
+      "file": "frame-v3-022.png",
+      "duration": 2.8666666666666667,
+      "caption": "It does not invent a missing legal answer",
+      "ui": "v3-06-client.png",
+      "start": 72.66666666666667
+    },
+    {
+      "file": "frame-v3-023.png",
+      "duration": 3.8,
+      "caption": "Run the supported scenario again and approve source review.",
+      "ui": "v3-06-client.png",
+      "start": 76.03333333333333
+    },
+    {
+      "file": "frame-v3-024.png",
+      "duration": 1.9,
+      "caption": "3 is now verified.",
+      "ui": "v3-02-supported.png",
+      "start": 80.4
+    },
+    {
+      "file": "frame-v3-025.png",
+      "duration": 2.7333333333333334,
+      "caption": "Production still needs authenticated retrieval,",
+      "ui": "v3-07-verified.png",
+      "start": 82.63333333333334
+    },
+    {
+      "file": "frame-v3-026.png",
+      "duration": 4.566666666666666,
+      "caption": "a validated evaluation set, and claim-level evidence validation",
+      "ui": "v3-07-verified.png",
+      "start": 85.53333333333333
+    },
+    {
+      "file": "frame-v3-ending.png",
+      "duration": 10.183333333333337,
+      "caption": "Ending title",
+      "ui": "v3-07-verified.png"
+    }
+  ],
+  "probe": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "duration": "90.766667"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "r_frame_rate": "0/0",
+        "duration": "90.750000"
+      }
+    ],
+    "format": {
+      "duration": "90.766667",
+      "size": "3209764"
+    }
+  },
+  "video_path": "/home/ubuntu/meridian/instructional-videos/rendered/03-validated-answers.mp4",
+  "narration_path": "/home/ubuntu/meridian/instructional-videos/rendered/03-validated-answers-narration.wav",
+  "subtitles": "/home/ubuntu/meridian/instructional-videos/rendered/03-validated-answers.srt"
+}

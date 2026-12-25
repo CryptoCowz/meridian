@@ -1,0 +1,102 @@
+{
+  "duration": 86.23,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.74,
+      "end": 3.26,
+      "text": "Version and consent is readiness gap two."
+    },
+    {
+      "start": 3.26,
+      "end": 6.82,
+      "text": "This walkthrough uses synthetic Project Atlas data."
+    },
+    {
+      "start": 6.82,
+      "end": 10.16,
+      "text": "In readiness, open version and consent."
+    },
+    {
+      "start": 10.16,
+      "end": 17.08,
+      "text": "The goal is one approved agreement version, one aligned board record, and one matching signing set."
+    },
+    {
+      "start": 17.08,
+      "end": 22.26,
+      "text": "The board record BC002 references V11."
+    },
+    {
+      "start": 22.26,
+      "end": 29.2,
+      "text": "The current agreement body is V12, while V13 stages the approved three times fee cap."
+    },
+    {
+      "start": 29.2,
+      "end": 32.52,
+      "text": "The signature set also starts at V12."
+    },
+    {
+      "start": 32.52,
+      "end": 36.54,
+      "text": "These are explicit version conflicts, not cosmetic labels."
+    },
+    {
+      "start": 36.54,
+      "end": 44.84,
+      "text": "Approve clause seven point three first, then align the board record to V13 and record board approval."
+    },
+    {
+      "start": 44.84,
+      "end": 47.56,
+      "text": "Alignment alone is not enough."
+    },
+    {
+      "start": 47.56,
+      "end": 51.62,
+      "text": "Meridian keeps consent review separate from the execution set."
+    },
+    {
+      "start": 51.62,
+      "end": 55.62,
+      "text": "Next, start the V13 signing set."
+    },
+    {
+      "start": 55.62,
+      "end": 61.4,
+      "text": "A second click confirms the restart because the local signature pages will be superseded."
+    },
+    {
+      "start": 61.4,
+      "end": 63.4,
+      "text": "The count resets to zero."
+    },
+    {
+      "start": 63.4,
+      "end": 65.94,
+      "text": "Upload eight fresh pages."
+    },
+    {
+      "start": 65.94,
+      "end": 68.76,
+      "text": "The consent and page count gates update."
+    },
+    {
+      "start": 68.76,
+      "end": 72.58,
+      "text": "Gap two is now verified in the local harness."
+    },
+    {
+      "start": 72.58,
+      "end": 77.6,
+      "text": "The signature pages are demonstrations, not signed execution evidence."
+    },
+    {
+      "start": 77.6,
+      "end": 85.12,
+      "text": "Production needs authenticated consent records, server-side permissions, and durable signed audit receipts."
+    }
+  ],
+  "full_text": "Version and consent is readiness gap two. This walkthrough uses synthetic Project Atlas data. In readiness, open version and consent. The goal is one approved agreement version, one aligned board record, and one matching signing set. The board record BC002 references V11. The current agreement body is V12, while V13 stages the approved three times fee cap. The signature set also starts at V12. These are explicit version conflicts, not cosmetic labels. Approve clause seven point three first, then align the board record to V13 and record board approval. Alignment alone is not enough. Meridian keeps consent review separate from the execution set. Next, start the V13 signing set. A second click confirms the restart because the local signature pages will be superseded. The count resets to zero. Upload eight fresh pages. The consent and page count gates update. Gap two is now verified in the local harness. The signature pages are demonstrations, not signed execution evidence. Production needs authenticated consent records, server-side permissions, and durable signed audit receipts."
+}

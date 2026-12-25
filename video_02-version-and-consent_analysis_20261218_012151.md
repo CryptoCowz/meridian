@@ -1,0 +1,4 @@
+Based on the review criteria, here are the material defects identified in the video:
+
+*   **0:37 - Synchronization and Order of Operations:** The narration instructs the viewer to "Approve clause 7.3 first, then align the board record to v13." However, the on-screen action contradicts this; the cursor immediately clicks the "Align board record to v13" button without any preceding action to approve clause 7.3.
+*   **1:18 - Subtitle Clipping:** The subtitle abruptly cuts off at "...and durable signed". The remainder of the sentence ("audit receipts") does not appear until 1:24, resulting in a fragmented and disconnected caption.

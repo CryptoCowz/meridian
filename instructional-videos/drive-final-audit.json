@@ -1,0 +1,199 @@
+{
+  "auditedAtUTC": "2026-12-18T02:32:56.553139+00:00",
+  "verified": true,
+  "scope": "Production gaps 2, 3 and 4: version/consent, validated source-bound answers, benchmark uncertainty.",
+  "source_commit": "e3f9a9e1d10136e1e5da745959a0be58524cc366",
+  "root_folder": {
+    "id": "1e2XIeLNxqAVyyhoWKL9XRaegzhR158_F",
+    "name": "Meridian Instructional Videos (02\u201304)",
+    "webViewLink": "https://drive.google.com/drive/folders/1e2XIeLNxqAVyyhoWKL9XRaegzhR158_F"
+  },
+  "verified_existing_files": 18,
+  "verified_existing_bytes": 46744096,
+  "checksum_algorithm": "MD5 on local staged bytes and returned Google Drive file metadata; all 18 match.",
+  "local_SHA256_records": [
+    {
+      "name": "02-version-and-consent.mp4",
+      "sha256": "29661f9165c9905118e6093fca96117957ee078c95917433cf942caf6fca3b22",
+      "bytes": 2828973,
+      "folder": "Videos"
+    },
+    {
+      "name": "02-version-and-consent.srt",
+      "sha256": "849098b6f3caf4eb5c873d0f811d257c6677ec4902b6bc5e087a30b06181b7a7",
+      "bytes": 1938,
+      "folder": "Captions"
+    },
+    {
+      "name": "02-version-and-consent.vtt",
+      "sha256": "8321776d35ee3abfa700f97498f4e8f3a8087e5b1a0745c9b4d5e9d121406a19",
+      "bytes": 1946,
+      "folder": "Captions"
+    },
+    {
+      "name": "03-validated-answers.mp4",
+      "sha256": "7d803ff1b1c83e572abbe2496879729458a8b55a6ff2cd4ac609d88fdc75f1da",
+      "bytes": 3209764,
+      "folder": "Videos"
+    },
+    {
+      "name": "03-validated-answers.srt",
+      "sha256": "d994a09741dc69dacdb7e70c09c2e87e1f68a4f8ba786a7464611123b28d07da",
+      "bytes": 2022,
+      "folder": "Captions"
+    },
+    {
+      "name": "03-validated-answers.vtt",
+      "sha256": "930ca3482d77bdf4b2ebb16048f71cbf4a7b5941b730641440bbb98e42f8a25f",
+      "bytes": 2030,
+      "folder": "Captions"
+    },
+    {
+      "name": "04-benchmark-uncertainty.mp4",
+      "sha256": "5e84f8799968548b3cc024a71fc123663ed03b32951ed023f8f5602f9502f0b9",
+      "bytes": 3205498,
+      "folder": "Videos"
+    },
+    {
+      "name": "04-benchmark-uncertainty.srt",
+      "sha256": "ac2f9f3f0a189d510badcecf3785cfebfd6daab5b642ed6b48690d69fc76d417",
+      "bytes": 2098,
+      "folder": "Captions"
+    },
+    {
+      "name": "04-benchmark-uncertainty.vtt",
+      "sha256": "018c371c4819759c27b63f67254f9ca572a4fd27a8824c1145b4c11fba5d400a",
+      "bytes": 2106,
+      "folder": "Captions"
+    },
+    {
+      "name": "README.md",
+      "sha256": "535ad02a4dad5e8d1bb82bc66dc80ca3d5075e6bb7b5d311e7fe88137341b731",
+      "bytes": 3143,
+      "folder": "Guides"
+    },
+    {
+      "name": "SHA256SUMS",
+      "sha256": "2493fc9acff10e15b44434351e1cbcc10c7d0b579c45f161caa88a360d7f5d5b",
+      "bytes": 1455,
+      "folder": "QA"
+    },
+    {
+      "name": "VIEWING_GUIDE.md",
+      "sha256": "bc78f6ee30caaa386255085500541c10c141709aae53ff6b18338b00abb6e586",
+      "bytes": 4833,
+      "folder": "Guides"
+    },
+    {
+      "name": "delivery-manifest.json",
+      "sha256": "da52aaec8e070b5f16a6acbaa4261a80ac6b672e6e9eae3c97ab0086d10d17fc",
+      "bytes": 3608,
+      "folder": "QA"
+    },
+    {
+      "name": "media-verification.json",
+      "sha256": "fd8c01390d2638ef8e314727a0c512e565b51db5f724c7b8e893e64996dfe633",
+      "bytes": 2659,
+      "folder": "QA"
+    },
+    {
+      "name": "qa-contact-sheet.png",
+      "sha256": "1f0215409a523edb2051ee1df348238a4d4466e11a94ca0cc73672179b4d9417",
+      "bytes": 473786,
+      "folder": "QA"
+    },
+    {
+      "name": "storyboard-contact-sheet.png",
+      "sha256": "289f5f3ffc8ce14112851e06dceb3e2f42eb4f11c86bfa39f23f66bc0261c5f0",
+      "bytes": 500275,
+      "folder": "QA"
+    },
+    {
+      "name": "storyboard.md",
+      "sha256": "21ae8e997a3b4d60b5824dc4ca3eabb3c61d29b53fd7af24ddc04b0b23bdb381",
+      "bytes": 4770,
+      "folder": "Guides"
+    },
+    {
+      "name": "meridian-instructional-video-sources.zip",
+      "sha256": "23962a4b469575f9a1b42833855b350f3cce68a8b38a044e0c6273e18462bfa1",
+      "bytes": 36493192,
+      "folder": "Production Sources"
+    }
+  ],
+  "folders": {
+    "Videos": {
+      "id": "1XgSDQsisjcDUieUXYD1Eop7Bh1lf72ha",
+      "name": "Videos",
+      "webViewLink": "https://drive.google.com/drive/folders/1XgSDQsisjcDUieUXYD1Eop7Bh1lf72ha"
+    },
+    "Captions": {
+      "id": "19TgwFPKvbEuCL9vo1GUHyHx4mHQjuRqQ",
+      "name": "Captions",
+      "webViewLink": "https://drive.google.com/drive/folders/19TgwFPKvbEuCL9vo1GUHyHx4mHQjuRqQ"
+    },
+    "Guides": {
+      "id": "1INLbqmAnqxoud_QVmjoREZIvob_j7PZr",
+      "name": "Guides",
+      "webViewLink": "https://drive.google.com/drive/folders/1INLbqmAnqxoud_QVmjoREZIvob_j7PZr"
+    },
+    "QA": {
+      "id": "18xYQxUfcrwtie8MlZRMZVqk--ZtmAHTP",
+      "name": "QA",
+      "webViewLink": "https://drive.google.com/drive/folders/18xYQxUfcrwtie8MlZRMZVqk--ZtmAHTP"
+    },
+    "Production Sources": {
+      "id": "1EAlQWrgjNqtOi6vOpFT0w-y3Cq-vFsRG",
+      "name": "Production Sources",
+      "webViewLink": "https://drive.google.com/drive/folders/1EAlQWrgjNqtOi6vOpFT0w-y3Cq-vFsRG"
+    }
+  },
+  "permissions": {
+    "Videos": {
+      "verified": true,
+      "owner_only": true,
+      "explicit_nonowner_permissions": 0
+    },
+    "Captions": {
+      "verified": true,
+      "owner_only": true,
+      "explicit_nonowner_permissions": 0
+    },
+    "Guides": {
+      "verified": true,
+      "owner_only": true,
+      "explicit_nonowner_permissions": 0
+    },
+    "QA": {
+      "verified": true,
+      "owner_only": true,
+      "explicit_nonowner_permissions": 0
+    },
+    "Production Sources": {
+      "verified": true,
+      "owner_only": true,
+      "explicit_nonowner_permissions": 0
+    },
+    "Meridian Instructional Videos (02\u201304)": {
+      "verified": true,
+      "owner_only": true,
+      "explicit_nonowner_permissions": 0
+    }
+  },
+  "team_editor_access": "Not yet configured. Team Google account email addresses or group address required; no broad public or domain-wide permission was added.",
+  "media_verification": {
+    "passed": 24,
+    "total": 24,
+    "complete_decode": true,
+    "normal_playback_review": "Passed: approval sequence and caption phrase grouping."
+  },
+  "production_sources": {
+    "files": 127,
+    "bytes": 36493192,
+    "zip_CRC_verified": true,
+    "sha256": "23962a4b469575f9a1b42833855b350f3cce68a8b38a044e0c6273e18462bfa1"
+  },
+  "published": false,
+  "app_source_changed": false,
+  "note": "Final index and this audit are added after the 18-file content audit. They do not change the videos, captions, guides or source archive."
+}

@@ -1,0 +1,86 @@
+Starting Speech-to-Text conversion...
+Transcribing audio file: instructional-videos/audio/v4-04.wav, file size: 0.78 MB
+Transcription may take some time depending on file size and audio length...
+Transcription completed successfully!
+
+TRANSCRIPTION RESULT:
+Total Duration: 16.8 seconds
+Language: eng
+Timestamped words:
+[00:00.3 - 00:00.6] Open
+[00:00.7 - 00:01.2] cohort
+[00:01.3 - 00:01.8] audit
+[00:01.8 - 00:01.9] to
+[00:02.0 - 00:02.4] inspect
+[00:02.6 - 00:02.8] matched
+[00:02.9 - 00:03.7] identifiers,
+[00:04.0 - 00:04.4] removed
+[00:04.5 - 00:05.0] outliers,
+[00:05.4 - 00:05.5] and
+[00:05.6 - 00:05.6] the
+[00:05.7 - 00:06.1] bootstrap
+[00:06.2 - 00:06.5] method.
+[00:07.2 - 00:07.4] Switch
+[00:07.5 - 00:07.7] to
+[00:07.8 - 00:08.3] include
+[00:08.4 - 00:08.9] outliers
+[00:09.0 - 00:09.1] and
+[00:09.2 - 00:09.7] rerun.
+[00:10.5 - 00:10.6] The
+[00:10.7 - 00:11.0] previous
+[00:11.0 - 00:11.3] review
+[00:11.4 - 00:11.5] is
+[00:11.5 - 00:12.2] invalidated.
+[00:12.7 - 00:13.0] Return
+[00:13.1 - 00:13.1] to
+[00:13.2 - 00:13.6] default,
+[00:14.1 - 00:14.5] rerun,
+[00:14.9 - 00:15.0] and
+[00:15.1 - 00:15.4] record
+[00:15.5 - 00:15.6] the
+[00:15.6 - 00:16.1] uncertainty
+[00:16.2 - 00:16.5] review
+Complete transcription result saved to: /home/ubuntu/meridian/instructional-videos/audio/v4-04_transcription_20261218_011619.json
+Plain text transcription saved to: /home/ubuntu/meridian/instructional-videos/audio/v4-04_transcription_20261218_011619.txt
+[2J[H[3Jmanus-speech-to-text instructional-videos/audio/v4-04.wav -g word
+Starting Speech-to-Text conversion...
+Transcribing audio file: instructional-videos/audio/v4-04.wav, file size: 0.78 MB
+Transcription may take some time depending on file size and audio length...
+
+Snippet of transcribed content:
+[00:00.3 - 00:00.6] Open
+[00:00.7 - 00:01.2] cohort
+[00:01.3 - 00:01.8] audit
+[00:01.8 - 00:01.9] to
+[00:02.0 - 00:02.4] inspect
+[00:02.6 - 00:02.8] matched
+[00:02.9 - 00:03.7] identifiers,
+[00:04.0 - 00:04.4] removed
+[00:04.5 - 00:05.0] outliers,
+[00:05.4 - 00:05.5] and
+[00:05.6 - 00:05.6] the
+[00:05.7 - 00:06.1] bootstrap
+[00:06.2 - 00:06.5] method.
+[00:07.2 - 00:07.4] Switch
+[00:07.5 - 00:07.7] to
+[00:07.8 - 00:08.3] include
+[00:08.4 - 00:08.9] outliers
+[00:09.0 - 00:09.1] and
+[00:09.2 - 00:09.7] rerun.
+[00:10.5 - 00:10.6] The
+[00:10.7 - 00:11.0] previous
+[00:11.0 - 00:11.3] review
+[00:11.4 - 00:11.5] is
+[00:11.5 - 00:12.2] invalidated.
+[00:12.7 - 00:13.0] Return
+[00:13.1 - 00:13.1] to
+[00:13.2 - 00:13.6] default,
+[00:14.1 - 00:14.5] rerun,
+[00:14.9 - 00:15.0] and
+[00:15.1 - 00:15.4] record
+[00:15.5 - 00:15.6] the
+[00:15.6 - 00:16.1] uncertainty
+[00:16.2 - 00:16.5] review
+
+Completed transcription, JSON saved to /home/ubuntu/meridian/instructional-videos/audio/v4-04_transcription_20261218_011619.json
+Plain text transcription saved to /home/ubuntu/meridian/instructional-videos/audio/v4-04_transcription_20261218_011619.txt

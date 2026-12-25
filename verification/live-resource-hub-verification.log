@@ -1,0 +1,126 @@
+PASS live root is available 200
+PASS live resource hub is available 200
+PASS live hub is the six-screen release 
+PASS live asset responds with a file MIME: app.js 200 text/javascript; charset=utf-8
+PASS live asset responds with a file MIME: downloads/meridian-legal-community-video-series.zip 200 application/zip
+PASS live asset responds with a file MIME: downloads/meridian-private-test-harness.zip 200 application/zip
+PASS live asset responds with a file MIME: downloads/meridian-web-deployment.zip 200 application/zip
+PASS live asset responds with a file MIME: files/01-core-ux.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/02-performance-search.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/03-security-ai.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/04-integration-versions.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/05-mobile-admin-migration.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/06-public-cases.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/ai-governance.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/blueprint.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/citation-access-specification.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/competitive-ux.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/deployment.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/four-screen-build-notes.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/imanage-research.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/instructional-server-setup.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/instructional-storyboard.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/marketing-playbook.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/marketing-production-brief.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/marketing-script.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/marketing-storyboard.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/marketing-video-series.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/matter-cards.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/navigation-booklet.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/private-harness-architecture.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/private-harness-run.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/product-overview.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/read/01-core-ux.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/02-performance-search.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/03-security-ai.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/04-integration-versions.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/05-mobile-admin-migration.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/06-public-cases.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/ai-governance.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/blueprint.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/citation-access-specification.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/competitive-ux.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/deployment.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/four-screen-build-notes.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/imanage-research.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/instructional-server-setup.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/instructional-storyboard.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/marketing-playbook.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/marketing-production-brief.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/marketing-script.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/marketing-storyboard.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/marketing-video-series.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/matter-cards.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/navigation-booklet.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/private-harness-architecture.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/private-harness-run.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/product-overview.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/responsive.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/start-here.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/ux-audit.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/ux-gaps.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/viewing-guide.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/read/webserver-manual.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: files/responsive.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/start-here.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/ux-audit.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/ux-gaps.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/viewing-guide.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: files/webserver-manual.md 200 text/markdown; charset=utf-8
+PASS live asset responds with a file MIME: index.html 200 text/html; charset=utf-8
+PASS live asset responds with a file MIME: media/blueprint/imanage-product-blueprint.pdf 200 application/pdf
+PASS live asset responds with a file MIME: media/instructional/02-version-and-consent.mp4 200 video/mp4
+PASS live asset responds with a file MIME: media/instructional/03-validated-answers.mp4 200 video/mp4
+PASS live asset responds with a file MIME: media/instructional/04-benchmark-uncertainty.mp4 200 video/mp4
+PASS live asset responds with a file MIME: media/instructional/captions/02-version-and-consent.srt 200 application/x-subrip
+PASS live asset responds with a file MIME: media/instructional/captions/02-version-and-consent.vtt 200 text/vtt; charset=utf-8
+PASS live asset responds with a file MIME: media/instructional/captions/03-validated-answers.srt 200 application/x-subrip
+PASS live asset responds with a file MIME: media/instructional/captions/03-validated-answers.vtt 200 text/vtt; charset=utf-8
+PASS live asset responds with a file MIME: media/instructional/captions/04-benchmark-uncertainty.srt 200 application/x-subrip
+PASS live asset responds with a file MIME: media/instructional/captions/04-benchmark-uncertainty.vtt 200 text/vtt; charset=utf-8
+PASS live asset responds with a file MIME: media/marketing/Meridian-Episode-01-Full.mp4 200 video/mp4
+PASS live asset responds with a file MIME: media/marketing/Meridian-Episode-01-Social-45s.mp4 200 video/mp4
+PASS live asset responds with a file MIME: media/marketing/Meridian-Episode-02-Full.mp4 200 video/mp4
+PASS live asset responds with a file MIME: media/marketing/Meridian-Episode-02-Social-45s.mp4 200 video/mp4
+PASS live asset responds with a file MIME: media/marketing/Meridian-Episode-03-Full.mp4 200 video/mp4
+PASS live asset responds with a file MIME: media/marketing/Meridian-Episode-03-Social-45s.mp4 200 video/mp4
+PASS live asset responds with a file MIME: media/marketing/captions/episode-01-social.srt 200 application/x-subrip
+PASS live asset responds with a file MIME: media/marketing/captions/episode-01-social.vtt 200 text/vtt; charset=utf-8
+PASS live asset responds with a file MIME: media/marketing/captions/episode-01.srt 200 application/x-subrip
+PASS live asset responds with a file MIME: media/marketing/captions/episode-01.vtt 200 text/vtt; charset=utf-8
+PASS live asset responds with a file MIME: media/marketing/captions/episode-02-social.srt 200 application/x-subrip
+PASS live asset responds with a file MIME: media/marketing/captions/episode-02-social.vtt 200 text/vtt; charset=utf-8
+PASS live asset responds with a file MIME: media/marketing/captions/episode-02.srt 200 application/x-subrip
+PASS live asset responds with a file MIME: media/marketing/captions/episode-02.vtt 200 text/vtt; charset=utf-8
+PASS live asset responds with a file MIME: media/marketing/captions/episode-03-social.srt 200 application/x-subrip
+PASS live asset responds with a file MIME: media/marketing/captions/episode-03-social.vtt 200 text/vtt; charset=utf-8
+PASS live asset responds with a file MIME: media/marketing/captions/episode-03.srt 200 application/x-subrip
+PASS live asset responds with a file MIME: media/marketing/captions/episode-03.vtt 200 text/vtt; charset=utf-8
+PASS live asset responds with a file MIME: media/screenshots/ai-controls-desktop.png 200 image/png
+PASS live asset responds with a file MIME: media/screenshots/evidence-desktop.png 200 image/png
+PASS live asset responds with a file MIME: media/storyboard/episode-01-opening.png 200 image/png
+PASS live asset responds with a file MIME: media/storyboard/episode-02-opening.png 200 image/png
+PASS live asset responds with a file MIME: media/storyboard/episode-03-opening.png 200 image/png
+PASS live asset responds with a file MIME: media/storyboard/instructional-contact-sheet.png 200 image/png
+PASS live asset responds with a file MIME: styles.css 200 text/css; charset=utf-8
+PASS live delivery uses expected MIME: guides/media/instructional/captions/02-version-and-consent.vtt 200 text/vtt; charset=utf-8 bytes=1946 range=None
+PASS live delivery uses expected MIME: guides/media/marketing/captions/episode-01.srt 200 application/x-subrip bytes=1059 range=None
+PASS live delivery uses expected MIME: guides/downloads/meridian-web-deployment.zip 200 application/zip bytes=1567780 range=None
+PASS live delivery uses expected MIME: guides/media/instructional/02-version-and-consent.mp4 200 video/mp4 bytes=2828973 range=None
+PASS live MP4 delivery has a valid byte range or bounded full-file fallback {'status': 200, 'range': None, 'full_file_fallback': True, 'bytes': 2828973, 'content_length': '2828973'}
+PASS live missing resource returns 404: guides/missing-guide 404
+PASS live missing resource returns 404: guides/files/read/missing.html 404
+PASS live missing resource returns 404: guides/media/missing.mp4 404
+PASS live missing resource returns 404: missing-page 404
+PASS live hub renders on desktop 
+PASS live hub has all 40 explained resources on desktop 40
+PASS live hub has nine video players on desktop 
+PASS live hub has no horizontal overflow on desktop 
+PASS live first lesson actually plays {'time': 1.947984, 'duration': 86.233333, 'paused': False, 'ready': 4, 'width': 1920}
+PASS live lesson duration is complete 86.233333
+PASS live guide reader renders 
+PASS live hub renders on phone 
+PASS live hub has all 40 explained resources on phone 40
+PASS live hub has nine video players on phone 
+PASS live hub has no horizontal overflow on phone 
+125/125 live resource checks passed

@@ -1,0 +1,152 @@
+{
+  "source_commit": "e3f9a9e1d10136e1e5da745959a0be58524cc366",
+  "narration_voice": "Charon",
+  "language": "en-US",
+  "format": "1920x1080, H.264, AAC, 30 fps, burned-in English subtitles",
+  "videos": [
+    {
+      "video": 2,
+      "duration": 86.22999999999999,
+      "passages": [
+        {
+          "id": "v2-01",
+          "text": "Version and consent is readiness gap two. This walkthrough uses synthetic Project Atlas data. In Readiness, open Version and consent. The goal is one approved agreement version, one aligned board record, and one matching signing set.",
+          "start": 0.35,
+          "speech_start": 0.75,
+          "end": 17.310000000000002,
+          "duration": 16.96
+        },
+        {
+          "id": "v2-02",
+          "text": "The board record, B C double-oh-two, references v eleven. The current agreement body is v twelve, while v thirteen stages the approved three-times fee cap. The signature set also starts at v twelve. These are explicit version conflicts, not cosmetic labels.",
+          "start": 17.560000000000002,
+          "speech_start": 17.900000000000002,
+          "end": 36.8,
+          "duration": 19.24
+        },
+        {
+          "id": "v2-03",
+          "text": "Approve clause seven point three first. Then align the board record to v thirteen and record board approval. Alignment alone is not enough. Meridian keeps consent review separate from the execution set.",
+          "start": 37.05,
+          "speech_start": 37.41,
+          "end": 52.01,
+          "duration": 14.96
+        },
+        {
+          "id": "v2-04",
+          "text": "Next, start the v thirteen signing set. A second click confirms the restart, because the local signature pages will be superseded. The count resets to zero. Upload eight fresh pages. The consent and page-count gates update.",
+          "start": 52.26,
+          "speech_start": 52.64,
+          "end": 69.02,
+          "duration": 16.76
+        },
+        {
+          "id": "v2-05",
+          "text": "Gap two is now verified in the local harness. The signature pages are demonstrations, not signed execution evidence. Production needs authenticated consent records, server-side permissions, and durable signed audit receipts.",
+          "start": 69.27,
+          "speech_start": 69.71,
+          "end": 85.42999999999999,
+          "duration": 16.16
+        }
+      ],
+      "captions": 26,
+      "path": "/home/ubuntu/meridian/instructional-videos/rendered/02-version-and-consent.mp4"
+    },
+    {
+      "video": 3,
+      "duration": 90.75,
+      "passages": [
+        {
+          "id": "v3-01",
+          "text": "Validated answers is readiness gap three. This walkthrough uses synthetic Project Atlas data and the local deterministic evaluator. It does not call a live model. In Readiness, open Validated answers.",
+          "start": 0.35,
+          "speech_start": 0.73,
+          "end": 15.23,
+          "duration": 14.88
+        },
+        {
+          "id": "v3-02",
+          "text": "Run the default data-breach liability question. The result is supported, with S one, S two, and S three. Three sources were checked, three were valid, and no unsupported claims were recorded. That is not legal certification.",
+          "start": 15.48,
+          "speech_start": 15.84,
+          "end": 33.64,
+          "duration": 18.16
+        },
+        {
+          "id": "v3-03",
+          "text": "Select S three to call the linked economics material. Context helps navigation. In production, every citation must resolve to the exact authorized source revision and evidence excerpt. A UI role must never expand access.",
+          "start": 33.89,
+          "speech_start": 34.230000000000004,
+          "end": 51.93,
+          "duration": 18.04
+        },
+        {
+          "id": "v3-04",
+          "text": "Now ask for the regulatory outside date. The result abstains because the local excerpt is incomplete. An unknown question also abstains. A client-safe request without authorized evidence returns no client source. An abstention withholds an unsupported answer. It does not invent a missing legal answer.",
+          "start": 52.18,
+          "speech_start": 52.58,
+          "end": 75.46000000000001,
+          "duration": 23.28
+        },
+        {
+          "id": "v3-05",
+          "text": "Run the supported scenario again and approve source review. Gap three is now verified. Production still needs authenticated retrieval, a validated evaluation set, and claim-level evidence validation.",
+          "start": 75.71000000000001,
+          "speech_start": 76.09,
+          "end": 89.95,
+          "duration": 14.24
+        }
+      ],
+      "captions": 27,
+      "path": "/home/ubuntu/meridian/instructional-videos/rendered/03-validated-answers.mp4"
+    },
+    {
+      "video": 4,
+      "duration": 95.83,
+      "passages": [
+        {
+          "id": "v4-01",
+          "text": "Benchmark uncertainty is readiness gap four. This walkthrough uses a synthetic closed-matter cohort. In Readiness, open Benchmark uncertainty. These costs are illustrative calibration, not measured legal market data.",
+          "start": 0.35,
+          "speech_start": 0.69,
+          "end": 16.11,
+          "duration": 15.76
+        },
+        {
+          "id": "v4-02",
+          "text": "The default cohort matches New York, Series B preferred financing, a share purchase agreement, the two hundred fifty to seven hundred fifty thousand dollar fee band, and closed status. Thirty-two records produce twenty-four matches after exclusions.",
+          "start": 16.36,
+          "speech_start": 16.74,
+          "end": 33.08,
+          "duration": 16.72
+        },
+        {
+          "id": "v4-03",
+          "text": "Run the uncertainty analysis. Median fee is four hundred fifty-five thousand dollars, with a ninety-five percent interval from four hundred one to four hundred ninety-seven thousand. The five hundred twelve thousand forecast is P eighty-three, with interval P sixty-five to ninety-six. The four hundred ninety-eight thousand scenario is P seventy, with interval P fifty-two to eighty-seven.",
+          "start": 33.33,
+          "speech_start": 33.69,
+          "end": 60.53,
+          "duration": 27.2
+        },
+        {
+          "id": "v4-04",
+          "text": "Open cohort audit to inspect matched identifiers, removed outliers, and the bootstrap method. Switch to Include outliers and rerun. The previous review is invalidated. Return to default, rerun, and record the uncertainty review.",
+          "start": 60.78,
+          "speech_start": 61.06,
+          "end": 77.58,
+          "duration": 16.8
+        },
+        {
+          "id": "v4-05",
+          "text": "Gap four is now verified. These percentile-bootstrap intervals describe uncertainty in this synthetic sample, not a guarantee of future fees. Production requires governed cohort data, real cost categories, and monitored coverage.",
+          "start": 77.83,
+          "speech_start": 78.23,
+          "end": 95.03,
+          "duration": 17.2
+        }
+      ],
+      "captions": 27,
+      "path": "/home/ubuntu/meridian/instructional-videos/rendered/04-benchmark-uncertainty.mp4"
+    }
+  ]
+}

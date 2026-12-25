@@ -1,0 +1,174 @@
+{
+  "duration": 14.96,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.36,
+      "end": 7.84,
+      "text": "Approve clause 7.3 first, then align the board record to V thirteen and record board approval."
+    },
+    {
+      "start": 7.84,
+      "end": 10.5,
+      "text": "Alignment alone is not enough."
+    },
+    {
+      "start": 10.5,
+      "end": 14.62,
+      "text": "Meridian keeps consent review separate from the execution set"
+    }
+  ],
+  "full_text": "Approve clause 7.3 first, then align the board record to V thirteen and record board approval. Alignment alone is not enough. Meridian keeps consent review separate from the execution set",
+  "words": [
+    {
+      "start": 0.36,
+      "end": 0.76,
+      "text": "Approve"
+    },
+    {
+      "start": 0.84,
+      "end": 1.22,
+      "text": "clause"
+    },
+    {
+      "start": 1.56,
+      "end": 2.24,
+      "text": "7.3"
+    },
+    {
+      "start": 2.44,
+      "end": 2.8,
+      "text": "first,"
+    },
+    {
+      "start": 3.28,
+      "end": 3.68,
+      "text": "then"
+    },
+    {
+      "start": 3.78,
+      "end": 4.12,
+      "text": "align"
+    },
+    {
+      "start": 4.16,
+      "end": 4.24,
+      "text": "the"
+    },
+    {
+      "start": 4.28,
+      "end": 4.48,
+      "text": "board"
+    },
+    {
+      "start": 4.54,
+      "end": 5.02,
+      "text": "record"
+    },
+    {
+      "start": 5.08,
+      "end": 5.2,
+      "text": "to"
+    },
+    {
+      "start": 5.28,
+      "end": 5.46,
+      "text": "V"
+    },
+    {
+      "start": 5.52,
+      "end": 6.12,
+      "text": "thirteen"
+    },
+    {
+      "start": 6.52,
+      "end": 6.6,
+      "text": "and"
+    },
+    {
+      "start": 6.64,
+      "end": 7.06,
+      "text": "record"
+    },
+    {
+      "start": 7.12,
+      "end": 7.3,
+      "text": "board"
+    },
+    {
+      "start": 7.36,
+      "end": 7.84,
+      "text": "approval."
+    },
+    {
+      "start": 8.68,
+      "end": 9.12,
+      "text": "Alignment"
+    },
+    {
+      "start": 9.22,
+      "end": 9.64,
+      "text": "alone"
+    },
+    {
+      "start": 9.72,
+      "end": 9.84,
+      "text": "is"
+    },
+    {
+      "start": 9.92,
+      "end": 10.08,
+      "text": "not"
+    },
+    {
+      "start": 10.14,
+      "end": 10.5,
+      "text": "enough."
+    },
+    {
+      "start": 11.08,
+      "end": 11.62,
+      "text": "Meridian"
+    },
+    {
+      "start": 11.7,
+      "end": 11.94,
+      "text": "keeps"
+    },
+    {
+      "start": 12,
+      "end": 12.42,
+      "text": "consent"
+    },
+    {
+      "start": 12.46,
+      "end": 12.86,
+      "text": "review"
+    },
+    {
+      "start": 12.96,
+      "end": 13.34,
+      "text": "separate"
+    },
+    {
+      "start": 13.38,
+      "end": 13.5,
+      "text": "from"
+    },
+    {
+      "start": 13.54,
+      "end": 13.62,
+      "text": "the"
+    },
+    {
+      "start": 13.7,
+      "end": 14.28,
+      "text": "execution"
+    },
+    {
+      "start": 14.36,
+      "end": 14.62,
+      "text": "set"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "duration": 17.2,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.26,
+      "text": "Gap four is now verified."
+    },
+    {
+      "start": 2.26,
+      "end": 10.18,
+      "text": "These percentile bootstrap intervals describe uncertainty in this synthetic sample, not a guarantee of future fees."
+    },
+    {
+      "start": 10.18,
+      "end": 16.7,
+      "text": "Production requires governed cohort data, real cost categories, and monitored coverage"
+    }
+  ],
+  "full_text": "Gap four is now verified. These percentile bootstrap intervals describe uncertainty in this synthetic sample, not a guarantee of future fees. Production requires governed cohort data, real cost categories, and monitored coverage",
+  "words": [
+    {
+      "start": 0.4,
+      "end": 0.64,
+      "text": "Gap"
+    },
+    {
+      "start": 0.74,
+      "end": 1.12,
+      "text": "four"
+    },
+    {
+      "start": 1.22,
+      "end": 1.32,
+      "text": "is"
+    },
+    {
+      "start": 1.4,
+      "end": 1.6,
+      "text": "now"
+    },
+    {
+      "start": 1.66,
+      "end": 2.26,
+      "text": "verified."
+    },
+    {
+      "start": 2.9,
+      "end": 3.1,
+      "text": "These"
+    },
+    {
+      "start": 3.16,
+      "end": 3.92,
+      "text": "percentile"
+    },
+    {
+      "start": 4,
+      "end": 4.5,
+      "text": "bootstrap"
+    },
+    {
+      "start": 4.56,
+      "end": 5.16,
+      "text": "intervals"
+    },
+    {
+      "start": 5.22,
+      "end": 5.66,
+      "text": "describe"
+    },
+    {
+      "start": 5.74,
+      "end": 6.54,
+      "text": "uncertainty"
+    },
+    {
+      "start": 6.62,
+      "end": 6.7,
+      "text": "in"
+    },
+    {
+      "start": 6.76,
+      "end": 6.92,
+      "text": "this"
+    },
+    {
+      "start": 6.98,
+      "end": 7.46,
+      "text": "synthetic"
+    },
+    {
+      "start": 7.56,
+      "end": 7.88,
+      "text": "sample,"
+    },
+    {
+      "start": 8.36,
+      "end": 8.52,
+      "text": "not"
+    },
+    {
+      "start": 8.56,
+      "end": 8.6,
+      "text": "a"
+    },
+    {
+      "start": 8.66,
+      "end": 9.22,
+      "text": "guarantee"
+    },
+    {
+      "start": 9.28,
+      "end": 9.36,
+      "text": "of"
+    },
+    {
+      "start": 9.44,
+      "end": 9.74,
+      "text": "future"
+    },
+    {
+      "start": 9.82,
+      "end": 10.18,
+      "text": "fees."
+    },
+    {
+      "start": 11.06,
+      "end": 11.64,
+      "text": "Production"
+    },
+    {
+      "start": 11.7,
+      "end": 12.24,
+      "text": "requires"
+    },
+    {
+      "start": 12.3,
+      "end": 12.68,
+      "text": "governed"
+    },
+    {
+      "start": 12.74,
+      "end": 13.12,
+      "text": "cohort"
+    },
+    {
+      "start": 13.16,
+      "end": 13.42,
+      "text": "data,"
+    },
+    {
+      "start": 14.02,
+      "end": 14.26,
+      "text": "real"
+    },
+    {
+      "start": 14.34,
+      "end": 14.6,
+      "text": "cost"
+    },
+    {
+      "start": 14.66,
+      "end": 15.26,
+      "text": "categories,"
+    },
+    {
+      "start": 15.66,
+      "end": 15.78,
+      "text": "and"
+    },
+    {
+      "start": 15.84,
+      "end": 16.239,
+      "text": "monitored"
+    },
+    {
+      "start": 16.3,
+      "end": 16.7,
+      "text": "coverage"
+    }
+  ]
+}

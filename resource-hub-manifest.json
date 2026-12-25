@@ -1,5 +1,6 @@
 {
-  "resource_path": "/guides/",
+  "resource_path": "/resources/",
+  "legacy_resource_path": "/guides/",
   "documents": 31,
   "media": 15,
   "downloads": 3,
@@ -80,7 +81,7 @@
         "id": "navigation-booklet",
         "source": "navigation-booklet.md",
         "title": "Navigation and keyboard companion booklet",
-        "description": "Explains native-button navigation, focus, selection, Escape and screen shortcuts. Originally written for the four-screen build; its counts are a historical snapshot, not today\u2019s inventory. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
+        "description": "Explains native-button navigation, focus, selection, Escape and screen shortcuts. Originally written for the four-screen build; its counts are a historical snapshot, not today\u2019s inventory.  Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
         "audience": "Demonstrators, keyboard users and interaction reviewers.",
         "category": "start",
         "section": "guides",
@@ -148,7 +149,7 @@
         "reviewed": "24 December 2026",
         "reader": "files/read/deployment.html",
         "download": "files/deployment.md",
-        "bytes": 8945,
+        "bytes": 8954,
         "size": "9 KB",
         "format": "Markdown / web reader"
       },
@@ -156,7 +157,7 @@
         "id": "webserver-manual",
         "source": "webserver-manual.md",
         "title": "Complete webserver setup: earlier package",
-        "description": "Historical manual for the four-screen website plus instructional videos. Useful for Apache/Nginx, video MIME, upload limits and playback considerations; do not treat its old paths or counts as current. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation.",
+        "description": "Historical manual for the four-screen website plus instructional videos. Useful for Apache/Nginx, video MIME, upload limits and playback considerations; do not treat its old paths or counts as current. Historical record retained; use the dated current-release notice and current guides for operation.",
         "audience": "Website operators adapting the prototype to their own server.",
         "category": "operations",
         "section": "guides",
@@ -311,7 +312,7 @@
         "id": "four-screen-build-notes",
         "source": "four-screen-build-notes.md",
         "title": "Four-screen flow: build and design notes",
-        "description": "Historical design/build decisions behind the original prototype, validated-answer abstention, readiness and implementation boundaries. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation.",
+        "description": "Historical design/build decisions behind the original prototype, validated-answer abstention, readiness and implementation boundaries. Historical record retained; use the dated current-release notice and current guides for operation.",
         "audience": "Designers and developers following the concept history.",
         "category": "research",
         "section": "research",
@@ -520,7 +521,7 @@
         "id": "instructional-server-setup",
         "source": "instructional-server-setup.md",
         "title": "Instructional video server setup (earlier)",
-        "description": "Historical MIME and upload guide for the original video library; the current hub is nested at /guides/ and uses relative assets. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation.",
+        "description": "Historical MIME and upload guide for the original video library; the current hub is nested at /guides/ and uses relative assets. Historical record retained; use the dated current-release notice and current guides for operation.",
         "audience": "Operators adapting older instructional-video packages.",
         "category": "operations",
         "section": "videos",
@@ -949,8 +950,8 @@
   "files": [
     {
       "path": "app.js",
-      "bytes": 2716,
-      "sha256": "e53548244a173704390e4721cacc0576d860d2b66c190d85cec73b5f26ebb6ce"
+      "bytes": 3004,
+      "sha256": "93d7a8c649ec01e0c09a848c95ec15b544e39cf3d12b6d56b77008e2c91c0cc0"
     },
     {
       "path": "downloads/meridian-legal-community-video-series.zip",
@@ -1019,8 +1020,8 @@
     },
     {
       "path": "files/deployment.md",
-      "bytes": 8945,
-      "sha256": "29b4d1352395408b6d4a88472dc3809d2291cf80baf96095b8e4d9aacbc07bfa"
+      "bytes": 8954,
+      "sha256": "3b4d1c941821074b5e0578dbd6beb30d94a47095b1ba40290c0c392ab0c4e90f"
     },
     {
       "path": "files/four-screen-build-notes.md",
@@ -1094,158 +1095,158 @@
     },
     {
       "path": "files/read/01-core-ux.html",
-      "bytes": 20162,
-      "sha256": "9b9a20c018f2e55fae920a2a869364c6ae91cfc7548c683ceed5218351e2c1ca"
+      "bytes": 20335,
+      "sha256": "e9d27c808ad1b1740d7787c35427e22b7c53503b3704c6659a2844852f2f270b"
     },
     {
       "path": "files/read/02-performance-search.html",
-      "bytes": 19188,
-      "sha256": "a6935bb82a8607605eaebda0e2f8b3e382d5abe70271feb2615aabffe7e2d738"
+      "bytes": 19361,
+      "sha256": "c7fefd5d0dbc244999d2230ba3ee38a04a9d851515fed5e6d59672009e531a0b"
     },
     {
       "path": "files/read/03-security-ai.html",
-      "bytes": 18110,
-      "sha256": "445d002b928ebbf0dda8eeadfbcd911ed37d7e30f0662b74a36b2ba03bd25aa8"
+      "bytes": 18283,
+      "sha256": "d10f1521abbcb9e57d22530041669a4799af6f285303012ae62949ec14f74e88"
     },
     {
       "path": "files/read/04-integration-versions.html",
-      "bytes": 18359,
-      "sha256": "d702d289a75c94681341cc245be7a844e36f2f783516649002bbabc11ef59c60"
+      "bytes": 18532,
+      "sha256": "b4cd18cf24d2220995310c8f4f984d0c0d01bb0e823dd5fbbf07ee8309a11573"
     },
     {
       "path": "files/read/05-mobile-admin-migration.html",
-      "bytes": 18430,
-      "sha256": "5a998d2dd2225e49696e24f0aabbe0eb690d1f308d96efa099f65861429e9c59"
+      "bytes": 18603,
+      "sha256": "dd90cf85b39f4026e18622e8d5586851ee08982177116002bc7888c2c825804c"
     },
     {
       "path": "files/read/06-public-cases.html",
-      "bytes": 31722,
-      "sha256": "31c0233fb1844060872802db8a3ac97cee326b9d89d41053d8c0ec13ba38ec2e"
+      "bytes": 31895,
+      "sha256": "918d4942aa0088fca2bb865bf8fe5cf1264940b7f90cfb946e45c2ce14f92b89"
     },
     {
       "path": "files/read/ai-governance.html",
-      "bytes": 7791,
-      "sha256": "3c92098549dd8c63e8067c4f77262c97f9f0964e66c6d24d986d3c9ecc908440"
+      "bytes": 7964,
+      "sha256": "d9e00aa0f16694c929e1bd09759ee82e72f4a99990c9cb4fb93c8fc0ddc1f6de"
     },
     {
       "path": "files/read/blueprint.html",
-      "bytes": 88457,
-      "sha256": "06ae64f0650c009cf2f4f3cddb718c232dc2f56fdb8acef53e26cf51d5b1b6e6"
+      "bytes": 88630,
+      "sha256": "5e023b98bcfc3f4e82481a3c0976736b7da7edce88d338eccc32e547ccd8d3ab"
     },
     {
       "path": "files/read/citation-access-specification.html",
-      "bytes": 40765,
-      "sha256": "115d479b24258c61fd7620ae59af947ecbfa6d7a2529b68bc8204e448b946080"
+      "bytes": 40938,
+      "sha256": "071f35ee8e0c3bfc27efa3087175abd637f09a3bc753dc79f363e086603b588f"
     },
     {
       "path": "files/read/competitive-ux.html",
-      "bytes": 69130,
-      "sha256": "10d8f8e91b08d183f6abb2669144e1adb736f11cd5ee1aa28b8a3a0365eab954"
+      "bytes": 69303,
+      "sha256": "b53f842bfcccdc4ff90b005659cdffd64823be4af1efaf905c65da4f03e12ab5"
     },
     {
       "path": "files/read/deployment.html",
-      "bytes": 12404,
-      "sha256": "65e6b2b784a786ca3f687cdd4239ac95ae16c69ba2f7e9fc5a70c2da72d2db62"
+      "bytes": 12586,
+      "sha256": "bfc8cd7aefe0bd81a0bea7a1079ce62a23286d4ca87057e9a2caa899254e88f0"
     },
     {
       "path": "files/read/four-screen-build-notes.html",
-      "bytes": 18792,
-      "sha256": "0d305d8d7ea89598348c463398c3bd808db2ae59adb6818c1550a64cc8878c81"
+      "bytes": 18569,
+      "sha256": "bac48d164074240c09b4e9d63800544f74c5728d29766dfec10ae0ee19b8c949"
     },
     {
       "path": "files/read/imanage-research.html",
-      "bytes": 150412,
-      "sha256": "8f28f9596e25d6cc7492c75e1f5cbfe985e6e6577619e84e08475c103c4398a2"
+      "bytes": 150585,
+      "sha256": "020e71afafc21c51a329085d8b4fdd783c3515b80080b65b470cd4b20f132872"
     },
     {
       "path": "files/read/instructional-server-setup.html",
-      "bytes": 13499,
-      "sha256": "bed613f926df1b27d8b5915d6d642d790aa6a817de6c01f2e96d6b0b3d5e3641"
+      "bytes": 13276,
+      "sha256": "fcbeb99790e875b9c1f3c505ed7731ae687af7373fc97e00a2ad8c5bb11e9713"
     },
     {
       "path": "files/read/instructional-storyboard.html",
-      "bytes": 10928,
-      "sha256": "482d0fa1414215d7920dabaaf2836311b98e538c934eac9d40184a309e890775"
+      "bytes": 11101,
+      "sha256": "9cef19f1b72312a7ac6f12157c6e68699cd12e5c2304ac25053d8690cbc5a6cb"
     },
     {
       "path": "files/read/marketing-playbook.html",
-      "bytes": 9595,
-      "sha256": "e3760a31e18ac9598a8b3b2c4a0e7245918e6e3627da2eefb1a62dcfd9d9fde1"
+      "bytes": 9768,
+      "sha256": "a7ca14755c68b8a76b4fba68ba7ff06db7ff530e79fa61ef66c2c364608ac35d"
     },
     {
       "path": "files/read/marketing-production-brief.html",
-      "bytes": 9602,
-      "sha256": "0c16bb996644bb368086dca0915cf6f64245cc45b23314097a083454614fc293"
+      "bytes": 9775,
+      "sha256": "469d0af35dace8c949824ed85b77bf8e9469ce69a1024246cc6a2a26e63ae482"
     },
     {
       "path": "files/read/marketing-script.html",
-      "bytes": 9257,
-      "sha256": "26adfad44ba7be3c8b65753af9a68cc924b078d4fe0d738f043fcc23c4cc222d"
+      "bytes": 9430,
+      "sha256": "b2b3d251a340c4ef832624a33631ff3c7ae905bffe792a06c9cd71f474ccecbe"
     },
     {
       "path": "files/read/marketing-storyboard.html",
-      "bytes": 12667,
-      "sha256": "1b28e3bb204a88deebb202dfefc0cc478a142ba2cf7b1a9aabc2f5091ef7ef42"
+      "bytes": 12840,
+      "sha256": "f8c696803c7189075632a669f1992bab753344ffec44817654cf8af4f6a724d0"
     },
     {
       "path": "files/read/marketing-video-series.html",
-      "bytes": 11513,
-      "sha256": "34a9ac43e4a18a2038440f264f228d5b48e591585f28b195bd34dd4ea4b43e8a"
+      "bytes": 11686,
+      "sha256": "0c1b0c4d55d6c6440a4e59145dec78ba70fea1a4ae99271168980682b4f062c7"
     },
     {
       "path": "files/read/matter-cards.html",
-      "bytes": 8934,
-      "sha256": "96fc4cfb0a90ec580831289b56581c48978a4208ca02ef37b49d4544d91112d7"
+      "bytes": 9107,
+      "sha256": "b5fb2401b104d9d835a8db956ceb74b15a1144129c5a846a577efc1b780d219f"
     },
     {
       "path": "files/read/navigation-booklet.html",
-      "bytes": 7744,
-      "sha256": "9c079db5e0f694631fc39adb7dc60879c9dc9687c62dc8cd86d1cc0fe36205a3"
+      "bytes": 7720,
+      "sha256": "a742a11537df06e5fce8c8acb9ec3ab56e81ed0bbecfdcdbcdb5311eee02f62e"
     },
     {
       "path": "files/read/private-harness-architecture.html",
-      "bytes": 12622,
-      "sha256": "05ee77e2d24182ccdec6c512c948221e4900c12410abdff2ba6caf5771d49a4e"
+      "bytes": 12795,
+      "sha256": "84c329e15e36397f137f1152e30f6f37d206a2846a537c1009399d299605b0b6"
     },
     {
       "path": "files/read/private-harness-run.html",
-      "bytes": 10417,
-      "sha256": "81b412602bb0b8a646ff0dbdc7350424e69719af49c1100c844ea79ca7b43f72"
+      "bytes": 10590,
+      "sha256": "6db691a3c92837316c94cc48fa2cc5653bf3d2bf9ef106df58da77379ea41081"
     },
     {
       "path": "files/read/product-overview.html",
-      "bytes": 9439,
-      "sha256": "cbbdfe2073ac3b489f6df3daece667fd49b58099d96980e4e7ab24f57cbb4517"
+      "bytes": 9612,
+      "sha256": "cbd4b15be379c3753f799d3ede886dab84c696e4365965514cdc22ec69cc6cb7"
     },
     {
       "path": "files/read/responsive.html",
-      "bytes": 7978,
-      "sha256": "d6524f80f86dc5245d2ccf644aa81c9b17ede7cd808a33f12eb0bac5c030f87f"
+      "bytes": 8151,
+      "sha256": "14e517955e22ca3c457e9c424bf5994fdb3519e546c60d918fbbf12f9575b04a"
     },
     {
       "path": "files/read/start-here.html",
-      "bytes": 9066,
-      "sha256": "ca5187aeee77df3c59fe4a31eee17f8f76ef3d171eae8215d3eb6cc0f4908957"
+      "bytes": 9239,
+      "sha256": "a6716ef4f4b403e197369fb7bba9e9aade6654c6ca858a41e63092f61def7ad0"
     },
     {
       "path": "files/read/ux-audit.html",
-      "bytes": 15292,
-      "sha256": "aa4e7237b4359a38a560c95b20dd32708302e8dbac97730255e8bc7b858ba6d5"
+      "bytes": 15465,
+      "sha256": "e28e6c884ca5628919f9f04549731a400ee2cea27451b8c4dcf75d95941966a8"
     },
     {
       "path": "files/read/ux-gaps.html",
-      "bytes": 18644,
-      "sha256": "a414dd2d92745fd889536139c597a0cb0e14540a4fe8f2a89d43c3e37aeefbd4"
+      "bytes": 18817,
+      "sha256": "b9e33078ff9c99a3a8ebbc4035809d0c48eee00cbbf1c0e1bb10471dacd6207c"
     },
     {
       "path": "files/read/viewing-guide.html",
-      "bytes": 10765,
-      "sha256": "12813a7df09709080fbb8ecfd808d08659325970f9b45dd978b44983e086211e"
+      "bytes": 10938,
+      "sha256": "552663852de62be8162f613b606480d8b5d6801528218645b4fa24dec74084bc"
     },
     {
       "path": "files/read/webserver-manual.html",
-      "bytes": 13798,
-      "sha256": "84bd15b284daa9143af0665e6e30e7e92c1c5115c4db1965db46b8f96002aca0"
+      "bytes": 13575,
+      "sha256": "a9d8dc632b9ae374e36250eeae3be0b7bbb4bef00a27928b474a0fc2a88b6b9b"
     },
     {
       "path": "files/responsive.md",
@@ -1279,8 +1280,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 65451,
-      "sha256": "2ffccbd028782a31ff8253b8d9e9746594d02770f0dbdc7a1fc0b587e5c6d454"
+      "bytes": 63298,
+      "sha256": "d388148ab17fcb1ddac3e8f6d6a634f677b9b433ad88b1cdb71ca909d1175941"
     },
     {
       "path": "media/blueprint/imanage-product-blueprint.pdf",
@@ -1454,8 +1455,8 @@
     },
     {
       "path": "styles.css",
-      "bytes": 11603,
-      "sha256": "dac09f13a64f5ccc64c806c0243409cc81652e90245fcef9a2b7a97b577adae1"
+      "bytes": 12982,
+      "sha256": "d9e21f17bc49ed3ac71f91f76a349b8e8c436184fd32faf1791068bbfc523e9f"
     }
   ]
 }

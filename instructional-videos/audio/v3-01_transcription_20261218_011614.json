@@ -1,0 +1,179 @@
+{
+  "duration": 14.88,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.38,
+      "end": 3.08,
+      "text": "Validated Answers is Readiness Gap three."
+    },
+    {
+      "start": 3.08,
+      "end": 9,
+      "text": "This walkthrough uses synthetic Project Atlas data and the local deterministic evaluator."
+    },
+    {
+      "start": 9,
+      "end": 11.06,
+      "text": "It does not call a live model."
+    },
+    {
+      "start": 11.06,
+      "end": 14.62,
+      "text": "In Readiness, open Validated Answers"
+    }
+  ],
+  "full_text": "Validated Answers is Readiness Gap three. This walkthrough uses synthetic Project Atlas data and the local deterministic evaluator. It does not call a live model. In Readiness, open Validated Answers",
+  "words": [
+    {
+      "start": 0.38,
+      "end": 0.94,
+      "text": "Validated"
+    },
+    {
+      "start": 1.04,
+      "end": 1.66,
+      "text": "Answers"
+    },
+    {
+      "start": 1.74,
+      "end": 1.88,
+      "text": "is"
+    },
+    {
+      "start": 1.96,
+      "end": 2.4,
+      "text": "Readiness"
+    },
+    {
+      "start": 2.48,
+      "end": 2.7,
+      "text": "Gap"
+    },
+    {
+      "start": 2.74,
+      "end": 3.08,
+      "text": "three."
+    },
+    {
+      "start": 3.9,
+      "end": 4.1,
+      "text": "This"
+    },
+    {
+      "start": 4.18,
+      "end": 4.72,
+      "text": "walkthrough"
+    },
+    {
+      "start": 4.86,
+      "end": 5.12,
+      "text": "uses"
+    },
+    {
+      "start": 5.2,
+      "end": 5.7,
+      "text": "synthetic"
+    },
+    {
+      "start": 5.76,
+      "end": 6.1,
+      "text": "Project"
+    },
+    {
+      "start": 6.2,
+      "end": 6.48,
+      "text": "Atlas"
+    },
+    {
+      "start": 6.54,
+      "end": 7,
+      "text": "data"
+    },
+    {
+      "start": 7.06,
+      "end": 7.14,
+      "text": "and"
+    },
+    {
+      "start": 7.18,
+      "end": 7.26,
+      "text": "the"
+    },
+    {
+      "start": 7.34,
+      "end": 7.62,
+      "text": "local"
+    },
+    {
+      "start": 7.68,
+      "end": 8.34,
+      "text": "deterministic"
+    },
+    {
+      "start": 8.4,
+      "end": 9,
+      "text": "evaluator."
+    },
+    {
+      "start": 9.52,
+      "end": 9.58,
+      "text": "It"
+    },
+    {
+      "start": 9.6,
+      "end": 9.76,
+      "text": "does"
+    },
+    {
+      "start": 9.8,
+      "end": 9.98,
+      "text": "not"
+    },
+    {
+      "start": 10.06,
+      "end": 10.3,
+      "text": "call"
+    },
+    {
+      "start": 10.36,
+      "end": 10.4,
+      "text": "a"
+    },
+    {
+      "start": 10.46,
+      "end": 10.7,
+      "text": "live"
+    },
+    {
+      "start": 10.76,
+      "end": 11.06,
+      "text": "model."
+    },
+    {
+      "start": 12,
+      "end": 12.12,
+      "text": "In"
+    },
+    {
+      "start": 12.18,
+      "end": 12.64,
+      "text": "Readiness,"
+    },
+    {
+      "start": 13.1,
+      "end": 13.54,
+      "text": "open"
+    },
+    {
+      "start": 13.62,
+      "end": 14.16,
+      "text": "Validated"
+    },
+    {
+      "start": 14.24,
+      "end": 14.62,
+      "text": "Answers"
+    }
+  ]
+}

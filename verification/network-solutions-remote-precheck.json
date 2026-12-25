@@ -1,0 +1,766 @@
+{
+  "verified": [
+    {
+      "path": "README.md",
+      "bytes": 11382,
+      "remote_bytes": 11382
+    },
+    {
+      "path": "RESPONSIVE.md",
+      "bytes": 2480,
+      "remote_bytes": 2480
+    },
+    {
+      "path": "assets/images/icon.png",
+      "bytes": 880,
+      "remote_bytes": 880
+    },
+    {
+      "path": "audit.js",
+      "bytes": 20344,
+      "remote_bytes": 20344
+    },
+    {
+      "path": "benchmark-data.csv",
+      "bytes": 2731,
+      "remote_bytes": 2731
+    },
+    {
+      "path": "benchmark-data.js",
+      "bytes": 14018,
+      "remote_bytes": 14018
+    },
+    {
+      "path": "benchmark-data.json",
+      "bytes": 9505,
+      "remote_bytes": 9505
+    },
+    {
+      "path": "benchmark-summary.json",
+      "bytes": 4057,
+      "remote_bytes": 4057
+    },
+    {
+      "path": "build_benchmark.py",
+      "bytes": 4439,
+      "remote_bytes": 4439
+    },
+    {
+      "path": "demo.js",
+      "bytes": 19738,
+      "remote_bytes": 19738
+    },
+    {
+      "path": "document.js",
+      "bytes": 49592,
+      "remote_bytes": 49592
+    },
+    {
+      "path": "extension.js",
+      "bytes": 12621,
+      "remote_bytes": 12621
+    },
+    {
+      "path": "fonts/IBM.css",
+      "bytes": 792,
+      "remote_bytes": 792
+    },
+    {
+      "path": "fonts/Inter.css",
+      "bytes": 1025,
+      "remote_bytes": 1025
+    },
+    {
+      "path": "fonts/Source.css",
+      "bytes": 699,
+      "remote_bytes": 699
+    },
+    {
+      "path": "fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf",
+      "bytes": 128692,
+      "remote_bytes": 128692
+    },
+    {
+      "path": "fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf",
+      "bytes": 128336,
+      "remote_bytes": 128336
+    },
+    {
+      "path": "fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf",
+      "bytes": 129796,
+      "remote_bytes": 129796
+    },
+    {
+      "path": "fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf",
+      "bytes": 133324,
+      "remote_bytes": 133324
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+      "bytes": 326468,
+      "remote_bytes": 326468
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "bytes": 326048,
+      "remote_bytes": 326048
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "bytes": 325304,
+      "remote_bytes": 325304
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "bytes": 324820,
+      "remote_bytes": 324820
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+      "bytes": 325748,
+      "remote_bytes": 325748
+    },
+    {
+      "path": "fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf",
+      "bytes": 194464,
+      "remote_bytes": 194464
+    },
+    {
+      "path": "fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf",
+      "bytes": 194716,
+      "remote_bytes": 194716
+    },
+    {
+      "path": "fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf",
+      "bytes": 194800,
+      "remote_bytes": 194800
+    },
+    {
+      "path": "guides/index.html",
+      "bytes": 414,
+      "remote_bytes": 414
+    },
+    {
+      "path": "index.html",
+      "bytes": 93147,
+      "remote_bytes": 93147
+    },
+    {
+      "path": "manus-routes.json",
+      "bytes": 429,
+      "remote_bytes": 429
+    },
+    {
+      "path": "matter-cards.js",
+      "bytes": 1723,
+      "remote_bytes": 1723
+    },
+    {
+      "path": "modal-guardrails.js",
+      "bytes": 3881,
+      "remote_bytes": 3881
+    },
+    {
+      "path": "navigation.js",
+      "bytes": 3838,
+      "remote_bytes": 3838
+    },
+    {
+      "path": "pilot.html",
+      "bytes": 14105,
+      "remote_bytes": 14105
+    },
+    {
+      "path": "production.js",
+      "bytes": 34155,
+      "remote_bytes": 34155
+    },
+    {
+      "path": "public/manus-routes.json",
+      "bytes": 429,
+      "remote_bytes": 429
+    },
+    {
+      "path": "public-case-data.js",
+      "bytes": 7218,
+      "remote_bytes": 7218
+    },
+    {
+      "path": "publishing-metadata.json",
+      "bytes": 6545,
+      "remote_bytes": 6545
+    },
+    {
+      "path": "resources/app.js",
+      "bytes": 3004,
+      "remote_bytes": 3004
+    },
+    {
+      "path": "resources/downloads/meridian-private-test-harness.zip",
+      "bytes": 2048345,
+      "remote_bytes": 2048345
+    },
+    {
+      "path": "resources/downloads/meridian-web-deployment.zip",
+      "bytes": 1567780,
+      "remote_bytes": 1567780
+    },
+    {
+      "path": "resources/files/01-core-ux.md",
+      "bytes": 14035,
+      "remote_bytes": 14035
+    },
+    {
+      "path": "resources/files/02-performance-search.md",
+      "bytes": 14768,
+      "remote_bytes": 14768
+    },
+    {
+      "path": "resources/files/03-security-ai.md",
+      "bytes": 13432,
+      "remote_bytes": 13432
+    },
+    {
+      "path": "resources/files/04-integration-versions.md",
+      "bytes": 12882,
+      "remote_bytes": 12882
+    },
+    {
+      "path": "resources/files/05-mobile-admin-migration.md",
+      "bytes": 13323,
+      "remote_bytes": 13323
+    },
+    {
+      "path": "resources/files/06-public-cases.md",
+      "bytes": 23359,
+      "remote_bytes": 23359
+    },
+    {
+      "path": "resources/files/ai-governance.md",
+      "bytes": 5279,
+      "remote_bytes": 5279
+    },
+    {
+      "path": "resources/files/citation-access-specification.md",
+      "bytes": 32246,
+      "remote_bytes": 32246
+    },
+    {
+      "path": "resources/files/competitive-ux.md",
+      "bytes": 57566,
+      "remote_bytes": 57566
+    },
+    {
+      "path": "resources/files/deployment.md",
+      "bytes": 8954,
+      "remote_bytes": 8954
+    },
+    {
+      "path": "resources/files/four-screen-build-notes.md",
+      "bytes": 14799,
+      "remote_bytes": 14799
+    },
+    {
+      "path": "resources/files/imanage-research.md",
+      "bytes": 132388,
+      "remote_bytes": 132388
+    },
+    {
+      "path": "resources/files/instructional-server-setup.md",
+      "bytes": 9540,
+      "remote_bytes": 9540
+    },
+    {
+      "path": "resources/files/instructional-storyboard.md",
+      "bytes": 7381,
+      "remote_bytes": 7381
+    },
+    {
+      "path": "resources/files/marketing-playbook.md",
+      "bytes": 6651,
+      "remote_bytes": 6651
+    },
+    {
+      "path": "resources/files/marketing-production-brief.md",
+      "bytes": 6962,
+      "remote_bytes": 6962
+    },
+    {
+      "path": "resources/files/marketing-script.md",
+      "bytes": 6581,
+      "remote_bytes": 6581
+    },
+    {
+      "path": "resources/files/marketing-storyboard.md",
+      "bytes": 9183,
+      "remote_bytes": 9183
+    },
+    {
+      "path": "resources/files/marketing-video-series.md",
+      "bytes": 8164,
+      "remote_bytes": 8164
+    },
+    {
+      "path": "resources/files/matter-cards.md",
+      "bytes": 5926,
+      "remote_bytes": 5926
+    },
+    {
+      "path": "resources/files/navigation-booklet.md",
+      "bytes": 4431,
+      "remote_bytes": 4431
+    },
+    {
+      "path": "resources/files/private-harness-architecture.md",
+      "bytes": 8583,
+      "remote_bytes": 8583
+    },
+    {
+      "path": "resources/files/private-harness-run.md",
+      "bytes": 7259,
+      "remote_bytes": 7259
+    },
+    {
+      "path": "resources/files/product-overview.md",
+      "bytes": 6704,
+      "remote_bytes": 6704
+    },
+    {
+      "path": "resources/files/read/01-core-ux.html",
+      "bytes": 20335,
+      "remote_bytes": 20335
+    },
+    {
+      "path": "resources/files/read/02-performance-search.html",
+      "bytes": 19361,
+      "remote_bytes": 19361
+    },
+    {
+      "path": "resources/files/read/03-security-ai.html",
+      "bytes": 18283,
+      "remote_bytes": 18283
+    },
+    {
+      "path": "resources/files/read/04-integration-versions.html",
+      "bytes": 18532,
+      "remote_bytes": 18532
+    },
+    {
+      "path": "resources/files/read/05-mobile-admin-migration.html",
+      "bytes": 18603,
+      "remote_bytes": 18603
+    },
+    {
+      "path": "resources/files/read/06-public-cases.html",
+      "bytes": 31895,
+      "remote_bytes": 31895
+    },
+    {
+      "path": "resources/files/read/ai-governance.html",
+      "bytes": 7964,
+      "remote_bytes": 7964
+    },
+    {
+      "path": "resources/files/read/blueprint.html",
+      "bytes": 88630,
+      "remote_bytes": 88630
+    },
+    {
+      "path": "resources/files/read/citation-access-specification.html",
+      "bytes": 40938,
+      "remote_bytes": 40938
+    },
+    {
+      "path": "resources/files/read/competitive-ux.html",
+      "bytes": 69303,
+      "remote_bytes": 69303
+    },
+    {
+      "path": "resources/files/read/deployment.html",
+      "bytes": 12586,
+      "remote_bytes": 12586
+    },
+    {
+      "path": "resources/files/read/four-screen-build-notes.html",
+      "bytes": 18569,
+      "remote_bytes": 18569
+    },
+    {
+      "path": "responsive.js",
+      "bytes": 6154,
+      "remote_bytes": 6154
+    },
+    {
+      "path": "social-preview.png",
+      "bytes": 217797,
+      "remote_bytes": 217797
+    },
+    {
+      "path": "styles-cost.css",
+      "bytes": 25413,
+      "remote_bytes": 25413
+    },
+    {
+      "path": "styles-document.css",
+      "bytes": 27345,
+      "remote_bytes": 27345
+    },
+    {
+      "path": "styles-expansion.css",
+      "bytes": 12309,
+      "remote_bytes": 12309
+    },
+    {
+      "path": "styles-flow.css",
+      "bytes": 15951,
+      "remote_bytes": 15951
+    },
+    {
+      "path": "styles-matter-cards.css",
+      "bytes": 4378,
+      "remote_bytes": 4378
+    },
+    {
+      "path": "styles-production.css",
+      "bytes": 12447,
+      "remote_bytes": 12447
+    },
+    {
+      "path": "styles-responsive.css",
+      "bytes": 13734,
+      "remote_bytes": 13734
+    },
+    {
+      "path": "styles-ux.css",
+      "bytes": 30314,
+      "remote_bytes": 30314
+    }
+  ],
+  "missing": [
+    {
+      "path": "resources/downloads/meridian-legal-community-video-series.zip",
+      "bytes": 32122020,
+      "remote_bytes": 29576848
+    },
+    {
+      "path": "resources/files/blueprint.md",
+      "bytes": 76450,
+      "remote_bytes": 0
+    },
+    {
+      "path": "resources/files/read/imanage-research.html",
+      "bytes": 150585,
+      "remote_bytes": 0
+    },
+    {
+      "path": "resources/files/read/instructional-server-setup.html",
+      "bytes": 13276,
+      "remote_bytes": 0
+    },
+    {
+      "path": "resources/files/read/instructional-storyboard.html",
+      "bytes": 11101,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/read/marketing-playbook.html",
+      "bytes": 9768,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/read/marketing-production-brief.html",
+      "bytes": 9775,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/read/marketing-script.html",
+      "bytes": 9430,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/read/marketing-storyboard.html",
+      "bytes": 12840,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/read/marketing-video-series.html",
+      "bytes": 11686,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/read/matter-cards.html",
+      "bytes": 9107,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/read/navigation-booklet.html",
+      "bytes": 7720,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/read/private-harness-architecture.html",
+      "bytes": 12795,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/read/private-harness-run.html",
+      "bytes": 10590,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/read/product-overview.html",
+      "bytes": 9612,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/read/responsive.html",
+      "bytes": 8151,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/read/start-here.html",
+      "bytes": 9239,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/read/ux-audit.html",
+      "bytes": 15465,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/read/ux-gaps.html",
+      "bytes": 18817,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/read/viewing-guide.html",
+      "bytes": 10938,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/read/webserver-manual.html",
+      "bytes": 13575,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/responsive.md",
+      "bytes": 5330,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/start-here.md",
+      "bytes": 6080,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/ux-audit.md",
+      "bytes": 11959,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/ux-gaps.md",
+      "bytes": 15122,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/viewing-guide.md",
+      "bytes": 7629,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/files/webserver-manual.md",
+      "bytes": 9735,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/index.html",
+      "bytes": 63298,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/blueprint/imanage-product-blueprint.pdf",
+      "bytes": 144873,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/instructional/02-version-and-consent.mp4",
+      "bytes": 2828973,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/instructional/03-validated-answers.mp4",
+      "bytes": 3209764,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/instructional/04-benchmark-uncertainty.mp4",
+      "bytes": 3205498,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/instructional/captions/02-version-and-consent.srt",
+      "bytes": 1938,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/instructional/captions/02-version-and-consent.vtt",
+      "bytes": 1946,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/instructional/captions/03-validated-answers.srt",
+      "bytes": 2022,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/instructional/captions/03-validated-answers.vtt",
+      "bytes": 2030,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/instructional/captions/04-benchmark-uncertainty.srt",
+      "bytes": 2098,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/instructional/captions/04-benchmark-uncertainty.vtt",
+      "bytes": 2106,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/marketing/Meridian-Episode-01-Full.mp4",
+      "bytes": 5107569,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/marketing/Meridian-Episode-01-Social-45s.mp4",
+      "bytes": 3371149,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/marketing/Meridian-Episode-02-Full.mp4",
+      "bytes": 6474063,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/marketing/Meridian-Episode-02-Social-45s.mp4",
+      "bytes": 3241094,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/marketing/Meridian-Episode-03-Full.mp4",
+      "bytes": 5822891,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/marketing/Meridian-Episode-03-Social-45s.mp4",
+      "bytes": 2958260,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-01-social.srt",
+      "bytes": 803,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-01-social.vtt",
+      "bytes": 880,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-01.srt",
+      "bytes": 1059,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-01.vtt",
+      "bytes": 1155,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-02-social.srt",
+      "bytes": 647,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-02-social.vtt",
+      "bytes": 724,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-02.srt",
+      "bytes": 1395,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-02.vtt",
+      "bytes": 1479,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-03-social.srt",
+      "bytes": 659,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-03-social.vtt",
+      "bytes": 736,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-03.srt",
+      "bytes": 1252,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-03.vtt",
+      "bytes": 1345,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/screenshots/ai-controls-desktop.png",
+      "bytes": 359723,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/screenshots/evidence-desktop.png",
+      "bytes": 382596,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/storyboard/episode-01-opening.png",
+      "bytes": 348539,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/storyboard/episode-02-opening.png",
+      "bytes": 366881,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/storyboard/episode-03-opening.png",
+      "bytes": 367386,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/media/storyboard/instructional-contact-sheet.png",
+      "bytes": 500275,
+      "remote_bytes": null
+    },
+    {
+      "path": "resources/styles.css",
+      "bytes": 12982,
+      "remote_bytes": null
+    },
+    {
+      "path": "styles-audit.css",
+      "bytes": 12521,
+      "remote_bytes": 11687
+    },
+    {
+      "path": "styles.css",
+      "bytes": 43522,
+      "remote_bytes": 11603
+    }
+  ]
+}

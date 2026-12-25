@@ -1,0 +1,66 @@
+{
+  "deployed_at_utc": "2026-12-25T11:34:18.797086+00:00",
+  "destination": "https://semajhtims.com/meridian/",
+  "release_files": 152,
+  "upload_method": "Host-compatible LFTP mirror, resumable and size-aware; no remote deletions",
+  "upload_complete": true,
+  "last_transfer_exit_code": 0,
+  "last_transfer_log": "verification/ns-missing-transfer.log",
+  "earlier_remote_size_verified_files": 87,
+  "large_package_remote_bytes": 32122020,
+  "large_package_expected_bytes": 32122020,
+  "ftp_post_transfer_sizes": "Not completed: verifier omitted TYPE I before SIZE; temporary credentials were removed immediately after upload.",
+  "public_http_verified": true,
+  "public_http_detail": "Confirmed via direct HTTP hash checks from this sandbox and independent public-page fetch. Earlier HTTP 465 was transient. All four core pages match the exported release byte-for-byte.",
+  "public_root_status": 200,
+  "public_resources_status": 200,
+  "public_guides_status": 200,
+  "legacy_redirect": "Verified JavaScript compatibility fallback at /guides/; a real Chromium browser lands on /resources/ and renders the latest library. HTTP 301 rules exist in the export, but the live host did not return 301, so permanent server redirects are not claimed.",
+  "credentials_removed": true,
+  "temporary_credentials_present": false,
+  "credentials_paths": [
+    "/tmp/.meridian-ns-credentials",
+    "/tmp/.meridian-ns-netrc"
+  ],
+  "local_verified": {
+    "audit": "40/40",
+    "navigation": "390/390",
+    "expansion": "58/58",
+    "resources": "173/173"
+  },
+  "package_sha256": "ca829a145dd59c185d238da47a9dc0fc494221e32edb5deb1d0aa26fabd8fbd2",
+  "scope": "Only /semajhtims.com/meridian/; existing unrelated site content retained. Synthetic prototype, no live legal connectors or model calls.",
+  "checked_at_utc": "2026-12-25T17:34:46.644776+00:00",
+  "public_hashes_verified": true,
+  "public_hashes": {
+    "index.html": "b0b9fb21b7b891c47b42755d18939df31953c15e7503c54b9dff1feaa7aca6ec",
+    "pilot.html": "173c7cbe4849999bbe956794d8ffbebce1959d67842bce459635c82a58391199",
+    "resources/index.html": "d388148ab17fcb1ddac3e8f6d6a634f677b9b433ad88b1cdb71ca909d1175941",
+    "resources/files/read/deployment.html": "bfc8cd7aefe0bd81a0bea7a1079ce62a23286d4ca87057e9a2caa899254e88f0"
+  },
+  "public_missing_routes_404_verified": true,
+  "canonical_video": {
+    "status": 206,
+    "mime": "video/mp4",
+    "range": "bytes 0-1023/2828973",
+    "access_denied": false
+  },
+  "known_limitation": "Legacy deep media/reader URLs remain available from the earlier upload. Root /guides/ navigates to the current library. No server-level 301 is claimed.",
+  "public_runtime_files_total": 150,
+  "public_runtime_files_verified": 150,
+  "public_overall_files_verified": 150,
+  "public_total_files_checked": 152,
+  "all_runtime_assets_match": true,
+  "ancillary_exceptions": [
+    {
+      "path": "styles.css",
+      "status": 200,
+      "used_by_current_pages": false
+    },
+    {
+      "path": "build_benchmark.py",
+      "status": 500,
+      "used_by_public_pages": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[main 3fd0377] Upload refreshed guide materials to Network Solutions
+ 7 files changed, 1814 insertions(+)
+ create mode 100644 verification/network-solutions-guides-comparison.json
+ create mode 100644 verification/network-solutions-guides-full-regression.log
+ create mode 100644 verification/network-solutions-guides-http-limited-verification.log
+ create mode 100644 verification/network-solutions-guides-release-upload-receipt.json
+ create mode 100644 verification/network-solutions-guides-upload-files.json
+ create mode 100644 verification/network-solutions-guides-upload.log
+ create mode 100644 verify_ns_guides.py

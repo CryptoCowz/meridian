@@ -1,12 +1,12 @@
 {
-  "total_checks": 165,
-  "passed": 165,
+  "total_checks": 173,
+  "passed": 173,
   "failed": 0,
   "checks": [
     {
       "name": "resource export file responds with verified identity: app.js",
       "passed": true,
-      "detail": "200 2716"
+      "detail": "200 3004"
     },
     {
       "name": "resource export file responds with verified identity: downloads/meridian-legal-community-video-series.zip",
@@ -26,322 +26,322 @@
     {
       "name": "resource export file responds with verified identity: files/01-core-ux.md",
       "passed": true,
-      "detail": "200 11445"
+      "detail": "200 14035"
     },
     {
       "name": "resource export file responds with verified identity: files/02-performance-search.md",
       "passed": true,
-      "detail": "200 12139"
+      "detail": "200 14768"
     },
     {
       "name": "resource export file responds with verified identity: files/03-security-ai.md",
       "passed": true,
-      "detail": "200 10778"
+      "detail": "200 13432"
     },
     {
       "name": "resource export file responds with verified identity: files/04-integration-versions.md",
       "passed": true,
-      "detail": "200 10159"
+      "detail": "200 12882"
     },
     {
       "name": "resource export file responds with verified identity: files/05-mobile-admin-migration.md",
       "passed": true,
-      "detail": "200 10680"
+      "detail": "200 13323"
     },
     {
       "name": "resource export file responds with verified identity: files/06-public-cases.md",
       "passed": true,
-      "detail": "200 20710"
+      "detail": "200 23359"
     },
     {
       "name": "resource export file responds with verified identity: files/ai-governance.md",
       "passed": true,
-      "detail": "200 2675"
+      "detail": "200 5279"
     },
     {
       "name": "resource export file responds with verified identity: files/blueprint.md",
       "passed": true,
-      "detail": "200 73723"
+      "detail": "200 76450"
     },
     {
       "name": "resource export file responds with verified identity: files/citation-access-specification.md",
       "passed": true,
-      "detail": "200 29434"
+      "detail": "200 32246"
     },
     {
       "name": "resource export file responds with verified identity: files/competitive-ux.md",
       "passed": true,
-      "detail": "200 54694"
+      "detail": "200 57566"
     },
     {
       "name": "resource export file responds with verified identity: files/deployment.md",
       "passed": true,
-      "detail": "200 6227"
+      "detail": "200 8954"
     },
     {
       "name": "resource export file responds with verified identity: files/four-screen-build-notes.md",
       "passed": true,
-      "detail": "200 11850"
+      "detail": "200 14799"
     },
     {
       "name": "resource export file responds with verified identity: files/imanage-research.md",
       "passed": true,
-      "detail": "200 129517"
+      "detail": "200 132388"
     },
     {
       "name": "resource export file responds with verified identity: files/instructional-server-setup.md",
       "passed": true,
-      "detail": "200 6838"
+      "detail": "200 9540"
     },
     {
       "name": "resource export file responds with verified identity: files/instructional-storyboard.md",
       "passed": true,
-      "detail": "200 4770"
+      "detail": "200 7381"
     },
     {
       "name": "resource export file responds with verified identity: files/marketing-playbook.md",
       "passed": true,
-      "detail": "200 3882"
+      "detail": "200 6651"
     },
     {
       "name": "resource export file responds with verified identity: files/marketing-production-brief.md",
       "passed": true,
-      "detail": "200 3694"
+      "detail": "200 6962"
     },
     {
       "name": "resource export file responds with verified identity: files/marketing-script.md",
       "passed": true,
-      "detail": "200 3941"
+      "detail": "200 6581"
     },
     {
       "name": "resource export file responds with verified identity: files/marketing-storyboard.md",
       "passed": true,
-      "detail": "200 6325"
+      "detail": "200 9183"
     },
     {
       "name": "resource export file responds with verified identity: files/marketing-video-series.md",
       "passed": true,
-      "detail": "200 5485"
+      "detail": "200 8164"
     },
     {
       "name": "resource export file responds with verified identity: files/matter-cards.md",
       "passed": true,
-      "detail": "200 3413"
+      "detail": "200 5926"
     },
     {
       "name": "resource export file responds with verified identity: files/navigation-booklet.md",
       "passed": true,
-      "detail": "200 14180"
+      "detail": "200 4431"
     },
     {
       "name": "resource export file responds with verified identity: files/private-harness-architecture.md",
       "passed": true,
-      "detail": "200 6005"
+      "detail": "200 8583"
     },
     {
       "name": "resource export file responds with verified identity: files/private-harness-run.md",
       "passed": true,
-      "detail": "200 4679"
+      "detail": "200 7259"
     },
     {
       "name": "resource export file responds with verified identity: files/product-overview.md",
       "passed": true,
-      "detail": "200 4035"
+      "detail": "200 6704"
     },
     {
       "name": "resource export file responds with verified identity: files/read/01-core-ux.html",
       "passed": true,
-      "detail": "200 17071"
+      "detail": "200 20335"
     },
     {
       "name": "resource export file responds with verified identity: files/read/02-performance-search.html",
       "passed": true,
-      "detail": "200 16047"
+      "detail": "200 19361"
     },
     {
       "name": "resource export file responds with verified identity: files/read/03-security-ai.html",
       "passed": true,
-      "detail": "200 14943"
+      "detail": "200 18283"
     },
     {
       "name": "resource export file responds with verified identity: files/read/04-integration-versions.html",
       "passed": true,
-      "detail": "200 15119"
+      "detail": "200 18532"
     },
     {
       "name": "resource export file responds with verified identity: files/read/05-mobile-admin-migration.html",
       "passed": true,
-      "detail": "200 15268"
+      "detail": "200 18603"
     },
     {
       "name": "resource export file responds with verified identity: files/read/06-public-cases.html",
       "passed": true,
-      "detail": "200 28559"
+      "detail": "200 31895"
     },
     {
       "name": "resource export file responds with verified identity: files/read/ai-governance.html",
       "passed": true,
-      "detail": "200 4672"
+      "detail": "200 7964"
     },
     {
       "name": "resource export file responds with verified identity: files/read/blueprint.html",
       "passed": true,
-      "detail": "200 85190"
+      "detail": "200 88630"
     },
     {
       "name": "resource export file responds with verified identity: files/read/citation-access-specification.html",
       "passed": true,
-      "detail": "200 37432"
+      "detail": "200 40938"
     },
     {
       "name": "resource export file responds with verified identity: files/read/competitive-ux.html",
       "passed": true,
-      "detail": "200 65712"
+      "detail": "200 69303"
     },
     {
       "name": "resource export file responds with verified identity: files/read/deployment.html",
       "passed": true,
-      "detail": "200 9057"
+      "detail": "200 12586"
     },
     {
       "name": "resource export file responds with verified identity: files/read/four-screen-build-notes.html",
       "passed": true,
-      "detail": "200 14810"
+      "detail": "200 18569"
     },
     {
       "name": "resource export file responds with verified identity: files/read/imanage-research.html",
       "passed": true,
-      "detail": "200 147006"
+      "detail": "200 150585"
     },
     {
       "name": "resource export file responds with verified identity: files/read/instructional-server-setup.html",
       "passed": true,
-      "detail": "200 9801"
+      "detail": "200 13276"
     },
     {
       "name": "resource export file responds with verified identity: files/read/instructional-storyboard.html",
       "passed": true,
-      "detail": "200 7808"
+      "detail": "200 11101"
     },
     {
       "name": "resource export file responds with verified identity: files/read/marketing-playbook.html",
       "passed": true,
-      "detail": "200 6283"
+      "detail": "200 9768"
     },
     {
       "name": "resource export file responds with verified identity: files/read/marketing-production-brief.html",
       "passed": true,
-      "detail": "200 5759"
+      "detail": "200 9775"
     },
     {
       "name": "resource export file responds with verified identity: files/read/marketing-script.html",
       "passed": true,
-      "detail": "200 6096"
+      "detail": "200 9430"
     },
     {
       "name": "resource export file responds with verified identity: files/read/marketing-storyboard.html",
       "passed": true,
-      "detail": "200 9230"
+      "detail": "200 12840"
     },
     {
       "name": "resource export file responds with verified identity: files/read/marketing-video-series.html",
       "passed": true,
-      "detail": "200 8307"
+      "detail": "200 11686"
     },
     {
       "name": "resource export file responds with verified identity: files/read/matter-cards.html",
       "passed": true,
-      "detail": "200 5900"
+      "detail": "200 9107"
     },
     {
       "name": "resource export file responds with verified identity: files/read/navigation-booklet.html",
       "passed": true,
-      "detail": "200 18749"
+      "detail": "200 7720"
     },
     {
       "name": "resource export file responds with verified identity: files/read/private-harness-architecture.html",
       "passed": true,
-      "detail": "200 9540"
+      "detail": "200 12795"
     },
     {
       "name": "resource export file responds with verified identity: files/read/private-harness-run.html",
       "passed": true,
-      "detail": "200 7294"
+      "detail": "200 10590"
     },
     {
       "name": "resource export file responds with verified identity: files/read/product-overview.html",
       "passed": true,
-      "detail": "200 6236"
+      "detail": "200 9612"
     },
     {
       "name": "resource export file responds with verified identity: files/read/responsive.html",
       "passed": true,
-      "detail": "200 4562"
+      "detail": "200 8151"
     },
     {
       "name": "resource export file responds with verified identity: files/read/start-here.html",
       "passed": true,
-      "detail": "200 5617"
+      "detail": "200 9239"
     },
     {
       "name": "resource export file responds with verified identity: files/read/ux-audit.html",
       "passed": true,
-      "detail": "200 11164"
+      "detail": "200 15465"
     },
     {
       "name": "resource export file responds with verified identity: files/read/ux-gaps.html",
       "passed": true,
-      "detail": "200 15365"
+      "detail": "200 18817"
     },
     {
       "name": "resource export file responds with verified identity: files/read/viewing-guide.html",
       "passed": true,
-      "detail": "200 7485"
+      "detail": "200 10938"
     },
     {
       "name": "resource export file responds with verified identity: files/read/webserver-manual.html",
       "passed": true,
-      "detail": "200 9859"
+      "detail": "200 13575"
     },
     {
       "name": "resource export file responds with verified identity: files/responsive.md",
       "passed": true,
-      "detail": "200 2480"
+      "detail": "200 5330"
     },
     {
       "name": "resource export file responds with verified identity: files/start-here.md",
       "passed": true,
-      "detail": "200 3166"
+      "detail": "200 6080"
     },
     {
       "name": "resource export file responds with verified identity: files/ux-audit.md",
       "passed": true,
-      "detail": "200 8418"
+      "detail": "200 11959"
     },
     {
       "name": "resource export file responds with verified identity: files/ux-gaps.md",
       "passed": true,
-      "detail": "200 12366"
+      "detail": "200 15122"
     },
     {
       "name": "resource export file responds with verified identity: files/viewing-guide.md",
       "passed": true,
-      "detail": "200 4883"
+      "detail": "200 7629"
     },
     {
       "name": "resource export file responds with verified identity: files/webserver-manual.md",
       "passed": true,
-      "detail": "200 6838"
+      "detail": "200 9735"
     },
     {
       "name": "resource export file responds with verified identity: index.html",
       "passed": true,
-      "detail": "200 56991"
+      "detail": "200 63298"
     },
     {
       "name": "resource export file responds with verified identity: media/blueprint/imanage-product-blueprint.pdf",
       "passed": true,
-      "detail": "200 2875398"
+      "detail": "200 144873"
     },
     {
       "name": "resource export file responds with verified identity: media/instructional/02-version-and-consent.mp4",
@@ -511,7 +511,7 @@
     {
       "name": "resource export file responds with verified identity: styles.css",
       "passed": true,
-      "detail": "200 11031"
+      "detail": "200 12982"
     },
     {
       "name": "missing hub path returns 404: missing-resource",
@@ -529,9 +529,19 @@
       "detail": "404"
     },
     {
-      "name": "route manifest declares prototype, portable hub and buyer brief",
+      "name": "route manifest keeps the demo first, then library, compatibility path and buyer brief",
       "passed": true,
       "detail": ""
+    },
+    {
+      "name": "legacy library path preserves a permanent redirect to resources",
+      "passed": true,
+      "detail": "301"
+    },
+    {
+      "name": "legacy guide media and reader URLs map to the same resource subtree",
+      "passed": true,
+      "detail": "/resources/media/lesson-02-walkthrough.mp4"
     },
     {
       "name": "resource hub returns 200",
@@ -554,7 +564,37 @@
       "detail": ""
     },
     {
-      "name": "all six major sections render",
+      "name": "all five major sections render",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "historical guides start collapsed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "historical records are retained out of the primary card grid",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "each historical guide explains its dated status exactly once",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "archive toggles open all retained historical records on request",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "the hub has one compact simulation boundary",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "search opens the matching historical archives",
       "passed": true,
       "detail": ""
     },
@@ -826,10 +866,10 @@
     {
       "name": "no failed non-media runtime requests occur",
       "passed": true,
-      "detail": "['http://127.0.0.1:3002/guides/media/instructional/02-version-and-consent.mp4', 'http://127.0.0.1:3002/guides/media/instructional/03-validated-answers.mp4', 'http://127.0.0.1:3002/guides/media/instructional/04-benchmark-uncertainty.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-01-Full.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-01-Social-45s.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-02-Full.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-02-Social-45s.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-03-Full.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-03-Social-45s.mp4', 'http://127.0.0.1:3002/guides/media/instructional/04-benchmark-uncertainty.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-02-Full.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-01-Social-45s.mp4', 'http://127.0.0.1:3002/guides/media/instructional/03-validated-answers.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-01-Full.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-02-Social-45s.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-03-Full.mp4', 'http://127.0.0.1:3002/guides/media/instructional/02-version-and-consent.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-03-Social-45s.mp4']"
+      "detail": "['http://127.0.0.1:3003/resources/media/instructional/02-version-and-consent.mp4', 'http://127.0.0.1:3003/resources/media/instructional/03-validated-answers.mp4', 'http://127.0.0.1:3003/resources/media/instructional/04-benchmark-uncertainty.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-01-Full.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-01-Social-45s.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-02-Full.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-02-Social-45s.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-03-Full.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-03-Social-45s.mp4', 'http://127.0.0.1:3003/resources/media/instructional/02-version-and-consent.mp4', 'http://127.0.0.1:3003/resources/media/instructional/04-benchmark-uncertainty.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-01-Social-45s.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-02-Full.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-02-Social-45s.mp4', 'http://127.0.0.1:3003/resources/media/instructional/03-validated-answers.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-01-Full.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-03-Full.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-03-Social-45s.mp4']"
     }
   ],
-  "base_url": "http://127.0.0.1:3002",
+  "base_url": "http://127.0.0.1:3003",
   "environment": "Local Chromium + loopback strict static HTTP; not hosted verification",
   "hosted_verified": false
 }

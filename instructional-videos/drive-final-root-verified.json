@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "id": "1lsE48Lshps7h4E4ku4ht5SQNISVnNPUA",
+      "md5Checksum": "5e8dc74aa6e2bfb4ddd988acbb87b91a",
+      "mimeType": "text/markdown",
+      "name": "FINAL_STATUS.md",
+      "parents": [
+        "1e2XIeLNxqAVyyhoWKL9XRaegzhR158_F"
+      ],
+      "size": "2648",
+      "webViewLink": "https://docs.google.com/document/d/1lsE48Lshps7h4E4ku4ht5SQNISVnNPUA/edit?usp=drivesdk&ouid=100262603452305035726&rtpof=true&sd=true"
+    },
+    {
+      "id": "1EAlQWrgjNqtOi6vOpFT0w-y3Cq-vFsRG",
+      "mimeType": "application/vnd.google-apps.folder",
+      "name": "Production Sources",
+      "parents": [
+        "1e2XIeLNxqAVyyhoWKL9XRaegzhR158_F"
+      ],
+      "webViewLink": "https://drive.google.com/drive/folders/1EAlQWrgjNqtOi6vOpFT0w-y3Cq-vFsRG"
+    },
+    {
+      "id": "18xYQxUfcrwtie8MlZRMZVqk--ZtmAHTP",
+      "mimeType": "application/vnd.google-apps.folder",
+      "name": "QA",
+      "parents": [
+        "1e2XIeLNxqAVyyhoWKL9XRaegzhR158_F"
+      ],
+      "webViewLink": "https://drive.google.com/drive/folders/18xYQxUfcrwtie8MlZRMZVqk--ZtmAHTP"
+    },
+    {
+      "id": "1INLbqmAnqxoud_QVmjoREZIvob_j7PZr",
+      "mimeType": "application/vnd.google-apps.folder",
+      "name": "Guides",
+      "parents": [
+        "1e2XIeLNxqAVyyhoWKL9XRaegzhR158_F"
+      ],
+      "webViewLink": "https://drive.google.com/drive/folders/1INLbqmAnqxoud_QVmjoREZIvob_j7PZr"
+    },
+    {
+      "id": "19TgwFPKvbEuCL9vo1GUHyHx4mHQjuRqQ",
+      "mimeType": "application/vnd.google-apps.folder",
+      "name": "Captions",
+      "parents": [
+        "1e2XIeLNxqAVyyhoWKL9XRaegzhR158_F"
+      ],
+      "webViewLink": "https://drive.google.com/drive/folders/19TgwFPKvbEuCL9vo1GUHyHx4mHQjuRqQ"
+    },
+    {
+      "id": "1XgSDQsisjcDUieUXYD1Eop7Bh1lf72ha",
+      "mimeType": "application/vnd.google-apps.folder",
+      "name": "Videos",
+      "parents": [
+        "1e2XIeLNxqAVyyhoWKL9XRaegzhR158_F"
+      ],
+      "webViewLink": "https://drive.google.com/drive/folders/1XgSDQsisjcDUieUXYD1Eop7Bh1lf72ha"
+    }
+  ]
+}

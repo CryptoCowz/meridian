@@ -9,5 +9,9 @@
   AddCharset UTF-8 .vtt .srt .md
 </IfModule>
 
+# Primary library lives at /resources/; preserve old video, reader and download URLs.
+RedirectMatch 301 ^/meridian/guides/?$ /meridian/resources/
+RedirectMatch 301 ^/meridian/guides/(.+)$ /meridian/resources/$1
+
 DirectoryIndex index.html
 Options -Indexes

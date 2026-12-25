@@ -12,3 +12,12 @@
   body.rail-collapsed .flow-shell .flow-screen .topbar{grid-column:auto!important;grid-row:auto!important}
   .main #screen-command .command-grid{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Compact single simulation boundary. */
+.workspace-trust{flex-wrap:nowrap;gap:14px;min-height:38px;padding:8px 24px}
+.workspace-trust strong{font-size:10px;letter-spacing:.04em}.workspace-trust a{white-space:nowrap}
+@media(max-width:760px){.workspace-trust{flex-wrap:wrap;gap:4px 12px}.workspace-trust>strong{flex:1;font-size:9px}.workspace-trust>span:not(.trust-symbol){flex-basis:100
+/* Compact single simulation boundary. */
+.workspace-trust{flex-wrap:nowrap;gap:14px;min-height:38px;padding:8px 24px}
+.workspace-trust strong{font-size:10px;letter-spacing:.04em}.workspace-trust a{white-space:nowrap}
+@media(max-width:760px){.workspace-trust{flex-wrap:wrap;gap:4px 12px}.workspace-trust>strong{flex:1;font-size:9px}.workspace-trust>span:not(.trust-symbol){flex-basis:100%;padding-left:16px}.workspace-trust a{margin-left:16px}}

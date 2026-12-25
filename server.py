@@ -22,8 +22,35 @@ class PrototypeHandler(SimpleHTTPRequestHandler):
             self.respond_json({'ok': True, 'mode': 'local-prototype', 'production': False})
         elif route == '/manus-routes.json':
             self.respond_json(json.loads((ROOT / 'public/manus-routes.json').read_text()))
+        elif route in ('/guides', '/guides/'):
+            self.send_response(301)
+            self.send_header('Location', '/resources/' + (self.path.split('?', 1)[1] if '?' in self.path else ''))
+            self.end_headers()
+        elif route.startswith('/resources/'):
+            self.path = self.path.replace('/resources/', '/dist/resources/', 1)
+            super().do_GET()
+        elif route == '/resources':
+            self.send_response(301)
+            self.send_header('Location', '/resources/')
+            self.end_headers()
         else:
             super().do_GET()
+
+    def do_HEAD(self):
+        route = self.path.split('?', 1)[0]
+        if route == '/resources':
+            self.send_response(301)
+            self.send_header('Location', '/resources/')
+            self.end_headers()
+        else:
+            if route in ('/guides', '/guides/'):
+                self.send_response(301)
+                self.send_header('Location', '/resources/')
+                self.end_headers()
+                return
+            if route.startswith('/resources/'):
+                self.path = self.path.replace('/resources/', '/dist/resources/', 1)
+            super().do_HEAD()
 
     def respond_json(self, payload):
         data = (json.dumps(payload) + '\n').encode('utf-8')

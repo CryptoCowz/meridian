@@ -1,0 +1,138 @@
+{
+  "audited_at_utc": "2026-12-18T04:57:17.330608+00:00",
+  "package": "meridian-website-complete.zip",
+  "host_deployment_checked": false,
+  "local_http_checked": true,
+  "videos": [
+    {
+      "name": "02-version-and-consent.mp4",
+      "bytes": 2828973,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "High",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "30/1"
+        },
+        {
+          "codec_name": "aac",
+          "profile": "LC",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "moov_before_mdat": true
+    },
+    {
+      "name": "03-validated-answers.mp4",
+      "bytes": 3209764,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "High",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "30/1"
+        },
+        {
+          "codec_name": "aac",
+          "profile": "LC",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "moov_before_mdat": true
+    },
+    {
+      "name": "04-benchmark-uncertainty.mp4",
+      "bytes": 3205498,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "High",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "30/1"
+        },
+        {
+          "codec_name": "aac",
+          "profile": "LC",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "moov_before_mdat": true
+    }
+  ],
+  "checks": [
+    "MP4 exists and audio/video streams decode",
+    "H.264 High yuv420p, AAC LC, 1920x1080,30fps",
+    "MP4 moov before mdat for faststart",
+    "native HTML caption tracks removed; burned-in subtitles retained",
+    "SRT/VTT editable downloads retained",
+    "VTT valid UTF-8, WEBVTT header",
+    "HTTP 200 full byte matches, video/mp4 MIME and real 404",
+    "Range request returns206 with1024 bytes",
+    "VTT response uses text/vtt MIME"
+  ],
+  "configuration_change": "Removed three duplicate default native VTT tracks. No video or audio bytes changed. Clarified Apache/Nginx MIME inheritance and UTF-8 handling in server setup guide.",
+  "recommended_headers": {
+    "video": {
+      "status": 200,
+      "Content-Type": "video/mp4",
+      "Accept-Ranges": "bytes",
+      "Range_GET": "bytes=0-1023 \u2192206; Content-Range bytes 0-1023/<size>; Content-Length1024",
+      "Content-Encoding": "Do not recompress already-compressed MP4",
+      "HTTPS": "Required",
+      "Same_origin_CORS": "Not required for same-origin playback"
+    },
+    "captions": {
+      "status": 200,
+      "Content-Type": "text/vtt",
+      "encoding": "UTF-8",
+      "Content-Encoding": "Normal small-text compression allowed; if compressed set Content-Encoding correctly"
+    },
+    "cache": {
+      "index_and_manifests": "no-cache or short max-age",
+      "captions": "short max-age; avoid stale versions",
+      "media": "long max-age only with versioned URLs; avoid immutable when replacing same filename"
+    },
+    "routing": {
+      "missing_paths": "404, never SPA fallback to index.html",
+      "methods": "GET and HEAD only for static site"
+    },
+    "host_test": "curl -I https://YOUR_DOMAIN/instructional-videos/Videos/02-version-and-consent.mp4 and curl -I https://YOUR_DOMAIN/instructional-videos/Captions/02-version-and-consent.vtt, then a GET with Range header; play all three videos in the target browser"
+  },
+  "limitations": "Local deterministic HTTP resource checks and earlier media-decode/playback verification passed. Actual webserver configuration, mobile/Safari, CDN and domain-specific headers remain unverified."
+}

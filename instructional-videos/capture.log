@@ -1,0 +1,22 @@
+v2/v2-01-conflicts.png checks=0
+v2/v2-02-alignment.png checks=0
+v2/v2-03-stage.png checks=0
+v2/v2-04-aligned.png checks=0
+v2/v2-05-approved.png checks=0
+v2/v2-06-confirm.png checks=0
+v2/v2-07-reset.png checks=0
+v2/v2-08-verified.png checks=1
+v3/v3-01-questions.png checks=1
+v3/v3-02-supported.png checks=1
+v3/v3-03-citation.png checks=1
+v3/v3-04-missing.png checks=1
+v3/v3-05-unknown.png checks=1
+v3/v3-06-client.png checks=1
+v3/v3-07-verified.png checks=2
+v4/v4-01-cohort.png checks=2
+v4/v4-02-results.png checks=2
+v4/v4-03-audit.png checks=2
+v4/v4-04-changed.png checks=2
+v4/v4-05-returned.png checks=2
+v4/v4-06-verified.png checks=3
+Captured 21 real UI states with no JavaScript errors.

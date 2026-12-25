@@ -1,0 +1,1392 @@
+{
+  "checked_at_utc": "2026-12-25T17:39:49.235673+00:00",
+  "started_at_utc": "2026-12-25T17:35:52.970660+00:00",
+  "base_url": "https://semajhtims.com/meridian/",
+  "total_files": 152,
+  "passed_files": 150,
+  "failed_files": 2,
+  "all_release_bytes_verified": false,
+  "method": "Public HTTPS GET for every exported file; exact byte count and SHA-256 comparison; cache-busted read-only requests",
+  "files": [
+    {
+      "path": "README.md",
+      "status": 200,
+      "bytes": 11382,
+      "expected_bytes": 11382,
+      "sha256": "eaae40ec6ca6929b12e643fd18c8373fd410574f5089e8a3ffaf331935737077",
+      "expected_sha256": "eaae40ec6ca6929b12e643fd18c8373fd410574f5089e8a3ffaf331935737077",
+      "passed": true
+    },
+    {
+      "path": "RESPONSIVE.md",
+      "status": 200,
+      "bytes": 2480,
+      "expected_bytes": 2480,
+      "sha256": "6eb4f188cc687e8b58e6f7ca846a0cdac513c65e30c4239573f8d1f4bee41afa",
+      "expected_sha256": "6eb4f188cc687e8b58e6f7ca846a0cdac513c65e30c4239573f8d1f4bee41afa",
+      "passed": true
+    },
+    {
+      "path": "assets/images/icon.png",
+      "status": 200,
+      "bytes": 880,
+      "expected_bytes": 880,
+      "sha256": "0edb779f6ca51d820ef284bdcb5377df2f2f3b29917c7cc6a287a1920110ca4b",
+      "expected_sha256": "0edb779f6ca51d820ef284bdcb5377df2f2f3b29917c7cc6a287a1920110ca4b",
+      "passed": true
+    },
+    {
+      "path": "audit.js",
+      "status": 200,
+      "bytes": 20344,
+      "expected_bytes": 20344,
+      "sha256": "1cc1e57fbce22057b93f8a4d220df1ca72251530952eac144768cb88f22bb209",
+      "expected_sha256": "1cc1e57fbce22057b93f8a4d220df1ca72251530952eac144768cb88f22bb209",
+      "passed": true
+    },
+    {
+      "path": "benchmark-data.csv",
+      "status": 200,
+      "bytes": 2731,
+      "expected_bytes": 2731,
+      "sha256": "a49d5f4cc0639c06f743fd1fe38d2d0c1ff30b5249140fba6912c715f91c0609",
+      "expected_sha256": "a49d5f4cc0639c06f743fd1fe38d2d0c1ff30b5249140fba6912c715f91c0609",
+      "passed": true
+    },
+    {
+      "path": "benchmark-data.js",
+      "status": 200,
+      "bytes": 14018,
+      "expected_bytes": 14018,
+      "sha256": "52bcd6f2268da76283ac4a126c5638a52768d1264a8adfeda842dedef60eacb7",
+      "expected_sha256": "52bcd6f2268da76283ac4a126c5638a52768d1264a8adfeda842dedef60eacb7",
+      "passed": true
+    },
+    {
+      "path": "benchmark-data.json",
+      "status": 200,
+      "bytes": 9505,
+      "expected_bytes": 9505,
+      "sha256": "b58e09e4219551d0a2addd22d62885c0162a113136b83f76452abbe71118cd20",
+      "expected_sha256": "b58e09e4219551d0a2addd22d62885c0162a113136b83f76452abbe71118cd20",
+      "passed": true
+    },
+    {
+      "path": "benchmark-summary.json",
+      "status": 200,
+      "bytes": 4057,
+      "expected_bytes": 4057,
+      "sha256": "6229797a965bdfd88f73313cfa48b3bdcd8334c357fa543dac63b5535602e365",
+      "expected_sha256": "6229797a965bdfd88f73313cfa48b3bdcd8334c357fa543dac63b5535602e365",
+      "passed": true
+    },
+    {
+      "path": "build_benchmark.py",
+      "status": 500,
+      "error": "HTTP blocking response",
+      "passed": false
+    },
+    {
+      "path": "demo.js",
+      "status": 200,
+      "bytes": 19738,
+      "expected_bytes": 19738,
+      "sha256": "3ff38f5d9e8b8d6d19e2c3e54d006a852eea7b253f69e51de9829528dadcd9e5",
+      "expected_sha256": "3ff38f5d9e8b8d6d19e2c3e54d006a852eea7b253f69e51de9829528dadcd9e5",
+      "passed": true
+    },
+    {
+      "path": "document.js",
+      "status": 200,
+      "bytes": 49592,
+      "expected_bytes": 49592,
+      "sha256": "746a40a34d5d1dafc5ea389c8a8711e29cc418c682a34d8f23bff031e2323e26",
+      "expected_sha256": "746a40a34d5d1dafc5ea389c8a8711e29cc418c682a34d8f23bff031e2323e26",
+      "passed": true
+    },
+    {
+      "path": "extension.js",
+      "status": 200,
+      "bytes": 12621,
+      "expected_bytes": 12621,
+      "sha256": "4024071af2f8ad75d698a29765b4b02ab3ef4230783f55c6d81485777368328c",
+      "expected_sha256": "4024071af2f8ad75d698a29765b4b02ab3ef4230783f55c6d81485777368328c",
+      "passed": true
+    },
+    {
+      "path": "fonts/IBM.css",
+      "status": 200,
+      "bytes": 792,
+      "expected_bytes": 792,
+      "sha256": "c4cd3acff108a7cb16e09ff3715df1707517c79999fc178c103baa01abe0d950",
+      "expected_sha256": "c4cd3acff108a7cb16e09ff3715df1707517c79999fc178c103baa01abe0d950",
+      "passed": true
+    },
+    {
+      "path": "fonts/Inter.css",
+      "status": 200,
+      "bytes": 1025,
+      "expected_bytes": 1025,
+      "sha256": "5c9f536ab567b0eb88e3a49c1b47227d5a1a0b93dd0b3106d69aa6c88ba666ef",
+      "expected_sha256": "5c9f536ab567b0eb88e3a49c1b47227d5a1a0b93dd0b3106d69aa6c88ba666ef",
+      "passed": true
+    },
+    {
+      "path": "fonts/Source.css",
+      "status": 200,
+      "bytes": 699,
+      "expected_bytes": 699,
+      "sha256": "bd0172bcc6b98d7b58bfc39fa384736ae1742c943a400ab77bbeea882eb30904",
+      "expected_sha256": "bd0172bcc6b98d7b58bfc39fa384736ae1742c943a400ab77bbeea882eb30904",
+      "passed": true
+    },
+    {
+      "path": "fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf",
+      "status": 200,
+      "bytes": 128692,
+      "expected_bytes": 128692,
+      "sha256": "5cbc4288c3489acb668caf9bb59fcab8767f961575ad74c1366c40bc43a8cde3",
+      "expected_sha256": "5cbc4288c3489acb668caf9bb59fcab8767f961575ad74c1366c40bc43a8cde3",
+      "passed": true
+    },
+    {
+      "path": "fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf",
+      "status": 200,
+      "bytes": 128336,
+      "expected_bytes": 128336,
+      "sha256": "a1cf6ef8bf7b24aa7f08c8ed6c8ec8779b0286dc5b2cf384695e8e79a9ea56e8",
+      "expected_sha256": "a1cf6ef8bf7b24aa7f08c8ed6c8ec8779b0286dc5b2cf384695e8e79a9ea56e8",
+      "passed": true
+    },
+    {
+      "path": "fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf",
+      "status": 200,
+      "bytes": 129796,
+      "expected_bytes": 129796,
+      "sha256": "249a8ba4a836742e86a7465dcfa30ea433a8c50b5d1ec7eaeecab28403409760",
+      "expected_sha256": "249a8ba4a836742e86a7465dcfa30ea433a8c50b5d1ec7eaeecab28403409760",
+      "passed": true
+    },
+    {
+      "path": "fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf",
+      "status": 200,
+      "bytes": 133324,
+      "expected_bytes": 133324,
+      "sha256": "600ee36d62d930b6186ed561d233090aa5f0a3dc626e87973f9f2d72e7f68bd3",
+      "expected_sha256": "600ee36d62d930b6186ed561d233090aa5f0a3dc626e87973f9f2d72e7f68bd3",
+      "passed": true
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+      "status": 200,
+      "bytes": 326468,
+      "expected_bytes": 326468,
+      "sha256": "b37284b5701b6b168dfc770aa1a4ac492106422fd3ba76bc7641e37434e8019c",
+      "expected_sha256": "b37284b5701b6b168dfc770aa1a4ac492106422fd3ba76bc7641e37434e8019c",
+      "passed": true
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "status": 200,
+      "bytes": 326048,
+      "expected_bytes": 326048,
+      "sha256": "e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7",
+      "expected_sha256": "e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7",
+      "passed": true
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "status": 200,
+      "bytes": 325304,
+      "expected_bytes": 325304,
+      "sha256": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63",
+      "expected_sha256": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63",
+      "passed": true
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "status": 200,
+      "bytes": 324820,
+      "expected_bytes": 324820,
+      "sha256": "1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba",
+      "expected_sha256": "1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba",
+      "passed": true
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+      "status": 200,
+      "bytes": 325748,
+      "expected_bytes": 325748,
+      "sha256": "d0f4bc7faca468376e3db9b5e57afcdc2192134c9ac82a9511f32767b56853a4",
+      "expected_sha256": "d0f4bc7faca468376e3db9b5e57afcdc2192134c9ac82a9511f32767b56853a4",
+      "passed": true
+    },
+    {
+      "path": "fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf",
+      "status": 200,
+      "bytes": 194464,
+      "expected_bytes": 194464,
+      "sha256": "f01900495012279f1e95d721c59363395eeffb79ef806eaa4dfa8bd923ccec0b",
+      "expected_sha256": "f01900495012279f1e95d721c59363395eeffb79ef806eaa4dfa8bd923ccec0b",
+      "passed": true
+    },
+    {
+      "path": "fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf",
+      "status": 200,
+      "bytes": 194716,
+      "expected_bytes": 194716,
+      "sha256": "2e76f944e209d9af33d2420ec5b03db8676375aa73f55be489c6e5a8d0eabeff",
+      "expected_sha256": "2e76f944e209d9af33d2420ec5b03db8676375aa73f55be489c6e5a8d0eabeff",
+      "passed": true
+    },
+    {
+      "path": "fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf",
+      "status": 200,
+      "bytes": 194800,
+      "expected_bytes": 194800,
+      "sha256": "0b03b227d7edf5addbf0094b88c3aa1d66d9448b2b501ed686eb4818b691c247",
+      "expected_sha256": "0b03b227d7edf5addbf0094b88c3aa1d66d9448b2b501ed686eb4818b691c247",
+      "passed": true
+    },
+    {
+      "path": "guides/index.html",
+      "status": 200,
+      "bytes": 414,
+      "expected_bytes": 414,
+      "sha256": "89984aa352ff0968dd39f1567b49034288ce934fabeb1b3884af260ebad63840",
+      "expected_sha256": "89984aa352ff0968dd39f1567b49034288ce934fabeb1b3884af260ebad63840",
+      "passed": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 93147,
+      "expected_bytes": 93147,
+      "sha256": "b0b9fb21b7b891c47b42755d18939df31953c15e7503c54b9dff1feaa7aca6ec",
+      "expected_sha256": "b0b9fb21b7b891c47b42755d18939df31953c15e7503c54b9dff1feaa7aca6ec",
+      "passed": true
+    },
+    {
+      "path": "manus-routes.json",
+      "status": 200,
+      "bytes": 429,
+      "expected_bytes": 429,
+      "sha256": "76310821918d5fa948f574463a114ef50311a1c4faf7d25638e74c8ca74fd80c",
+      "expected_sha256": "76310821918d5fa948f574463a114ef50311a1c4faf7d25638e74c8ca74fd80c",
+      "passed": true
+    },
+    {
+      "path": "matter-cards.js",
+      "status": 200,
+      "bytes": 1723,
+      "expected_bytes": 1723,
+      "sha256": "9a075b083694c2910f8cf00a825c44fc8056dba52750924e44477410f59a6eed",
+      "expected_sha256": "9a075b083694c2910f8cf00a825c44fc8056dba52750924e44477410f59a6eed",
+      "passed": true
+    },
+    {
+      "path": "modal-guardrails.js",
+      "status": 200,
+      "bytes": 3881,
+      "expected_bytes": 3881,
+      "sha256": "1208964b74a7c2901da25f3911c4c7aae0f7ba791d8aa5436039ae1a4069f477",
+      "expected_sha256": "1208964b74a7c2901da25f3911c4c7aae0f7ba791d8aa5436039ae1a4069f477",
+      "passed": true
+    },
+    {
+      "path": "navigation.js",
+      "status": 200,
+      "bytes": 3838,
+      "expected_bytes": 3838,
+      "sha256": "d73503a2c57f0292759f8abe5e9a0d05a6ab59a6e2dd0fbb36229f97c654f101",
+      "expected_sha256": "d73503a2c57f0292759f8abe5e9a0d05a6ab59a6e2dd0fbb36229f97c654f101",
+      "passed": true
+    },
+    {
+      "path": "pilot.html",
+      "status": 200,
+      "bytes": 14105,
+      "expected_bytes": 14105,
+      "sha256": "173c7cbe4849999bbe956794d8ffbebce1959d67842bce459635c82a58391199",
+      "expected_sha256": "173c7cbe4849999bbe956794d8ffbebce1959d67842bce459635c82a58391199",
+      "passed": true
+    },
+    {
+      "path": "production.js",
+      "status": 200,
+      "bytes": 34155,
+      "expected_bytes": 34155,
+      "sha256": "6f9649e83f8c0b2dd74bc4c55a8cd4334132d2b2c794cdedbe89dd20ca872a03",
+      "expected_sha256": "6f9649e83f8c0b2dd74bc4c55a8cd4334132d2b2c794cdedbe89dd20ca872a03",
+      "passed": true
+    },
+    {
+      "path": "public-case-data.js",
+      "status": 200,
+      "bytes": 7218,
+      "expected_bytes": 7218,
+      "sha256": "01d374574791772c40cb3186c2306d3a739aff8ae6d7eed5fccbf5989dbd9ebe",
+      "expected_sha256": "01d374574791772c40cb3186c2306d3a739aff8ae6d7eed5fccbf5989dbd9ebe",
+      "passed": true
+    },
+    {
+      "path": "public/manus-routes.json",
+      "status": 200,
+      "bytes": 429,
+      "expected_bytes": 429,
+      "sha256": "76310821918d5fa948f574463a114ef50311a1c4faf7d25638e74c8ca74fd80c",
+      "expected_sha256": "76310821918d5fa948f574463a114ef50311a1c4faf7d25638e74c8ca74fd80c",
+      "passed": true
+    },
+    {
+      "path": "publishing-metadata.json",
+      "status": 200,
+      "bytes": 6545,
+      "expected_bytes": 6545,
+      "sha256": "c923e4f6953d41dae91188a6c45a2271b4ba79620354c5fd1490ecaf09303a02",
+      "expected_sha256": "c923e4f6953d41dae91188a6c45a2271b4ba79620354c5fd1490ecaf09303a02",
+      "passed": true
+    },
+    {
+      "path": "resources/app.js",
+      "status": 200,
+      "bytes": 3004,
+      "expected_bytes": 3004,
+      "sha256": "93d7a8c649ec01e0c09a848c95ec15b544e39cf3d12b6d56b77008e2c91c0cc0",
+      "expected_sha256": "93d7a8c649ec01e0c09a848c95ec15b544e39cf3d12b6d56b77008e2c91c0cc0",
+      "passed": true
+    },
+    {
+      "path": "resources/downloads/meridian-legal-community-video-series.zip",
+      "status": 200,
+      "bytes": 32122020,
+      "expected_bytes": 32122020,
+      "sha256": "4f5ea601d916bd99c0ef19bd91872094599030940b7bac61a189281d91b652dd",
+      "expected_sha256": "4f5ea601d916bd99c0ef19bd91872094599030940b7bac61a189281d91b652dd",
+      "passed": true
+    },
+    {
+      "path": "resources/downloads/meridian-private-test-harness.zip",
+      "status": 200,
+      "bytes": 2048345,
+      "expected_bytes": 2048345,
+      "sha256": "08f2356a172856fe1d2e3916b99872f86a44a17502e5b6ac53abc5734b803822",
+      "expected_sha256": "08f2356a172856fe1d2e3916b99872f86a44a17502e5b6ac53abc5734b803822",
+      "passed": true
+    },
+    {
+      "path": "resources/downloads/meridian-web-deployment.zip",
+      "status": 200,
+      "bytes": 1567780,
+      "expected_bytes": 1567780,
+      "sha256": "23da0d052474ab87d42754da7a3e30595daeaec525b7dc90f42476dc54528df8",
+      "expected_sha256": "23da0d052474ab87d42754da7a3e30595daeaec525b7dc90f42476dc54528df8",
+      "passed": true
+    },
+    {
+      "path": "resources/files/01-core-ux.md",
+      "status": 200,
+      "bytes": 14035,
+      "expected_bytes": 14035,
+      "sha256": "492146210d4c7fedac9367d5295bc021919b54aa41d0637ed48c886a0f946b06",
+      "expected_sha256": "492146210d4c7fedac9367d5295bc021919b54aa41d0637ed48c886a0f946b06",
+      "passed": true
+    },
+    {
+      "path": "resources/files/02-performance-search.md",
+      "status": 200,
+      "bytes": 14768,
+      "expected_bytes": 14768,
+      "sha256": "21e488a739ee4e088af51260a247f9be5faf897c484f974ab2bf1a79435c9f40",
+      "expected_sha256": "21e488a739ee4e088af51260a247f9be5faf897c484f974ab2bf1a79435c9f40",
+      "passed": true
+    },
+    {
+      "path": "resources/files/03-security-ai.md",
+      "status": 200,
+      "bytes": 13432,
+      "expected_bytes": 13432,
+      "sha256": "37977fe68c793a98fb45cc8504a7e9f7cd8b036084ccfad72baef2914ae7b071",
+      "expected_sha256": "37977fe68c793a98fb45cc8504a7e9f7cd8b036084ccfad72baef2914ae7b071",
+      "passed": true
+    },
+    {
+      "path": "resources/files/04-integration-versions.md",
+      "status": 200,
+      "bytes": 12882,
+      "expected_bytes": 12882,
+      "sha256": "89387ec37333907e37e4ca804026bccf26b0fd4bc372161a58144f5fa5de71b9",
+      "expected_sha256": "89387ec37333907e37e4ca804026bccf26b0fd4bc372161a58144f5fa5de71b9",
+      "passed": true
+    },
+    {
+      "path": "resources/files/05-mobile-admin-migration.md",
+      "status": 200,
+      "bytes": 13323,
+      "expected_bytes": 13323,
+      "sha256": "088a3d83fbc90fdf24cdc42c7314adc5c4f30d0ef2ea3c725205af4883122cde",
+      "expected_sha256": "088a3d83fbc90fdf24cdc42c7314adc5c4f30d0ef2ea3c725205af4883122cde",
+      "passed": true
+    },
+    {
+      "path": "resources/files/06-public-cases.md",
+      "status": 200,
+      "bytes": 23359,
+      "expected_bytes": 23359,
+      "sha256": "166310569463631b59bad370f98405107bfcebf5b37d53bb93464cb280e6c3d4",
+      "expected_sha256": "166310569463631b59bad370f98405107bfcebf5b37d53bb93464cb280e6c3d4",
+      "passed": true
+    },
+    {
+      "path": "resources/files/ai-governance.md",
+      "status": 200,
+      "bytes": 5279,
+      "expected_bytes": 5279,
+      "sha256": "25880cf61369eab253b0b3cccdca0cf80062a24f960e109547d785d650755e4d",
+      "expected_sha256": "25880cf61369eab253b0b3cccdca0cf80062a24f960e109547d785d650755e4d",
+      "passed": true
+    },
+    {
+      "path": "resources/files/blueprint.md",
+      "status": 200,
+      "bytes": 76450,
+      "expected_bytes": 76450,
+      "sha256": "7762bda33ca2e391b011375b42ce072548c88e797f71f4dba203f033567783da",
+      "expected_sha256": "7762bda33ca2e391b011375b42ce072548c88e797f71f4dba203f033567783da",
+      "passed": true
+    },
+    {
+      "path": "resources/files/citation-access-specification.md",
+      "status": 200,
+      "bytes": 32246,
+      "expected_bytes": 32246,
+      "sha256": "3c4be8881fe38bac8ab084dd0151bb16339c04ff623f9b43e1bc74266a541e17",
+      "expected_sha256": "3c4be8881fe38bac8ab084dd0151bb16339c04ff623f9b43e1bc74266a541e17",
+      "passed": true
+    },
+    {
+      "path": "resources/files/competitive-ux.md",
+      "status": 200,
+      "bytes": 57566,
+      "expected_bytes": 57566,
+      "sha256": "098115ba2afe29a0788b8238ca070b409d5a746ea233068e672784164f3538b0",
+      "expected_sha256": "098115ba2afe29a0788b8238ca070b409d5a746ea233068e672784164f3538b0",
+      "passed": true
+    },
+    {
+      "path": "resources/files/deployment.md",
+      "status": 200,
+      "bytes": 8954,
+      "expected_bytes": 8954,
+      "sha256": "3b4d1c941821074b5e0578dbd6beb30d94a47095b1ba40290c0c392ab0c4e90f",
+      "expected_sha256": "3b4d1c941821074b5e0578dbd6beb30d94a47095b1ba40290c0c392ab0c4e90f",
+      "passed": true
+    },
+    {
+      "path": "resources/files/four-screen-build-notes.md",
+      "status": 200,
+      "bytes": 14799,
+      "expected_bytes": 14799,
+      "sha256": "9b427964a2fe8be12cfd1f42787b646f78ff440875acd0c4dc56b35141269927",
+      "expected_sha256": "9b427964a2fe8be12cfd1f42787b646f78ff440875acd0c4dc56b35141269927",
+      "passed": true
+    },
+    {
+      "path": "resources/files/imanage-research.md",
+      "status": 200,
+      "bytes": 132388,
+      "expected_bytes": 132388,
+      "sha256": "a40d09f456bc578082be7ad0f723e88a87335dd2a7e72343158cf13ef90526cb",
+      "expected_sha256": "a40d09f456bc578082be7ad0f723e88a87335dd2a7e72343158cf13ef90526cb",
+      "passed": true
+    },
+    {
+      "path": "resources/files/instructional-server-setup.md",
+      "status": 200,
+      "bytes": 9540,
+      "expected_bytes": 9540,
+      "sha256": "b0c484d3d48389c6a4a9eafedad7dc1636e9112c6e34ab0c7c6f6f3349bb0ef2",
+      "expected_sha256": "b0c484d3d48389c6a4a9eafedad7dc1636e9112c6e34ab0c7c6f6f3349bb0ef2",
+      "passed": true
+    },
+    {
+      "path": "resources/files/instructional-storyboard.md",
+      "status": 200,
+      "bytes": 7381,
+      "expected_bytes": 7381,
+      "sha256": "fb9027c4f4f7ebe42c3d4121d5f35b6d9e24a21bf9fb5f1a94f8d94017c12872",
+      "expected_sha256": "fb9027c4f4f7ebe42c3d4121d5f35b6d9e24a21bf9fb5f1a94f8d94017c12872",
+      "passed": true
+    },
+    {
+      "path": "resources/files/marketing-playbook.md",
+      "status": 200,
+      "bytes": 6651,
+      "expected_bytes": 6651,
+      "sha256": "4499ea36fcf201c141e91b0ff2e8a613ac2ef560ba01b03ab91cea638d50bfd4",
+      "expected_sha256": "4499ea36fcf201c141e91b0ff2e8a613ac2ef560ba01b03ab91cea638d50bfd4",
+      "passed": true
+    },
+    {
+      "path": "resources/files/marketing-production-brief.md",
+      "status": 200,
+      "bytes": 6962,
+      "expected_bytes": 6962,
+      "sha256": "ceec8f99d418903ea3d51c8e02d81b4b461818b9f6f30c7218debf1bf640a4fb",
+      "expected_sha256": "ceec8f99d418903ea3d51c8e02d81b4b461818b9f6f30c7218debf1bf640a4fb",
+      "passed": true
+    },
+    {
+      "path": "resources/files/marketing-script.md",
+      "status": 200,
+      "bytes": 6581,
+      "expected_bytes": 6581,
+      "sha256": "c3eeb43a3da3156f3317339c1441c8665df7ca284a772db7cdc280ed04c06a0b",
+      "expected_sha256": "c3eeb43a3da3156f3317339c1441c8665df7ca284a772db7cdc280ed04c06a0b",
+      "passed": true
+    },
+    {
+      "path": "resources/files/marketing-storyboard.md",
+      "status": 200,
+      "bytes": 9183,
+      "expected_bytes": 9183,
+      "sha256": "062bce26f490ba640eceb13028ec604dac4ccacec0989e11a4d0d337d68b2548",
+      "expected_sha256": "062bce26f490ba640eceb13028ec604dac4ccacec0989e11a4d0d337d68b2548",
+      "passed": true
+    },
+    {
+      "path": "resources/files/marketing-video-series.md",
+      "status": 200,
+      "bytes": 8164,
+      "expected_bytes": 8164,
+      "sha256": "345328d79d25ef14855349077ee8d7be00f51e3bcf9cbf16711ca1596b678ba5",
+      "expected_sha256": "345328d79d25ef14855349077ee8d7be00f51e3bcf9cbf16711ca1596b678ba5",
+      "passed": true
+    },
+    {
+      "path": "resources/files/matter-cards.md",
+      "status": 200,
+      "bytes": 5926,
+      "expected_bytes": 5926,
+      "sha256": "a473d7840dbd8022b8a4183843a4767703495c4b1cfcd6742f454349e04f99f3",
+      "expected_sha256": "a473d7840dbd8022b8a4183843a4767703495c4b1cfcd6742f454349e04f99f3",
+      "passed": true
+    },
+    {
+      "path": "resources/files/navigation-booklet.md",
+      "status": 200,
+      "bytes": 4431,
+      "expected_bytes": 4431,
+      "sha256": "d4191cbef71ffa68f07e8f10d406d6f1114a797bc7d2998dae639e9e3a646ba0",
+      "expected_sha256": "d4191cbef71ffa68f07e8f10d406d6f1114a797bc7d2998dae639e9e3a646ba0",
+      "passed": true
+    },
+    {
+      "path": "resources/files/private-harness-architecture.md",
+      "status": 200,
+      "bytes": 8583,
+      "expected_bytes": 8583,
+      "sha256": "e2392d2b0c2fbbde785238bf366a9c8a220afe95b5728286c51c28becedce7a8",
+      "expected_sha256": "e2392d2b0c2fbbde785238bf366a9c8a220afe95b5728286c51c28becedce7a8",
+      "passed": true
+    },
+    {
+      "path": "resources/files/private-harness-run.md",
+      "status": 200,
+      "bytes": 7259,
+      "expected_bytes": 7259,
+      "sha256": "cc58a1d014e51eac2bb729366a9cb9d4fd1fee7fb9880318b129d396a104b33c",
+      "expected_sha256": "cc58a1d014e51eac2bb729366a9cb9d4fd1fee7fb9880318b129d396a104b33c",
+      "passed": true
+    },
+    {
+      "path": "resources/files/product-overview.md",
+      "status": 200,
+      "bytes": 6704,
+      "expected_bytes": 6704,
+      "sha256": "563ddc29399b3fe4b8a80830df8709c8b7f434d890d2123d4951dc64ef4cbb10",
+      "expected_sha256": "563ddc29399b3fe4b8a80830df8709c8b7f434d890d2123d4951dc64ef4cbb10",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/01-core-ux.html",
+      "status": 200,
+      "bytes": 20335,
+      "expected_bytes": 20335,
+      "sha256": "e9d27c808ad1b1740d7787c35427e22b7c53503b3704c6659a2844852f2f270b",
+      "expected_sha256": "e9d27c808ad1b1740d7787c35427e22b7c53503b3704c6659a2844852f2f270b",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/02-performance-search.html",
+      "status": 200,
+      "bytes": 19361,
+      "expected_bytes": 19361,
+      "sha256": "c7fefd5d0dbc244999d2230ba3ee38a04a9d851515fed5e6d59672009e531a0b",
+      "expected_sha256": "c7fefd5d0dbc244999d2230ba3ee38a04a9d851515fed5e6d59672009e531a0b",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/03-security-ai.html",
+      "status": 200,
+      "bytes": 18283,
+      "expected_bytes": 18283,
+      "sha256": "d10f1521abbcb9e57d22530041669a4799af6f285303012ae62949ec14f74e88",
+      "expected_sha256": "d10f1521abbcb9e57d22530041669a4799af6f285303012ae62949ec14f74e88",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/04-integration-versions.html",
+      "status": 200,
+      "bytes": 18532,
+      "expected_bytes": 18532,
+      "sha256": "b4cd18cf24d2220995310c8f4f984d0c0d01bb0e823dd5fbbf07ee8309a11573",
+      "expected_sha256": "b4cd18cf24d2220995310c8f4f984d0c0d01bb0e823dd5fbbf07ee8309a11573",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/05-mobile-admin-migration.html",
+      "status": 200,
+      "bytes": 18603,
+      "expected_bytes": 18603,
+      "sha256": "dd90cf85b39f4026e18622e8d5586851ee08982177116002bc7888c2c825804c",
+      "expected_sha256": "dd90cf85b39f4026e18622e8d5586851ee08982177116002bc7888c2c825804c",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/06-public-cases.html",
+      "status": 200,
+      "bytes": 31895,
+      "expected_bytes": 31895,
+      "sha256": "918d4942aa0088fca2bb865bf8fe5cf1264940b7f90cfb946e45c2ce14f92b89",
+      "expected_sha256": "918d4942aa0088fca2bb865bf8fe5cf1264940b7f90cfb946e45c2ce14f92b89",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/ai-governance.html",
+      "status": 200,
+      "bytes": 7964,
+      "expected_bytes": 7964,
+      "sha256": "d9e00aa0f16694c929e1bd09759ee82e72f4a99990c9cb4fb93c8fc0ddc1f6de",
+      "expected_sha256": "d9e00aa0f16694c929e1bd09759ee82e72f4a99990c9cb4fb93c8fc0ddc1f6de",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/blueprint.html",
+      "status": 200,
+      "bytes": 88630,
+      "expected_bytes": 88630,
+      "sha256": "5e023b98bcfc3f4e82481a3c0976736b7da7edce88d338eccc32e547ccd8d3ab",
+      "expected_sha256": "5e023b98bcfc3f4e82481a3c0976736b7da7edce88d338eccc32e547ccd8d3ab",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/citation-access-specification.html",
+      "status": 200,
+      "bytes": 40938,
+      "expected_bytes": 40938,
+      "sha256": "071f35ee8e0c3bfc27efa3087175abd637f09a3bc753dc79f363e086603b588f",
+      "expected_sha256": "071f35ee8e0c3bfc27efa3087175abd637f09a3bc753dc79f363e086603b588f",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/competitive-ux.html",
+      "status": 200,
+      "bytes": 69303,
+      "expected_bytes": 69303,
+      "sha256": "b53f842bfcccdc4ff90b005659cdffd64823be4af1efaf905c65da4f03e12ab5",
+      "expected_sha256": "b53f842bfcccdc4ff90b005659cdffd64823be4af1efaf905c65da4f03e12ab5",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/deployment.html",
+      "status": 200,
+      "bytes": 12586,
+      "expected_bytes": 12586,
+      "sha256": "bfc8cd7aefe0bd81a0bea7a1079ce62a23286d4ca87057e9a2caa899254e88f0",
+      "expected_sha256": "bfc8cd7aefe0bd81a0bea7a1079ce62a23286d4ca87057e9a2caa899254e88f0",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/four-screen-build-notes.html",
+      "status": 200,
+      "bytes": 18569,
+      "expected_bytes": 18569,
+      "sha256": "bac48d164074240c09b4e9d63800544f74c5728d29766dfec10ae0ee19b8c949",
+      "expected_sha256": "bac48d164074240c09b4e9d63800544f74c5728d29766dfec10ae0ee19b8c949",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/imanage-research.html",
+      "status": 200,
+      "bytes": 150585,
+      "expected_bytes": 150585,
+      "sha256": "020e71afafc21c51a329085d8b4fdd783c3515b80080b65b470cd4b20f132872",
+      "expected_sha256": "020e71afafc21c51a329085d8b4fdd783c3515b80080b65b470cd4b20f132872",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/instructional-server-setup.html",
+      "status": 200,
+      "bytes": 13276,
+      "expected_bytes": 13276,
+      "sha256": "fcbeb99790e875b9c1f3c505ed7731ae687af7373fc97e00a2ad8c5bb11e9713",
+      "expected_sha256": "fcbeb99790e875b9c1f3c505ed7731ae687af7373fc97e00a2ad8c5bb11e9713",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/instructional-storyboard.html",
+      "status": 200,
+      "bytes": 11101,
+      "expected_bytes": 11101,
+      "sha256": "9cef19f1b72312a7ac6f12157c6e68699cd12e5c2304ac25053d8690cbc5a6cb",
+      "expected_sha256": "9cef19f1b72312a7ac6f12157c6e68699cd12e5c2304ac25053d8690cbc5a6cb",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/marketing-playbook.html",
+      "status": 200,
+      "bytes": 9768,
+      "expected_bytes": 9768,
+      "sha256": "a7ca14755c68b8a76b4fba68ba7ff06db7ff530e79fa61ef66c2c364608ac35d",
+      "expected_sha256": "a7ca14755c68b8a76b4fba68ba7ff06db7ff530e79fa61ef66c2c364608ac35d",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/marketing-production-brief.html",
+      "status": 200,
+      "bytes": 9775,
+      "expected_bytes": 9775,
+      "sha256": "469d0af35dace8c949824ed85b77bf8e9469ce69a1024246cc6a2a26e63ae482",
+      "expected_sha256": "469d0af35dace8c949824ed85b77bf8e9469ce69a1024246cc6a2a26e63ae482",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/marketing-script.html",
+      "status": 200,
+      "bytes": 9430,
+      "expected_bytes": 9430,
+      "sha256": "b2b3d251a340c4ef832624a33631ff3c7ae905bffe792a06c9cd71f474ccecbe",
+      "expected_sha256": "b2b3d251a340c4ef832624a33631ff3c7ae905bffe792a06c9cd71f474ccecbe",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/marketing-storyboard.html",
+      "status": 200,
+      "bytes": 12840,
+      "expected_bytes": 12840,
+      "sha256": "f8c696803c7189075632a669f1992bab753344ffec44817654cf8af4f6a724d0",
+      "expected_sha256": "f8c696803c7189075632a669f1992bab753344ffec44817654cf8af4f6a724d0",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/marketing-video-series.html",
+      "status": 200,
+      "bytes": 11686,
+      "expected_bytes": 11686,
+      "sha256": "0c1b0c4d55d6c6440a4e59145dec78ba70fea1a4ae99271168980682b4f062c7",
+      "expected_sha256": "0c1b0c4d55d6c6440a4e59145dec78ba70fea1a4ae99271168980682b4f062c7",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/matter-cards.html",
+      "status": 200,
+      "bytes": 9107,
+      "expected_bytes": 9107,
+      "sha256": "b5fb2401b104d9d835a8db956ceb74b15a1144129c5a846a577efc1b780d219f",
+      "expected_sha256": "b5fb2401b104d9d835a8db956ceb74b15a1144129c5a846a577efc1b780d219f",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/navigation-booklet.html",
+      "status": 200,
+      "bytes": 7720,
+      "expected_bytes": 7720,
+      "sha256": "a742a11537df06e5fce8c8acb9ec3ab56e81ed0bbecfdcdbcdb5311eee02f62e",
+      "expected_sha256": "a742a11537df06e5fce8c8acb9ec3ab56e81ed0bbecfdcdbcdb5311eee02f62e",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/private-harness-architecture.html",
+      "status": 200,
+      "bytes": 12795,
+      "expected_bytes": 12795,
+      "sha256": "84c329e15e36397f137f1152e30f6f37d206a2846a537c1009399d299605b0b6",
+      "expected_sha256": "84c329e15e36397f137f1152e30f6f37d206a2846a537c1009399d299605b0b6",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/private-harness-run.html",
+      "status": 200,
+      "bytes": 10590,
+      "expected_bytes": 10590,
+      "sha256": "6db691a3c92837316c94cc48fa2cc5653bf3d2bf9ef106df58da77379ea41081",
+      "expected_sha256": "6db691a3c92837316c94cc48fa2cc5653bf3d2bf9ef106df58da77379ea41081",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/product-overview.html",
+      "status": 200,
+      "bytes": 9612,
+      "expected_bytes": 9612,
+      "sha256": "cbd4b15be379c3753f799d3ede886dab84c696e4365965514cdc22ec69cc6cb7",
+      "expected_sha256": "cbd4b15be379c3753f799d3ede886dab84c696e4365965514cdc22ec69cc6cb7",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/responsive.html",
+      "status": 200,
+      "bytes": 8151,
+      "expected_bytes": 8151,
+      "sha256": "14e517955e22ca3c457e9c424bf5994fdb3519e546c60d918fbbf12f9575b04a",
+      "expected_sha256": "14e517955e22ca3c457e9c424bf5994fdb3519e546c60d918fbbf12f9575b04a",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/start-here.html",
+      "status": 200,
+      "bytes": 9239,
+      "expected_bytes": 9239,
+      "sha256": "a6716ef4f4b403e197369fb7bba9e9aade6654c6ca858a41e63092f61def7ad0",
+      "expected_sha256": "a6716ef4f4b403e197369fb7bba9e9aade6654c6ca858a41e63092f61def7ad0",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/ux-audit.html",
+      "status": 200,
+      "bytes": 15465,
+      "expected_bytes": 15465,
+      "sha256": "e28e6c884ca5628919f9f04549731a400ee2cea27451b8c4dcf75d95941966a8",
+      "expected_sha256": "e28e6c884ca5628919f9f04549731a400ee2cea27451b8c4dcf75d95941966a8",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/ux-gaps.html",
+      "status": 200,
+      "bytes": 18817,
+      "expected_bytes": 18817,
+      "sha256": "b9e33078ff9c99a3a8ebbc4035809d0c48eee00cbbf1c0e1bb10471dacd6207c",
+      "expected_sha256": "b9e33078ff9c99a3a8ebbc4035809d0c48eee00cbbf1c0e1bb10471dacd6207c",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/viewing-guide.html",
+      "status": 200,
+      "bytes": 10938,
+      "expected_bytes": 10938,
+      "sha256": "552663852de62be8162f613b606480d8b5d6801528218645b4fa24dec74084bc",
+      "expected_sha256": "552663852de62be8162f613b606480d8b5d6801528218645b4fa24dec74084bc",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/webserver-manual.html",
+      "status": 200,
+      "bytes": 13575,
+      "expected_bytes": 13575,
+      "sha256": "a9d8dc632b9ae374e36250eeae3be0b7bbb4bef00a27928b474a0fc2a88b6b9b",
+      "expected_sha256": "a9d8dc632b9ae374e36250eeae3be0b7bbb4bef00a27928b474a0fc2a88b6b9b",
+      "passed": true
+    },
+    {
+      "path": "resources/files/responsive.md",
+      "status": 200,
+      "bytes": 5330,
+      "expected_bytes": 5330,
+      "sha256": "56fd70eb847d96a954604e6828796f3747cc6b193bcef7e08aaf2ac2b5b25990",
+      "expected_sha256": "56fd70eb847d96a954604e6828796f3747cc6b193bcef7e08aaf2ac2b5b25990",
+      "passed": true
+    },
+    {
+      "path": "resources/files/start-here.md",
+      "status": 200,
+      "bytes": 6080,
+      "expected_bytes": 6080,
+      "sha256": "996fa3ffbcdce8681239fb0d9ffa3c2be265e01440b4ad4e48e059f27d346313",
+      "expected_sha256": "996fa3ffbcdce8681239fb0d9ffa3c2be265e01440b4ad4e48e059f27d346313",
+      "passed": true
+    },
+    {
+      "path": "resources/files/ux-audit.md",
+      "status": 200,
+      "bytes": 11959,
+      "expected_bytes": 11959,
+      "sha256": "65f1ed6b3630ada9dc4be98cff8a94f723e2ae4e4d2fca23a7d2a02b7dde6434",
+      "expected_sha256": "65f1ed6b3630ada9dc4be98cff8a94f723e2ae4e4d2fca23a7d2a02b7dde6434",
+      "passed": true
+    },
+    {
+      "path": "resources/files/ux-gaps.md",
+      "status": 200,
+      "bytes": 15122,
+      "expected_bytes": 15122,
+      "sha256": "d30ebdcd44713ca8525eb2f9ec28f8ad21d8c6357c651224fb80a2d538a7699e",
+      "expected_sha256": "d30ebdcd44713ca8525eb2f9ec28f8ad21d8c6357c651224fb80a2d538a7699e",
+      "passed": true
+    },
+    {
+      "path": "resources/files/viewing-guide.md",
+      "status": 200,
+      "bytes": 7629,
+      "expected_bytes": 7629,
+      "sha256": "aa097815668b93afaba09538c5781c9fc3de35d6831e3c82af1203103e22024d",
+      "expected_sha256": "aa097815668b93afaba09538c5781c9fc3de35d6831e3c82af1203103e22024d",
+      "passed": true
+    },
+    {
+      "path": "resources/files/webserver-manual.md",
+      "status": 200,
+      "bytes": 9735,
+      "expected_bytes": 9735,
+      "sha256": "ea3d13e18e8331f15b81407b483f8eb18202cefbba28cd144eab61578bd9824e",
+      "expected_sha256": "ea3d13e18e8331f15b81407b483f8eb18202cefbba28cd144eab61578bd9824e",
+      "passed": true
+    },
+    {
+      "path": "resources/index.html",
+      "status": 200,
+      "bytes": 63298,
+      "expected_bytes": 63298,
+      "sha256": "d388148ab17fcb1ddac3e8f6d6a634f677b9b433ad88b1cdb71ca909d1175941",
+      "expected_sha256": "d388148ab17fcb1ddac3e8f6d6a634f677b9b433ad88b1cdb71ca909d1175941",
+      "passed": true
+    },
+    {
+      "path": "resources/media/blueprint/imanage-product-blueprint.pdf",
+      "status": 200,
+      "bytes": 144873,
+      "expected_bytes": 144873,
+      "sha256": "86c33ab968458c5cba51493ccaf282b3d31c59a81189daba08afa50c62a4a0da",
+      "expected_sha256": "86c33ab968458c5cba51493ccaf282b3d31c59a81189daba08afa50c62a4a0da",
+      "passed": true
+    },
+    {
+      "path": "resources/media/instructional/02-version-and-consent.mp4",
+      "status": 200,
+      "bytes": 2828973,
+      "expected_bytes": 2828973,
+      "sha256": "29661f9165c9905118e6093fca96117957ee078c95917433cf942caf6fca3b22",
+      "expected_sha256": "29661f9165c9905118e6093fca96117957ee078c95917433cf942caf6fca3b22",
+      "passed": true
+    },
+    {
+      "path": "resources/media/instructional/03-validated-answers.mp4",
+      "status": 200,
+      "bytes": 3209764,
+      "expected_bytes": 3209764,
+      "sha256": "7d803ff1b1c83e572abbe2496879729458a8b55a6ff2cd4ac609d88fdc75f1da",
+      "expected_sha256": "7d803ff1b1c83e572abbe2496879729458a8b55a6ff2cd4ac609d88fdc75f1da",
+      "passed": true
+    },
+    {
+      "path": "resources/media/instructional/04-benchmark-uncertainty.mp4",
+      "status": 200,
+      "bytes": 3205498,
+      "expected_bytes": 3205498,
+      "sha256": "5e84f8799968548b3cc024a71fc123663ed03b32951ed023f8f5602f9502f0b9",
+      "expected_sha256": "5e84f8799968548b3cc024a71fc123663ed03b32951ed023f8f5602f9502f0b9",
+      "passed": true
+    },
+    {
+      "path": "resources/media/instructional/captions/02-version-and-consent.srt",
+      "status": 200,
+      "bytes": 1938,
+      "expected_bytes": 1938,
+      "sha256": "849098b6f3caf4eb5c873d0f811d257c6677ec4902b6bc5e087a30b06181b7a7",
+      "expected_sha256": "849098b6f3caf4eb5c873d0f811d257c6677ec4902b6bc5e087a30b06181b7a7",
+      "passed": true
+    },
+    {
+      "path": "resources/media/instructional/captions/02-version-and-consent.vtt",
+      "status": 200,
+      "bytes": 1946,
+      "expected_bytes": 1946,
+      "sha256": "8321776d35ee3abfa700f97498f4e8f3a8087e5b1a0745c9b4d5e9d121406a19",
+      "expected_sha256": "8321776d35ee3abfa700f97498f4e8f3a8087e5b1a0745c9b4d5e9d121406a19",
+      "passed": true
+    },
+    {
+      "path": "resources/media/instructional/captions/03-validated-answers.srt",
+      "status": 200,
+      "bytes": 2022,
+      "expected_bytes": 2022,
+      "sha256": "d994a09741dc69dacdb7e70c09c2e87e1f68a4f8ba786a7464611123b28d07da",
+      "expected_sha256": "d994a09741dc69dacdb7e70c09c2e87e1f68a4f8ba786a7464611123b28d07da",
+      "passed": true
+    },
+    {
+      "path": "resources/media/instructional/captions/03-validated-answers.vtt",
+      "status": 200,
+      "bytes": 2030,
+      "expected_bytes": 2030,
+      "sha256": "930ca3482d77bdf4b2ebb16048f71cbf4a7b5941b730641440bbb98e42f8a25f",
+      "expected_sha256": "930ca3482d77bdf4b2ebb16048f71cbf4a7b5941b730641440bbb98e42f8a25f",
+      "passed": true
+    },
+    {
+      "path": "resources/media/instructional/captions/04-benchmark-uncertainty.srt",
+      "status": 200,
+      "bytes": 2098,
+      "expected_bytes": 2098,
+      "sha256": "ac2f9f3f0a189d510badcecf3785cfebfd6daab5b642ed6b48690d69fc76d417",
+      "expected_sha256": "ac2f9f3f0a189d510badcecf3785cfebfd6daab5b642ed6b48690d69fc76d417",
+      "passed": true
+    },
+    {
+      "path": "resources/media/instructional/captions/04-benchmark-uncertainty.vtt",
+      "status": 200,
+      "bytes": 2106,
+      "expected_bytes": 2106,
+      "sha256": "018c371c4819759c27b63f67254f9ca572a4fd27a8824c1145b4c11fba5d400a",
+      "expected_sha256": "018c371c4819759c27b63f67254f9ca572a4fd27a8824c1145b4c11fba5d400a",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/Meridian-Episode-01-Full.mp4",
+      "status": 200,
+      "bytes": 5107569,
+      "expected_bytes": 5107569,
+      "sha256": "ca085598c0340a59e09f4206a3599907fa1e2c3e749cf717d6f338d8ad7c790b",
+      "expected_sha256": "ca085598c0340a59e09f4206a3599907fa1e2c3e749cf717d6f338d8ad7c790b",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/Meridian-Episode-01-Social-45s.mp4",
+      "status": 200,
+      "bytes": 3371149,
+      "expected_bytes": 3371149,
+      "sha256": "d7c2ba7aa5201c234693be05f4be006ec740114e87a5b97a2a8384bfeacc46fb",
+      "expected_sha256": "d7c2ba7aa5201c234693be05f4be006ec740114e87a5b97a2a8384bfeacc46fb",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/Meridian-Episode-02-Full.mp4",
+      "status": 200,
+      "bytes": 6474063,
+      "expected_bytes": 6474063,
+      "sha256": "8a6a3d23fe96026f7742a4ae23c7e7f743791cbe4ab19b9caf758ce4e89de286",
+      "expected_sha256": "8a6a3d23fe96026f7742a4ae23c7e7f743791cbe4ab19b9caf758ce4e89de286",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/Meridian-Episode-02-Social-45s.mp4",
+      "status": 200,
+      "bytes": 3241094,
+      "expected_bytes": 3241094,
+      "sha256": "502193057f1d3f615ba978559a235add3a2ae667f51b4eff4a74f4a1dccefe54",
+      "expected_sha256": "502193057f1d3f615ba978559a235add3a2ae667f51b4eff4a74f4a1dccefe54",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/Meridian-Episode-03-Full.mp4",
+      "status": 200,
+      "bytes": 5822891,
+      "expected_bytes": 5822891,
+      "sha256": "40338c5d1a98ab171e362d778eb544697a8bea3811d608ca4961cf4c27e17c9e",
+      "expected_sha256": "40338c5d1a98ab171e362d778eb544697a8bea3811d608ca4961cf4c27e17c9e",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/Meridian-Episode-03-Social-45s.mp4",
+      "status": 200,
+      "bytes": 2958260,
+      "expected_bytes": 2958260,
+      "sha256": "e17885e826b222e1d2b9a9bbdfa24abe3d9ed84f5aefaadcec35879306ef910b",
+      "expected_sha256": "e17885e826b222e1d2b9a9bbdfa24abe3d9ed84f5aefaadcec35879306ef910b",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-01-social.srt",
+      "status": 200,
+      "bytes": 803,
+      "expected_bytes": 803,
+      "sha256": "46281d99128587bf6855b1aa7686bda06c9ae4f04e6422960c2e9639648f6dc7",
+      "expected_sha256": "46281d99128587bf6855b1aa7686bda06c9ae4f04e6422960c2e9639648f6dc7",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-01-social.vtt",
+      "status": 200,
+      "bytes": 880,
+      "expected_bytes": 880,
+      "sha256": "127567570b12f227c98bc8b5f8cf11d09e01ca0d6147c2436e020cf6e285cd28",
+      "expected_sha256": "127567570b12f227c98bc8b5f8cf11d09e01ca0d6147c2436e020cf6e285cd28",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-01.srt",
+      "status": 200,
+      "bytes": 1059,
+      "expected_bytes": 1059,
+      "sha256": "faec6735cb88b5659f1f4b05a9e29ca55de7ea123e1740180882ca6e0082e6dc",
+      "expected_sha256": "faec6735cb88b5659f1f4b05a9e29ca55de7ea123e1740180882ca6e0082e6dc",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-01.vtt",
+      "status": 200,
+      "bytes": 1155,
+      "expected_bytes": 1155,
+      "sha256": "6218438c27c28a25e5354234b6790d64b343ab4baa260c93397f458c90610174",
+      "expected_sha256": "6218438c27c28a25e5354234b6790d64b343ab4baa260c93397f458c90610174",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-02-social.srt",
+      "status": 200,
+      "bytes": 647,
+      "expected_bytes": 647,
+      "sha256": "76fc9cf06e13645b69f6e754dc156669ae94fb60154b541a826b366cba93a621",
+      "expected_sha256": "76fc9cf06e13645b69f6e754dc156669ae94fb60154b541a826b366cba93a621",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-02-social.vtt",
+      "status": 200,
+      "bytes": 724,
+      "expected_bytes": 724,
+      "sha256": "b35ec3bde4b23f81ee46c11e0a04250a8ca7a10382047f95b202bf94b97c3ab0",
+      "expected_sha256": "b35ec3bde4b23f81ee46c11e0a04250a8ca7a10382047f95b202bf94b97c3ab0",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-02.srt",
+      "status": 200,
+      "bytes": 1395,
+      "expected_bytes": 1395,
+      "sha256": "98b19da08891625c5b710d72fb20279098eca4da9d26513fa3b70002fdc6e709",
+      "expected_sha256": "98b19da08891625c5b710d72fb20279098eca4da9d26513fa3b70002fdc6e709",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-02.vtt",
+      "status": 200,
+      "bytes": 1479,
+      "expected_bytes": 1479,
+      "sha256": "e4f009d24347f4a6d69418b8af5422fbab6cb891feca63ac69ec1f1bd3e8a405",
+      "expected_sha256": "e4f009d24347f4a6d69418b8af5422fbab6cb891feca63ac69ec1f1bd3e8a405",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-03-social.srt",
+      "status": 200,
+      "bytes": 659,
+      "expected_bytes": 659,
+      "sha256": "f0b4da959087d0fe8436db1d20d664f4abbd6d6e9f75769c73cc079c75bab10c",
+      "expected_sha256": "f0b4da959087d0fe8436db1d20d664f4abbd6d6e9f75769c73cc079c75bab10c",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-03-social.vtt",
+      "status": 200,
+      "bytes": 736,
+      "expected_bytes": 736,
+      "sha256": "79dd30db5750268e0d675e65b549bed273050fa5862b425a61b923bb0e794931",
+      "expected_sha256": "79dd30db5750268e0d675e65b549bed273050fa5862b425a61b923bb0e794931",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-03.srt",
+      "status": 200,
+      "bytes": 1252,
+      "expected_bytes": 1252,
+      "sha256": "75cc2c6fed7b05b3700bf2500a692b03e4d781cf07b311b1f35da665a974d4fa",
+      "expected_sha256": "75cc2c6fed7b05b3700bf2500a692b03e4d781cf07b311b1f35da665a974d4fa",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-03.vtt",
+      "status": 200,
+      "bytes": 1345,
+      "expected_bytes": 1345,
+      "sha256": "d23922e94a757270158b8d08759d29abae8ea6e52df0fedfd14f2d2424ee4408",
+      "expected_sha256": "d23922e94a757270158b8d08759d29abae8ea6e52df0fedfd14f2d2424ee4408",
+      "passed": true
+    },
+    {
+      "path": "resources/media/screenshots/ai-controls-desktop.png",
+      "status": 200,
+      "bytes": 359723,
+      "expected_bytes": 359723,
+      "sha256": "901f181205da0f090ecc63cf5a7f67d7a7f02f6304209383529a7f1c66cdd11c",
+      "expected_sha256": "901f181205da0f090ecc63cf5a7f67d7a7f02f6304209383529a7f1c66cdd11c",
+      "passed": true
+    },
+    {
+      "path": "resources/media/screenshots/evidence-desktop.png",
+      "status": 200,
+      "bytes": 382596,
+      "expected_bytes": 382596,
+      "sha256": "fa942ded594932f3a8b74acf75bec315b18af9be3ca78ec002c8a3fc5dd37d00",
+      "expected_sha256": "fa942ded594932f3a8b74acf75bec315b18af9be3ca78ec002c8a3fc5dd37d00",
+      "passed": true
+    },
+    {
+      "path": "resources/media/storyboard/episode-01-opening.png",
+      "status": 200,
+      "bytes": 348539,
+      "expected_bytes": 348539,
+      "sha256": "136590834e48d1996090baa94e8aef9c140d8293c1f51dba9ca35a9218b67c64",
+      "expected_sha256": "136590834e48d1996090baa94e8aef9c140d8293c1f51dba9ca35a9218b67c64",
+      "passed": true
+    },
+    {
+      "path": "resources/media/storyboard/episode-02-opening.png",
+      "status": 200,
+      "bytes": 366881,
+      "expected_bytes": 366881,
+      "sha256": "f5c2c2b0273a11b3c8045196a7e4277ab53d6de8553881a486a9adc8f4712a62",
+      "expected_sha256": "f5c2c2b0273a11b3c8045196a7e4277ab53d6de8553881a486a9adc8f4712a62",
+      "passed": true
+    },
+    {
+      "path": "resources/media/storyboard/episode-03-opening.png",
+      "status": 200,
+      "bytes": 367386,
+      "expected_bytes": 367386,
+      "sha256": "27a9b4acb17808eab8fe68535ba31127edb42b0aed85ca164beb166f60edb4ba",
+      "expected_sha256": "27a9b4acb17808eab8fe68535ba31127edb42b0aed85ca164beb166f60edb4ba",
+      "passed": true
+    },
+    {
+      "path": "resources/media/storyboard/instructional-contact-sheet.png",
+      "status": 200,
+      "bytes": 500275,
+      "expected_bytes": 500275,
+      "sha256": "289f5f3ffc8ce14112851e06dceb3e2f42eb4f11c86bfa39f23f66bc0261c5f0",
+      "expected_sha256": "289f5f3ffc8ce14112851e06dceb3e2f42eb4f11c86bfa39f23f66bc0261c5f0",
+      "passed": true
+    },
+    {
+      "path": "resources/styles.css",
+      "status": 200,
+      "bytes": 12982,
+      "expected_bytes": 12982,
+      "sha256": "d9e21f17bc49ed3ac71f91f76a349b8e8c436184fd32faf1791068bbfc523e9f",
+      "expected_sha256": "d9e21f17bc49ed3ac71f91f76a349b8e8c436184fd32faf1791068bbfc523e9f",
+      "passed": true
+    },
+    {
+      "path": "responsive.js",
+      "status": 200,
+      "bytes": 6154,
+      "expected_bytes": 6154,
+      "sha256": "99d3766e7e7f885549ebb82ce1193aa585ef9c8302fa627d6f0b349a8a39b572",
+      "expected_sha256": "99d3766e7e7f885549ebb82ce1193aa585ef9c8302fa627d6f0b349a8a39b572",
+      "passed": true
+    },
+    {
+      "path": "social-preview.png",
+      "status": 200,
+      "bytes": 217797,
+      "expected_bytes": 217797,
+      "sha256": "519ba65304d0ab5c09f31a1c49b35e193f66dda1cada7c9bb479e4030888feda",
+      "expected_sha256": "519ba65304d0ab5c09f31a1c49b35e193f66dda1cada7c9bb479e4030888feda",
+      "passed": true
+    },
+    {
+      "path": "styles-audit.css",
+      "status": 200,
+      "bytes": 12521,
+      "expected_bytes": 12521,
+      "sha256": "2527f74e3c15bee0d7a353c660d0bf02705ede475392de05218e9c936ac75008",
+      "expected_sha256": "2527f74e3c15bee0d7a353c660d0bf02705ede475392de05218e9c936ac75008",
+      "passed": true
+    },
+    {
+      "path": "styles-cost.css",
+      "status": 200,
+      "bytes": 25413,
+      "expected_bytes": 25413,
+      "sha256": "fdbde897fd5d3cb93e71e2b13c24fad6c9fd740f79a4968c4f4aaba95f9049d2",
+      "expected_sha256": "fdbde897fd5d3cb93e71e2b13c24fad6c9fd740f79a4968c4f4aaba95f9049d2",
+      "passed": true
+    },
+    {
+      "path": "styles-document.css",
+      "status": 200,
+      "bytes": 27345,
+      "expected_bytes": 27345,
+      "sha256": "c21aa794341c05d7a4c0e729a3b342dc49d21d42a5da187094c7690867365f95",
+      "expected_sha256": "c21aa794341c05d7a4c0e729a3b342dc49d21d42a5da187094c7690867365f95",
+      "passed": true
+    },
+    {
+      "path": "styles-expansion.css",
+      "status": 200,
+      "bytes": 12309,
+      "expected_bytes": 12309,
+      "sha256": "3ae940cace82d76e578341c62da26302c0ec8a9ebcce8c9f6408f75376136ec3",
+      "expected_sha256": "3ae940cace82d76e578341c62da26302c0ec8a9ebcce8c9f6408f75376136ec3",
+      "passed": true
+    },
+    {
+      "path": "styles-flow.css",
+      "status": 200,
+      "bytes": 15951,
+      "expected_bytes": 15951,
+      "sha256": "31237321d0301e8e20fae210e2a5a922e51292e6afe3e41dbc3dcb54b93afd4e",
+      "expected_sha256": "31237321d0301e8e20fae210e2a5a922e51292e6afe3e41dbc3dcb54b93afd4e",
+      "passed": true
+    },
+    {
+      "path": "styles-matter-cards.css",
+      "status": 200,
+      "bytes": 4378,
+      "expected_bytes": 4378,
+      "sha256": "7aa91830bf96e052d9a7227b8edbe3e40c25f68ff5da18afb538ec3e58a99f39",
+      "expected_sha256": "7aa91830bf96e052d9a7227b8edbe3e40c25f68ff5da18afb538ec3e58a99f39",
+      "passed": true
+    },
+    {
+      "path": "styles-production.css",
+      "status": 200,
+      "bytes": 12447,
+      "expected_bytes": 12447,
+      "sha256": "786b93a3761f8bfd68b61a79dfd080057140ce9a64ad9f591b0069c65f27f758",
+      "expected_sha256": "786b93a3761f8bfd68b61a79dfd080057140ce9a64ad9f591b0069c65f27f758",
+      "passed": true
+    },
+    {
+      "path": "styles-responsive.css",
+      "status": 200,
+      "bytes": 13734,
+      "expected_bytes": 13734,
+      "sha256": "ba1a27ea76b86ab352f097517f7b654517197390254778f58aa278e495bf3d26",
+      "expected_sha256": "ba1a27ea76b86ab352f097517f7b654517197390254778f58aa278e495bf3d26",
+      "passed": true
+    },
+    {
+      "path": "styles-ux.css",
+      "status": 200,
+      "bytes": 30314,
+      "expected_bytes": 30314,
+      "sha256": "a2ac9917d1c3fb058fc2c053486e5e57365f2ca72127f038d4009355b81746e3",
+      "expected_sha256": "a2ac9917d1c3fb058fc2c053486e5e57365f2ca72127f038d4009355b81746e3",
+      "passed": true
+    },
+    {
+      "path": "styles.css",
+      "status": 200,
+      "bytes": 43522,
+      "expected_bytes": 43522,
+      "sha256": "1bfea444a06662461ad3e7e5ce1c45f4db0138ffdbc9f03c923323316cdb1ebc",
+      "expected_sha256": "b6ed73cbaa7482d760e15313d4d92e925d602c5da719491b1c692c5fbaf06f37",
+      "passed": false
+    }
+  ],
+  "runtime_files_total": 150,
+  "runtime_files_passed": 150,
+  "runtime_files_failed": 0,
+  "all_runtime_release_bytes_verified": true,
+  "ancillary_exceptions": [
+    {
+      "path": "styles.css",
+      "finding": "Public 200 response contains an older 43,522-byte stylesheet; current export differs. This asset is not referenced by the current demo, resource hub or pilot. Current runtime styles match."
+    },
+    {
+      "path": "build_benchmark.py",
+      "finding": "Host blocks the maintainer-only Python source with HTTP 500. It is not loaded by any public page."
+    }
+  ],
+  "conclusion": "Upload successful for every runtime asset. 150/152 overall file hashes match; two ancillary artifacts are documented above. No current product functionality depends on either exception."
+}

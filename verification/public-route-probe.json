@@ -1,0 +1,93 @@
+{
+  "checked_at": "2026-12-25T17:33:53.970307+00:00",
+  "results": [
+    {
+      "path": "/?public-check=20261225-1230",
+      "status": 200,
+      "location": null,
+      "mime": "text/html",
+      "bytes": 93147,
+      "sha256": "b0b9fb21b7b891c47b42755d18939df31953c15e7503c54b9dff1feaa7aca6ec",
+      "meridian_ui": true,
+      "latest_library": false,
+      "access_denied": false
+    },
+    {
+      "path": "/resources/?public-check=20261225-1230",
+      "status": 200,
+      "location": null,
+      "mime": "text/html",
+      "bytes": 63298,
+      "sha256": "d388148ab17fcb1ddac3e8f6d6a634f677b9b433ad88b1cdb71ca909d1175941",
+      "meridian_ui": false,
+      "latest_library": true,
+      "access_denied": false
+    },
+    {
+      "path": "/pilot.html?public-check=20261225-1230",
+      "status": 200,
+      "location": null,
+      "mime": "text/html",
+      "bytes": 14105,
+      "sha256": "173c7cbe4849999bbe956794d8ffbebce1959d67842bce459635c82a58391199",
+      "meridian_ui": false,
+      "latest_library": false,
+      "access_denied": false
+    },
+    {
+      "path": "/guides/?public-check=20261225-1230",
+      "status": 200,
+      "location": null,
+      "mime": "text/html",
+      "bytes": 414,
+      "sha256": "89984aa352ff0968dd39f1567b49034288ce934fabeb1b3884af260ebad63840",
+      "meridian_ui": false,
+      "latest_library": false,
+      "access_denied": false
+    },
+    {
+      "path": "/guides/media/instructional/02-version-and-consent.mp4?public-check=20261225-1230",
+      "status": 200,
+      "location": null,
+      "mime": "video/mp4",
+      "bytes": 2828973,
+      "sha256": "29661f9165c9905118e6093fca96117957ee078c95917433cf942caf6fca3b22",
+      "meridian_ui": false,
+      "latest_library": false,
+      "access_denied": false
+    },
+    {
+      "path": "/resources/files/read/deployment.html?public-check=20261225-1230",
+      "status": 200,
+      "location": null,
+      "mime": "text/html",
+      "bytes": 12586,
+      "sha256": "bfc8cd7aefe0bd81a0bea7a1079ce62a23286d4ca87057e9a2caa899254e88f0",
+      "meridian_ui": false,
+      "latest_library": false,
+      "access_denied": false
+    },
+    {
+      "path": "/resources/missing.md?public-check=20261225-1230",
+      "status": 404,
+      "location": null,
+      "mime": "text/html",
+      "bytes": 4613,
+      "sha256": "05536b955b3e0faec10e30ab98762efb397f8bbb3363fbdac9f67bc05ddcf25f",
+      "meridian_ui": false,
+      "latest_library": false,
+      "access_denied": false
+    },
+    {
+      "path": "/missing-page?public-check=20261225-1230",
+      "status": 404,
+      "location": null,
+      "mime": "text/html",
+      "bytes": 4613,
+      "sha256": "05536b955b3e0faec10e30ab98762efb397f8bbb3363fbdac9f67bc05ddcf25f",
+      "meridian_ui": false,
+      "latest_library": false,
+      "access_denied": false
+    }
+  ]
+}

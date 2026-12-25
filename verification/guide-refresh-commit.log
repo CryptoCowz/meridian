@@ -1,0 +1,18 @@
+[main d596955] Refresh all guide materials for six-screen prototype
+ 53 files changed, 3852 insertions(+), 565 deletions(-)
+ create mode 100644 refresh_guides.py
+ create mode 100644 test_guide_refresh.py
+ create mode 100644 verification/guide-refresh-audit-regressions.log
+ create mode 100644 verification/guide-refresh-delivery.json
+ create mode 100644 verification/guide-refresh-desktop.png
+ create mode 100644 verification/guide-refresh-expansion-regressions.log
+ create mode 100644 verification/guide-refresh-export.log
+ create mode 100644 verification/guide-refresh-layout-verification.json
+ create mode 100644 verification/guide-refresh-matter-card-regressions.log
+ create mode 100644 verification/guide-refresh-navigation-regressions.json
+ create mode 100644 verification/guide-refresh-navigation-regressions.log
+ create mode 100644 verification/guide-refresh-phone.png
+ create mode 100644 verification/guide-refresh-plan.md
+ create mode 100644 verification/guide-refresh-resource-tests.log
+ create mode 100644 verification/guide-refresh-tests.log
+ create mode 100644 verification/guide-refresh-verification.json

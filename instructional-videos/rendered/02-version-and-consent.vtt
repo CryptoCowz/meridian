@@ -1,0 +1,106 @@
+WEBVTT
+
+1
+00:00:00.700 --> 00:00:03.590
+Version and consent is Readiness 2.
+
+2
+00:00:04.020 --> 00:00:07.210
+This walkthrough uses synthetic Project Atlas data.
+
+3
+00:00:07.800 --> 00:00:10.490
+In Readiness, open Version and Consent.
+
+4
+00:00:10.900 --> 00:00:13.510
+The goal is one approved agreement version,
+
+5
+00:00:13.820 --> 00:00:17.450
+one aligned board record, and one matching signing set
+
+6
+00:00:17.850 --> 00:00:22.580
+The board record BC-002 references v11.
+
+7
+00:00:22.930 --> 00:00:25.560
+The current agreement body is v12,
+
+8
+00:00:25.670 --> 00:00:29.520
+while v13 stages the approved 3× fee cap.
+
+9
+00:00:29.890 --> 00:00:32.840
+The signature set also starts at v12.
+
+10
+00:00:33.150 --> 00:00:36.880
+These are explicit version conflicts, not cosmetic labels.
+
+11
+00:00:37.360 --> 00:00:40.170
+Approve clause 7.3 first,
+
+12
+00:00:40.280 --> 00:00:44.120
+then align the board record to V thirteen and record
+
+13
+00:00:44.120 --> 00:00:45.210
+board approval.
+
+14
+00:00:45.680 --> 00:00:47.870
+Alignment alone is not enough.
+
+15
+00:00:48.080 --> 00:00:51.990
+Meridian keeps consent review separate from the execution set
+
+16
+00:00:52.590 --> 00:00:53.280
+Next,
+
+17
+00:00:53.390 --> 00:00:55.940
+start the v13 signing set.
+
+18
+00:00:56.190 --> 00:00:59.930
+A second click confirms the restart because the local signature
+
+19
+00:00:59.930 --> 00:01:01.720
+pages will be superseded.
+
+20
+00:01:02.010 --> 00:01:03.780
+The count resets to zero.
+
+21
+00:01:04.490 --> 00:01:06.260
+Upload eight fresh pages.
+
+22
+00:01:06.590 --> 00:01:09.080
+The consent and page-count gates update
+
+23
+00:01:09.660 --> 00:01:12.910
+2 is now verified in the local harness.
+
+24
+00:01:13.220 --> 00:01:17.930
+The signature pages are demonstrations, not signed execution evidence.
+
+25
+00:01:18.380 --> 00:01:22.950
+Production needs authenticated consent records, server-side permissions,
+
+26
+00:01:23.000 --> 00:01:25.430
+and durable signed audit receipts
+

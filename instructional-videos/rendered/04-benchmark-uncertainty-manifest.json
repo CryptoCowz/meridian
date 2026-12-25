@@ -1,0 +1,306 @@
+{
+  "video": 4,
+  "source_commit": "e3f9a9e1d10136e1e5da745959a0be58524cc366",
+  "synthetic": true,
+  "fps": 30,
+  "duration": 95.83,
+  "audio_passages": [
+    {
+      "id": "v4-01",
+      "text": "Benchmark uncertainty is readiness gap four. This walkthrough uses a synthetic closed-matter cohort. In Readiness, open Benchmark uncertainty. These costs are illustrative calibration, not measured legal market data.",
+      "start": 0.35,
+      "speech_start": 0.69,
+      "end": 16.11,
+      "duration": 15.76
+    },
+    {
+      "id": "v4-02",
+      "text": "The default cohort matches New York, Series B preferred financing, a share purchase agreement, the two hundred fifty to seven hundred fifty thousand dollar fee band, and closed status. Thirty-two records produce twenty-four matches after exclusions.",
+      "start": 16.36,
+      "speech_start": 16.74,
+      "end": 33.08,
+      "duration": 16.72
+    },
+    {
+      "id": "v4-03",
+      "text": "Run the uncertainty analysis. Median fee is four hundred fifty-five thousand dollars, with a ninety-five percent interval from four hundred one to four hundred ninety-seven thousand. The five hundred twelve thousand forecast is P eighty-three, with interval P sixty-five to ninety-six. The four hundred ninety-eight thousand scenario is P seventy, with interval P fifty-two to eighty-seven.",
+      "start": 33.33,
+      "speech_start": 33.69,
+      "end": 60.53,
+      "duration": 27.2
+    },
+    {
+      "id": "v4-04",
+      "text": "Open cohort audit to inspect matched identifiers, removed outliers, and the bootstrap method. Switch to Include outliers and rerun. The previous review is invalidated. Return to default, rerun, and record the uncertainty review.",
+      "start": 60.78,
+      "speech_start": 61.06,
+      "end": 77.58,
+      "duration": 16.8
+    },
+    {
+      "id": "v4-05",
+      "text": "Gap four is now verified. These percentile-bootstrap intervals describe uncertainty in this synthetic sample, not a guarantee of future fees. Production requires governed cohort data, real cost categories, and monitored coverage.",
+      "start": 77.83,
+      "speech_start": 78.23,
+      "end": 95.03,
+      "duration": 17.2
+    }
+  ],
+  "scene_holds": [
+    {
+      "start": 0,
+      "ui": "v4-01-cohort.png"
+    },
+    {
+      "start": 33.69,
+      "ui": "v4-02-results.png"
+    },
+    {
+      "start": 61.06,
+      "ui": "v4-03-audit.png"
+    },
+    {
+      "start": 67.94,
+      "ui": "v4-04-changed.png"
+    },
+    {
+      "start": 73.52,
+      "ui": "v4-05-returned.png"
+    },
+    {
+      "start": 78.23,
+      "ui": "v4-05-verified.png"
+    }
+  ],
+  "frames": [
+    {
+      "file": "frame-v4-opening.png",
+      "duration": 0.6333333333333333,
+      "caption": "Opening title",
+      "ui": "v4-01-cohort.png"
+    },
+    {
+      "file": "frame-v4-000.png",
+      "duration": 3.433333333333333,
+      "caption": "Benchmark uncertainty is readiness 4.",
+      "ui": "v4-01-cohort.png",
+      "start": 0.6333333333333333
+    },
+    {
+      "file": "frame-v4-001.png",
+      "duration": 3.3666666666666667,
+      "caption": "This walkthrough uses a synthetic closed matter cohort.",
+      "ui": "v4-01-cohort.png",
+      "start": 4.566666666666666
+    },
+    {
+      "file": "frame-v4-002.png",
+      "duration": 2.933333333333333,
+      "caption": "In readiness, open benchmark uncertainty.",
+      "ui": "v4-01-cohort.png",
+      "start": 8.533333333333333
+    },
+    {
+      "file": "frame-v4-003.png",
+      "duration": 4.2,
+      "caption": "These costs are illustrative calibration, not measured legal market data.",
+      "ui": "v4-01-cohort.png",
+      "start": 11.9
+    },
+    {
+      "file": "frame-v4-004.png",
+      "duration": 2.566666666666667,
+      "caption": "The default cohort matches New York,",
+      "ui": "v4-01-cohort.png",
+      "start": 16.7
+    },
+    {
+      "file": "frame-v4-005.png",
+      "duration": 2.1,
+      "caption": "Series B preferred financing,",
+      "ui": "v4-01-cohort.png",
+      "start": 19.533333333333335
+    },
+    {
+      "file": "frame-v4-006.png",
+      "duration": 1.6,
+      "caption": "a share purchase agreement,",
+      "ui": "v4-01-cohort.png",
+      "start": 21.833333333333332
+    },
+    {
+      "file": "frame-v4-007.png",
+      "duration": 5.366666666666666,
+      "caption": "the $250 to $750,000 fee band, and closed status.",
+      "ui": "v4-01-cohort.png",
+      "start": 23.533333333333335
+    },
+    {
+      "file": "frame-v4-008.png",
+      "duration": 3.7666666666666666,
+      "caption": "Thirty-two records produced twenty-four matches after exclusions.",
+      "ui": "v4-01-cohort.png",
+      "start": 29.3
+    },
+    {
+      "file": "frame-v4-009.png",
+      "duration": 2.033333333333333,
+      "caption": "Run the uncertainty analysis.",
+      "ui": "v4-01-cohort.png",
+      "start": 33.63333333333333
+    },
+    {
+      "file": "frame-v4-010.png",
+      "duration": 3.9,
+      "caption": "Median fee is $455,000",
+      "ui": "v4-02-results.png",
+      "start": 36.233333333333334
+    },
+    {
+      "file": "frame-v4-011.png",
+      "duration": 3.566666666666667,
+      "caption": "with a ninety-five percent interval from four hundred one to",
+      "ui": "v4-02-results.png",
+      "start": 40.3
+    },
+    {
+      "file": "frame-v4-012.png",
+      "duration": 2.0,
+      "caption": "four hundred ninety-seven thousand.",
+      "ui": "v4-02-results.png",
+      "start": 43.86666666666667
+    },
+    {
+      "file": "frame-v4-013.png",
+      "duration": 3.6,
+      "caption": "The five hundred twelve thousand forecast is 83",
+      "ui": "v4-02-results.png",
+      "start": 46.36666666666667
+    },
+    {
+      "file": "frame-v4-014.png",
+      "duration": 2.966666666666667,
+      "caption": "with interval 65 to ninety-six.",
+      "ui": "v4-02-results.png",
+      "start": 50.166666666666664
+    },
+    {
+      "file": "frame-v4-015.png",
+      "duration": 3.6333333333333333,
+      "caption": "The four hundred ninety-eight thousand scenario is 70",
+      "ui": "v4-02-results.png",
+      "start": 53.766666666666666
+    },
+    {
+      "file": "frame-v4-016.png",
+      "duration": 3.0,
+      "caption": "with interval 52 to eighty-seven.",
+      "ui": "v4-02-results.png",
+      "start": 57.53333333333333
+    },
+    {
+      "file": "frame-v4-017.png",
+      "duration": 5.1,
+      "caption": "Open cohort audit to inspect matched identifiers, removed outliers,",
+      "ui": "v4-02-results.png",
+      "start": 61.0
+    },
+    {
+      "file": "frame-v4-018.png",
+      "duration": 1.5333333333333334,
+      "caption": "and the bootstrap method.",
+      "ui": "v4-03-audit.png",
+      "start": 66.1
+    },
+    {
+      "file": "frame-v4-019.png",
+      "duration": 2.8666666666666667,
+      "caption": "Switch to include outliers and rerun.",
+      "ui": "v4-03-audit.png",
+      "start": 67.9
+    },
+    {
+      "file": "frame-v4-020.png",
+      "duration": 2.066666666666667,
+      "caption": "The previous review is invalidated.",
+      "ui": "v4-04-changed.png",
+      "start": 71.26666666666667
+    },
+    {
+      "file": "frame-v4-021.png",
+      "duration": 4.166666666666667,
+      "caption": "Return to default, rerun, and record the uncertainty review",
+      "ui": "v4-04-changed.png",
+      "start": 73.46666666666667
+    },
+    {
+      "file": "frame-v4-022.png",
+      "duration": 2.2333333333333334,
+      "caption": "4 is now verified.",
+      "ui": "v4-05-returned.png",
+      "start": 78.16666666666667
+    },
+    {
+      "file": "frame-v4-023.png",
+      "duration": 5.366666666666666,
+      "caption": "These percentile bootstrap intervals describe uncertainty in this synthetic sample,",
+      "ui": "v4-05-verified.png",
+      "start": 80.66666666666667
+    },
+    {
+      "file": "frame-v4-024.png",
+      "duration": 2.2,
+      "caption": "not a guarantee of future fees.",
+      "ui": "v4-05-verified.png",
+      "start": 86.13333333333334
+    },
+    {
+      "file": "frame-v4-025.png",
+      "duration": 2.7333333333333334,
+      "caption": "Production requires governed cohort data,",
+      "ui": "v4-05-verified.png",
+      "start": 88.83333333333333
+    },
+    {
+      "file": "frame-v4-026.png",
+      "duration": 3.066666666666667,
+      "caption": "real cost categories, and monitored coverage",
+      "ui": "v4-05-verified.png",
+      "start": 91.8
+    },
+    {
+      "file": "frame-v4-ending.png",
+      "duration": 9.829999999999998,
+      "caption": "Ending title",
+      "ui": "v4-05-verified.png"
+    }
+  ],
+  "probe": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "duration": "95.833333"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "r_frame_rate": "0/0",
+        "duration": "95.830000"
+      }
+    ],
+    "format": {
+      "duration": "95.833333",
+      "size": "3205498"
+    }
+  },
+  "video_path": "/home/ubuntu/meridian/instructional-videos/rendered/04-benchmark-uncertainty.mp4",
+  "narration_path": "/home/ubuntu/meridian/instructional-videos/rendered/04-benchmark-uncertainty-narration.wav",
+  "subtitles": "/home/ubuntu/meridian/instructional-videos/rendered/04-benchmark-uncertainty.srt"
+}

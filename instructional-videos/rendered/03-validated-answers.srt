@@ -1,0 +1,108 @@
+1
+00:00:00,680 --> 00:00:03,750
+Validated Answers is Readiness 3.
+
+2
+00:00:04,200 --> 00:00:07,980
+This walkthrough uses synthetic Project Atlas data and the local
+
+3
+00:00:07,980 --> 00:00:09,670
+deterministic evaluator.
+
+4
+00:00:09,820 --> 00:00:11,730
+It does not call a live model.
+
+5
+00:00:12,300 --> 00:00:13,310
+In Readiness,
+
+6
+00:00:13,400 --> 00:00:15,290
+open Validated Answers
+
+7
+00:00:15,790 --> 00:00:19,120
+Run the default data-breach liability question.
+
+8
+00:00:20,090 --> 00:00:23,140
+The result is supported with S1,
+
+9
+00:00:23,370 --> 00:00:25,440
+S2, and S3.
+
+10
+00:00:25,870 --> 00:00:29,870
+Three sources were checked, three were valid, and no unsupported
+
+11
+00:00:29,870 --> 00:00:31,300
+claims were recorded.
+
+12
+00:00:31,470 --> 00:00:33,680
+That is not legal certification.
+
+13
+00:00:34,180 --> 00:00:38,229
+Select S3 to call the linked economics material.
+
+14
+00:00:38,700 --> 00:00:40,730
+Context helps navigation.
+
+15
+00:00:41,260 --> 00:00:45,800
+In production, every citation must resolve to the exact authorized
+
+16
+00:00:45,800 --> 00:00:48,570
+source revision and evidence excerpt.
+
+17
+00:00:48,820 --> 00:00:51,910
+A UI role must never expand access
+
+18
+00:00:52,530 --> 00:00:55,760
+Now ask for the regulatory outside-date.
+
+19
+00:00:56,070 --> 00:01:00,100
+The result abstains because the local excerpt is incomplete.
+
+20
+00:01:00,610 --> 00:01:02,960
+An unknown question also abstains.
+
+21
+00:01:03,530 --> 00:01:08,900
+A client-safe request without authorized evidence returns no client source.
+
+22
+00:01:09,390 --> 00:01:12,580
+An abstention withholds an unsupported answer.
+
+23
+00:01:12,650 --> 00:01:15,520
+It does not invent a missing legal answer
+
+24
+00:01:16,040 --> 00:01:19,830
+Run the supported scenario again and approve source review.
+
+25
+00:01:20,400 --> 00:01:22,290
+3 is now verified.
+
+26
+00:01:22,640 --> 00:01:25,370
+Production still needs authenticated retrieval,
+
+27
+00:01:25,520 --> 00:01:30,090
+a validated evaluation set, and claim-level evidence validation
+

@@ -4,3 +4,22 @@ dist/
 meridian-prototype.zip
 build-check.json
 build-check-log.json
+
+# Generated delivery archives are reproducible build outputs, not source.
+instructional-videos/*.zip
+instructional-videos/website-qa-site/
+instructional-videos/drive-staging/
+meridian-guides-*.zip
+
+# Local credentials, virtual environments and test-run output.
+.env
+.env.*
+.venv/
+venv/
+node_modules/
+test-results/
+playwright-report/
+*.pem
+*.key
+.meridian-*
+tmp/

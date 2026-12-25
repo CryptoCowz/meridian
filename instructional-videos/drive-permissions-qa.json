@@ -1,0 +1,23 @@
+{
+  "permissions": [
+    {
+      "displayName": "Crypto Collectables",
+      "emailAddress": "cryptocollectablesny@gmail.com",
+      "id": "10374380321817493231",
+      "permissionDetails": [
+        {
+          "inherited": true,
+          "permissionType": "file",
+          "role": "writer"
+        },
+        {
+          "inherited": false,
+          "permissionType": "file",
+          "role": "owner"
+        }
+      ],
+      "role": "owner",
+      "type": "user"
+    }
+  ]
+}

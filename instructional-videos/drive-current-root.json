@@ -1,0 +1,69 @@
+{
+  "files": [
+    {
+      "capabilities": {
+        "canDownload": true
+      },
+      "id": "1EAlQWrgjNqtOi6vOpFT0w-y3Cq-vFsRG",
+      "mimeType": "application/vnd.google-apps.folder",
+      "modifiedTime": "2026-12-18T01:34:23.353Z",
+      "name": "Production Sources",
+      "parents": [
+        "1e2XIeLNxqAVyyhoWKL9XRaegzhR158_F"
+      ],
+      "webViewLink": "https://drive.google.com/drive/folders/1EAlQWrgjNqtOi6vOpFT0w-y3Cq-vFsRG"
+    },
+    {
+      "capabilities": {
+        "canDownload": true
+      },
+      "id": "18xYQxUfcrwtie8MlZRMZVqk--ZtmAHTP",
+      "mimeType": "application/vnd.google-apps.folder",
+      "modifiedTime": "2026-12-18T01:34:21.944Z",
+      "name": "QA",
+      "parents": [
+        "1e2XIeLNxqAVyyhoWKL9XRaegzhR158_F"
+      ],
+      "webViewLink": "https://drive.google.com/drive/folders/18xYQxUfcrwtie8MlZRMZVqk--ZtmAHTP"
+    },
+    {
+      "capabilities": {
+        "canDownload": true
+      },
+      "id": "1INLbqmAnqxoud_QVmjoREZIvob_j7PZr",
+      "mimeType": "application/vnd.google-apps.folder",
+      "modifiedTime": "2026-12-18T01:34:20.383Z",
+      "name": "Guides",
+      "parents": [
+        "1e2XIeLNxqAVyyhoWKL9XRaegzhR158_F"
+      ],
+      "webViewLink": "https://drive.google.com/drive/folders/1INLbqmAnqxoud_QVmjoREZIvob_j7PZr"
+    },
+    {
+      "capabilities": {
+        "canDownload": true
+      },
+      "id": "19TgwFPKvbEuCL9vo1GUHyHx4mHQjuRqQ",
+      "mimeType": "application/vnd.google-apps.folder",
+      "modifiedTime": "2026-12-18T01:34:18.882Z",
+      "name": "Captions",
+      "parents": [
+        "1e2XIeLNxqAVyyhoWKL9XRaegzhR158_F"
+      ],
+      "webViewLink": "https://drive.google.com/drive/folders/19TgwFPKvbEuCL9vo1GUHyHx4mHQjuRqQ"
+    },
+    {
+      "capabilities": {
+        "canDownload": true
+      },
+      "id": "1XgSDQsisjcDUieUXYD1Eop7Bh1lf72ha",
+      "mimeType": "application/vnd.google-apps.folder",
+      "modifiedTime": "2026-12-18T01:34:17.310Z",
+      "name": "Videos",
+      "parents": [
+        "1e2XIeLNxqAVyyhoWKL9XRaegzhR158_F"
+      ],
+      "webViewLink": "https://drive.google.com/drive/folders/1XgSDQsisjcDUieUXYD1Eop7Bh1lf72ha"
+    }
+  ]
+}

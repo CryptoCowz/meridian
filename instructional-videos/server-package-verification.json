@@ -1,0 +1,611 @@
+{
+  "passed": 145,
+  "total": 145,
+  "all_pass": true,
+  "checks": [
+    {
+      "check": "ZIP SHA-256 checksum file matches",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: README.md",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: RESPONSIVE.md",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: SERVER_SETUP.md",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: assets/images/icon.png",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: benchmark-data.csv",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: benchmark-data.js",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: benchmark-data.json",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: benchmark-summary.json",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: build_benchmark.py",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: demo.js",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: docs/DEPLOYMENT.md",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: docs/NAVIGATION_INSTRUCTION_BOOKLET.md",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: docs/meridian-web-deployment-manifest.json",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: document.js",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: fonts/IBM.css",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: fonts/Inter.css",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: fonts/Source.css",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: index.html",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/Captions/02-version-and-consent.srt",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/Captions/02-version-and-consent.vtt",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/Captions/03-validated-answers.srt",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/Captions/03-validated-answers.vtt",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/Captions/04-benchmark-uncertainty.srt",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/Captions/04-benchmark-uncertainty.vtt",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/FINAL_STATUS.md",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/Guides/README.md",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/Guides/VIEWING_GUIDE.md",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/Guides/storyboard.md",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/ProductionSources/meridian-instructional-video-sources.zip",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/QA/SHA256SUMS",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/QA/delivery-manifest.json",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/QA/final-drive-verification.json",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/QA/media-verification.json",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/QA/qa-contact-sheet.png",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/QA/storyboard-contact-sheet.png",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/Videos/02-version-and-consent.mp4",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/Videos/03-validated-answers.mp4",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/Videos/04-benchmark-uncertainty.mp4",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/index.html",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: instructional-videos/meridian-instructional-videos-complete.zip",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: navigation.js",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: production.js",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: public/manus-routes.json",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: publishing-metadata.json",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: release-manifest.json",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: responsive.js",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: social-preview.png",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: styles-cost.css",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: styles-document.css",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: styles-flow.css",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: styles-production.css",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: styles-responsive.css",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: styles-ux.css",
+      "pass": true
+    },
+    {
+      "check": "Extracted bytes: styles.css",
+      "pass": true
+    },
+    {
+      "check": "Archive contains 65 files",
+      "pass": true
+    },
+    {
+      "check": "Website root has index.html",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: README.md",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: RESPONSIVE.md",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: SERVER_SETUP.md",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: benchmark-data.csv",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: benchmark-data.js",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: benchmark-data.json",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: benchmark-summary.json",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: build_benchmark.py",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: demo.js",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: document.js",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: index.html",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: navigation.js",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: production.js",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: publishing-metadata.json",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: release-manifest.json",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: responsive.js",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: social-preview.png",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: styles-cost.css",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: styles-document.css",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: styles-flow.css",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: styles-production.css",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: styles-responsive.css",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: styles-ux.css",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: styles.css",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: docs/DEPLOYMENT.md",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: docs/NAVIGATION_INSTRUCTION_BOOKLET.md",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: docs/meridian-web-deployment-manifest.json",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: fonts/IBM.css",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: fonts/Inter.css",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: fonts/Source.css",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/FINAL_STATUS.md",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/index.html",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/meridian-instructional-videos-complete.zip",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: public/manus-routes.json",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: assets/images/icon.png",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/Captions/02-version-and-consent.srt",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/Captions/02-version-and-consent.vtt",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/Captions/03-validated-answers.srt",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/Captions/03-validated-answers.vtt",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/Captions/04-benchmark-uncertainty.srt",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/Captions/04-benchmark-uncertainty.vtt",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/Guides/README.md",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/Guides/VIEWING_GUIDE.md",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/Guides/storyboard.md",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/ProductionSources/meridian-instructional-video-sources.zip",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/QA/SHA256SUMS",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/QA/delivery-manifest.json",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/QA/final-drive-verification.json",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/QA/media-verification.json",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/QA/qa-contact-sheet.png",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/QA/storyboard-contact-sheet.png",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/Videos/02-version-and-consent.mp4",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/Videos/03-validated-answers.mp4",
+      "pass": true
+    },
+    {
+      "check": "HTTP 200 and byte match: instructional-videos/Videos/04-benchmark-uncertainty.mp4",
+      "pass": true
+    },
+    {
+      "check": "Missing page returns real 404",
+      "pass": true
+    },
+    {
+      "check": "Caption MIME is text/vtt",
+      "pass": true
+    },
+    {
+      "check": "MP4 supports byte-range requests",
+      "pass": true
+    },
+    {
+      "check": "Video HTTP resource and MIME: 02-version-and-consent.mp4",
+      "pass": true
+    },
+    {
+      "check": "Video HTTP resource and MIME: 03-validated-answers.mp4",
+      "pass": true
+    },
+    {
+      "check": "Video HTTP resource and MIME: 04-benchmark-uncertainty.mp4",
+      "pass": true
+    },
+    {
+      "check": "Library includes all three native MP4 players",
+      "pass": true
+    },
+    {
+      "check": "No duplicate native captions over burned-in subtitles",
+      "pass": true
+    },
+    {
+      "check": "All editable WebVTT files are valid UTF-8",
+      "pass": true
+    },
+    {
+      "check": "Application root is the complete reviewed export",
+      "pass": true
+    }
+  ],
+  "videos": [
+    {
+      "file": "02-version-and-consent.mp4",
+      "duration": 86.23,
+      "bytes": 2828973,
+      "http_verified": true
+    },
+    {
+      "file": "03-validated-answers.mp4",
+      "duration": 90.75,
+      "bytes": 3209764,
+      "http_verified": true
+    },
+    {
+      "file": "04-benchmark-uncertainty.mp4",
+      "duration": 95.83,
+      "bytes": 3205498,
+      "http_verified": true
+    }
+  ],
+  "archive_bytes": 93129237,
+  "archive_sha256": "ff4f9da79e45935fef2f982e740f8c687e2c90a3803060ab637c7d7242e3cd76",
+  "published": false,
+  "app_source_changed": false
+}

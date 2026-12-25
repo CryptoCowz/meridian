@@ -1,0 +1,303 @@
+{
+  "video": 2,
+  "source_commit": "e3f9a9e1d10136e1e5da745959a0be58524cc366",
+  "synthetic": true,
+  "fps": 30,
+  "duration": 86.22999999999999,
+  "audio_passages": [
+    {
+      "id": "v2-01",
+      "text": "Version and consent is readiness gap two. This walkthrough uses synthetic Project Atlas data. In Readiness, open Version and consent. The goal is one approved agreement version, one aligned board record, and one matching signing set.",
+      "start": 0.35,
+      "speech_start": 0.75,
+      "end": 17.310000000000002,
+      "duration": 16.96
+    },
+    {
+      "id": "v2-02",
+      "text": "The board record, B C double-oh-two, references v eleven. The current agreement body is v twelve, while v thirteen stages the approved three-times fee cap. The signature set also starts at v twelve. These are explicit version conflicts, not cosmetic labels.",
+      "start": 17.560000000000002,
+      "speech_start": 17.900000000000002,
+      "end": 36.8,
+      "duration": 19.24
+    },
+    {
+      "id": "v2-03",
+      "text": "Approve clause seven point three first. Then align the board record to v thirteen and record board approval. Alignment alone is not enough. Meridian keeps consent review separate from the execution set.",
+      "start": 37.05,
+      "speech_start": 37.41,
+      "end": 52.01,
+      "duration": 14.96
+    },
+    {
+      "id": "v2-04",
+      "text": "Next, start the v thirteen signing set. A second click confirms the restart, because the local signature pages will be superseded. The count resets to zero. Upload eight fresh pages. The consent and page-count gates update.",
+      "start": 52.26,
+      "speech_start": 52.64,
+      "end": 69.02,
+      "duration": 16.76
+    },
+    {
+      "id": "v2-05",
+      "text": "Gap two is now verified in the local harness. The signature pages are demonstrations, not signed execution evidence. Production needs authenticated consent records, server-side permissions, and durable signed audit receipts.",
+      "start": 69.27,
+      "speech_start": 69.71,
+      "end": 85.42999999999999,
+      "duration": 16.16
+    }
+  ],
+  "scene_holds": [
+    {
+      "start": 0,
+      "ui": "v2-01-conflicts.png"
+    },
+    {
+      "start": 37.41,
+      "ui": "v2-02-clause.png"
+    },
+    {
+      "start": 40.33,
+      "ui": "v2-03-stage.png"
+    },
+    {
+      "start": 43.69,
+      "ui": "v2-05-approved.png"
+    },
+    {
+      "start": 56.379999999999995,
+      "ui": "v2-06-confirm.png"
+    },
+    {
+      "start": 62.199999999999996,
+      "ui": "v2-07-reset.png"
+    },
+    {
+      "start": 69.71,
+      "ui": "v2-08-verified.png"
+    }
+  ],
+  "frames": [
+    {
+      "file": "frame-v2-opening.png",
+      "duration": 0.7,
+      "caption": "Opening title",
+      "ui": "v2-01-conflicts.png"
+    },
+    {
+      "file": "frame-v2-000.png",
+      "duration": 2.9,
+      "caption": "Version and consent is Readiness 2.",
+      "ui": "v2-01-conflicts.png",
+      "start": 0.7
+    },
+    {
+      "file": "frame-v2-001.png",
+      "duration": 3.1666666666666665,
+      "caption": "This walkthrough uses synthetic Project Atlas data.",
+      "ui": "v2-01-conflicts.png",
+      "start": 4.033333333333333
+    },
+    {
+      "file": "frame-v2-002.png",
+      "duration": 2.7,
+      "caption": "In Readiness, open Version and Consent.",
+      "ui": "v2-01-conflicts.png",
+      "start": 7.8
+    },
+    {
+      "file": "frame-v2-003.png",
+      "duration": 2.6,
+      "caption": "The goal is one approved agreement version,",
+      "ui": "v2-01-conflicts.png",
+      "start": 10.9
+    },
+    {
+      "file": "frame-v2-004.png",
+      "duration": 3.6333333333333333,
+      "caption": "one aligned board record, and one matching signing set",
+      "ui": "v2-01-conflicts.png",
+      "start": 13.833333333333334
+    },
+    {
+      "file": "frame-v2-005.png",
+      "duration": 4.7,
+      "caption": "The board record BC-002 references v11.",
+      "ui": "v2-01-conflicts.png",
+      "start": 17.866666666666667
+    },
+    {
+      "file": "frame-v2-006.png",
+      "duration": 2.6333333333333333,
+      "caption": "The current agreement body is v12,",
+      "ui": "v2-01-conflicts.png",
+      "start": 22.933333333333334
+    },
+    {
+      "file": "frame-v2-007.png",
+      "duration": 3.8666666666666667,
+      "caption": "while v13 stages the approved 3\u00d7 fee cap.",
+      "ui": "v2-01-conflicts.png",
+      "start": 25.666666666666668
+    },
+    {
+      "file": "frame-v2-008.png",
+      "duration": 2.933333333333333,
+      "caption": "The signature set also starts at v12.",
+      "ui": "v2-01-conflicts.png",
+      "start": 29.9
+    },
+    {
+      "file": "frame-v2-009.png",
+      "duration": 3.7,
+      "caption": "These are explicit version conflicts, not cosmetic labels.",
+      "ui": "v2-01-conflicts.png",
+      "start": 33.166666666666664
+    },
+    {
+      "file": "frame-v2-010.png",
+      "duration": 2.8,
+      "caption": "Approve clause 7.3 first,",
+      "ui": "v2-01-conflicts.png",
+      "start": 37.36666666666667
+    },
+    {
+      "file": "frame-v2-011.png",
+      "duration": 3.8666666666666667,
+      "caption": "then align the board record to V thirteen and record",
+      "ui": "v2-02-clause.png",
+      "start": 40.266666666666666
+    },
+    {
+      "file": "frame-v2-012.png",
+      "duration": 1.0666666666666667,
+      "caption": "board approval.",
+      "ui": "v2-05-approved.png",
+      "start": 44.13333333333333
+    },
+    {
+      "file": "frame-v2-013.png",
+      "duration": 2.2,
+      "caption": "Alignment alone is not enough.",
+      "ui": "v2-05-approved.png",
+      "start": 45.666666666666664
+    },
+    {
+      "file": "frame-v2-014.png",
+      "duration": 3.933333333333333,
+      "caption": "Meridian keeps consent review separate from the execution set",
+      "ui": "v2-05-approved.png",
+      "start": 48.06666666666667
+    },
+    {
+      "file": "frame-v2-015.png",
+      "duration": 0.6666666666666666,
+      "caption": "Next,",
+      "ui": "v2-05-approved.png",
+      "start": 52.6
+    },
+    {
+      "file": "frame-v2-016.png",
+      "duration": 2.533333333333333,
+      "caption": "start the v13 signing set.",
+      "ui": "v2-05-approved.png",
+      "start": 53.4
+    },
+    {
+      "file": "frame-v2-017.png",
+      "duration": 3.7333333333333334,
+      "caption": "A second click confirms the restart because the local signature",
+      "ui": "v2-05-approved.png",
+      "start": 56.2
+    },
+    {
+      "file": "frame-v2-018.png",
+      "duration": 1.8,
+      "caption": "pages will be superseded.",
+      "ui": "v2-06-confirm.png",
+      "start": 59.93333333333333
+    },
+    {
+      "file": "frame-v2-019.png",
+      "duration": 1.7666666666666666,
+      "caption": "The count resets to zero.",
+      "ui": "v2-06-confirm.png",
+      "start": 62.0
+    },
+    {
+      "file": "frame-v2-020.png",
+      "duration": 1.7666666666666666,
+      "caption": "Upload eight fresh pages.",
+      "ui": "v2-07-reset.png",
+      "start": 64.5
+    },
+    {
+      "file": "frame-v2-021.png",
+      "duration": 2.466666666666667,
+      "caption": "The consent and page-count gates update",
+      "ui": "v2-07-reset.png",
+      "start": 66.6
+    },
+    {
+      "file": "frame-v2-022.png",
+      "duration": 3.2333333333333334,
+      "caption": "2 is now verified in the local harness.",
+      "ui": "v2-07-reset.png",
+      "start": 69.66666666666667
+    },
+    {
+      "file": "frame-v2-023.png",
+      "duration": 4.7,
+      "caption": "The signature pages are demonstrations, not signed execution evidence.",
+      "ui": "v2-08-verified.png",
+      "start": 73.23333333333333
+    },
+    {
+      "file": "frame-v2-024.png",
+      "duration": 4.566666666666666,
+      "caption": "Production needs authenticated consent records, server-side permissions,",
+      "ui": "v2-08-verified.png",
+      "start": 78.36666666666666
+    },
+    {
+      "file": "frame-v2-025.png",
+      "duration": 2.433333333333333,
+      "caption": "and durable signed audit receipts",
+      "ui": "v2-08-verified.png",
+      "start": 83.0
+    },
+    {
+      "file": "frame-v2-ending.png",
+      "duration": 9.163333333333327,
+      "caption": "Ending title",
+      "ui": "v2-08-verified.png"
+    }
+  ],
+  "probe": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "duration": "86.233333"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "r_frame_rate": "0/0",
+        "duration": "86.230000"
+      }
+    ],
+    "format": {
+      "duration": "86.233333",
+      "size": "2828973"
+    }
+  },
+  "video_path": "/home/ubuntu/meridian/instructional-videos/rendered/02-version-and-consent.mp4",
+  "narration_path": "/home/ubuntu/meridian/instructional-videos/rendered/02-version-and-consent-narration.wav",
+  "subtitles": "/home/ubuntu/meridian/instructional-videos/rendered/02-version-and-consent.srt"
+}

@@ -1,0 +1,167 @@
+PASS resource export file responds with verified identity: app.js 200 2716
+PASS resource export file responds with verified identity: downloads/meridian-legal-community-video-series.zip 200 32122020
+PASS resource export file responds with verified identity: downloads/meridian-private-test-harness.zip 200 2048345
+PASS resource export file responds with verified identity: downloads/meridian-web-deployment.zip 200 1567780
+PASS resource export file responds with verified identity: files/01-core-ux.md 200 11445
+PASS resource export file responds with verified identity: files/02-performance-search.md 200 12139
+PASS resource export file responds with verified identity: files/03-security-ai.md 200 10778
+PASS resource export file responds with verified identity: files/04-integration-versions.md 200 10159
+PASS resource export file responds with verified identity: files/05-mobile-admin-migration.md 200 10680
+PASS resource export file responds with verified identity: files/06-public-cases.md 200 20710
+PASS resource export file responds with verified identity: files/ai-governance.md 200 2675
+PASS resource export file responds with verified identity: files/blueprint.md 200 73723
+PASS resource export file responds with verified identity: files/citation-access-specification.md 200 29434
+PASS resource export file responds with verified identity: files/competitive-ux.md 200 54694
+PASS resource export file responds with verified identity: files/deployment.md 200 6227
+PASS resource export file responds with verified identity: files/four-screen-build-notes.md 200 11850
+PASS resource export file responds with verified identity: files/imanage-research.md 200 129517
+PASS resource export file responds with verified identity: files/instructional-server-setup.md 200 6838
+PASS resource export file responds with verified identity: files/instructional-storyboard.md 200 4770
+PASS resource export file responds with verified identity: files/marketing-playbook.md 200 3882
+PASS resource export file responds with verified identity: files/marketing-production-brief.md 200 3694
+PASS resource export file responds with verified identity: files/marketing-script.md 200 3941
+PASS resource export file responds with verified identity: files/marketing-storyboard.md 200 6325
+PASS resource export file responds with verified identity: files/marketing-video-series.md 200 5485
+PASS resource export file responds with verified identity: files/matter-cards.md 200 3413
+PASS resource export file responds with verified identity: files/navigation-booklet.md 200 14180
+PASS resource export file responds with verified identity: files/private-harness-architecture.md 200 6005
+PASS resource export file responds with verified identity: files/private-harness-run.md 200 4679
+PASS resource export file responds with verified identity: files/product-overview.md 200 4035
+PASS resource export file responds with verified identity: files/read/01-core-ux.html 200 17071
+PASS resource export file responds with verified identity: files/read/02-performance-search.html 200 16047
+PASS resource export file responds with verified identity: files/read/03-security-ai.html 200 14943
+PASS resource export file responds with verified identity: files/read/04-integration-versions.html 200 15119
+PASS resource export file responds with verified identity: files/read/05-mobile-admin-migration.html 200 15268
+PASS resource export file responds with verified identity: files/read/06-public-cases.html 200 28559
+PASS resource export file responds with verified identity: files/read/ai-governance.html 200 4672
+PASS resource export file responds with verified identity: files/read/blueprint.html 200 85190
+PASS resource export file responds with verified identity: files/read/citation-access-specification.html 200 37432
+PASS resource export file responds with verified identity: files/read/competitive-ux.html 200 65712
+PASS resource export file responds with verified identity: files/read/deployment.html 200 9057
+PASS resource export file responds with verified identity: files/read/four-screen-build-notes.html 200 14810
+PASS resource export file responds with verified identity: files/read/imanage-research.html 200 147006
+PASS resource export file responds with verified identity: files/read/instructional-server-setup.html 200 9801
+PASS resource export file responds with verified identity: files/read/instructional-storyboard.html 200 7808
+PASS resource export file responds with verified identity: files/read/marketing-playbook.html 200 6283
+PASS resource export file responds with verified identity: files/read/marketing-production-brief.html 200 5759
+PASS resource export file responds with verified identity: files/read/marketing-script.html 200 6096
+PASS resource export file responds with verified identity: files/read/marketing-storyboard.html 200 9230
+PASS resource export file responds with verified identity: files/read/marketing-video-series.html 200 8307
+PASS resource export file responds with verified identity: files/read/matter-cards.html 200 5900
+PASS resource export file responds with verified identity: files/read/navigation-booklet.html 200 18749
+PASS resource export file responds with verified identity: files/read/private-harness-architecture.html 200 9540
+PASS resource export file responds with verified identity: files/read/private-harness-run.html 200 7294
+PASS resource export file responds with verified identity: files/read/product-overview.html 200 6236
+PASS resource export file responds with verified identity: files/read/responsive.html 200 4562
+PASS resource export file responds with verified identity: files/read/start-here.html 200 5617
+PASS resource export file responds with verified identity: files/read/ux-audit.html 200 11164
+PASS resource export file responds with verified identity: files/read/ux-gaps.html 200 15365
+PASS resource export file responds with verified identity: files/read/viewing-guide.html 200 7485
+PASS resource export file responds with verified identity: files/read/webserver-manual.html 200 9859
+PASS resource export file responds with verified identity: files/responsive.md 200 2480
+PASS resource export file responds with verified identity: files/start-here.md 200 3166
+PASS resource export file responds with verified identity: files/ux-audit.md 200 8418
+PASS resource export file responds with verified identity: files/ux-gaps.md 200 12366
+PASS resource export file responds with verified identity: files/viewing-guide.md 200 4883
+PASS resource export file responds with verified identity: files/webserver-manual.md 200 6838
+PASS resource export file responds with verified identity: index.html 200 56784
+PASS resource export file responds with verified identity: media/blueprint/imanage-product-blueprint.pdf 200 2875398
+PASS resource export file responds with verified identity: media/instructional/02-version-and-consent.mp4 200 2828973
+PASS resource export file responds with verified identity: media/instructional/03-validated-answers.mp4 200 3209764
+PASS resource export file responds with verified identity: media/instructional/04-benchmark-uncertainty.mp4 200 3205498
+PASS resource export file responds with verified identity: media/instructional/captions/02-version-and-consent.srt 200 1938
+PASS resource export file responds with verified identity: media/instructional/captions/02-version-and-consent.vtt 200 1946
+PASS resource export file responds with verified identity: media/instructional/captions/03-validated-answers.srt 200 2022
+PASS resource export file responds with verified identity: media/instructional/captions/03-validated-answers.vtt 200 2030
+PASS resource export file responds with verified identity: media/instructional/captions/04-benchmark-uncertainty.srt 200 2098
+PASS resource export file responds with verified identity: media/instructional/captions/04-benchmark-uncertainty.vtt 200 2106
+PASS resource export file responds with verified identity: media/marketing/Meridian-Episode-01-Full.mp4 200 5107569
+PASS resource export file responds with verified identity: media/marketing/Meridian-Episode-01-Social-45s.mp4 200 3371149
+PASS resource export file responds with verified identity: media/marketing/Meridian-Episode-02-Full.mp4 200 6474063
+PASS resource export file responds with verified identity: media/marketing/Meridian-Episode-02-Social-45s.mp4 200 3241094
+PASS resource export file responds with verified identity: media/marketing/Meridian-Episode-03-Full.mp4 200 5822891
+PASS resource export file responds with verified identity: media/marketing/Meridian-Episode-03-Social-45s.mp4 200 2958260
+PASS resource export file responds with verified identity: media/marketing/captions/episode-01-social.srt 200 803
+PASS resource export file responds with verified identity: media/marketing/captions/episode-01-social.vtt 200 880
+PASS resource export file responds with verified identity: media/marketing/captions/episode-01.srt 200 1059
+PASS resource export file responds with verified identity: media/marketing/captions/episode-01.vtt 200 1155
+PASS resource export file responds with verified identity: media/marketing/captions/episode-02-social.srt 200 647
+PASS resource export file responds with verified identity: media/marketing/captions/episode-02-social.vtt 200 724
+PASS resource export file responds with verified identity: media/marketing/captions/episode-02.srt 200 1395
+PASS resource export file responds with verified identity: media/marketing/captions/episode-02.vtt 200 1479
+PASS resource export file responds with verified identity: media/marketing/captions/episode-03-social.srt 200 659
+PASS resource export file responds with verified identity: media/marketing/captions/episode-03-social.vtt 200 736
+PASS resource export file responds with verified identity: media/marketing/captions/episode-03.srt 200 1252
+PASS resource export file responds with verified identity: media/marketing/captions/episode-03.vtt 200 1345
+PASS resource export file responds with verified identity: media/screenshots/ai-controls-desktop.png 200 359723
+PASS resource export file responds with verified identity: media/screenshots/evidence-desktop.png 200 382596
+PASS resource export file responds with verified identity: media/storyboard/episode-01-opening.png 200 348539
+PASS resource export file responds with verified identity: media/storyboard/episode-02-opening.png 200 366881
+PASS resource export file responds with verified identity: media/storyboard/episode-03-opening.png 200 367386
+PASS resource export file responds with verified identity: media/storyboard/instructional-contact-sheet.png 200 500275
+PASS resource export file responds with verified identity: styles.css 200 10665
+PASS missing hub path returns 404: missing-resource 404
+PASS missing hub path returns 404: files/missing.md 404
+PASS missing hub path returns 404: media/missing.mp4 404
+PASS route manifest declares prototype and resource directory 
+PASS resource hub returns 200 
+PASS resource hub has a clear title 
+PASS all explained resource cards render 40
+PASS nine playable masters appear 
+PASS all six major sections render 
+PASS resource count is explicit 
+PASS prototype is one click away using portable relative navigation 
+PASS the resource hub has category navigation 
+PASS governance filter narrows the resource list 2
+PASS filter status is announced 
+PASS search works inside governance 
+PASS search URL can be shared 
+PASS no-match state is reachable 
+PASS reset restores all resources 
+PASS hub has no desktop horizontal overflow 
+PASS every relative hub link resolves []
+PASS every guide has a rendered reader 
+PASS guide reader has substantive rendered content: start-here 
+PASS guide reader has substantive rendered content: product-overview 
+PASS guide reader has substantive rendered content: navigation-booklet 
+PASS guide reader has substantive rendered content: matter-cards 
+PASS guide reader has substantive rendered content: responsive 
+PASS guide reader has substantive rendered content: deployment 
+PASS guide reader has substantive rendered content: webserver-manual 
+PASS guide reader has substantive rendered content: private-harness-run 
+PASS guide reader has substantive rendered content: private-harness-architecture 
+PASS guide reader has substantive rendered content: ux-audit 
+PASS guide reader has substantive rendered content: blueprint 
+PASS guide reader has substantive rendered content: competitive-ux 
+PASS guide reader has substantive rendered content: ux-gaps 
+PASS guide reader has substantive rendered content: imanage-research 
+PASS guide reader has substantive rendered content: four-screen-build-notes 
+PASS guide reader has substantive rendered content: citation-access-specification 
+PASS guide reader has substantive rendered content: ai-governance 
+PASS guide reader has substantive rendered content: 01-core-ux 
+PASS guide reader has substantive rendered content: 02-performance-search 
+PASS guide reader has substantive rendered content: 03-security-ai 
+PASS guide reader has substantive rendered content: 04-integration-versions 
+PASS guide reader has substantive rendered content: 05-mobile-admin-migration 
+PASS guide reader has substantive rendered content: 06-public-cases 
+PASS guide reader has substantive rendered content: viewing-guide 
+PASS guide reader has substantive rendered content: instructional-storyboard 
+PASS guide reader has substantive rendered content: instructional-server-setup 
+PASS guide reader has substantive rendered content: marketing-playbook 
+PASS guide reader has substantive rendered content: marketing-video-series 
+PASS guide reader has substantive rendered content: marketing-script 
+PASS guide reader has substantive rendered content: marketing-production-brief 
+PASS guide reader has substantive rendered content: marketing-storyboard 
+PASS lesson has a native MP4 source 
+PASS lesson has burned-in-caption download links 
+PASS shared search query is applied 
+PASS phone hub has no horizontal overflow 
+PASS phone header remains usable 
+PASS all phone resources remain in DOM 
+PASS phone reader has no horizontal overflow 
+PASS all six screens link to the resource hub 
+PASS no external runtime requests occur []
+PASS no JavaScript errors occur []
+PASS no failed non-media runtime requests occur ['http://127.0.0.1:3002/guides/media/instructional/02-version-and-consent.mp4', 'http://127.0.0.1:3002/guides/media/instructional/03-validated-answers.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-01-Full.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-01-Social-45s.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-02-Full.mp4', 'http://127.0.0.1:3002/guides/media/instructional/04-benchmark-uncertainty.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-02-Social-45s.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-03-Social-45s.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-03-Full.mp4', 'http://127.0.0.1:3002/guides/media/instructional/03-validated-answers.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-01-Full.mp4', 'http://127.0.0.1:3002/guides/media/instructional/02-version-and-consent.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-02-Full.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-01-Social-45s.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-02-Social-45s.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-03-Full.mp4', 'http://127.0.0.1:3002/guides/media/marketing/Meridian-Episode-03-Social-45s.mp4', 'http://127.0.0.1:3002/guides/media/instructional/04-benchmark-uncertainty.mp4']
+Video metadata preloads cancelled by reader navigation: 18 (MP4 only)
+165/165 resource-hub checks passed

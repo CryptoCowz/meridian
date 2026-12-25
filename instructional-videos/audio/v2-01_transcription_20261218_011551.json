@@ -1,0 +1,209 @@
+{
+  "duration": 16.96,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.92,
+      "text": "Version and consent is Readiness Gap two."
+    },
+    {
+      "start": 2.92,
+      "end": 6.54,
+      "text": "This walkthrough uses synthetic Project Atlas data."
+    },
+    {
+      "start": 6.54,
+      "end": 9.82,
+      "text": "In Readiness, open Version and Consent."
+    },
+    {
+      "start": 9.82,
+      "end": 16.78,
+      "text": "The goal is one approved agreement version, one aligned board record, and one matching signing set"
+    }
+  ],
+  "full_text": "Version and consent is Readiness Gap two. This walkthrough uses synthetic Project Atlas data. In Readiness, open Version and Consent. The goal is one approved agreement version, one aligned board record, and one matching signing set",
+  "words": [
+    {
+      "start": 0.4,
+      "end": 0.78,
+      "text": "Version"
+    },
+    {
+      "start": 0.82,
+      "end": 0.92,
+      "text": "and"
+    },
+    {
+      "start": 0.98,
+      "end": 1.64,
+      "text": "consent"
+    },
+    {
+      "start": 1.74,
+      "end": 1.88,
+      "text": "is"
+    },
+    {
+      "start": 1.94,
+      "end": 2.34,
+      "text": "Readiness"
+    },
+    {
+      "start": 2.42,
+      "end": 2.64,
+      "text": "Gap"
+    },
+    {
+      "start": 2.72,
+      "end": 2.92,
+      "text": "two."
+    },
+    {
+      "start": 3.72,
+      "end": 3.9,
+      "text": "This"
+    },
+    {
+      "start": 3.96,
+      "end": 4.42,
+      "text": "walkthrough"
+    },
+    {
+      "start": 4.5,
+      "end": 4.74,
+      "text": "uses"
+    },
+    {
+      "start": 4.8,
+      "end": 5.28,
+      "text": "synthetic"
+    },
+    {
+      "start": 5.34,
+      "end": 5.76,
+      "text": "Project"
+    },
+    {
+      "start": 5.86,
+      "end": 6.16,
+      "text": "Atlas"
+    },
+    {
+      "start": 6.22,
+      "end": 6.54,
+      "text": "data."
+    },
+    {
+      "start": 7.5,
+      "end": 7.56,
+      "text": "In"
+    },
+    {
+      "start": 7.6,
+      "end": 8.02,
+      "text": "Readiness,"
+    },
+    {
+      "start": 8.44,
+      "end": 8.72,
+      "text": "open"
+    },
+    {
+      "start": 8.82,
+      "end": 9.2,
+      "text": "Version"
+    },
+    {
+      "start": 9.24,
+      "end": 9.34,
+      "text": "and"
+    },
+    {
+      "start": 9.38,
+      "end": 9.82,
+      "text": "Consent."
+    },
+    {
+      "start": 10.6,
+      "end": 10.68,
+      "text": "The"
+    },
+    {
+      "start": 10.74,
+      "end": 11.04,
+      "text": "goal"
+    },
+    {
+      "start": 11.14,
+      "end": 11.32,
+      "text": "is"
+    },
+    {
+      "start": 11.46,
+      "end": 11.64,
+      "text": "one"
+    },
+    {
+      "start": 11.72,
+      "end": 12.06,
+      "text": "approved"
+    },
+    {
+      "start": 12.1,
+      "end": 12.46,
+      "text": "agreement"
+    },
+    {
+      "start": 12.52,
+      "end": 12.84,
+      "text": "version,"
+    },
+    {
+      "start": 13.52,
+      "end": 13.78,
+      "text": "one"
+    },
+    {
+      "start": 13.86,
+      "end": 14.22,
+      "text": "aligned"
+    },
+    {
+      "start": 14.26,
+      "end": 14.46,
+      "text": "board"
+    },
+    {
+      "start": 14.52,
+      "end": 14.8,
+      "text": "record,"
+    },
+    {
+      "start": 15.22,
+      "end": 15.34,
+      "text": "and"
+    },
+    {
+      "start": 15.44,
+      "end": 15.64,
+      "text": "one"
+    },
+    {
+      "start": 15.72,
+      "end": 16.079,
+      "text": "matching"
+    },
+    {
+      "start": 16.16,
+      "end": 16.48,
+      "text": "signing"
+    },
+    {
+      "start": 16.54,
+      "end": 16.78,
+      "text": "set"
+    }
+  ]
+}

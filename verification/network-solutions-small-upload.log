@@ -1,0 +1,35 @@
+Uploading 144 reviewed files to /semajhtims.com/meridian/
+Processed 3/144 files; 0 failed
+Processed 6/144 files; 0 failed
+Processed 9/144 files; 0 failed
+Processed 12/144 files; 0 failed
+Processed 15/144 files; 0 failed
+Processed 18/144 files; 0 failed
+Processed 21/144 files; 0 failed
+Processed 24/144 files; 0 failed
+Processed 27/144 files; 0 failed
+Processed 30/144 files; 0 failed
+Processed 33/144 files; 0 failed
+Processed 36/144 files; 0 failed
+Processed 39/144 files; 0 failed
+Processed 42/144 files; 0 failed
+RETRY guides/files/instructional-server-setup.md attempt 1: curl: (28) server response timeout
+RETRY guides/files/instructional-server-setup.md attempt 2: curl: (28) server response timeout
+RETRY guides/files/instructional-server-setup.md attempt 3: curl: (28) server response timeout
+FAILED guides/files/instructional-server-setup.md: Upload failed after 3 attempts: guides/files/instructional-server-setup.md
+FAILED guides/files/instructional-storyboard.md: 
+FAILED guides/files/marketing-playbook.md: 
+Processed 45/144 files; 3 failed
+FAILED guides/files/marketing-production-brief.md: 
+FAILED guides/files/marketing-script.md: 
+FAILED guides/files/marketing-storyboard.md: 
+Processed 48/144 files; 6 failed
+FAILED guides/files/marketing-video-series.md: 
+FAILED guides/files/matter-cards.md: 
+FAILED guides/files/navigation-booklet.md: 
+Processed 51/144 files; 9 failed
+FAILED guides/files/private-harness-architecture.md: 
+FAILED guides/files/private-harness-run.md: 
+FAILED guides/files/product-overview.md: 
+Processed 54/144 files; 12 failed
+RETRY guides/files/read/01-core-ux.html attempt 1: curl: (28) server response timeout

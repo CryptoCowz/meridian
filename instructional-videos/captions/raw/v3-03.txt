@@ -1,0 +1,86 @@
+Starting Speech-to-Text conversion...
+Transcribing audio file: instructional-videos/audio/v3-03.wav, file size: 0.83 MB
+Transcription may take some time depending on file size and audio length...
+Transcription completed successfully!
+
+TRANSCRIPTION RESULT:
+Total Duration: 18.0 seconds
+Language: eng
+Timestamped words:
+[00:00.3 - 00:00.7] Select
+[00:01.0 - 00:01.6] S3
+[00:01.9 - 00:02.0] to
+[00:02.1 - 00:02.3] call
+[00:02.4 - 00:02.5] the
+[00:02.6 - 00:02.9] linked
+[00:02.9 - 00:03.5] economics
+[00:03.5 - 00:04.0] material.
+[00:04.9 - 00:05.5] Context
+[00:05.5 - 00:05.8] helps
+[00:05.9 - 00:06.5] navigation.
+[00:07.4 - 00:07.5] In
+[00:07.6 - 00:08.1] production,
+[00:08.5 - 00:08.7] every
+[00:08.8 - 00:09.5] citation
+[00:09.5 - 00:09.7] must
+[00:09.7 - 00:10.3] resolve
+[00:10.3 - 00:10.4] to
+[00:10.4 - 00:10.5] the
+[00:10.6 - 00:11.1] exact
+[00:11.2 - 00:11.9] authorized
+[00:12.0 - 00:12.2] source
+[00:12.3 - 00:13.0] revision
+[00:13.1 - 00:13.4] and
+[00:13.5 - 00:13.8] evidence
+[00:13.9 - 00:14.4] excerpt.
+[00:15.0 - 00:15.1] A
+[00:15.1 - 00:15.5] UI
+[00:15.5 - 00:15.9] role
+[00:15.9 - 00:16.1] must
+[00:16.3 - 00:16.6] never
+[00:16.6 - 00:17.2] expand
+[00:17.3 - 00:17.7] access
+Complete transcription result saved to: /home/ubuntu/meridian/instructional-videos/audio/v3-03_transcription_20261218_011615.json
+Plain text transcription saved to: /home/ubuntu/meridian/instructional-videos/audio/v3-03_transcription_20261218_011615.txt
+[2J[H[3Jmanus-speech-to-text instructional-videos/audio/v3-03.wav -g word
+Starting Speech-to-Text conversion...
+Transcribing audio file: instructional-videos/audio/v3-03.wav, file size: 0.83 MB
+Transcription may take some time depending on file size and audio length...
+
+Snippet of transcribed content:
+[00:00.3 - 00:00.7] Select
+[00:01.0 - 00:01.6] S3
+[00:01.9 - 00:02.0] to
+[00:02.1 - 00:02.3] call
+[00:02.4 - 00:02.5] the
+[00:02.6 - 00:02.9] linked
+[00:02.9 - 00:03.5] economics
+[00:03.5 - 00:04.0] material.
+[00:04.9 - 00:05.5] Context
+[00:05.5 - 00:05.8] helps
+[00:05.9 - 00:06.5] navigation.
+[00:07.4 - 00:07.5] In
+[00:07.6 - 00:08.1] production,
+[00:08.5 - 00:08.7] every
+[00:08.8 - 00:09.5] citation
+[00:09.5 - 00:09.7] must
+[00:09.7 - 00:10.3] resolve
+[00:10.3 - 00:10.4] to
+[00:10.4 - 00:10.5] the
+[00:10.6 - 00:11.1] exact
+[00:11.2 - 00:11.9] authorized
+[00:12.0 - 00:12.2] source
+[00:12.3 - 00:13.0] revision
+[00:13.1 - 00:13.4] and
+[00:13.5 - 00:13.8] evidence
+[00:13.9 - 00:14.4] excerpt.
+[00:15.0 - 00:15.1] A
+[00:15.1 - 00:15.5] UI
+[00:15.5 - 00:15.9] role
+[00:15.9 - 00:16.1] must
+[00:16.3 - 00:16.6] never
+[00:16.6 - 00:17.2] expand
+[00:17.3 - 00:17.7] access
+
+Completed transcription, JSON saved to /home/ubuntu/meridian/instructional-videos/audio/v3-03_transcription_20261218_011615.json
+Plain text transcription saved to /home/ubuntu/meridian/instructional-videos/audio/v3-03_transcription_20261218_011615.txt

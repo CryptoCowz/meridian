@@ -22,9 +22,21 @@ from ftplib import FTP
 control=FTP('semajhtims.com',timeout=45)
 control.login(u,pw)
 control.voidcmd('TYPE I')
-assert 0 < len(files) <= 148, len(files)
+assert 0 < len(files) <= 200, len(files)
 assert (DIST/'guides/index.html').is_file()
 assert all(p.stat().st_size < 32*1024*1024 for p in files)
+
+# The FTP host requires an explicit MKD per level; curl --ftp-create-dirs
+# is not honored for every new nested path. Scope: Meridian folder only.
+directories = sorted({parent.as_posix() for p in files for parent in p.relative_to(DIST).parents if parent.as_posix() != '.'}, key=lambda x: (x.count('/'), x))
+for directory in directories:
+    path = 'semajhtims.com/meridian/' + directory
+    try:
+        control.mkd(path)
+        print('Created directory:', directory, flush=True)
+    except Exception as exc:
+        if not ('exist' in str(exc).lower() or str(exc).startswith('550')):
+            raise
 
 def upload(p):
     relative = p.relative_to(DIST).as_posix()

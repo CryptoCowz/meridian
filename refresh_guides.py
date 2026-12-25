@@ -150,6 +150,7 @@ Use the application alongside this booklet. No new standalone route, legal-syste
     item['date'] = REFRESH_DATE
     item['reviewed'] = REFRESH_DATE
     role_sentence = ('Historical record retained; use the dated current-release notice and current guides for operation.' if item.get('historical') else 'Refreshed against the six-screen v12-current/v13-staged synthetic prototype.')
+    item['description'] = item['description'].replace('Historical record retained; use the dated current-release notice and current guides for operation.', '').strip()
     item['description'] = re.sub(r' (?:Refreshed against|Reviewed for).*$', '', item['description']) + ' ' + role_sentence
 
 catalog['last_updated'] = REFRESH_DATE

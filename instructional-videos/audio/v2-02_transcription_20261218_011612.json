@@ -1,0 +1,209 @@
+{
+  "duration": 19.24,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.34,
+      "end": 4.7,
+      "text": "The board record BC002 references V11."
+    },
+    {
+      "start": 4.7,
+      "end": 11.64,
+      "text": "The current agreement body is V12, while V13 stages the approved three times fee cap."
+    },
+    {
+      "start": 11.64,
+      "end": 14.96,
+      "text": "The signature set also starts at V12."
+    },
+    {
+      "start": 14.96,
+      "end": 19,
+      "text": "These are explicit version conflicts, not cosmetic labels."
+    }
+  ],
+  "full_text": "The board record BC002 references V11. The current agreement body is V12, while V13 stages the approved three times fee cap. The signature set also starts at V12. These are explicit version conflicts, not cosmetic labels.",
+  "words": [
+    {
+      "start": 0.34,
+      "end": 0.42,
+      "text": "The"
+    },
+    {
+      "start": 0.5,
+      "end": 0.74,
+      "text": "board"
+    },
+    {
+      "start": 0.8,
+      "end": 1.38,
+      "text": "record"
+    },
+    {
+      "start": 1.48,
+      "end": 2.78,
+      "text": "BC002"
+    },
+    {
+      "start": 3.18,
+      "end": 3.84,
+      "text": "references"
+    },
+    {
+      "start": 3.94,
+      "end": 4.7,
+      "text": "V11."
+    },
+    {
+      "start": 5.42,
+      "end": 5.5,
+      "text": "The"
+    },
+    {
+      "start": 5.56,
+      "end": 5.76,
+      "text": "current"
+    },
+    {
+      "start": 5.82,
+      "end": 6.24,
+      "text": "agreement"
+    },
+    {
+      "start": 6.3,
+      "end": 6.76,
+      "text": "body"
+    },
+    {
+      "start": 6.84,
+      "end": 6.96,
+      "text": "is"
+    },
+    {
+      "start": 7.04,
+      "end": 7.68,
+      "text": "V12,"
+    },
+    {
+      "start": 8.16,
+      "end": 8.36,
+      "text": "while"
+    },
+    {
+      "start": 8.42,
+      "end": 9.2,
+      "text": "V13"
+    },
+    {
+      "start": 9.3,
+      "end": 9.7,
+      "text": "stages"
+    },
+    {
+      "start": 9.74,
+      "end": 9.82,
+      "text": "the"
+    },
+    {
+      "start": 9.86,
+      "end": 10.36,
+      "text": "approved"
+    },
+    {
+      "start": 10.42,
+      "end": 10.64,
+      "text": "three"
+    },
+    {
+      "start": 10.72,
+      "end": 11.06,
+      "text": "times"
+    },
+    {
+      "start": 11.12,
+      "end": 11.26,
+      "text": "fee"
+    },
+    {
+      "start": 11.34,
+      "end": 11.64,
+      "text": "cap."
+    },
+    {
+      "start": 12.38,
+      "end": 12.48,
+      "text": "The"
+    },
+    {
+      "start": 12.54,
+      "end": 12.98,
+      "text": "signature"
+    },
+    {
+      "start": 13.06,
+      "end": 13.36,
+      "text": "set"
+    },
+    {
+      "start": 13.48,
+      "end": 13.78,
+      "text": "also"
+    },
+    {
+      "start": 13.84,
+      "end": 14.12,
+      "text": "starts"
+    },
+    {
+      "start": 14.16,
+      "end": 14.28,
+      "text": "at"
+    },
+    {
+      "start": 14.34,
+      "end": 14.96,
+      "text": "V12."
+    },
+    {
+      "start": 15.64,
+      "end": 15.8,
+      "text": "These"
+    },
+    {
+      "start": 15.82,
+      "end": 15.9,
+      "text": "are"
+    },
+    {
+      "start": 15.96,
+      "end": 16.56,
+      "text": "explicit"
+    },
+    {
+      "start": 16.64,
+      "end": 16.98,
+      "text": "version"
+    },
+    {
+      "start": 17.04,
+      "end": 17.62,
+      "text": "conflicts,"
+    },
+    {
+      "start": 17.9,
+      "end": 18.08,
+      "text": "not"
+    },
+    {
+      "start": 18.14,
+      "end": 18.58,
+      "text": "cosmetic"
+    },
+    {
+      "start": 18.62,
+      "end": 19,
+      "text": "labels."
+    }
+  ]
+}

@@ -14,3 +14,15 @@
 
 /* Reader wordmark uses the same sized launch mark as the hub. */
 .mini-header .wordmark>span:first-child{display:grid;place-items:center;height:34px;width:34px;border:1px solid #67848d;color:var(--cyan);font:20px var(--serif);letter-spacing:0}
+
+/* Historical materials are available without sharing the current product's main grid. */
+.resource-archive{margin-top:22px;border-top:1px solid var(--line);padding-top:18px}
+.resource-archive>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;cursor:pointer;color:var(--muted);font:10px/1.6 var(--mono);letter-spacing:.04em;min-height:40px}
+.resource-archive>summary span:first-child{color:var(--text);font-size:12px}
+.resource-archive>p{font-size:12px;margin:12px 0 20px}
+.resource-archive>summary:focus-visible{outline:2px solid var(--cyan);outline-offset:5px}
+@media(max-width:700px){.resource-archive>summary{display:block}.resource-archive>summary span{display:block;margin-top:6px}}
+
+/* Slim global trust boundary, shared by hub and guide readers. */
+.trust-strip{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:8px 44px;background:#070f14;color:var(--muted);font:10px/1.6 var(--mono);letter-spacing:.04em}.trust-strip strong{font-weight:500;color:var(--text2)}.trust-strip .trust-symbol{color:var(--cyan);margin-right:10px}.trust-strip a{text-decoration:none;white-space:nowrap}
+@media(max-width:700px){.trust-strip{padding:8px 20px;font-size:9px}.trust-strip>div{display:flex;flex:1}.trust-strip strong{flex:1}.trust-strip a{margin-left:16px}}

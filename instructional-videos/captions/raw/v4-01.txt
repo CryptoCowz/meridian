@@ -1,0 +1,78 @@
+Starting Speech-to-Text conversion...
+Transcribing audio file: instructional-videos/audio/v4-01.wav, file size: 0.73 MB
+Transcription may take some time depending on file size and audio length...
+Transcription completed successfully!
+
+TRANSCRIPTION RESULT:
+Total Duration: 15.8 seconds
+Language: eng
+Timestamped words:
+[00:00.3 - 00:00.9] Benchmark
+[00:00.9 - 00:01.8] uncertainty
+[00:01.9 - 00:02.0] is
+[00:02.1 - 00:02.6] readiness
+[00:02.6 - 00:03.0] gap
+[00:03.1 - 00:03.4] four.
+[00:04.3 - 00:04.4] This
+[00:04.5 - 00:04.8] walkthrough
+[00:04.9 - 00:05.2] uses
+[00:05.2 - 00:05.3] a
+[00:05.4 - 00:06.0] synthetic
+[00:06.1 - 00:06.5] closed
+[00:06.5 - 00:06.8] matter
+[00:06.8 - 00:07.3] cohort.
+[00:08.2 - 00:08.3] In
+[00:08.4 - 00:08.8] readiness,
+[00:09.2 - 00:09.5] open
+[00:09.5 - 00:10.0] benchmark
+[00:10.1 - 00:10.8] uncertainty.
+[00:11.6 - 00:11.8] These
+[00:11.8 - 00:12.2] costs
+[00:12.3 - 00:12.4] are
+[00:12.5 - 00:13.0] illustrative
+[00:13.0 - 00:13.7] calibration,
+[00:13.9 - 00:14.1] not
+[00:14.2 - 00:14.5] measured
+[00:14.6 - 00:14.8] legal
+[00:14.8 - 00:15.1] market
+[00:15.2 - 00:15.4] data.
+Complete transcription result saved to: /home/ubuntu/meridian/instructional-videos/audio/v4-01_transcription_20261218_011617.json
+Plain text transcription saved to: /home/ubuntu/meridian/instructional-videos/audio/v4-01_transcription_20261218_011617.txt
+[2J[H[3Jmanus-speech-to-text instructional-videos/audio/v4-01.wav -g word
+Starting Speech-to-Text conversion...
+Transcribing audio file: instructional-videos/audio/v4-01.wav, file size: 0.73 MB
+Transcription may take some time depending on file size and audio length...
+
+Snippet of transcribed content:
+[00:00.3 - 00:00.9] Benchmark
+[00:00.9 - 00:01.8] uncertainty
+[00:01.9 - 00:02.0] is
+[00:02.1 - 00:02.6] readiness
+[00:02.6 - 00:03.0] gap
+[00:03.1 - 00:03.4] four.
+[00:04.3 - 00:04.4] This
+[00:04.5 - 00:04.8] walkthrough
+[00:04.9 - 00:05.2] uses
+[00:05.2 - 00:05.3] a
+[00:05.4 - 00:06.0] synthetic
+[00:06.1 - 00:06.5] closed
+[00:06.5 - 00:06.8] matter
+[00:06.8 - 00:07.3] cohort.
+[00:08.2 - 00:08.3] In
+[00:08.4 - 00:08.8] readiness,
+[00:09.2 - 00:09.5] open
+[00:09.5 - 00:10.0] benchmark
+[00:10.1 - 00:10.8] uncertainty.
+[00:11.6 - 00:11.8] These
+[00:11.8 - 00:12.2] costs
+[00:12.3 - 00:12.4] are
+[00:12.5 - 00:13.0] illustrative
+[00:13.0 - 00:13.7] calibration,
+[00:13.9 - 00:14.1] not
+[00:14.2 - 00:14.5] measured
+[00:14.6 - 00:14.8] legal
+[00:14.8 - 00:15.1] market
+[00:15.2 - 00:15.4] data.
+
+Completed transcription, JSON saved to /home/ubuntu/meridian/instructional-videos/audio/v4-01_transcription_20261218_011617.json
+Plain text transcription saved to /home/ubuntu/meridian/instructional-videos/audio/v4-01_transcription_20261218_011617.txt

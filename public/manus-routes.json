@@ -5,8 +5,12 @@
       "title": "Meridian | Matter Control Prototype"
     },
     {
+      "path": "/resources/",
+      "title": "Meridian Resource Library | Guides, videos and evidence"
+    },
+    {
       "path": "/guides/",
-      "title": "Meridian Resources | Guides, videos and product evidence"
+      "title": "Resource library \u2014 compatibility redirect"
     },
     {
       "path": "/pilot.html",

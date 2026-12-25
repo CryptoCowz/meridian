@@ -1,0 +1,174 @@
+{
+  "duration": 16.16,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.44,
+      "end": 3.32,
+      "text": "Gap two is now verified in the local harness."
+    },
+    {
+      "start": 3.32,
+      "end": 8.34,
+      "text": "The signature pages are demonstrations, not signed execution evidence."
+    },
+    {
+      "start": 8.34,
+      "end": 15.84,
+      "text": "Production needs authenticated consent records, server-side permissions, and durable signed audit receipts"
+    }
+  ],
+  "full_text": "Gap two is now verified in the local harness. The signature pages are demonstrations, not signed execution evidence. Production needs authenticated consent records, server-side permissions, and durable signed audit receipts",
+  "words": [
+    {
+      "start": 0.44,
+      "end": 0.7,
+      "text": "Gap"
+    },
+    {
+      "start": 0.8,
+      "end": 1.12,
+      "text": "two"
+    },
+    {
+      "start": 1.2,
+      "end": 1.32,
+      "text": "is"
+    },
+    {
+      "start": 1.38,
+      "end": 1.58,
+      "text": "now"
+    },
+    {
+      "start": 1.66,
+      "end": 2.22,
+      "text": "verified"
+    },
+    {
+      "start": 2.28,
+      "end": 2.34,
+      "text": "in"
+    },
+    {
+      "start": 2.38,
+      "end": 2.46,
+      "text": "the"
+    },
+    {
+      "start": 2.52,
+      "end": 2.82,
+      "text": "local"
+    },
+    {
+      "start": 2.88,
+      "end": 3.32,
+      "text": "harness."
+    },
+    {
+      "start": 4,
+      "end": 4.08,
+      "text": "The"
+    },
+    {
+      "start": 4.16,
+      "end": 4.56,
+      "text": "signature"
+    },
+    {
+      "start": 4.64,
+      "end": 5.04,
+      "text": "pages"
+    },
+    {
+      "start": 5.1,
+      "end": 5.18,
+      "text": "are"
+    },
+    {
+      "start": 5.24,
+      "end": 6.06,
+      "text": "demonstrations,"
+    },
+    {
+      "start": 6.44,
+      "end": 6.74,
+      "text": "not"
+    },
+    {
+      "start": 6.82,
+      "end": 7.16,
+      "text": "signed"
+    },
+    {
+      "start": 7.24,
+      "end": 7.84,
+      "text": "execution"
+    },
+    {
+      "start": 7.94,
+      "end": 8.34,
+      "text": "evidence."
+    },
+    {
+      "start": 9.16,
+      "end": 9.64,
+      "text": "Production"
+    },
+    {
+      "start": 9.7,
+      "end": 10,
+      "text": "needs"
+    },
+    {
+      "start": 10.06,
+      "end": 10.78,
+      "text": "authenticated"
+    },
+    {
+      "start": 10.82,
+      "end": 11.22,
+      "text": "consent"
+    },
+    {
+      "start": 11.26,
+      "end": 11.68,
+      "text": "records,"
+    },
+    {
+      "start": 12.12,
+      "end": 12.74,
+      "text": "server-side"
+    },
+    {
+      "start": 12.78,
+      "end": 13.36,
+      "text": "permissions,"
+    },
+    {
+      "start": 13.78,
+      "end": 14,
+      "text": "and"
+    },
+    {
+      "start": 14.06,
+      "end": 14.66,
+      "text": "durable"
+    },
+    {
+      "start": 14.76,
+      "end": 15.08,
+      "text": "signed"
+    },
+    {
+      "start": 15.18,
+      "end": 15.38,
+      "text": "audit"
+    },
+    {
+      "start": 15.42,
+      "end": 15.84,
+      "text": "receipts"
+    }
+  ]
+}

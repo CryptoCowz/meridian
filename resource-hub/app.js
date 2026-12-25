@@ -8,6 +8,7 @@
   const buttons = [...document.querySelectorAll('[data-filter]')];
   const count = document.getElementById('resourceCount');
   const empty = document.getElementById('resourceEmpty');
+  const archives = [...document.querySelectorAll('.resource-archive')];
   const total = cards.length;
   let category = 'all';
   function filter() {
@@ -18,6 +19,10 @@
         (!query || card.dataset.search.toLocaleLowerCase().includes(query));
       card.hidden = !match;
       if (match) visible++;
+    }
+    for (const archive of archives) {
+      const historicalMatch = [...archive.querySelectorAll('.resource')].some(card => !card.hidden);
+      if (query || category !== 'all') archive.open = historicalMatch;
     }
     for (const section of sections) {
       section.hidden = !section.querySelector('.resource:not([hidden]), .video-card[data-search]:not([hidden])');

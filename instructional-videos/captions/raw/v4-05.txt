@@ -1,0 +1,84 @@
+Starting Speech-to-Text conversion...
+Transcribing audio file: instructional-videos/audio/v4-05.wav, file size: 0.79 MB
+Transcription may take some time depending on file size and audio length...
+Transcription completed successfully!
+
+TRANSCRIPTION RESULT:
+Total Duration: 17.2 seconds
+Language: eng
+Timestamped words:
+[00:00.4 - 00:00.6] Gap
+[00:00.7 - 00:01.1] four
+[00:01.2 - 00:01.3] is
+[00:01.4 - 00:01.6] now
+[00:01.7 - 00:02.3] verified.
+[00:02.9 - 00:03.1] These
+[00:03.2 - 00:03.9] percentile
+[00:04.0 - 00:04.5] bootstrap
+[00:04.6 - 00:05.2] intervals
+[00:05.2 - 00:05.7] describe
+[00:05.7 - 00:06.5] uncertainty
+[00:06.6 - 00:06.7] in
+[00:06.8 - 00:06.9] this
+[00:07.0 - 00:07.5] synthetic
+[00:07.6 - 00:07.9] sample,
+[00:08.4 - 00:08.5] not
+[00:08.6 - 00:08.6] a
+[00:08.7 - 00:09.2] guarantee
+[00:09.3 - 00:09.4] of
+[00:09.4 - 00:09.7] future
+[00:09.8 - 00:10.2] fees.
+[00:11.1 - 00:11.6] Production
+[00:11.7 - 00:12.2] requires
+[00:12.3 - 00:12.7] governed
+[00:12.7 - 00:13.1] cohort
+[00:13.2 - 00:13.4] data,
+[00:14.0 - 00:14.3] real
+[00:14.3 - 00:14.6] cost
+[00:14.7 - 00:15.3] categories,
+[00:15.7 - 00:15.8] and
+[00:15.8 - 00:16.2] monitored
+[00:16.3 - 00:16.7] coverage
+Complete transcription result saved to: /home/ubuntu/meridian/instructional-videos/audio/v4-05_transcription_20261218_011620.json
+Plain text transcription saved to: /home/ubuntu/meridian/instructional-videos/audio/v4-05_transcription_20261218_011620.txt
+[2J[H[3Jmanus-speech-to-text instructional-videos/audio/v4-05.wav -g word
+Starting Speech-to-Text conversion...
+Transcribing audio file: instructional-videos/audio/v4-05.wav, file size: 0.79 MB
+Transcription may take some time depending on file size and audio length...
+
+Snippet of transcribed content:
+[00:00.4 - 00:00.6] Gap
+[00:00.7 - 00:01.1] four
+[00:01.2 - 00:01.3] is
+[00:01.4 - 00:01.6] now
+[00:01.7 - 00:02.3] verified.
+[00:02.9 - 00:03.1] These
+[00:03.2 - 00:03.9] percentile
+[00:04.0 - 00:04.5] bootstrap
+[00:04.6 - 00:05.2] intervals
+[00:05.2 - 00:05.7] describe
+[00:05.7 - 00:06.5] uncertainty
+[00:06.6 - 00:06.7] in
+[00:06.8 - 00:06.9] this
+[00:07.0 - 00:07.5] synthetic
+[00:07.6 - 00:07.9] sample,
+[00:08.4 - 00:08.5] not
+[00:08.6 - 00:08.6] a
+[00:08.7 - 00:09.2] guarantee
+[00:09.3 - 00:09.4] of
+[00:09.4 - 00:09.7] future
+[00:09.8 - 00:10.2] fees.
+[00:11.1 - 00:11.6] Production
+[00:11.7 - 00:12.2] requires
+[00:12.3 - 00:12.7] governed
+[00:12.7 - 00:13.1] cohort
+[00:13.2 - 00:13.4] data,
+[00:14.0 - 00:14.3] real
+[00:14.3 - 00:14.6] cost
+[00:14.7 - 00:15.3] categories,
+[00:15.7 - 00:15.8] and
+[00:15.8 - 00:16.2] monitored
+[00:16.3 - 00:16.7] coverage
+
+Completed transcription, JSON saved to /home/ubuntu/meridian/instructional-videos/audio/v4-05_transcription_20261218_011620.json
+Plain text transcription saved to /home/ubuntu/meridian/instructional-videos/audio/v4-05_transcription_20261218_011620.txt

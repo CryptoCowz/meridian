@@ -1,0 +1,113 @@
+PASS guide refresh covers 65 changed guide files 65
+PASS catalog has 31 reviewed guides 
+PASS catalog refresh date is current 
+FAIL live refreshed file bytes match: guides/index.html {'status': 200, 'bytes': 56991, 'expected_bytes': 65451}
+FAIL live refreshed file bytes match: guides/styles.css {'status': 200, 'bytes': 11031, 'expected_bytes': 11603}
+FAIL live refreshed file bytes match: guides/files/read/01-core-ux.html {'status': 200, 'bytes': 17071, 'expected_bytes': 20162}
+FAIL live refreshed file bytes match: guides/files/read/02-performance-search.html {'status': 200, 'bytes': 16047, 'expected_bytes': 19188}
+FAIL live refreshed file bytes match: guides/files/read/03-security-ai.html {'status': 200, 'bytes': 14943, 'expected_bytes': 18110}
+FAIL live refreshed file bytes match: guides/files/read/04-integration-versions.html {'status': 200, 'bytes': 15119, 'expected_bytes': 18359}
+FAIL live refreshed file bytes match: guides/files/read/05-mobile-admin-migration.html {'status': 200, 'bytes': 15268, 'expected_bytes': 18430}
+FAIL live refreshed file bytes match: guides/files/read/06-public-cases.html {'status': 200, 'bytes': 28559, 'expected_bytes': 31722}
+FAIL live refreshed file bytes match: guides/files/read/ai-governance.html {'status': 200, 'bytes': 4672, 'expected_bytes': 7791}
+FAIL live refreshed file bytes match: guides/files/read/blueprint.html {'status': 200, 'bytes': 85190, 'expected_bytes': 88457}
+FAIL live refreshed file bytes match: guides/files/read/citation-access-specification.html {'status': 200, 'bytes': 37432, 'expected_bytes': 40765}
+FAIL live refreshed file bytes match: guides/files/read/competitive-ux.html {'status': 200, 'bytes': 65712, 'expected_bytes': 69130}
+FAIL live refreshed file bytes match: guides/files/read/deployment.html {'status': 200, 'bytes': 9057, 'expected_bytes': 12404}
+FAIL live refreshed file bytes match: guides/files/read/four-screen-build-notes.html {'status': 200, 'bytes': 14810, 'expected_bytes': 18792}
+FAIL live refreshed file bytes match: guides/files/read/imanage-research.html {'status': 200, 'bytes': 147006, 'expected_bytes': 150412}
+FAIL live refreshed file bytes match: guides/files/read/instructional-server-setup.html {'status': 200, 'bytes': 9801, 'expected_bytes': 13499}
+FAIL live refreshed file bytes match: guides/files/read/instructional-storyboard.html {'status': 200, 'bytes': 7808, 'expected_bytes': 10928}
+FAIL live refreshed file bytes match: guides/files/read/marketing-playbook.html {'status': 200, 'bytes': 6283, 'expected_bytes': 9595}
+FAIL live refreshed file bytes match: guides/files/read/marketing-production-brief.html {'status': 200, 'bytes': 5759, 'expected_bytes': 9602}
+FAIL live refreshed file bytes match: guides/files/read/marketing-script.html {'status': 200, 'bytes': 6096, 'expected_bytes': 9257}
+FAIL live refreshed file bytes match: guides/files/read/marketing-storyboard.html {'status': 200, 'bytes': 9230, 'expected_bytes': 12667}
+FAIL live refreshed file bytes match: guides/files/read/marketing-video-series.html {'status': 200, 'bytes': 8307, 'expected_bytes': 11513}
+FAIL live refreshed file bytes match: guides/files/read/matter-cards.html {'status': 200, 'bytes': 5900, 'expected_bytes': 8934}
+FAIL live refreshed file bytes match: guides/files/read/navigation-booklet.html {'status': 200, 'bytes': 18749, 'expected_bytes': 7744}
+FAIL live refreshed file bytes match: guides/files/read/private-harness-architecture.html {'status': 200, 'bytes': 9540, 'expected_bytes': 12622}
+FAIL live refreshed file bytes match: guides/files/read/private-harness-run.html {'status': 200, 'bytes': 7294, 'expected_bytes': 10417}
+FAIL live refreshed file bytes match: guides/files/read/product-overview.html {'status': 200, 'bytes': 6236, 'expected_bytes': 9439}
+FAIL live refreshed file bytes match: guides/files/read/responsive.html {'status': 200, 'bytes': 4562, 'expected_bytes': 7978}
+FAIL live refreshed file bytes match: guides/files/read/start-here.html {'status': 200, 'bytes': 5617, 'expected_bytes': 9066}
+FAIL live refreshed file bytes match: guides/files/read/ux-audit.html {'status': 200, 'bytes': 11164, 'expected_bytes': 15292}
+FAIL live refreshed file bytes match: guides/files/read/ux-gaps.html {'status': 200, 'bytes': 15365, 'expected_bytes': 18644}
+FAIL live refreshed file bytes match: guides/files/read/viewing-guide.html {'status': 200, 'bytes': 7485, 'expected_bytes': 10765}
+FAIL live refreshed file bytes match: guides/files/read/webserver-manual.html {'status': 200, 'bytes': 9859, 'expected_bytes': 13798}
+FAIL live refreshed file bytes match: guides/files/01-core-ux.md {'status': 200, 'bytes': 11445, 'expected_bytes': 14035}
+FAIL live refreshed file bytes match: guides/files/02-performance-search.md {'status': 200, 'bytes': 12139, 'expected_bytes': 14768}
+FAIL live refreshed file bytes match: guides/files/03-security-ai.md {'status': 200, 'bytes': 10778, 'expected_bytes': 13432}
+FAIL live refreshed file bytes match: guides/files/04-integration-versions.md {'status': 200, 'bytes': 10159, 'expected_bytes': 12882}
+FAIL live refreshed file bytes match: guides/files/05-mobile-admin-migration.md {'status': 200, 'bytes': 10680, 'expected_bytes': 13323}
+FAIL live refreshed file bytes match: guides/files/06-public-cases.md {'status': 200, 'bytes': 20710, 'expected_bytes': 23359}
+FAIL live refreshed file bytes match: guides/files/ai-governance.md {'status': 200, 'bytes': 2675, 'expected_bytes': 5279}
+FAIL live refreshed file bytes match: guides/files/blueprint.md {'status': 200, 'bytes': 73723, 'expected_bytes': 76450}
+FAIL live refreshed file bytes match: guides/files/citation-access-specification.md {'status': 200, 'bytes': 29434, 'expected_bytes': 32246}
+FAIL live refreshed file bytes match: guides/files/competitive-ux.md {'status': 200, 'bytes': 54694, 'expected_bytes': 57566}
+FAIL live refreshed file bytes match: guides/files/deployment.md {'status': 200, 'bytes': 6227, 'expected_bytes': 8945}
+FAIL live refreshed file bytes match: guides/files/four-screen-build-notes.md {'status': 200, 'bytes': 11850, 'expected_bytes': 14799}
+FAIL live refreshed file bytes match: guides/files/imanage-research.md {'status': 200, 'bytes': 129517, 'expected_bytes': 132388}
+FAIL live refreshed file bytes match: guides/files/instructional-server-setup.md {'status': 200, 'bytes': 6838, 'expected_bytes': 9540}
+FAIL live refreshed file bytes match: guides/files/instructional-storyboard.md {'status': 200, 'bytes': 4770, 'expected_bytes': 7381}
+FAIL live refreshed file bytes match: guides/files/marketing-playbook.md {'status': 200, 'bytes': 3882, 'expected_bytes': 6651}
+FAIL live refreshed file bytes match: guides/files/marketing-production-brief.md {'status': 200, 'bytes': 3694, 'expected_bytes': 6962}
+FAIL live refreshed file bytes match: guides/files/marketing-script.md {'status': 200, 'bytes': 3941, 'expected_bytes': 6581}
+FAIL live refreshed file bytes match: guides/files/marketing-storyboard.md {'status': 200, 'bytes': 6325, 'expected_bytes': 9183}
+FAIL live refreshed file bytes match: guides/files/marketing-video-series.md {'status': 200, 'bytes': 5485, 'expected_bytes': 8164}
+FAIL live refreshed file bytes match: guides/files/matter-cards.md {'status': 200, 'bytes': 3413, 'expected_bytes': 5926}
+FAIL live refreshed file bytes match: guides/files/navigation-booklet.md {'status': 200, 'bytes': 14180, 'expected_bytes': 4431}
+FAIL live refreshed file bytes match: guides/files/private-harness-architecture.md {'status': 200, 'bytes': 6005, 'expected_bytes': 8583}
+FAIL live refreshed file bytes match: guides/files/private-harness-run.md {'status': 200, 'bytes': 4679, 'expected_bytes': 7259}
+FAIL live refreshed file bytes match: guides/files/product-overview.md {'status': 200, 'bytes': 4035, 'expected_bytes': 6704}
+FAIL live refreshed file bytes match: guides/files/responsive.md {'status': 200, 'bytes': 2480, 'expected_bytes': 5330}
+FAIL live refreshed file bytes match: guides/files/start-here.md {'status': 200, 'bytes': 3166, 'expected_bytes': 6080}
+FAIL live refreshed file bytes match: guides/files/ux-audit.md {'status': 200, 'bytes': 8418, 'expected_bytes': 11959}
+FAIL live refreshed file bytes match: guides/files/ux-gaps.md {'status': 200, 'bytes': 12366, 'expected_bytes': 15122}
+FAIL live refreshed file bytes match: guides/files/viewing-guide.md {'status': 200, 'bytes': 4883, 'expected_bytes': 7629}
+FAIL live refreshed file bytes match: guides/files/webserver-manual.md {'status': 200, 'bytes': 6838, 'expected_bytes': 9735}
+FAIL live refreshed file bytes match: guides/media/blueprint/imanage-product-blueprint.pdf {'status': 200, 'bytes': 2875398, 'expected_bytes': 144873}
+FAIL live guide hub returns updated page 200
+FAIL live research reader contains Gemini audit dispositions 
+FAIL live navigation booklet is modernized 
+FAIL live historical manual is explicitly labeled and preserved 
+FAIL live marketing source archives four-screen masters 
+PASS existing video remains live with MP4 delivery {'status': 206, 'mime': 'video/mp4', 'range': 'bytes 0-1023/2828973'}
+PASS existing captions remain live 
+PASS missing live guide remains a 404 
+PASS live refreshed hub renders on desktop 
+PASS live hub has 40 resource cards on desktop 40
+PASS live hub has nine playable videos on desktop 
+PASS live hub has no horizontal overflow on desktop 
+FAIL live styled reader renders on desktop 
+FAIL live reader uses dark background on desktop 
+FAIL live reader wordmark remains sized on desktop 
+PASS existing lesson still actually plays {'time': 1.648558, 'width': 1920, 'ready': 4}
+Traceback (most recent call last):
+  File "/home/ubuntu/meridian/verify_ns_guides.py", line 81, in <module>
+    href=download.get_attribute('href');page.goto(BASE+'guides/files/read/'+href,wait_until='networkidle')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/sync_api/_generated.py", line 11822, in get_attribute
+    self._sync(
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/_sync_base.py", line 124, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/locator.py", line 624, in get_attribute
+    return await self._frame.get_attribute(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/frame.py", line 928, in get_attribute
+    await self._channel.getAttribute(
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/channel_owner.py", line 387, in finish
+    raise e from None
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Locator.get_attribute: Timeout 45000ms exceeded.
+Call log:
+  - waiting for locator("a[download]").filter(has_text="Download Markdown")
+

@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-12-24T23:44:06.493339+00:00",
+  "base_url": "https://semajhtims.com/meridian/",
+  "files": 148,
+  "matching_bytes": 148,
+  "missing": [],
+  "mismatched": [],
+  "method": "Binary-mode FTP SIZE against reviewed local export",
+  "complete": true
+}

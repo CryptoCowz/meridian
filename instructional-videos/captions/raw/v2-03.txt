@@ -1,0 +1,80 @@
+Starting Speech-to-Text conversion...
+Transcribing audio file: instructional-videos/audio/v2-03.wav, file size: 0.69 MB
+Transcription may take some time depending on file size and audio length...
+Transcription completed successfully!
+
+TRANSCRIPTION RESULT:
+Total Duration: 15.0 seconds
+Language: eng
+Timestamped words:
+[00:00.4 - 00:00.8] Approve
+[00:00.8 - 00:01.2] clause
+[00:01.6 - 00:02.2] 7.3
+[00:02.4 - 00:02.8] first,
+[00:03.3 - 00:03.7] then
+[00:03.8 - 00:04.1] align
+[00:04.2 - 00:04.2] the
+[00:04.3 - 00:04.5] board
+[00:04.5 - 00:05.0] record
+[00:05.1 - 00:05.2] to
+[00:05.3 - 00:05.5] V
+[00:05.5 - 00:06.1] thirteen
+[00:06.5 - 00:06.6] and
+[00:06.6 - 00:07.1] record
+[00:07.1 - 00:07.3] board
+[00:07.4 - 00:07.8] approval.
+[00:08.7 - 00:09.1] Alignment
+[00:09.2 - 00:09.6] alone
+[00:09.7 - 00:09.8] is
+[00:09.9 - 00:10.1] not
+[00:10.1 - 00:10.5] enough.
+[00:11.1 - 00:11.6] Meridian
+[00:11.7 - 00:11.9] keeps
+[00:12.0 - 00:12.4] consent
+[00:12.5 - 00:12.9] review
+[00:13.0 - 00:13.3] separate
+[00:13.4 - 00:13.5] from
+[00:13.5 - 00:13.6] the
+[00:13.7 - 00:14.3] execution
+[00:14.4 - 00:14.6] set
+Complete transcription result saved to: /home/ubuntu/meridian/instructional-videos/audio/v2-03_transcription_20261218_011612.json
+Plain text transcription saved to: /home/ubuntu/meridian/instructional-videos/audio/v2-03_transcription_20261218_011612.txt
+[2J[H[3Jmanus-speech-to-text instructional-videos/audio/v2-03.wav -g word
+Starting Speech-to-Text conversion...
+Transcribing audio file: instructional-videos/audio/v2-03.wav, file size: 0.69 MB
+Transcription may take some time depending on file size and audio length...
+
+Snippet of transcribed content:
+[00:00.4 - 00:00.8] Approve
+[00:00.8 - 00:01.2] clause
+[00:01.6 - 00:02.2] 7.3
+[00:02.4 - 00:02.8] first,
+[00:03.3 - 00:03.7] then
+[00:03.8 - 00:04.1] align
+[00:04.2 - 00:04.2] the
+[00:04.3 - 00:04.5] board
+[00:04.5 - 00:05.0] record
+[00:05.1 - 00:05.2] to
+[00:05.3 - 00:05.5] V
+[00:05.5 - 00:06.1] thirteen
+[00:06.5 - 00:06.6] and
+[00:06.6 - 00:07.1] record
+[00:07.1 - 00:07.3] board
+[00:07.4 - 00:07.8] approval.
+[00:08.7 - 00:09.1] Alignment
+[00:09.2 - 00:09.6] alone
+[00:09.7 - 00:09.8] is
+[00:09.9 - 00:10.1] not
+[00:10.1 - 00:10.5] enough.
+[00:11.1 - 00:11.6] Meridian
+[00:11.7 - 00:11.9] keeps
+[00:12.0 - 00:12.4] consent
+[00:12.5 - 00:12.9] review
+[00:13.0 - 00:13.3] separate
+[00:13.4 - 00:13.5] from
+[00:13.5 - 00:13.6] the
+[00:13.7 - 00:14.3] execution
+[00:14.4 - 00:14.6] set
+
+Completed transcription, JSON saved to /home/ubuntu/meridian/instructional-videos/audio/v2-03_transcription_20261218_011612.json
+Plain text transcription saved to /home/ubuntu/meridian/instructional-videos/audio/v2-03_transcription_20261218_011612.txt

@@ -1,0 +1,140 @@
+FAIL resource export file responds with verified identity: app.js 404 335
+FAIL resource export file responds with verified identity: downloads/meridian-legal-community-video-series.zip 404 335
+FAIL resource export file responds with verified identity: downloads/meridian-private-test-harness.zip 404 335
+FAIL resource export file responds with verified identity: downloads/meridian-web-deployment.zip 404 335
+FAIL resource export file responds with verified identity: files/01-core-ux.md 404 335
+FAIL resource export file responds with verified identity: files/02-performance-search.md 404 335
+FAIL resource export file responds with verified identity: files/03-security-ai.md 404 335
+FAIL resource export file responds with verified identity: files/04-integration-versions.md 404 335
+FAIL resource export file responds with verified identity: files/05-mobile-admin-migration.md 404 335
+FAIL resource export file responds with verified identity: files/06-public-cases.md 404 335
+FAIL resource export file responds with verified identity: files/ai-governance.md 404 335
+FAIL resource export file responds with verified identity: files/blueprint.md 404 335
+FAIL resource export file responds with verified identity: files/citation-access-specification.md 404 335
+FAIL resource export file responds with verified identity: files/competitive-ux.md 404 335
+FAIL resource export file responds with verified identity: files/deployment.md 404 335
+FAIL resource export file responds with verified identity: files/four-screen-build-notes.md 404 335
+FAIL resource export file responds with verified identity: files/imanage-research.md 404 335
+FAIL resource export file responds with verified identity: files/instructional-server-setup.md 404 335
+FAIL resource export file responds with verified identity: files/instructional-storyboard.md 404 335
+FAIL resource export file responds with verified identity: files/marketing-playbook.md 404 335
+FAIL resource export file responds with verified identity: files/marketing-production-brief.md 404 335
+FAIL resource export file responds with verified identity: files/marketing-script.md 404 335
+FAIL resource export file responds with verified identity: files/marketing-storyboard.md 404 335
+FAIL resource export file responds with verified identity: files/marketing-video-series.md 404 335
+FAIL resource export file responds with verified identity: files/matter-cards.md 404 335
+FAIL resource export file responds with verified identity: files/navigation-booklet.md 404 335
+FAIL resource export file responds with verified identity: files/private-harness-architecture.md 404 335
+FAIL resource export file responds with verified identity: files/private-harness-run.md 404 335
+FAIL resource export file responds with verified identity: files/product-overview.md 404 335
+FAIL resource export file responds with verified identity: files/read/01-core-ux.html 404 335
+FAIL resource export file responds with verified identity: files/read/02-performance-search.html 404 335
+FAIL resource export file responds with verified identity: files/read/03-security-ai.html 404 335
+FAIL resource export file responds with verified identity: files/read/04-integration-versions.html 404 335
+FAIL resource export file responds with verified identity: files/read/05-mobile-admin-migration.html 404 335
+FAIL resource export file responds with verified identity: files/read/06-public-cases.html 404 335
+FAIL resource export file responds with verified identity: files/read/ai-governance.html 404 335
+FAIL resource export file responds with verified identity: files/read/blueprint.html 404 335
+FAIL resource export file responds with verified identity: files/read/citation-access-specification.html 404 335
+FAIL resource export file responds with verified identity: files/read/competitive-ux.html 404 335
+FAIL resource export file responds with verified identity: files/read/deployment.html 404 335
+FAIL resource export file responds with verified identity: files/read/four-screen-build-notes.html 404 335
+FAIL resource export file responds with verified identity: files/read/imanage-research.html 404 335
+FAIL resource export file responds with verified identity: files/read/instructional-server-setup.html 404 335
+FAIL resource export file responds with verified identity: files/read/instructional-storyboard.html 404 335
+FAIL resource export file responds with verified identity: files/read/marketing-playbook.html 404 335
+FAIL resource export file responds with verified identity: files/read/marketing-production-brief.html 404 335
+FAIL resource export file responds with verified identity: files/read/marketing-script.html 404 335
+FAIL resource export file responds with verified identity: files/read/marketing-storyboard.html 404 335
+FAIL resource export file responds with verified identity: files/read/marketing-video-series.html 404 335
+FAIL resource export file responds with verified identity: files/read/matter-cards.html 404 335
+FAIL resource export file responds with verified identity: files/read/navigation-booklet.html 404 335
+FAIL resource export file responds with verified identity: files/read/private-harness-architecture.html 404 335
+FAIL resource export file responds with verified identity: files/read/private-harness-run.html 404 335
+FAIL resource export file responds with verified identity: files/read/product-overview.html 404 335
+FAIL resource export file responds with verified identity: files/read/responsive.html 404 335
+FAIL resource export file responds with verified identity: files/read/start-here.html 404 335
+FAIL resource export file responds with verified identity: files/read/ux-audit.html 404 335
+FAIL resource export file responds with verified identity: files/read/ux-gaps.html 404 335
+FAIL resource export file responds with verified identity: files/read/viewing-guide.html 404 335
+FAIL resource export file responds with verified identity: files/read/webserver-manual.html 404 335
+FAIL resource export file responds with verified identity: files/responsive.md 404 335
+FAIL resource export file responds with verified identity: files/start-here.md 404 335
+FAIL resource export file responds with verified identity: files/ux-audit.md 404 335
+FAIL resource export file responds with verified identity: files/ux-gaps.md 404 335
+FAIL resource export file responds with verified identity: files/viewing-guide.md 404 335
+FAIL resource export file responds with verified identity: files/webserver-manual.md 404 335
+FAIL resource export file responds with verified identity: index.html 404 335
+FAIL resource export file responds with verified identity: media/blueprint/imanage-product-blueprint.pdf 404 335
+FAIL resource export file responds with verified identity: media/instructional/02-version-and-consent.mp4 404 335
+FAIL resource export file responds with verified identity: media/instructional/03-validated-answers.mp4 404 335
+FAIL resource export file responds with verified identity: media/instructional/04-benchmark-uncertainty.mp4 404 335
+FAIL resource export file responds with verified identity: media/instructional/captions/02-version-and-consent.srt 404 335
+FAIL resource export file responds with verified identity: media/instructional/captions/02-version-and-consent.vtt 404 335
+FAIL resource export file responds with verified identity: media/instructional/captions/03-validated-answers.srt 404 335
+FAIL resource export file responds with verified identity: media/instructional/captions/03-validated-answers.vtt 404 335
+FAIL resource export file responds with verified identity: media/instructional/captions/04-benchmark-uncertainty.srt 404 335
+FAIL resource export file responds with verified identity: media/instructional/captions/04-benchmark-uncertainty.vtt 404 335
+FAIL resource export file responds with verified identity: media/marketing/Meridian-Episode-01-Full.mp4 404 335
+FAIL resource export file responds with verified identity: media/marketing/Meridian-Episode-01-Social-45s.mp4 404 335
+FAIL resource export file responds with verified identity: media/marketing/Meridian-Episode-02-Full.mp4 404 335
+FAIL resource export file responds with verified identity: media/marketing/Meridian-Episode-02-Social-45s.mp4 404 335
+FAIL resource export file responds with verified identity: media/marketing/Meridian-Episode-03-Full.mp4 404 335
+FAIL resource export file responds with verified identity: media/marketing/Meridian-Episode-03-Social-45s.mp4 404 335
+FAIL resource export file responds with verified identity: media/marketing/captions/episode-01-social.srt 404 335
+FAIL resource export file responds with verified identity: media/marketing/captions/episode-01-social.vtt 404 335
+FAIL resource export file responds with verified identity: media/marketing/captions/episode-01.srt 404 335
+FAIL resource export file responds with verified identity: media/marketing/captions/episode-01.vtt 404 335
+FAIL resource export file responds with verified identity: media/marketing/captions/episode-02-social.srt 404 335
+FAIL resource export file responds with verified identity: media/marketing/captions/episode-02-social.vtt 404 335
+FAIL resource export file responds with verified identity: media/marketing/captions/episode-02.srt 404 335
+FAIL resource export file responds with verified identity: media/marketing/captions/episode-02.vtt 404 335
+FAIL resource export file responds with verified identity: media/marketing/captions/episode-03-social.srt 404 335
+FAIL resource export file responds with verified identity: media/marketing/captions/episode-03-social.vtt 404 335
+FAIL resource export file responds with verified identity: media/marketing/captions/episode-03.srt 404 335
+FAIL resource export file responds with verified identity: media/marketing/captions/episode-03.vtt 404 335
+FAIL resource export file responds with verified identity: media/screenshots/ai-controls-desktop.png 404 335
+FAIL resource export file responds with verified identity: media/screenshots/evidence-desktop.png 404 335
+FAIL resource export file responds with verified identity: media/storyboard/episode-01-opening.png 404 335
+FAIL resource export file responds with verified identity: media/storyboard/episode-02-opening.png 404 335
+FAIL resource export file responds with verified identity: media/storyboard/episode-03-opening.png 404 335
+FAIL resource export file responds with verified identity: media/storyboard/instructional-contact-sheet.png 404 335
+FAIL resource export file responds with verified identity: styles.css 404 335
+PASS missing hub path returns 404: missing-resource 404
+PASS missing hub path returns 404: files/missing.md 404
+PASS missing hub path returns 404: media/missing.mp4 404
+PASS route manifest declares prototype and resource directory 
+FAIL resource hub returns 200 
+FAIL resource hub has a clear title 
+FAIL all explained resource cards render 0
+FAIL nine playable masters appear 
+FAIL all six major sections render 
+Traceback (most recent call last):
+  File "/home/ubuntu/meridian/test_resources.py", line 53, in <module>
+    check('resource count is explicit', page.locator('#resourceCount').inner_text().startswith('40 of 40'))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/sync_api/_generated.py", line 12447, in inner_text
+    self._sync(self._impl_obj.inner_text(timeout=to_milliseconds(timeout)))
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/_sync_base.py", line 124, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/locator.py", line 656, in inner_text
+    return await self._frame.inner_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/frame.py", line 903, in inner_text
+    await self._channel.innerText(
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/channel_owner.py", line 387, in finish
+    raise e from None
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Locator.inner_text: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("#resourceCount")
+

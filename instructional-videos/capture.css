@@ -1,0 +1,36 @@
+#instruction-overlay { position:fixed; inset:0; z-index:100000; pointer-events:none; background:transparent; font-family:'DejaVu Sans',sans-serif; }
+#instruction-overlay .lesson { position:absolute; top:18px; left:48px; right:48px; height:44px; display:flex; align-items:center; justify-content:space-between; }
+#instruction-overlay .brand { font-family:'DejaVu Sans Mono',monospace; font-size:20px; letter-spacing:.12em; color:#e1edf3; }
+#instruction-overlay .brand span { color:#7496a6; font-size:15px; }
+#instruction-overlay .series { font-family:'DejaVu Sans Mono',monospace; color:#7796a5; font-size:14px; letter-spacing:.08em; }
+#instruction-overlay .series b { color:#6adcf7; font-weight:400; font-size:22px; margin-left:15px; }
+#instruction-overlay .prerequisite { position:fixed; left:48px; right:48px; bottom:136px; min-height:32px; padding:7px 18px; background:#0c1c26; border:1px solid #497085; color:#b7d3e0; font-family:'DejaVu Sans Mono',monospace; font-size:14px; line-height:20px; letter-spacing:.035em; text-align:center; }
+#instruction-overlay .caption { display:none; }
+#instruction-overlay .eyebrow { font-family:'DejaVu Sans Mono',monospace; font-size:17px; color:#6adcf7; letter-spacing:.08em; }
+#instruction-overlay .instruction { font-size:26px; color:#e4eef3; line-height:1.35; margin-top:7px; }
+#instruction-overlay .synthetic { font-family:'DejaVu Sans Mono',monospace; font-size:12px; color:#8aa1ad; letter-spacing:.06em; margin-top:6px; }
+#instruction-overlay .subtitle { position:absolute; left:48px; right:48px; bottom:16px; color:#f1f6f8; font-size:25px; line-height:1.35; text-align:center; background:rgba(3,12,19,.94); padding:12px 24px; border:1px solid #2e5363; }
+#instruction-overlay .subtitle:empty { display:none; }
+.md-readiness-modal { top:0; bottom:104px; padding:0; zoom:1.235; }
+.prod-card { width:min(1240px, calc(100vw / 1.2 - 72px)); height:min(790px, calc((100vh - 210px) / 1.2)); min-height:0; }
+.prod-header { min-height:82px; padding:16px 24px; }
+.prod-header h2 { font-size:24px; }
+.prod-header p { font-size:11px; }
+.prod-tabs { flex-basis:58px; }
+.prod-tabs b { font-size:14px; }
+.prod-tabs span { font-size:12px; }
+.prod-tabs em { font-size:8px; }
+.prod-copy { font-size:11px; }
+.prod-label input { font-size:12px; }
+.prod-examples button { font-size:8px; }
+.prod-answer-text { font-size:12px; }
+.prod-citation-row button { font-size:9px; }
+.prod-evidence b { font-size:8px; }
+.prod-evidence span { font-size:10px; }
+.prod-rule { font-size:8px; }
+.prod-conflict span { font-size:10px; }
+.prod-warning { font-size:11px; }
+.prod-details { font-size:9px; }
+.instruction-focus { outline:3px solid #6adcf7 !important; outline-offset:5px !important; box-shadow:0 0 0 9px rgba(106,220,247,.08) !important; }
+/* Recording-frame capture only. Product markup, JS and CSS are untouched. */
+body:has(#instruction-overlay) #demoToggle { display:none; }

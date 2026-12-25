@@ -1,0 +1,58 @@
+Starting Speech-to-Text conversion...
+Transcribing video file: instructional-videos/rendered/02-version-and-consent.mp4, file size: 2.59 MB
+Transcription may take some time depending on file size and audio length...
+Transcription completed successfully!
+
+TRANSCRIPTION RESULT:
+Total Duration: 86.2 seconds
+Language: eng
+Timestamped segments:
+[00:00.7 - 00:03.3] Version and consent is readiness gap two.
+[00:03.3 - 00:06.8] This walkthrough uses synthetic Project Atlas data.
+[00:06.8 - 00:10.2] In readiness, open version and consent.
+[00:10.2 - 00:17.1] The goal is one approved agreement version, one aligned board record, and one matching signing set.
+[00:17.1 - 00:22.3] The board record BC002 references V11.
+[00:22.3 - 00:29.2] The current agreement body is V12, while V13 stages the approved three times fee cap.
+[00:29.2 - 00:32.5] The signature set also starts at V12.
+[00:32.5 - 00:36.5] These are explicit version conflicts, not cosmetic labels.
+[00:36.5 - 00:44.8] Approve clause seven point three first, then align the board record to V13 and record board approval.
+[00:44.8 - 00:47.6] Alignment alone is not enough.
+[00:47.6 - 00:51.6] Meridian keeps consent review separate from the execution set.
+[00:51.6 - 00:55.6] Next, start the V13 signing set.
+[00:55.6 - 01:01.4] A second click confirms the restart because the local signature pages will be superseded.
+[01:01.4 - 01:03.4] The count resets to zero.
+[01:03.4 - 01:05.9] Upload eight fresh pages.
+[01:05.9 - 01:08.8] The consent and page count gates update.
+[01:08.8 - 01:12.6] Gap two is now verified in the local harness.
+[01:12.6 - 01:17.6] The signature pages are demonstrations, not signed execution evidence.
+[01:17.6 - 01:25.1] Production needs authenticated consent records, server-side permissions, and durable signed audit receipts.
+Complete transcription result saved to: /home/ubuntu/meridian/instructional-videos/rendered/02-version-and-consent_transcription_20261218_012121.json
+Plain text transcription saved to: /home/ubuntu/meridian/instructional-videos/rendered/02-version-and-consent_transcription_20261218_012121.txt
+[2J[H[3Jmanus-speech-to-text --terminal-max-len-single=5000 instructional-videos/rendered/02-version-and-consent.mp4 -g segment
+Starting Speech-to-Text conversion...
+Transcribing video file: instructional-videos/rendered/02-version-and-consent.mp4, file size: 2.59 MB
+Transcription may take some time depending on file size and audio length...
+
+Snippet of transcribed content:
+[00:00.7 - 00:03.3] Version and consent is readiness gap two.
+[00:03.3 - 00:06.8] This walkthrough uses synthetic Project Atlas data.
+[00:06.8 - 00:10.2] In readiness, open version and consent.
+[00:10.2 - 00:17.1] The goal is one approved agreement version, one aligned board record, and one matching signing set.
+[00:17.1 - 00:22.3] The board record BC002 references V11.
+[00:22.3 - 00:29.2] The current agreement body is V12, while V13 stages the approved three times fee cap.
+[00:29.2 - 00:32.5] The signature set also starts at V12.
+[00:32.5 - 00:36.5] These are explicit version conflicts, not cosmetic labels.
+[00:36.5 - 00:44.8] Approve clause seven point three first, then align the board record to V13 and record board approval.
+[00:44.8 - 00:47.6] Alignment alone is not enough.
+[00:47.6 - 00:51.6] Meridian keeps consent review separate from the execution set.
+[00:51.6 - 00:55.6] Next, start the V13 signing set.
+[00:55.6 - 01:01.4] A second click confirms the restart because the local signature pages will be superseded.
+[01:01.4 - 01:03.4] The count resets to zero.
+[01:03.4 - 01:05.9] Upload eight fresh pages.
+[01:05.9 - 01:08.8] The consent and page count gates update.
+[01:08.8 - 01:12.6] Gap two is now verified in the local harness.
+[01:12.6 - 01:17.6] The signature pages are demonstrations, not signed execution evidence.
+[01:17.6 - 01:25.1] Production needs authenticated consent records, server-side permissions, and durable signed audit receipts.
+
+Completed transcription, JSON saved to /home/ubuntu/meridian/instructional-videos/rendered/02-version-and-consent_transcription_20261218_012121.json
+Plain text transcription saved to /home/ubuntu/meridian/instructional-videos/rendered/02-version-and-consent_transcription_20261218_012121.txt

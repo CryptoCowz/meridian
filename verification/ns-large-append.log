@@ -1,0 +1,13 @@
+Attempt 1: remote offset 29,576,848 / 32,122,020
+TimeoutError; checking how many bytes were committed
+Attempt 2: remote offset 29,576,848 / 32,122,020
+TimeoutError; checking how many bytes were committed
+Attempt 3: remote offset 29,576,848 / 32,122,020
+TimeoutError; checking how many bytes were committed
+Attempt 4: remote offset 29,576,848 / 32,122,020
+TimeoutError; checking how many bytes were committed
+Attempt 5: remote offset 29,576,848 / 32,122,020
+TimeoutError; checking how many bytes were committed
+Attempt 6: remote offset 29,576,848 / 32,122,020
+Attempt 7: remote offset 32,122,020 / 32,122,020
+Large package append completed and remotely size-verified.

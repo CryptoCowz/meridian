@@ -1,0 +1,146 @@
+[
+  {
+    "name": "02-version-and-consent.mp4",
+    "path": "/home/ubuntu/meridian-delivery/instructional-videos/02-version-and-consent.mp4",
+    "bytes": 2828973,
+    "md5": "95fa95460293029ae76e76b85d2fed03",
+    "sha256": "29661f9165c9905118e6093fca96117957ee078c95917433cf942caf6fca3b22",
+    "folder": "Videos"
+  },
+  {
+    "name": "02-version-and-consent.srt",
+    "path": "/home/ubuntu/meridian-delivery/instructional-videos/02-version-and-consent.srt",
+    "bytes": 1938,
+    "md5": "fa33b47576085b547d87145f6da06744",
+    "sha256": "849098b6f3caf4eb5c873d0f811d257c6677ec4902b6bc5e087a30b06181b7a7",
+    "folder": "Captions"
+  },
+  {
+    "name": "02-version-and-consent.vtt",
+    "path": "/home/ubuntu/meridian-delivery/instructional-videos/02-version-and-consent.vtt",
+    "bytes": 1946,
+    "md5": "0cf5a5454b48a58fd3560e7bc1eb03db",
+    "sha256": "8321776d35ee3abfa700f97498f4e8f3a8087e5b1a0745c9b4d5e9d121406a19",
+    "folder": "Captions"
+  },
+  {
+    "name": "03-validated-answers.mp4",
+    "path": "/home/ubuntu/meridian-delivery/instructional-videos/03-validated-answers.mp4",
+    "bytes": 3209764,
+    "md5": "4cb430364d2a48747624b57973863d9b",
+    "sha256": "7d803ff1b1c83e572abbe2496879729458a8b55a6ff2cd4ac609d88fdc75f1da",
+    "folder": "Videos"
+  },
+  {
+    "name": "03-validated-answers.srt",
+    "path": "/home/ubuntu/meridian-delivery/instructional-videos/03-validated-answers.srt",
+    "bytes": 2022,
+    "md5": "bd17f98441cf3c849d292ea9fb1f5cfa",
+    "sha256": "d994a09741dc69dacdb7e70c09c2e87e1f68a4f8ba786a7464611123b28d07da",
+    "folder": "Captions"
+  },
+  {
+    "name": "03-validated-answers.vtt",
+    "path": "/home/ubuntu/meridian-delivery/instructional-videos/03-validated-answers.vtt",
+    "bytes": 2030,
+    "md5": "620f62aa20365634d9554c9ec145b6e4",
+    "sha256": "930ca3482d77bdf4b2ebb16048f71cbf4a7b5941b730641440bbb98e42f8a25f",
+    "folder": "Captions"
+  },
+  {
+    "name": "04-benchmark-uncertainty.mp4",
+    "path": "/home/ubuntu/meridian-delivery/instructional-videos/04-benchmark-uncertainty.mp4",
+    "bytes": 3205498,
+    "md5": "76b8e39c4c24207c8071e282ae366d59",
+    "sha256": "5e84f8799968548b3cc024a71fc123663ed03b32951ed023f8f5602f9502f0b9",
+    "folder": "Videos"
+  },
+  {
+    "name": "04-benchmark-uncertainty.srt",
+    "path": "/home/ubuntu/meridian-delivery/instructional-videos/04-benchmark-uncertainty.srt",
+    "bytes": 2098,
+    "md5": "a8ba420b36656e78804cc6b9b67c7ff2",
+    "sha256": "ac2f9f3f0a189d510badcecf3785cfebfd6daab5b642ed6b48690d69fc76d417",
+    "folder": "Captions"
+  },
+  {
+    "name": "04-benchmark-uncertainty.vtt",
+    "path": "/home/ubuntu/meridian-delivery/instructional-videos/04-benchmark-uncertainty.vtt",
+    "bytes": 2106,
+    "md5": "741d80ec19e98dd6666490aa8fad75a1",
+    "sha256": "018c371c4819759c27b63f67254f9ca572a4fd27a8824c1145b4c11fba5d400a",
+    "folder": "Captions"
+  },
+  {
+    "name": "README.md",
+    "path": "/home/ubuntu/meridian-delivery/instructional-videos/README.md",
+    "bytes": 3143,
+    "md5": "3fb35fc8f482364199387c9188bf1c4c",
+    "sha256": "535ad02a4dad5e8d1bb82bc66dc80ca3d5075e6bb7b5d311e7fe88137341b731",
+    "folder": "Guides"
+  },
+  {
+    "name": "SHA256SUMS",
+    "path": "/home/ubuntu/meridian-delivery/instructional-videos/SHA256SUMS",
+    "bytes": 1455,
+    "md5": "ca50473949d6319e3ad1c5f60e6ce1c2",
+    "sha256": "2493fc9acff10e15b44434351e1cbcc10c7d0b579c45f161caa88a360d7f5d5b",
+    "folder": "QA"
+  },
+  {
+    "name": "VIEWING_GUIDE.md",
+    "path": "/home/ubuntu/meridian-delivery/instructional-videos/VIEWING_GUIDE.md",
+    "bytes": 4833,
+    "md5": "61818840c9f11633bae196cea7f8722c",
+    "sha256": "bc78f6ee30caaa386255085500541c10c141709aae53ff6b18338b00abb6e586",
+    "folder": "Guides"
+  },
+  {
+    "name": "delivery-manifest.json",
+    "path": "/home/ubuntu/meridian-delivery/instructional-videos/delivery-manifest.json",
+    "bytes": 3608,
+    "md5": "3bd1f8194a1507abb62c63d5ecf2c4dc",
+    "sha256": "da52aaec8e070b5f16a6acbaa4261a80ac6b672e6e9eae3c97ab0086d10d17fc",
+    "folder": "QA"
+  },
+  {
+    "name": "media-verification.json",
+    "path": "/home/ubuntu/meridian-delivery/instructional-videos/media-verification.json",
+    "bytes": 2659,
+    "md5": "683753fd38c0c524f5773a0c2b1f5e21",
+    "sha256": "fd8c01390d2638ef8e314727a0c512e565b51db5f724c7b8e893e64996dfe633",
+    "folder": "QA"
+  },
+  {
+    "name": "qa-contact-sheet.png",
+    "path": "/home/ubuntu/meridian-delivery/instructional-videos/qa-contact-sheet.png",
+    "bytes": 473786,
+    "md5": "21a687801bffffc290d7cd90e9fff2a8",
+    "sha256": "1f0215409a523edb2051ee1df348238a4d4466e11a94ca0cc73672179b4d9417",
+    "folder": "QA"
+  },
+  {
+    "name": "storyboard-contact-sheet.png",
+    "path": "/home/ubuntu/meridian-delivery/instructional-videos/storyboard-contact-sheet.png",
+    "bytes": 500275,
+    "md5": "66aa5e8660e5629433a43dc3068be8c6",
+    "sha256": "289f5f3ffc8ce14112851e06dceb3e2f42eb4f11c86bfa39f23f66bc0261c5f0",
+    "folder": "QA"
+  },
+  {
+    "name": "storyboard.md",
+    "path": "/home/ubuntu/meridian-delivery/instructional-videos/storyboard.md",
+    "bytes": 4770,
+    "md5": "a9606f67ad2c230516a416527dae3d0d",
+    "sha256": "21ae8e997a3b4d60b5824dc4ca3eabb3c61d29b53fd7af24ddc04b0b23bdb381",
+    "folder": "Guides"
+  },
+  {
+    "name": "meridian-instructional-video-sources.zip",
+    "path": "/home/ubuntu/meridian-delivery/meridian-instructional-video-sources.zip",
+    "bytes": 36493192,
+    "md5": "75cbfe64a7794302259b6124b17050b9",
+    "sha256": "23962a4b469575f9a1b42833855b350f3cce68a8b38a044e0c6273e18462bfa1",
+    "folder": "Production Sources"
+  }
+]

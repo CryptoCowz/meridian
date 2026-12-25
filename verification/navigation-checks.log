@@ -1,0 +1,392 @@
+PASS all 59 primary navigation controls exist 59
+PASS all navigation controls are native buttons
+PASS all navigation buttons have an explicit button type
+PASS all navigation buttons have accessible labels
+PASS all navigation buttons have destination tooltips
+PASS 15 distinct destination labels are mapped ['AI Controls — Open firm-owned AI policy', 'Access — Open local Access boundary checks', 'Approvals — Open Board Consent', 'Client Rooms — Open the Atlas Client Room', 'Clients — Open the Atlas Client Room', 'Command — Open the Command decision queue', 'Deadlines — Open deadline-ranked decisions', 'Documents — Open Matter Control', 'Economics — Open Matter Economics', 'Evidence — Open the public case library', 'Flight Deck — Open the Flight Deck', 'Matters — Open Project Atlas in Matter Control', 'Security — Open the SPM Security Wall', 'Sources — Open local Sources & access checks', 'Work Inbox — Open the decision queue']
+PASS 15 distinct destinations cover every button ['access', 'ai-controls', 'approvals', 'client-rooms', 'clients', 'command', 'deadlines', 'documents', 'economics', 'evidence', 'flight-deck', 'matters', 'security', 'sources', 'work-inbox']
+PASS no legacy non-interactive navigation items remain
+PASS all six rails expose navigation landmarks
+PASS every navigation button exposes the button role
+PASS navigation controller destinations match acceptance mapping {'command': {'screen': 1, 'focus': '.command-header h1'}, 'work-inbox': {'screen': 1, 'focus': '.queue'}, 'matters': {'screen': 2}, 'documents': {'screen': 2}, 'approvals': {'screen': 2, 'material': 'board'}, 'sources': {'screen': 2, 'readiness': 'sources'}, 'clients': {'screen': 4}, 'client-rooms': {'screen': 4}, 'flight-deck': {'screen': 3}, 'access': {'screen': 2, 'readiness': 'sources'}, 'economics': {'screen': 2, 'modal': 'cost'}, 'deadlines': {'screen': 1, 'focus': '.queue'}, 'security': {'screen': 2, 'material': 'spm'}, 'evidence': {'screen': 5, 'focus': '#caseSearch'}, 'ai-controls': {'screen': 6, 'focus': '#screen-ai-controls h1'}}
+PASS screen 1: complete expected rail inventory 10 / 10
+PASS 01 Command: opens screen 1
+PASS 01 Command: navigation does not change shared state
+PASS 01 Command: selected destination is visible and current ['command', 'deadlines', 'matters', 'work-inbox']
+PASS 01 Command: target section is visible
+PASS 01 Command: no unrelated overlay is left open
+PASS 01 Command: focus lands on the destination
+PASS 01 Matters: opens screen 2
+PASS 01 Matters: navigation does not change shared state
+PASS 01 Matters: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 01 Matters: target section is visible
+PASS 01 Matters: no unrelated overlay is left open
+PASS 01 Documents: opens screen 2
+PASS 01 Documents: navigation does not change shared state
+PASS 01 Documents: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 01 Documents: target section is visible
+PASS 01 Documents: no unrelated overlay is left open
+PASS 01 Approvals: opens screen 2
+PASS 01 Approvals: navigation does not change shared state
+PASS 01 Approvals: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 01 Approvals: target section is visible
+PASS 01 Approvals: opens Board Consent
+PASS 01 Sources: opens screen 2
+PASS 01 Sources: navigation does not change shared state
+PASS 01 Sources: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 01 Sources: target section is visible
+PASS 01 Sources: opens Sources & access readiness
+PASS 01 Clients: opens screen 4
+PASS 01 Clients: navigation does not change shared state
+PASS 01 Clients: selected destination is visible and current ['client-rooms', 'clients']
+PASS 01 Clients: target section is visible
+PASS 01 Clients: no unrelated overlay is left open
+PASS 01 Deadlines: opens screen 1
+PASS 01 Deadlines: navigation does not change shared state
+PASS 01 Deadlines: selected destination is visible and current ['command', 'deadlines', 'matters', 'work-inbox']
+PASS 01 Deadlines: target section is visible
+PASS 01 Deadlines: no unrelated overlay is left open
+PASS 01 Deadlines: focus lands on the destination
+PASS 01 Security: opens screen 2
+PASS 01 Security: navigation does not change shared state
+PASS 01 Security: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 01 Security: target section is visible
+PASS 01 Security: opens SPM Security Wall
+PASS 01 Evidence: opens screen 5
+PASS 01 Evidence: navigation does not change shared state
+PASS 01 Evidence: selected destination is visible and current ['evidence']
+PASS 01 Evidence: target section is visible
+PASS 01 Evidence: no unrelated overlay is left open
+PASS 01 Evidence: focus lands on the destination
+PASS 01 AI Controls: opens screen 6
+PASS 01 AI Controls: navigation does not change shared state
+PASS 01 AI Controls: selected destination is visible and current ['ai-controls']
+PASS 01 AI Controls: target section is visible
+PASS 01 AI Controls: no unrelated overlay is left open
+PASS 01 AI Controls: focus lands on the destination
+PASS screen 2: complete expected rail inventory 9 / 9
+PASS 02 Command: opens screen 1
+PASS 02 Command: navigation does not change shared state
+PASS 02 Command: selected destination is visible and current ['command', 'deadlines', 'matters', 'work-inbox']
+PASS 02 Command: target section is visible
+PASS 02 Command: no unrelated overlay is left open
+PASS 02 Command: focus lands on the destination
+PASS 02 Work Inbox: opens screen 1
+PASS 02 Work Inbox: navigation does not change shared state
+PASS 02 Work Inbox: selected destination is visible and current ['command', 'deadlines', 'matters', 'work-inbox']
+PASS 02 Work Inbox: target section is visible
+PASS 02 Work Inbox: no unrelated overlay is left open
+PASS 02 Work Inbox: focus lands on the destination
+PASS 02 Matters: opens screen 2
+PASS 02 Matters: navigation does not change shared state
+PASS 02 Matters: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 02 Matters: target section is visible
+PASS 02 Matters: no unrelated overlay is left open
+PASS 02 Documents: opens screen 2
+PASS 02 Documents: navigation does not change shared state
+PASS 02 Documents: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 02 Documents: target section is visible
+PASS 02 Documents: no unrelated overlay is left open
+PASS 02 Clients: opens screen 4
+PASS 02 Clients: navigation does not change shared state
+PASS 02 Clients: selected destination is visible and current ['client-rooms', 'clients']
+PASS 02 Clients: target section is visible
+PASS 02 Clients: no unrelated overlay is left open
+PASS 02 Client Rooms: opens screen 4
+PASS 02 Client Rooms: navigation does not change shared state
+PASS 02 Client Rooms: selected destination is visible and current ['client-rooms', 'clients']
+PASS 02 Client Rooms: target section is visible
+PASS 02 Client Rooms: no unrelated overlay is left open
+PASS 02 Flight Deck: opens screen 3
+PASS 02 Flight Deck: navigation does not change shared state
+PASS 02 Flight Deck: selected destination is visible and current ['documents']
+PASS 02 Flight Deck: target section is visible
+PASS 02 Flight Deck: no unrelated overlay is left open
+PASS 02 Access: opens screen 2
+PASS 02 Access: navigation does not change shared state
+PASS 02 Access: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 02 Access: target section is visible
+PASS 02 Access: opens Sources & access readiness
+PASS 02 Economics: opens screen 2
+PASS 02 Economics: navigation does not change shared state
+PASS 02 Economics: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 02 Economics: target section is visible
+PASS 02 Economics: opens the economics explanation
+PASS screen 3: complete expected rail inventory 10 / 10
+PASS 03 Command: opens screen 1
+PASS 03 Command: navigation does not change shared state
+PASS 03 Command: selected destination is visible and current ['command', 'deadlines', 'matters', 'work-inbox']
+PASS 03 Command: target section is visible
+PASS 03 Command: no unrelated overlay is left open
+PASS 03 Command: focus lands on the destination
+PASS 03 Matters: opens screen 2
+PASS 03 Matters: navigation does not change shared state
+PASS 03 Matters: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 03 Matters: target section is visible
+PASS 03 Matters: no unrelated overlay is left open
+PASS 03 Documents: opens screen 2
+PASS 03 Documents: navigation does not change shared state
+PASS 03 Documents: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 03 Documents: target section is visible
+PASS 03 Documents: no unrelated overlay is left open
+PASS 03 Approvals: opens screen 2
+PASS 03 Approvals: navigation does not change shared state
+PASS 03 Approvals: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 03 Approvals: target section is visible
+PASS 03 Approvals: opens Board Consent
+PASS 03 Sources: opens screen 2
+PASS 03 Sources: navigation does not change shared state
+PASS 03 Sources: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 03 Sources: target section is visible
+PASS 03 Sources: opens Sources & access readiness
+PASS 03 Clients: opens screen 4
+PASS 03 Clients: navigation does not change shared state
+PASS 03 Clients: selected destination is visible and current ['client-rooms', 'clients']
+PASS 03 Clients: target section is visible
+PASS 03 Clients: no unrelated overlay is left open
+PASS 03 Deadlines: opens screen 1
+PASS 03 Deadlines: navigation does not change shared state
+PASS 03 Deadlines: selected destination is visible and current ['command', 'deadlines', 'matters', 'work-inbox']
+PASS 03 Deadlines: target section is visible
+PASS 03 Deadlines: no unrelated overlay is left open
+PASS 03 Deadlines: focus lands on the destination
+PASS 03 Security: opens screen 2
+PASS 03 Security: navigation does not change shared state
+PASS 03 Security: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 03 Security: target section is visible
+PASS 03 Security: opens SPM Security Wall
+PASS 03 Evidence: opens screen 6
+PASS 03 Evidence: navigation does not change shared state
+PASS 03 Evidence: selected destination is visible and current ['ai-controls']
+PASS 03 Evidence: target section is visible
+PASS 03 Evidence: no unrelated overlay is left open
+PASS 03 Evidence: focus lands on the destination
+PASS 03 AI Controls: opens screen 5
+PASS 03 AI Controls: navigation does not change shared state
+PASS 03 AI Controls: selected destination is visible and current ['evidence']
+PASS 03 AI Controls: target section is visible
+PASS 03 AI Controls: no unrelated overlay is left open
+PASS 03 AI Controls: focus lands on the destination
+PASS screen 4: complete expected rail inventory 10 / 10
+PASS 04 Command: opens screen 1
+PASS 04 Command: navigation does not change shared state
+PASS 04 Command: selected destination is visible and current ['command', 'deadlines', 'matters', 'work-inbox']
+PASS 04 Command: target section is visible
+PASS 04 Command: no unrelated overlay is left open
+PASS 04 Command: focus lands on the destination
+PASS 04 Matters: opens screen 2
+PASS 04 Matters: navigation does not change shared state
+PASS 04 Matters: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 04 Matters: target section is visible
+PASS 04 Matters: no unrelated overlay is left open
+PASS 04 Documents: opens screen 2
+PASS 04 Documents: navigation does not change shared state
+PASS 04 Documents: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 04 Documents: target section is visible
+PASS 04 Documents: no unrelated overlay is left open
+PASS 04 Approvals: opens screen 2
+PASS 04 Approvals: navigation does not change shared state
+PASS 04 Approvals: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 04 Approvals: target section is visible
+PASS 04 Approvals: opens Board Consent
+PASS 04 Sources: opens screen 2
+PASS 04 Sources: navigation does not change shared state
+PASS 04 Sources: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 04 Sources: target section is visible
+PASS 04 Sources: opens Sources & access readiness
+PASS 04 Clients: opens screen 4
+PASS 04 Clients: navigation does not change shared state
+PASS 04 Clients: selected destination is visible and current ['client-rooms', 'clients']
+PASS 04 Clients: target section is visible
+PASS 04 Clients: no unrelated overlay is left open
+PASS 04 Deadlines: opens screen 1
+PASS 04 Deadlines: navigation does not change shared state
+PASS 04 Deadlines: selected destination is visible and current ['command', 'deadlines', 'matters', 'work-inbox']
+PASS 04 Deadlines: target section is visible
+PASS 04 Deadlines: no unrelated overlay is left open
+PASS 04 Deadlines: focus lands on the destination
+PASS 04 Security: opens screen 2
+PASS 04 Security: navigation does not change shared state
+PASS 04 Security: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 04 Security: target section is visible
+PASS 04 Security: opens SPM Security Wall
+PASS 04 Evidence: opens screen 6
+PASS 04 Evidence: navigation does not change shared state
+PASS 04 Evidence: selected destination is visible and current ['ai-controls']
+PASS 04 Evidence: target section is visible
+PASS 04 Evidence: no unrelated overlay is left open
+PASS 04 Evidence: focus lands on the destination
+PASS 04 AI Controls: opens screen 5
+PASS 04 AI Controls: navigation does not change shared state
+PASS 04 AI Controls: selected destination is visible and current ['evidence']
+PASS 04 AI Controls: target section is visible
+PASS 04 AI Controls: no unrelated overlay is left open
+PASS 04 AI Controls: focus lands on the destination
+PASS screen 5: complete expected rail inventory 10 / 10
+PASS 05 Command: opens screen 1
+PASS 05 Command: navigation does not change shared state
+PASS 05 Command: selected destination is visible and current ['command', 'deadlines', 'matters', 'work-inbox']
+PASS 05 Command: target section is visible
+PASS 05 Command: no unrelated overlay is left open
+PASS 05 Command: focus lands on the destination
+PASS 05 Matters: opens screen 2
+PASS 05 Matters: navigation does not change shared state
+PASS 05 Matters: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 05 Matters: target section is visible
+PASS 05 Matters: no unrelated overlay is left open
+PASS 05 Documents: opens screen 2
+PASS 05 Documents: navigation does not change shared state
+PASS 05 Documents: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 05 Documents: target section is visible
+PASS 05 Documents: no unrelated overlay is left open
+PASS 05 Approvals: opens screen 2
+PASS 05 Approvals: navigation does not change shared state
+PASS 05 Approvals: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 05 Approvals: target section is visible
+PASS 05 Approvals: opens Board Consent
+PASS 05 Sources: opens screen 2
+PASS 05 Sources: navigation does not change shared state
+PASS 05 Sources: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 05 Sources: target section is visible
+PASS 05 Sources: opens Sources & access readiness
+PASS 05 Clients: opens screen 4
+PASS 05 Clients: navigation does not change shared state
+PASS 05 Clients: selected destination is visible and current ['client-rooms', 'clients']
+PASS 05 Clients: target section is visible
+PASS 05 Clients: no unrelated overlay is left open
+PASS 05 Deadlines: opens screen 1
+PASS 05 Deadlines: navigation does not change shared state
+PASS 05 Deadlines: selected destination is visible and current ['command', 'deadlines', 'matters', 'work-inbox']
+PASS 05 Deadlines: target section is visible
+PASS 05 Deadlines: no unrelated overlay is left open
+PASS 05 Deadlines: focus lands on the destination
+PASS 05 Security: opens screen 2
+PASS 05 Security: navigation does not change shared state
+PASS 05 Security: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 05 Security: target section is visible
+PASS 05 Security: opens SPM Security Wall
+PASS 05 Evidence: opens screen 5
+PASS 05 Evidence: navigation does not change shared state
+PASS 05 Evidence: selected destination is visible and current ['evidence']
+PASS 05 Evidence: target section is visible
+PASS 05 Evidence: no unrelated overlay is left open
+PASS 05 Evidence: focus lands on the destination
+PASS 05 AI Controls: opens screen 6
+PASS 05 AI Controls: navigation does not change shared state
+PASS 05 AI Controls: selected destination is visible and current ['ai-controls']
+PASS 05 AI Controls: target section is visible
+PASS 05 AI Controls: no unrelated overlay is left open
+PASS 05 AI Controls: focus lands on the destination
+PASS screen 6: complete expected rail inventory 10 / 10
+PASS 06 Command: opens screen 1
+PASS 06 Command: navigation does not change shared state
+PASS 06 Command: selected destination is visible and current ['command', 'deadlines', 'matters', 'work-inbox']
+PASS 06 Command: target section is visible
+PASS 06 Command: no unrelated overlay is left open
+PASS 06 Command: focus lands on the destination
+PASS 06 Matters: opens screen 2
+PASS 06 Matters: navigation does not change shared state
+PASS 06 Matters: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 06 Matters: target section is visible
+PASS 06 Matters: no unrelated overlay is left open
+PASS 06 Documents: opens screen 2
+PASS 06 Documents: navigation does not change shared state
+PASS 06 Documents: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 06 Documents: target section is visible
+PASS 06 Documents: no unrelated overlay is left open
+PASS 06 Approvals: opens screen 2
+PASS 06 Approvals: navigation does not change shared state
+PASS 06 Approvals: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 06 Approvals: target section is visible
+PASS 06 Approvals: opens Board Consent
+PASS 06 Sources: opens screen 2
+PASS 06 Sources: navigation does not change shared state
+PASS 06 Sources: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 06 Sources: target section is visible
+PASS 06 Sources: opens Sources & access readiness
+PASS 06 Clients: opens screen 4
+PASS 06 Clients: navigation does not change shared state
+PASS 06 Clients: selected destination is visible and current ['client-rooms', 'clients']
+PASS 06 Clients: target section is visible
+PASS 06 Clients: no unrelated overlay is left open
+PASS 06 Deadlines: opens screen 1
+PASS 06 Deadlines: navigation does not change shared state
+PASS 06 Deadlines: selected destination is visible and current ['command', 'deadlines', 'matters', 'work-inbox']
+PASS 06 Deadlines: target section is visible
+PASS 06 Deadlines: no unrelated overlay is left open
+PASS 06 Deadlines: focus lands on the destination
+PASS 06 Security: opens screen 2
+PASS 06 Security: navigation does not change shared state
+PASS 06 Security: selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 06 Security: target section is visible
+PASS 06 Security: opens SPM Security Wall
+PASS 06 Evidence: opens screen 5
+PASS 06 Evidence: navigation does not change shared state
+PASS 06 Evidence: selected destination is visible and current ['evidence']
+PASS 06 Evidence: target section is visible
+PASS 06 Evidence: no unrelated overlay is left open
+PASS 06 Evidence: focus lands on the destination
+PASS 06 AI Controls: opens screen 6
+PASS 06 AI Controls: navigation does not change shared state
+PASS 06 AI Controls: selected destination is visible and current ['ai-controls']
+PASS 06 AI Controls: target section is visible
+PASS 06 AI Controls: no unrelated overlay is left open
+PASS 06 AI Controls: focus lands on the destination
+PASS keyboard: command button receives focus
+PASS keyboard: Tab reaches the next visible native navigation button
+PASS 01 Matters (Tab + Enter): opens screen 2
+PASS 01 Matters (Tab + Enter): navigation does not change shared state
+PASS 01 Matters (Tab + Enter): selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 01 Matters (Tab + Enter): target section is visible
+PASS 01 Matters (Tab + Enter): no unrelated overlay is left open
+PASS keyboard: work-inbox button receives focus
+PASS 01 Work Inbox (keyboard): opens screen 1
+PASS 01 Work Inbox (keyboard): navigation does not change shared state
+PASS 01 Work Inbox (keyboard): selected destination is visible and current ['command', 'deadlines', 'matters', 'work-inbox']
+PASS 01 Work Inbox (keyboard): target section is visible
+PASS 01 Work Inbox (keyboard): no unrelated overlay is left open
+PASS 01 Work Inbox (keyboard): focus lands on the destination
+PASS keyboard: documents button receives focus
+PASS 02 Documents (Space): opens screen 2
+PASS 02 Documents (Space): navigation does not change shared state
+PASS 02 Documents (Space): selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 02 Documents (Space): target section is visible
+PASS 02 Documents (Space): no unrelated overlay is left open
+PASS keyboard: command button receives focus
+PASS 01 Command (Enter): opens screen 1
+PASS 01 Command (Enter): navigation does not change shared state
+PASS 01 Command (Enter): selected destination is visible and current ['command', 'deadlines', 'matters', 'work-inbox']
+PASS 01 Command (Enter): target section is visible
+PASS 01 Command (Enter): no unrelated overlay is left open
+PASS 01 Command (Enter): focus lands on the destination
+PASS keyboard: sources button receives focus
+PASS 02 Sources (keyboard): opens screen 2
+PASS 02 Sources (keyboard): navigation does not change shared state
+PASS 02 Sources (keyboard): selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 02 Sources (keyboard): target section is visible
+PASS 02 Sources (keyboard): opens Sources & access readiness
+PASS keyboard: sources button receives focus
+PASS keyboard: Escape closes Sources without leaving its screen
+PASS keyboard: security button receives focus
+PASS 02 Security (keyboard): opens screen 2
+PASS 02 Security (keyboard): navigation does not change shared state
+PASS 02 Security (keyboard): selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 02 Security (keyboard): target section is visible
+PASS 02 Security (keyboard): opens SPM Security Wall
+PASS keyboard: security button receives focus
+PASS keyboard: Escape closes the SPM wall without leaving Matter Control
+PASS keyboard: economics button receives focus
+PASS 02 Economics (keyboard): opens screen 2
+PASS 02 Economics (keyboard): navigation does not change shared state
+PASS 02 Economics (keyboard): selected destination is visible and current ['access', 'approvals', 'documents', 'economics', 'security', 'sources']
+PASS 02 Economics (keyboard): target section is visible
+PASS 02 Economics (keyboard): opens the economics explanation
+PASS keyboard: economics button receives focus
+PASS focused navigation does not trigger flow arrow shortcuts
+PASS keyboard: Escape closes the economics view
+PASS navigation screenshots contain rendered application pixels
+PASS navigation actions do not seed render-mode audit writes
+PASS browser has no JavaScript errors []
+PASS browser has no failed asset requests []
+
+390/390 checks passed

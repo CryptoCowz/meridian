@@ -1,0 +1,16 @@
+Resuming 152 reviewed files; fresh control connection per file
+Processed 3/152 files; 0 failed
+Processed 6/152 files; 0 failed
+Processed 9/152 files; 0 failed
+Processed 12/152 files; 0 failed
+Processed 15/152 files; 0 failed
+Processed 18/152 files; 0 failed
+Processed 21/152 files; 0 failed
+Processed 24/152 files; 0 failed
+Processed 27/152 files; 0 failed
+Processed 30/152 files; 0 failed
+Processed 33/152 files; 0 failed
+Processed 36/152 files; 0 failed
+Processed 39/152 files; 0 failed
+RETRY resources/downloads/meridian-legal-community-video-series.zip attempt 1: curl: (28) Operation too slow. Less than 1024 bytes/sec transferred the last 90 seconds
+RETRY resources/downloads/meridian-legal-community-video-series.zip attempt 2: curl: (28) server response timeout

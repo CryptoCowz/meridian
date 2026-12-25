@@ -1,0 +1,142 @@
+{
+  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "playback": {
+    "time": 0,
+    "duration": NaN,
+    "paused": false,
+    "ready": 0,
+    "width": 0,
+    "error": null,
+    "src": "https://semajhtims.com/guides/media/instructional/02-version-and-consent.mp4",
+    "network": 3
+  },
+  "mp4_responses": [
+    {
+      "url": "https://semajhtims.com/guides/media/marketing/Meridian-Episode-02-Full.mp4",
+      "status": 404,
+      "headers": {
+        "x-request-id": "c1e20ad5-3be5-4844-828c-fb46d6fe0e9d",
+        "etag": "\"1205-661341022cb53\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "4613",
+        "date": "Thu, 24 Dec 2026 23:48:23 GMT",
+        "content-type": "text/html",
+        "last-modified": "Thu, 26 Nov 2026 20:48:17 GMT"
+      }
+    },
+    {
+      "url": "https://semajhtims.com/guides/media/instructional/04-benchmark-uncertainty.mp4",
+      "status": 404,
+      "headers": {
+        "x-request-id": "c1e20ad5-3be5-4844-828c-fb46d6fe0e9d",
+        "etag": "\"1205-661341022cb53\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "4613",
+        "date": "Thu, 24 Dec 2026 23:48:23 GMT",
+        "content-type": "text/html",
+        "last-modified": "Thu, 26 Nov 2026 20:48:17 GMT"
+      }
+    },
+    {
+      "url": "https://semajhtims.com/guides/media/marketing/Meridian-Episode-02-Social-45s.mp4",
+      "status": 404,
+      "headers": {
+        "x-request-id": "c1e20ad5-3be5-4844-828c-fb46d6fe0e9d",
+        "etag": "\"1205-661341022cb53\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "4613",
+        "date": "Thu, 24 Dec 2026 23:48:23 GMT",
+        "content-type": "text/html",
+        "last-modified": "Thu, 26 Nov 2026 20:48:17 GMT"
+      }
+    },
+    {
+      "url": "https://semajhtims.com/guides/media/marketing/Meridian-Episode-01-Social-45s.mp4",
+      "status": 404,
+      "headers": {
+        "x-request-id": "c1e20ad5-3be5-4844-828c-fb46d6fe0e9d",
+        "etag": "\"1205-661341022cb53\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "4613",
+        "date": "Thu, 24 Dec 2026 23:48:23 GMT",
+        "content-type": "text/html",
+        "last-modified": "Thu, 26 Nov 2026 20:48:17 GMT"
+      }
+    },
+    {
+      "url": "https://semajhtims.com/guides/media/marketing/Meridian-Episode-03-Full.mp4",
+      "status": 404,
+      "headers": {
+        "x-request-id": "c1e20ad5-3be5-4844-828c-fb46d6fe0e9d",
+        "etag": "\"1205-661341022cb53\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "4613",
+        "date": "Thu, 24 Dec 2026 23:48:23 GMT",
+        "content-type": "text/html",
+        "last-modified": "Thu, 26 Nov 2026 20:48:17 GMT"
+      }
+    },
+    {
+      "url": "https://semajhtims.com/guides/media/instructional/02-version-and-consent.mp4",
+      "status": 404,
+      "headers": {
+        "x-request-id": "c1e20ad5-3be5-4844-828c-fb46d6fe0e9d",
+        "etag": "\"1205-661341022cb53\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "4613",
+        "date": "Thu, 24 Dec 2026 23:48:23 GMT",
+        "content-type": "text/html",
+        "last-modified": "Thu, 26 Nov 2026 20:48:17 GMT"
+      }
+    },
+    {
+      "url": "https://semajhtims.com/guides/media/instructional/03-validated-answers.mp4",
+      "status": 404,
+      "headers": {
+        "x-request-id": "c1e20ad5-3be5-4844-828c-fb46d6fe0e9d",
+        "etag": "\"1205-661341022cb53\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "4613",
+        "date": "Thu, 24 Dec 2026 23:48:23 GMT",
+        "content-type": "text/html",
+        "last-modified": "Thu, 26 Nov 2026 20:48:17 GMT"
+      }
+    },
+    {
+      "url": "https://semajhtims.com/guides/media/marketing/Meridian-Episode-01-Full.mp4",
+      "status": 404,
+      "headers": {
+        "x-request-id": "c1e20ad5-3be5-4844-828c-fb46d6fe0e9d",
+        "etag": "\"1205-661341022cb53\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "4613",
+        "date": "Thu, 24 Dec 2026 23:48:23 GMT",
+        "content-type": "text/html",
+        "last-modified": "Thu, 26 Nov 2026 20:48:17 GMT"
+      }
+    },
+    {
+      "url": "https://semajhtims.com/guides/media/marketing/Meridian-Episode-03-Social-45s.mp4",
+      "status": 404,
+      "headers": {
+        "x-request-id": "c1e20ad5-3be5-4844-828c-fb46d6fe0e9d",
+        "etag": "\"1205-661341022cb53\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "4613",
+        "date": "Thu, 24 Dec 2026 23:48:23 GMT",
+        "content-type": "text/html",
+        "last-modified": "Thu, 26 Nov 2026 20:48:17 GMT"
+      }
+    }
+  ],
+  "screenshot": "verification/network-solutions-hub-live.png"
+}

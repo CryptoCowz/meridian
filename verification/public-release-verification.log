@@ -1,0 +1,19 @@
+Checked 10/152 files; 0 failed
+Checked 20/152 files; 0 failed
+Checked 30/152 files; 0 failed
+FAIL build_benchmark.py 500 HTTP blocking response
+Checked 40/152 files; 1 failed
+Checked 50/152 files; 1 failed
+Checked 60/152 files; 1 failed
+Checked 70/152 files; 1 failed
+Checked 80/152 files; 1 failed
+Checked 90/152 files; 1 failed
+Checked 100/152 files; 1 failed
+Checked 110/152 files; 1 failed
+Checked 120/152 files; 1 failed
+Checked 130/152 files; 1 failed
+Checked 140/152 files; 1 failed
+Checked 150/152 files; 1 failed
+FAIL styles.css 200 hash mismatch
+Checked 152/152 files; 2 failed
+150/152 public files match the release byte-for-byte. /home/ubuntu/meridian/verification/network-solutions-public-release-verification.json

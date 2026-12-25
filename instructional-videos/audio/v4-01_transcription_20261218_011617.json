@@ -1,0 +1,174 @@
+{
+  "duration": 15.76,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.34,
+      "end": 3.4,
+      "text": "Benchmark uncertainty is readiness gap four."
+    },
+    {
+      "start": 3.4,
+      "end": 7.28,
+      "text": "This walkthrough uses a synthetic closed matter cohort."
+    },
+    {
+      "start": 7.28,
+      "end": 10.78,
+      "text": "In readiness, open benchmark uncertainty."
+    },
+    {
+      "start": 10.78,
+      "end": 15.42,
+      "text": "These costs are illustrative calibration, not measured legal market data."
+    }
+  ],
+  "full_text": "Benchmark uncertainty is readiness gap four. This walkthrough uses a synthetic closed matter cohort. In readiness, open benchmark uncertainty. These costs are illustrative calibration, not measured legal market data.",
+  "words": [
+    {
+      "start": 0.34,
+      "end": 0.86,
+      "text": "Benchmark"
+    },
+    {
+      "start": 0.92,
+      "end": 1.78,
+      "text": "uncertainty"
+    },
+    {
+      "start": 1.86,
+      "end": 2,
+      "text": "is"
+    },
+    {
+      "start": 2.06,
+      "end": 2.56,
+      "text": "readiness"
+    },
+    {
+      "start": 2.64,
+      "end": 3,
+      "text": "gap"
+    },
+    {
+      "start": 3.1,
+      "end": 3.4,
+      "text": "four."
+    },
+    {
+      "start": 4.26,
+      "end": 4.42,
+      "text": "This"
+    },
+    {
+      "start": 4.46,
+      "end": 4.84,
+      "text": "walkthrough"
+    },
+    {
+      "start": 4.92,
+      "end": 5.18,
+      "text": "uses"
+    },
+    {
+      "start": 5.24,
+      "end": 5.3,
+      "text": "a"
+    },
+    {
+      "start": 5.38,
+      "end": 6,
+      "text": "synthetic"
+    },
+    {
+      "start": 6.1,
+      "end": 6.46,
+      "text": "closed"
+    },
+    {
+      "start": 6.52,
+      "end": 6.76,
+      "text": "matter"
+    },
+    {
+      "start": 6.84,
+      "end": 7.28,
+      "text": "cohort."
+    },
+    {
+      "start": 8.22,
+      "end": 8.3,
+      "text": "In"
+    },
+    {
+      "start": 8.36,
+      "end": 8.84,
+      "text": "readiness,"
+    },
+    {
+      "start": 9.2,
+      "end": 9.46,
+      "text": "open"
+    },
+    {
+      "start": 9.52,
+      "end": 10.04,
+      "text": "benchmark"
+    },
+    {
+      "start": 10.1,
+      "end": 10.78,
+      "text": "uncertainty."
+    },
+    {
+      "start": 11.6,
+      "end": 11.78,
+      "text": "These"
+    },
+    {
+      "start": 11.84,
+      "end": 12.22,
+      "text": "costs"
+    },
+    {
+      "start": 12.28,
+      "end": 12.4,
+      "text": "are"
+    },
+    {
+      "start": 12.48,
+      "end": 12.98,
+      "text": "illustrative"
+    },
+    {
+      "start": 13.04,
+      "end": 13.66,
+      "text": "calibration,"
+    },
+    {
+      "start": 13.94,
+      "end": 14.1,
+      "text": "not"
+    },
+    {
+      "start": 14.16,
+      "end": 14.5,
+      "text": "measured"
+    },
+    {
+      "start": 14.56,
+      "end": 14.76,
+      "text": "legal"
+    },
+    {
+      "start": 14.82,
+      "end": 15.1,
+      "text": "market"
+    },
+    {
+      "start": 15.16,
+      "end": 15.42,
+      "text": "data."
+    }
+  ]
+}

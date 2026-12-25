@@ -1,0 +1,221 @@
+Removing old file `styles-audit.css'
+Transferring file `styles-audit.css'
+Finished transfer `styles-audit.css' (12.2 KiB/s)
+Transferring file `styles.css'
+Finished transfer `styles.css' (31.2 KiB/s)
+Transferring file `resources/index.html'
+Finished transfer `resources/index.html' (40.8 KiB/s)
+Transferring file `resources/styles.css'
+Finished transfer `resources/styles.css' (12.7 KiB/s)
+Old file `resources/downloads/meridian-legal-community-video-series.zip' is not removed
+Old file `resources/downloads/meridian-private-test-harness.zip' is not removed
+Old file `resources/downloads/meridian-web-deployment.zip' is not removed
+Finished mirror `resources/downloads'
+Transferring file `resources/files/blueprint.md'
+Finished transfer `resources/files/blueprint.md' (74.7 KiB/s)
+Transferring file `resources/files/responsive.md'
+Finished transfer `resources/files/responsive.md' (5.2 KiB/s)
+Transferring file `resources/files/start-here.md'
+Finished transfer `resources/files/start-here.md' (5.9 KiB/s)
+Transferring file `resources/files/ux-audit.md'
+Finished transfer `resources/files/ux-audit.md' (11.7 KiB/s)
+Transferring file `resources/files/ux-gaps.md'
+Finished transfer `resources/files/ux-gaps.md' (14.8 KiB/s)
+Transferring file `resources/files/viewing-guide.md'
+Finished transfer `resources/files/viewing-guide.md' (7.5 KiB/s)
+Transferring file `resources/files/webserver-manual.md'
+Finished transfer `resources/files/webserver-manual.md' (8.3 KiB/s)
+Transferring file `resources/files/read/imanage-research.html'
+Finished transfer `resources/files/read/imanage-research.html' (33.0 KiB/s)
+Transferring file `resources/files/read/instructional-server-setup.html'
+Finished transfer `resources/files/read/instructional-server-setup.html' (13.0 KiB/s)
+Transferring file `resources/files/read/instructional-storyboard.html'
+Finished transfer `resources/files/read/instructional-storyboard.html' (9.3 KiB/s)
+Transferring file `resources/files/read/marketing-playbook.html'
+Finished transfer `resources/files/read/marketing-playbook.html' (9.5 KiB/s)
+Transferring file `resources/files/read/marketing-production-brief.html'
+Finished transfer `resources/files/read/marketing-production-brief.html' (9.5 KiB/s)
+Transferring file `resources/files/read/marketing-script.html'
+Finished transfer `resources/files/read/marketing-script.html' (9.2 KiB/s)
+Transferring file `resources/files/read/marketing-storyboard.html'
+Finished transfer `resources/files/read/marketing-storyboard.html' (12.5 KiB/s)
+Transferring file `resources/files/read/marketing-video-series.html'
+Finished transfer `resources/files/read/marketing-video-series.html' (11.4 KiB/s)
+Transferring file `resources/files/read/matter-cards.html'
+Finished transfer `resources/files/read/matter-cards.html' (7.6 KiB/s)
+Transferring file `resources/files/read/navigation-booklet.html'
+Finished transfer `resources/files/read/navigation-booklet.html' (7.5 KiB/s)
+Transferring file `resources/files/read/private-harness-architecture.html'
+Finished transfer `resources/files/read/private-harness-architecture.html' (12.5 KiB/s)
+Transferring file `resources/files/read/private-harness-run.html'
+Finished transfer `resources/files/read/private-harness-run.html' (10.3 KiB/s)
+Transferring file `resources/files/read/product-overview.html'
+Finished transfer `resources/files/read/product-overview.html' (9.4 KiB/s)
+Transferring file `resources/files/read/responsive.html'
+Finished transfer `resources/files/read/responsive.html' (8.0 KiB/s)
+Transferring file `resources/files/read/start-here.html'
+Finished transfer `resources/files/read/start-here.html' (9.0 KiB/s)
+Transferring file `resources/files/read/ux-audit.html'
+Finished transfer `resources/files/read/ux-audit.html' (15.1 KiB/s)
+Transferring file `resources/files/read/ux-gaps.html'
+Finished transfer `resources/files/read/ux-gaps.html' (18.4 KiB/s)
+Transferring file `resources/files/read/viewing-guide.html'
+Finished transfer `resources/files/read/viewing-guide.html' (10.7 KiB/s)
+Transferring file `resources/files/read/webserver-manual.html'
+Finished transfer `resources/files/read/webserver-manual.html' (11.5 KiB/s)
+Old file `resources/files/read/01-core-ux.html' is not removed
+Old file `resources/files/read/02-performance-search.html' is not removed
+Old file `resources/files/read/03-security-ai.html' is not removed
+Old file `resources/files/read/04-integration-versions.html' is not removed
+Old file `resources/files/read/05-mobile-admin-migration.html' is not removed
+Old file `resources/files/read/06-public-cases.html' is not removed
+Old file `resources/files/read/ai-governance.html' is not removed
+Old file `resources/files/read/blueprint.html' is not removed
+Old file `resources/files/read/citation-access-specification.html' is not removed
+Old file `resources/files/read/competitive-ux.html' is not removed
+Old file `resources/files/read/deployment.html' is not removed
+Old file `resources/files/read/four-screen-build-notes.html' is not removed
+Finished mirror `resources/files/read'
+Old file `resources/files/01-core-ux.md' is not removed
+Old file `resources/files/02-performance-search.md' is not removed
+Old file `resources/files/03-security-ai.md' is not removed
+Old file `resources/files/04-integration-versions.md' is not removed
+Old file `resources/files/05-mobile-admin-migration.md' is not removed
+Old file `resources/files/06-public-cases.md' is not removed
+Old file `resources/files/ai-governance.md' is not removed
+Old file `resources/files/citation-access-specification.md' is not removed
+Old file `resources/files/competitive-ux.md' is not removed
+Old file `resources/files/deployment.md' is not removed
+Old file `resources/files/four-screen-build-notes.md' is not removed
+Old file `resources/files/imanage-research.md' is not removed
+Old file `resources/files/instructional-server-setup.md' is not removed
+Old file `resources/files/instructional-storyboard.md' is not removed
+Old file `resources/files/marketing-playbook.md' is not removed
+Old file `resources/files/marketing-production-brief.md' is not removed
+Old file `resources/files/marketing-script.md' is not removed
+Old file `resources/files/marketing-storyboard.md' is not removed
+Old file `resources/files/marketing-video-series.md' is not removed
+Old file `resources/files/matter-cards.md' is not removed
+Old file `resources/files/navigation-booklet.md' is not removed
+Old file `resources/files/private-harness-architecture.md' is not removed
+Old file `resources/files/private-harness-run.md' is not removed
+Old file `resources/files/product-overview.md' is not removed
+Finished mirror `resources/files'
+Transferring file `resources/media/blueprint/imanage-product-blueprint.pdf'
+Finished transfer `resources/media/blueprint/imanage-product-blueprint.pdf' (141.5 KiB/s)
+Finished mirror `resources/media/blueprint'
+Transferring file `resources/media/instructional/02-version-and-consent.mp4'
+Finished transfer `resources/media/instructional/02-version-and-consent.mp4' (67.9 KiB/s)
+Transferring file `resources/media/instructional/03-validated-answers.mp4'
+Finished transfer `resources/media/instructional/03-validated-answers.mp4' (11.6 KiB/s)
+Transferring file `resources/media/instructional/04-benchmark-uncertainty.mp4'
+Finished transfer `resources/media/instructional/04-benchmark-uncertainty.mp4' (20.8 KiB/s)
+Transferring file `resources/media/instructional/captions/02-version-and-consent.srt'
+Finished transfer `resources/media/instructional/captions/02-version-and-consent.srt' (1.9 KiB/s)
+Transferring file `resources/media/instructional/captions/02-version-and-consent.vtt'
+Finished transfer `resources/media/instructional/captions/02-version-and-consent.vtt' (1.7 KiB/s)
+Transferring file `resources/media/instructional/captions/03-validated-answers.srt'
+Finished transfer `resources/media/instructional/captions/03-validated-answers.srt' (2.0 KiB/s)
+Transferring file `resources/media/instructional/captions/03-validated-answers.vtt'
+Finished transfer `resources/media/instructional/captions/03-validated-answers.vtt' (2.0 KiB/s)
+Transferring file `resources/media/instructional/captions/04-benchmark-uncertainty.srt'
+Finished transfer `resources/media/instructional/captions/04-benchmark-uncertainty.srt' (1.7 KiB/s)
+Transferring file `resources/media/instructional/captions/04-benchmark-uncertainty.vtt'
+Finished transfer `resources/media/instructional/captions/04-benchmark-uncertainty.vtt' (1.8 KiB/s)
+Finished mirror `resources/media/instructional/captions'
+Finished mirror `resources/media/instructional'
+Transferring file `resources/media/marketing/Meridian-Episode-01-Full.mp4'
+Finished transfer `resources/media/marketing/Meridian-Episode-01-Full.mp4' (16.4 KiB/s)
+Transferring file `resources/media/marketing/Meridian-Episode-01-Social-45s.mp4'
+Finished transfer `resources/media/marketing/Meridian-Episode-01-Social-45s.mp4' (19.3 KiB/s)
+Transferring file `resources/media/marketing/Meridian-Episode-02-Full.mp4'
+Finished transfer `resources/media/marketing/Meridian-Episode-02-Full.mp4' (118.9 KiB/s)
+Transferring file `resources/media/marketing/Meridian-Episode-02-Social-45s.mp4'
+Finished transfer `resources/media/marketing/Meridian-Episode-02-Social-45s.mp4' (19.6 KiB/s)
+Transferring file `resources/media/marketing/Meridian-Episode-03-Full.mp4'
+Finished transfer `resources/media/marketing/Meridian-Episode-03-Full.mp4' (146.2 KiB/s)
+Transferring file `resources/media/marketing/Meridian-Episode-03-Social-45s.mp4'
+Finished transfer `resources/media/marketing/Meridian-Episode-03-Social-45s.mp4' (19.2 KiB/s)
+Transferring file `resources/media/marketing/captions/episode-01-social.srt'
+Finished transfer `resources/media/marketing/captions/episode-01-social.srt' (803 B/s)
+Transferring file `resources/media/marketing/captions/episode-01-social.vtt'
+Finished transfer `resources/media/marketing/captions/episode-01-social.vtt' (880 B/s)
+Transferring file `resources/media/marketing/captions/episode-01.srt'
+Finished transfer `resources/media/marketing/captions/episode-01.srt' (943 B/s)
+Transferring file `resources/media/marketing/captions/episode-01.vtt'
+Finished transfer `resources/media/marketing/captions/episode-01.vtt' (1.1 KiB/s)
+Transferring file `resources/media/marketing/captions/episode-02-social.srt'
+Finished transfer `resources/media/marketing/captions/episode-02-social.srt' (576 B/s)
+Transferring file `resources/media/marketing/captions/episode-02-social.vtt'
+Finished transfer `resources/media/marketing/captions/episode-02-social.vtt' (724 B/s)
+Transferring file `resources/media/marketing/captions/episode-02.srt'
+Finished transfer `resources/media/marketing/captions/episode-02.srt' (1.4 KiB/s)
+Transferring file `resources/media/marketing/captions/episode-02.vtt'
+Finished transfer `resources/media/marketing/captions/episode-02.vtt' (1.4 KiB/s)
+Transferring file `resources/media/marketing/captions/episode-03-social.srt'
+Finished transfer `resources/media/marketing/captions/episode-03-social.srt' (659 B/s)
+Transferring file `resources/media/marketing/captions/episode-03-social.vtt'
+Finished transfer `resources/media/marketing/captions/episode-03-social.vtt' (736 B/s)
+Transferring file `resources/media/marketing/captions/episode-03.srt'
+Finished transfer `resources/media/marketing/captions/episode-03.srt' (1.2 KiB/s)
+Transferring file `resources/media/marketing/captions/episode-03.vtt'
+Finished transfer `resources/media/marketing/captions/episode-03.vtt' (1.3 KiB/s)
+Finished mirror `resources/media/marketing/captions'
+Finished mirror `resources/media/marketing'
+Transferring file `resources/media/screenshots/ai-controls-desktop.png'
+Finished transfer `resources/media/screenshots/ai-controls-desktop.png' (109 B/s)
+Transferring file `resources/media/screenshots/evidence-desktop.png'
+Finished transfer `resources/media/screenshots/evidence-desktop.png' (23.0 KiB/s)
+Finished mirror `resources/media/screenshots'
+Transferring file `resources/media/storyboard/episode-01-opening.png'
+Finished transfer `resources/media/storyboard/episode-01-opening.png' (21.1 KiB/s)
+Transferring file `resources/media/storyboard/episode-02-opening.png'
+Finished transfer `resources/media/storyboard/episode-02-opening.png' (23.5 KiB/s)
+Transferring file `resources/media/storyboard/episode-03-opening.png'
+Finished transfer `resources/media/storyboard/episode-03-opening.png' (87 B/s)
+Transferring file `resources/media/storyboard/instructional-contact-sheet.png'
+Finished transfer `resources/media/storyboard/instructional-contact-sheet.png' (55.6 KiB/s)
+Finished mirror `resources/media/storyboard'
+Finished mirror `resources/media'
+Old file `resources/app.js' is not removed
+Finished mirror `resources'
+Old file `.htaccess' is not removed
+Old file `README.md' is not removed
+Old file `RESPONSIVE.md' is not removed
+Old file `SERVER_SETUP.md' is not removed
+Old directory `assets' is not removed
+Old file `audit.js' is not removed
+Old file `benchmark-data.csv' is not removed
+Old file `benchmark-data.js' is not removed
+Old file `benchmark-data.json' is not removed
+Old file `benchmark-summary.json' is not removed
+Old file `build_benchmark.py' is not removed
+Old file `demo.js' is not removed
+Old directory `docs' is not removed
+Old file `document.js' is not removed
+Old file `extension.js' is not removed
+Old directory `files' is not removed
+Old directory `fonts' is not removed
+Old directory `guides' is not removed
+Old file `index.html' is not removed
+Old directory `instructional-videos' is not removed
+Old file `manus-routes.json' is not removed
+Old file `matter-cards.js' is not removed
+Old directory `media' is not removed
+Old file `modal-guardrails.js' is not removed
+Old file `navigation.js' is not removed
+Old file `pilot.html' is not removed
+Old file `production.js' is not removed
+Old directory `public' is not removed
+Old file `public-case-data.js' is not removed
+Old file `publishing-metadata.json' is not removed
+Old file `responsive.js' is not removed
+Old file `social-preview.png' is not removed
+Old file `styles-cost.css' is not removed
+Old file `styles-document.css' is not removed
+Old file `styles-expansion.css' is not removed
+Old file `styles-flow.css' is not removed
+Old file `styles-matter-cards.css' is not removed
+Old file `styles-production.css' is not removed
+Old file `styles-responsive.css' is not removed
+Old file `styles-ux.css' is not removed

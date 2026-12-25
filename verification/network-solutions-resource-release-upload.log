@@ -1,0 +1,36 @@
+Uploading 148 reviewed files to /semajhtims.com/meridian/
+Uploaded 3/148 files
+Uploaded 6/148 files
+Uploaded 9/148 files
+Uploaded 12/148 files
+Uploaded 15/148 files
+Uploaded 18/148 files
+Uploaded 21/148 files
+Uploaded 24/148 files
+Uploaded 27/148 files
+RETRY guides/downloads/meridian-legal-community-video-series.zip attempt 1: curl: (28) server response timeout
+RETRY guides/downloads/meridian-legal-community-video-series.zip attempt 2: curl: (55) Send failure: Broken pipe
+RETRY guides/downloads/meridian-legal-community-video-series.zip attempt 3: curl: (55) Send failure: Broken pipe
+RETRY guides/downloads/meridian-private-test-harness.zip attempt 1: curl: (28) server response timeout
+RETRY guides/downloads/meridian-private-test-harness.zip attempt 2: curl: (28) server response timeout
+RETRY guides/downloads/meridian-private-test-harness.zip attempt 3: curl: (28) server response timeout
+Traceback (most recent call last):
+  File "/home/ubuntu/meridian/deploy_ns_resources.py", line 65, in <module>
+    for number, result in enumerate(pool.map(upload, files), 1):
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/meridian/deploy_ns_resources.py", line 59, in upload
+    raise RuntimeError(f'Upload failed after 3 attempts: {relative}')
+RuntimeError: Upload failed after 3 attempts: guides/downloads/meridian-legal-community-video-series.zip

@@ -12,12 +12,11 @@
   var trust = document.createElement('div');
   trust.className = 'workspace-trust';
   trust.setAttribute('role', 'note');
-  trust.innerHTML = '<span class="trust-symbol" aria-hidden="true">◇</span><button class="workspace-rail-toggle" type="button" aria-label="Expand primary navigation" aria-expanded="false">☰ Navigation</button><strong>Synthetic workspace</strong><span>Wednesday 9 Dec 2026 · 09:00–11:00 ET decision window</span><span>Public court opinions · no live connectors or model calls</span><a href="pilot.html">Buyer &amp; pilot brief <span aria-hidden="true">↗</span></a>';
+  trust.innerHTML = '<span class="trust-symbol" aria-hidden="true">◇</span><button class="workspace-rail-toggle" type="button" aria-label="Expand primary navigation" aria-expanded="false">☰ Navigation</button><strong>SIMULATION · SYNTHETIC DATA · READ-ONLY CONCEPT</strong><a href="pilot.html">Readiness &amp; pilot brief <span aria-hidden="true">↗</span></a>';
   $('.flow-hud').insertAdjacentElement('afterend', trust);
   $$('.system-mini').forEach(function (el) {
-    el.innerHTML = '<div>Fixture workspace · no live connection</div><div>09:42:18 ET · Harlow &amp; Finch LLP</div>';
+    el.innerHTML = '<div>09:42:18 ET · Harlow &amp; Finch LLP</div>';
   });
-  $$('.top-actions .live').forEach(function (el) { el.textContent = 'Synthetic fixture · 09:42 ET'; });
   var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   var node;
   while ((node = walker.nextNode())) {
@@ -40,7 +39,9 @@
       $$('.nav-item', rail).forEach(function (b) {
         var count = $('.nav-count', b);
         var label = document.createElement('span'); label.className='rail-label-text';
-        while (b.lastChild && b.lastChild !== count) label.prepend(b.lastChild);
+        Array.from(b.childNodes).forEach(function (node) {
+          if (node !== count) label.appendChild(node);
+        });
         b.appendChild(label);
         b.title = b.getAttribute('aria-label');
         b.dataset.short = label.textContent.trim().split('\n')[0];
@@ -51,7 +52,6 @@
   var railToggle=$('.workspace-rail-toggle');
   if(railToggle){railToggle.setAttribute('aria-controls',$$('.rail').map(function(r){return r.id;}).join(' '));railToggle.addEventListener('click',function(){document.body.classList.toggle('rail-collapsed');var expanded=!document.body.classList.contains('rail-collapsed');railToggle.setAttribute('aria-expanded',String(expanded));railToggle.setAttribute('aria-label',expanded?'Collapse primary navigation':'Expand primary navigation');railToggle.textContent=expanded?'☰ Hide labels':'☰ Navigation';});}
   var skip=document.createElement('a'); skip.className='skip-workspace'; skip.href='#screen-command .main'; skip.textContent='Skip to workspace'; $('.flow-hud').prepend(skip);
-  var keyhint=document.createElement('p'); keyhint.className='keyboard-hint'; keyhint.textContent='Keyboard: 1–6 changes screens · arrow keys navigate outside fields · Tab follows the current view.'; trust.appendChild(keyhint);
 
   /* Command: decisions before infrastructure. */
   var command=$('#screen-command'); var right=$('.command-right',command);
@@ -61,7 +61,7 @@
   $$('.md-outline-label').forEach(function(el){if(el.textContent.includes('/ 42 PAGES'))el.innerHTML='Document outline <span class="cyan">/ 42-PAGE SOURCE</span>';});
   var mdtitle=$('.md-title-row .chip.proof'); if(mdtitle)mdtitle.textContent='v12 · CURRENT · 42-PAGE SOURCE';
   $$('#mdReader .md-view-banner').forEach(function(el){el.innerHTML='<span>EXCERPT PAGES 1–12 OF THE 42-PAGE SOURCE · v12 IS CURRENT</span>';});
-  $$('#screen-mission-control .statusbar').forEach(function(el){el.innerHTML='<span>SPA <b>v12</b> · CURRENT BODY</span><span>SOURCE FILED <b>09:42:18 ET</b></span><span>42-PAGE SOURCE · EXCERPT P.12</span><a class="link" href="guides/files/read/deployment.html">Deployment &amp; source notes →</a><div class="right"><span class="audit-status"><b aria-hidden="true">≠</b> REDLINE: − v11 / + v12</span><span>v13 STAGED · NOT CURRENT</span></div>';});
+  $$('#screen-mission-control .statusbar').forEach(function(el){el.innerHTML='<span>SPA <b>v12</b> · CURRENT BODY</span><span>SOURCE FILED <b>09:42:18 ET</b></span><span>42-PAGE SOURCE · EXCERPT P.12</span><a class="link" href="resources/files/read/deployment.html">Deployment &amp; source notes →</a><div class="right"><span class="audit-status"><b aria-hidden="true">≠</b> REDLINE: − v11 / + v12</span><span>v13 STAGED · NOT CURRENT</span></div>';});
   $$('.md-redline-removed').forEach(function(el){el.setAttribute('data-change','− REMOVED');});
   $$('.md-redline-added').forEach(function(el){el.setAttribute('data-change','+ ADDED');});
 
@@ -73,7 +73,7 @@
   $$('.flow-screen[data-screen="3"] .document-page').forEach(function(el){
     el.innerHTML='<div class="doc-topline"><span>HUMAN REVIEW RECORD</span><span>PRIVILEGED &amp; CONFIDENTIAL</span></div><div class="doc-title">SIGN-OFF QUEUE</div><div class="doc-subtitle">PROJECT ATLAS · SPA v12 / STAGED v13</div><div class="audit-signoff"><div class="signoff-row"><span class="audit-status">01 · HIGH</span><div><h3>Indemnity · §7.3 · p.8</h3><p>Owner: Maya Chen. Decide the 3× cap before approving the execution set.</p><button type="button" class="btn ghost small" data-audit-action="atlas">Inspect clause &amp; sources →</button></div><span class="chip hold">PARTNER DECISION</span></div><div class="signoff-row"><span class="audit-status">02 · MEDIUM</span><div><h3>Outside date · §9.1 · p.10</h3><p>Route to Elena Park and Larkin. Approval timing is not inferred from a missing excerpt.</p><button type="button" class="btn ghost small" data-audit-action="exception">Request consent clarification →</button></div><span class="chip watch">EXCEPTION ROUTED</span></div><div class="signoff-row"><span class="audit-status">03 · LOW</span><div><h3>Notice address · Exhibit A · p.12</h3><p>Owner: J. Okafor. Confirm the missing purchaser suite before release.</p><button type="button" class="btn ghost small" data-audit-action="exception">Route address correction →</button></div><span class="chip">OPEN · ROUTED</span></div></div><p class="audit-small">A local review records an event in this tab only. It does not sign documents, provide legal advice, transmit messages or create durable execution evidence.</p>';
   });
-  $$('.flow-screen[data-screen="3"] .statusbar').forEach(function(el){el.innerHTML='<span>REVIEW SNAPSHOT <b>09:42:18 ET</b></span><span>v12 CURRENT · v13 STAGED</span><a class="link" href="guides/files/read/deployment.html">Audit &amp; export notes →</a><div class="right"><span>LOCAL AUDIT RECORD</span><span>NOT SIGNATURE EVIDENCE</span></div>';});
+  $$('.flow-screen[data-screen="3"] .statusbar').forEach(function(el){el.innerHTML='<span>REVIEW SNAPSHOT <b>09:42:18 ET</b></span><span>v12 CURRENT · v13 STAGED</span><a class="link" href="resources/files/read/deployment.html">Audit &amp; export notes →</a><div class="right"><span>LOCAL AUDIT RECORD</span><span>NOT SIGNATURE EVIDENCE</span></div>';});
 
   /* Client Room: the two blockers are the first things read. */
   var dock=$('#screen-docking'); if(dock){

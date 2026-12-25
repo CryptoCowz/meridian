@@ -1,0 +1,14 @@
+Starting video analysis...
+Submitting video analysis task...
+Task submitted (ID: video-analysis-9592b721-3802-4f36-b8bd-0c110124375c)
+[8s] Status: Analyzing video content with AI...
+[30s] Status: Analysis completed
+[30s] Analysis completed!
+Full analysis result saved to: /home/ubuntu/meridian/video_02-version-and-consent_analysis_20261218_012151.md
+Note: This tool performs AI-based visual and audio analysis, not verbatim transcription. For detailed speech transcription, use `manus-speech-to-text` instead.
+Analysis result:
+
+Based on the review criteria, here are the material defects identified in the video:
+
+*   **0:37 - Synchronization and Order of Operations:** The narration instructs the viewer to "Approve clause 7.3 first, then align the board record to v13." However, the on-screen action contradicts this; the cursor immediately clicks the "Align board record to v13" button without any preceding action to approve clause 7.3.
+*   **1:18 - Subtitle Clipping:** The subtitle abruptly cuts off at "...and durable signed". The remainder of the sentence ("audit receipts") does not appear until 1:24, resulting in a fragmented and disconnected caption.

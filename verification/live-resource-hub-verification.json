@@ -1,0 +1,647 @@
+{
+  "checked_at": "2026-12-24T19:37:52.657824+00:00",
+  "base_url": "https://meridian-zez4kldj.manus.space",
+  "total_checks": 125,
+  "passed": 125,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "live root is available",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "name": "live resource hub is available",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "name": "live hub is the six-screen release",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live asset responds with a file MIME: app.js",
+      "passed": true,
+      "detail": "200 text/javascript; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: downloads/meridian-legal-community-video-series.zip",
+      "passed": true,
+      "detail": "200 application/zip"
+    },
+    {
+      "name": "live asset responds with a file MIME: downloads/meridian-private-test-harness.zip",
+      "passed": true,
+      "detail": "200 application/zip"
+    },
+    {
+      "name": "live asset responds with a file MIME: downloads/meridian-web-deployment.zip",
+      "passed": true,
+      "detail": "200 application/zip"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/01-core-ux.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/02-performance-search.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/03-security-ai.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/04-integration-versions.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/05-mobile-admin-migration.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/06-public-cases.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/ai-governance.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/blueprint.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/citation-access-specification.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/competitive-ux.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/deployment.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/four-screen-build-notes.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/imanage-research.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/instructional-server-setup.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/instructional-storyboard.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/marketing-playbook.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/marketing-production-brief.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/marketing-script.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/marketing-storyboard.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/marketing-video-series.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/matter-cards.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/navigation-booklet.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/private-harness-architecture.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/private-harness-run.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/product-overview.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/01-core-ux.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/02-performance-search.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/03-security-ai.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/04-integration-versions.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/05-mobile-admin-migration.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/06-public-cases.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/ai-governance.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/blueprint.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/citation-access-specification.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/competitive-ux.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/deployment.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/four-screen-build-notes.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/imanage-research.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/instructional-server-setup.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/instructional-storyboard.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/marketing-playbook.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/marketing-production-brief.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/marketing-script.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/marketing-storyboard.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/marketing-video-series.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/matter-cards.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/navigation-booklet.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/private-harness-architecture.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/private-harness-run.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/product-overview.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/responsive.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/start-here.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/ux-audit.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/ux-gaps.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/viewing-guide.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/read/webserver-manual.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/responsive.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/start-here.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/ux-audit.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/ux-gaps.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/viewing-guide.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: files/webserver-manual.md",
+      "passed": true,
+      "detail": "200 text/markdown; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: index.html",
+      "passed": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/blueprint/imanage-product-blueprint.pdf",
+      "passed": true,
+      "detail": "200 application/pdf"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/instructional/02-version-and-consent.mp4",
+      "passed": true,
+      "detail": "200 video/mp4"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/instructional/03-validated-answers.mp4",
+      "passed": true,
+      "detail": "200 video/mp4"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/instructional/04-benchmark-uncertainty.mp4",
+      "passed": true,
+      "detail": "200 video/mp4"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/instructional/captions/02-version-and-consent.srt",
+      "passed": true,
+      "detail": "200 application/x-subrip"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/instructional/captions/02-version-and-consent.vtt",
+      "passed": true,
+      "detail": "200 text/vtt; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/instructional/captions/03-validated-answers.srt",
+      "passed": true,
+      "detail": "200 application/x-subrip"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/instructional/captions/03-validated-answers.vtt",
+      "passed": true,
+      "detail": "200 text/vtt; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/instructional/captions/04-benchmark-uncertainty.srt",
+      "passed": true,
+      "detail": "200 application/x-subrip"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/instructional/captions/04-benchmark-uncertainty.vtt",
+      "passed": true,
+      "detail": "200 text/vtt; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/marketing/Meridian-Episode-01-Full.mp4",
+      "passed": true,
+      "detail": "200 video/mp4"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/marketing/Meridian-Episode-01-Social-45s.mp4",
+      "passed": true,
+      "detail": "200 video/mp4"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/marketing/Meridian-Episode-02-Full.mp4",
+      "passed": true,
+      "detail": "200 video/mp4"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/marketing/Meridian-Episode-02-Social-45s.mp4",
+      "passed": true,
+      "detail": "200 video/mp4"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/marketing/Meridian-Episode-03-Full.mp4",
+      "passed": true,
+      "detail": "200 video/mp4"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/marketing/Meridian-Episode-03-Social-45s.mp4",
+      "passed": true,
+      "detail": "200 video/mp4"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/marketing/captions/episode-01-social.srt",
+      "passed": true,
+      "detail": "200 application/x-subrip"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/marketing/captions/episode-01-social.vtt",
+      "passed": true,
+      "detail": "200 text/vtt; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/marketing/captions/episode-01.srt",
+      "passed": true,
+      "detail": "200 application/x-subrip"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/marketing/captions/episode-01.vtt",
+      "passed": true,
+      "detail": "200 text/vtt; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/marketing/captions/episode-02-social.srt",
+      "passed": true,
+      "detail": "200 application/x-subrip"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/marketing/captions/episode-02-social.vtt",
+      "passed": true,
+      "detail": "200 text/vtt; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/marketing/captions/episode-02.srt",
+      "passed": true,
+      "detail": "200 application/x-subrip"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/marketing/captions/episode-02.vtt",
+      "passed": true,
+      "detail": "200 text/vtt; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/marketing/captions/episode-03-social.srt",
+      "passed": true,
+      "detail": "200 application/x-subrip"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/marketing/captions/episode-03-social.vtt",
+      "passed": true,
+      "detail": "200 text/vtt; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/marketing/captions/episode-03.srt",
+      "passed": true,
+      "detail": "200 application/x-subrip"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/marketing/captions/episode-03.vtt",
+      "passed": true,
+      "detail": "200 text/vtt; charset=utf-8"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/screenshots/ai-controls-desktop.png",
+      "passed": true,
+      "detail": "200 image/png"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/screenshots/evidence-desktop.png",
+      "passed": true,
+      "detail": "200 image/png"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/storyboard/episode-01-opening.png",
+      "passed": true,
+      "detail": "200 image/png"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/storyboard/episode-02-opening.png",
+      "passed": true,
+      "detail": "200 image/png"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/storyboard/episode-03-opening.png",
+      "passed": true,
+      "detail": "200 image/png"
+    },
+    {
+      "name": "live asset responds with a file MIME: media/storyboard/instructional-contact-sheet.png",
+      "passed": true,
+      "detail": "200 image/png"
+    },
+    {
+      "name": "live asset responds with a file MIME: styles.css",
+      "passed": true,
+      "detail": "200 text/css; charset=utf-8"
+    },
+    {
+      "name": "live delivery uses expected MIME: guides/media/instructional/captions/02-version-and-consent.vtt",
+      "passed": true,
+      "detail": "200 text/vtt; charset=utf-8 bytes=1946 range=None"
+    },
+    {
+      "name": "live delivery uses expected MIME: guides/media/marketing/captions/episode-01.srt",
+      "passed": true,
+      "detail": "200 application/x-subrip bytes=1059 range=None"
+    },
+    {
+      "name": "live delivery uses expected MIME: guides/downloads/meridian-web-deployment.zip",
+      "passed": true,
+      "detail": "200 application/zip bytes=1567780 range=None"
+    },
+    {
+      "name": "live delivery uses expected MIME: guides/media/instructional/02-version-and-consent.mp4",
+      "passed": true,
+      "detail": "200 video/mp4 bytes=2828973 range=None"
+    },
+    {
+      "name": "live MP4 delivery has a valid byte range or bounded full-file fallback",
+      "passed": true,
+      "detail": "{'status': 200, 'range': None, 'full_file_fallback': True, 'bytes': 2828973, 'content_length': '2828973'}"
+    },
+    {
+      "name": "live missing resource returns 404: guides/missing-guide",
+      "passed": true,
+      "detail": "404"
+    },
+    {
+      "name": "live missing resource returns 404: guides/files/read/missing.html",
+      "passed": true,
+      "detail": "404"
+    },
+    {
+      "name": "live missing resource returns 404: guides/media/missing.mp4",
+      "passed": true,
+      "detail": "404"
+    },
+    {
+      "name": "live missing resource returns 404: missing-page",
+      "passed": true,
+      "detail": "404"
+    },
+    {
+      "name": "live hub renders on desktop",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live hub has all 40 explained resources on desktop",
+      "passed": true,
+      "detail": "40"
+    },
+    {
+      "name": "live hub has nine video players on desktop",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live hub has no horizontal overflow on desktop",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live first lesson actually plays",
+      "passed": true,
+      "detail": "{'time': 1.947984, 'duration': 86.233333, 'paused': False, 'ready': 4, 'width': 1920}"
+    },
+    {
+      "name": "live lesson duration is complete",
+      "passed": true,
+      "detail": "86.233333"
+    },
+    {
+      "name": "live guide reader renders",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live hub renders on phone",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live hub has all 40 explained resources on phone",
+      "passed": true,
+      "detail": "40"
+    },
+    {
+      "name": "live hub has nine video players on phone",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live hub has no horizontal overflow on phone",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "javascript_errors": [],
+  "failed_nonmedia_requests": [
+    "https://sr-client-cfg.amplitude.com/config/46ac3f9abb41dd2d17a5785e052bc6d3?config_group=browser",
+    "https://meridian-zez4kldj.manus.space/guides/files/styles.css",
+    "https://meridian-zez4kldj.manus.space/guides/files/app.js",
+    "https://sr-client-cfg.amplitude.com/config/46ac3f9abb41dd2d17a5785e052bc6d3?config_group=browser",
+    "https://sr-client-cfg.amplitude.com/config/46ac3f9abb41dd2d17a5785e052bc6d3?config_group=browser"
+  ],
+  "environment": "Live HTTP and Chromium verification after publication",
+  "hosted_verified": true,
+  "publication_performed": true,
+  "media_delivery_note": "This platform returns HTTP 200 with the complete Content-Length-verified MP4 for Range requests rather than 206 Partial Content. Real playback was independently verified. A webserver supporting byte ranges should enable normal MP4 seeking.",
+  "srt_mime_note": "application/x-subrip is a valid registered SRT MIME type."
+}

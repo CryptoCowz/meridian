@@ -1,0 +1,143 @@
+{
+  "checks": [
+    {
+      "video": 2,
+      "check": "MP4 exists and nonempty",
+      "pass": true
+    },
+    {
+      "video": 2,
+      "check": "duration matches measured narration",
+      "pass": true
+    },
+    {
+      "video": 2,
+      "check": "1920x1080 H264 at 30fps",
+      "pass": true
+    },
+    {
+      "video": 2,
+      "check": "AAC narration 48kHz mono",
+      "pass": true
+    },
+    {
+      "video": 2,
+      "check": "video and audio durations aligned",
+      "pass": true
+    },
+    {
+      "video": 2,
+      "check": "complete video and audio decode cleanly",
+      "pass": true
+    },
+    {
+      "video": 2,
+      "check": "captions are ordered and in range",
+      "pass": true
+    },
+    {
+      "video": 2,
+      "check": "caption phrases remain intact",
+      "pass": true
+    },
+    {
+      "video": 3,
+      "check": "MP4 exists and nonempty",
+      "pass": true
+    },
+    {
+      "video": 3,
+      "check": "duration matches measured narration",
+      "pass": true
+    },
+    {
+      "video": 3,
+      "check": "1920x1080 H264 at 30fps",
+      "pass": true
+    },
+    {
+      "video": 3,
+      "check": "AAC narration 48kHz mono",
+      "pass": true
+    },
+    {
+      "video": 3,
+      "check": "video and audio durations aligned",
+      "pass": true
+    },
+    {
+      "video": 3,
+      "check": "complete video and audio decode cleanly",
+      "pass": true
+    },
+    {
+      "video": 3,
+      "check": "captions are ordered and in range",
+      "pass": true
+    },
+    {
+      "video": 3,
+      "check": "caption phrases remain intact",
+      "pass": true
+    },
+    {
+      "video": 4,
+      "check": "MP4 exists and nonempty",
+      "pass": true
+    },
+    {
+      "video": 4,
+      "check": "duration matches measured narration",
+      "pass": true
+    },
+    {
+      "video": 4,
+      "check": "1920x1080 H264 at 30fps",
+      "pass": true
+    },
+    {
+      "video": 4,
+      "check": "AAC narration 48kHz mono",
+      "pass": true
+    },
+    {
+      "video": 4,
+      "check": "video and audio durations aligned",
+      "pass": true
+    },
+    {
+      "video": 4,
+      "check": "complete video and audio decode cleanly",
+      "pass": true
+    },
+    {
+      "video": 4,
+      "check": "captions are ordered and in range",
+      "pass": true
+    },
+    {
+      "video": 4,
+      "check": "caption phrases remain intact",
+      "pass": true
+    }
+  ],
+  "caption_counts": [
+    {
+      "video": 2,
+      "cues": 26
+    },
+    {
+      "video": 3,
+      "cues": 27
+    },
+    {
+      "video": 4,
+      "cues": 27
+    }
+  ],
+  "passed": 24,
+  "total": 24,
+  "decoded": true,
+  "synthetic": true,
+  "noPublishing": true
+}

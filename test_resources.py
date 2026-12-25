@@ -9,7 +9,7 @@ import requests
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent
-BASE = os.environ.get('MERIDIAN_URL', 'http://127.0.0.1:3000').rstrip('/')
+BASE = os.environ.get('MERIDIAN_URL', 'http://127.0.0.1:3003').rstrip('/')
 manifest = json.loads((ROOT / 'resource-hub-manifest.json').read_text())
 catalog = manifest['catalog']
 checks = []
@@ -23,7 +23,7 @@ def check(name, passed, detail=''):
 
 with requests.Session() as session:
     for entry in manifest['files']:
-        url = BASE + '/guides/' + entry['path']
+        url = BASE + '/resources/' + entry['path']
         response = session.get(url, headers={'Range': 'bytes=0-0'}, timeout=30)
         data = response.content
         good = response.status_code in (200, 206)
@@ -31,10 +31,14 @@ with requests.Session() as session:
             good = good and len(data) == entry['bytes'] and hashlib.sha256(data).hexdigest() == entry['sha256']
         check('resource export file responds with verified identity: ' + entry['path'], good, f'{response.status_code} {len(data)}')
     for suffix in ['missing-resource', 'files/missing.md', 'media/missing.mp4']:
-        response = session.get(BASE + '/guides/' + suffix, timeout=10)
+        response = session.get(BASE + '/resources/' + suffix, timeout=10)
         check('missing hub path returns 404: ' + suffix, response.status_code == 404, response.status_code)
     routes = session.get(BASE + '/manus-routes.json', timeout=10).json()
-    check('route manifest declares prototype, portable hub and buyer brief', [x['path'] for x in routes['routes']] == ['/', '/guides/', '/pilot.html'])
+    check('route manifest keeps the demo first, then library, compatibility path and buyer brief', [x['path'] for x in routes['routes']] == ['/', '/resources/', '/guides/', '/pilot.html'])
+    legacy = session.get(BASE + '/guides/', timeout=10, allow_redirects=False)
+    check('legacy library path preserves a permanent redirect to resources', legacy.status_code in (301, 302, 308) and legacy.headers['Location'] == '/resources/', legacy.status_code)
+    legacy_asset = session.get(BASE + '/guides/media/lesson-02-walkthrough.mp4', timeout=10, allow_redirects=False)
+    check('legacy guide media and reader URLs map to the same resource subtree', legacy_asset.headers.get('Location') == '/resources/media/lesson-02-walkthrough.mp4', legacy_asset.headers.get('Location'))
 
 with sync_playwright() as p:
     browser = p.chromium.launch(executable_path='/usr/bin/chromium', headless=True, args=['--no-sandbox'])
@@ -44,33 +48,46 @@ with sync_playwright() as p:
     page.on('pageerror', lambda e: errors.append(str(e)))
     page.on('requestfailed', lambda r: failed.append(r.url))
     page.on('request', lambda r: external.append(r.url) if urlparse(r.url).hostname not in ['127.0.0.1', 'localhost'] else None)
-    response = page.goto(BASE + '/guides/', wait_until='networkidle')
+    response = page.goto(BASE + '/resources/', wait_until='networkidle')
     check('resource hub returns 200', response.status == 200)
-    check('resource hub has a clear title', 'Meridian Resources' in page.title())
+    check('resource hub has a clear title', '<title>Meridian Resource Library' in response.text())
     check('all explained resource cards render', page.locator('.resource').count() == 40, page.locator('.resource').count())
     check('nine playable masters appear', page.locator('.video-card video').count() == 9)
-    check('all six major sections render', page.locator('.resource-section').count() == 5)
+    check('all five major sections render', page.locator('.resource-section').count() == 5)
+    check('historical guides start collapsed', page.locator('#historicalArchive-guides').count() == 1 and not page.locator('#historicalArchive-guides').evaluate('(e)=>e.open'))
+    historical = page.locator('.resource-archive .resource')
+    check('historical records are retained out of the primary card grid', historical.count() == 3, historical.count())
+    repeated = 'Historical record retained; use the dated current-release notice and current guides for operation.'
+    check('each historical guide explains its dated status exactly once', all(historical.nth(i).locator('p').text_content().count(repeated) == 1 for i in range(historical.count())))
+    for summary in page.locator('.resource-archive summary').all():
+        summary.click()
+    check('archive toggles open all retained historical records on request', page.locator('.resource-archive').evaluate_all('(els)=>els.every((e)=>e.open)') and page.locator('.resource-archive[open] .resource').count() == 3)
+    check('the hub has one compact simulation boundary', page.locator('.trust-strip strong').inner_text() == 'SIMULATION · SYNTHETIC DATA · READ-ONLY CONCEPT' and page.locator('.notice').count() == 0)
+    page.fill('#resourceSearch', 'Historical record retained')
+    check('search opens the matching historical archives', page.locator('.resource-archive[open]').count() == 3 and page.locator('.resource-archive[open] .resource').count() == 3)
+    page.fill('#resourceSearch', '')
+    page.get_by_role('button', name='All', exact=True).click()
     check('resource count is explicit', page.locator('#resourceCount').inner_text().startswith('40 of 40'))
     check('prototype is one click away using portable relative navigation', page.locator('header a[href="../"]').count() >= 1)
     check('the resource hub has category navigation', page.locator('.sidebar a').count() == 6)
     page.get_by_role('button', name='Design & governance', exact=True).click()
-    visible = page.locator('.resource:visible')
-    check('governance filter narrows the resource list', 2 <= visible.count() <= 5 and all(x.get_attribute('data-category') == 'governance' for x in visible.all()), visible.count())
-    check('filter status is announced', page.locator('#resourceCount').inner_text().startswith(f'{visible.count()} of 40'))
+    matched = page.locator('.resource:not([hidden])')
+    check('governance filter narrows the resource list', 2 <= matched.count() <= 5 and all(x.get_attribute('data-category') == 'governance' for x in matched.all()), matched.count())
+    check('filter status is announced', page.locator('#resourceCount').inner_text().startswith(f'{matched.count()} of 40'))
     page.fill('#resourceSearch', 'BYO')
-    check('search works inside governance', page.locator('.resource:visible').count() >= 1)
+    check('search works inside governance', page.locator('.resource:not([hidden])').count() >= 1)
     check('search URL can be shared', 'q=' in page.url)
     page.fill('#resourceSearch', 'zzz-no-guide')
     check('no-match state is reachable', page.locator('#resourceEmpty').is_visible())
     page.locator('#resetSearch').click()
-    check('reset restores all resources', page.locator('.resource:visible').count() == 40 and page.locator('#resourceSearch').input_value() == '')
+    check('reset restores all resources', page.locator('.resource:not([hidden])').count() == 40 and page.locator('#resourceSearch').input_value() == '')
     check('hub has no desktop horizontal overflow', page.evaluate('document.documentElement.scrollWidth <= innerWidth'))
     hrefs = page.evaluate('[...document.querySelectorAll("a[href]")].map(a=>a.getAttribute("href"))')
     bad_links = []
     for href in sorted(set(hrefs)):
         if href.startswith(('http:', 'https:', 'mailto:', '#')):
             continue
-        url = urljoin(BASE + '/guides/', href)
+        url = urljoin(BASE + '/resources/', href)
         if session.head(url, timeout=30).status_code != 200:
             bad_links.append(url)
     check('every relative hub link resolves', not bad_links, bad_links)
@@ -78,7 +95,7 @@ with sync_playwright() as p:
     readers = page.locator('.resource h3 a[href*="/read/"]')
     for i in range(len(catalog['documents'])):
         reader = context.new_page()
-        reader.goto(urljoin(BASE + '/guides/', readers.nth(i).get_attribute('href')), wait_until='domcontentloaded')
+        reader.goto(urljoin(BASE + '/resources/', readers.nth(i).get_attribute('href')), wait_until='domcontentloaded')
         check('guide reader has substantive rendered content: ' + catalog['documents'][i]['id'], reader.locator('.article-body').inner_text().__len__() > 1500 and reader.locator('.article-body h1').count() == 1)
         reader.close()
     lesson = page.locator('video[aria-label^="Lesson 02"]')
@@ -88,14 +105,14 @@ with sync_playwright() as p:
     check('shared search query is applied', page.locator('#resourceSearch').input_value() == 'AI')
     mobile = browser.new_context(viewport={'width': 320, 'height': 844}, reduced_motion='reduce')
     mp = mobile.new_page()
-    mp.goto(BASE + '/guides/', wait_until='networkidle')
+    mp.goto(BASE + '/resources/', wait_until='networkidle')
     check('phone hub has no horizontal overflow', mp.evaluate('document.documentElement.scrollWidth <= innerWidth'))
     check('phone header remains usable', mp.locator('.top-header').bounding_box()['height'] <= 70)
     check('all phone resources remain in DOM', mp.locator('.resource').count() == 40)
     mp.goto(BASE + '/guides/files/read/ux-audit.html', wait_until='networkidle')
     check('phone reader has no horizontal overflow', mp.evaluate('document.documentElement.scrollWidth <= innerWidth'))
     page.goto(BASE + '/?render=1', wait_until='networkidle')
-    check('all six screens link to the resource hub', page.locator('a.resource-link[href="guides/"]').count() == 6)
+    check('all six screens link to the resource hub', page.locator('a.resource-link[href="resources/"]').count() == 6)
     check('no external runtime requests occur', not external, external)
     check('no JavaScript errors occur', not errors, errors)
     check('no failed non-media runtime requests occur', not [x for x in failed if '.mp4' not in x], failed)

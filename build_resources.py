@@ -14,7 +14,7 @@ import markdown
 
 ROOT = Path(__file__).resolve().parent
 SOURCE = ROOT / 'resource-hub'
-OUT = ROOT / 'dist' / 'guides'
+OUT = ROOT / 'dist' / 'resources'
 ORIGIN = 'https://meridian-zez4kldj.manus.space'
 
 
@@ -28,8 +28,10 @@ def escaped(value):
 
 def render_cards(catalog):
     sections = []
+    historical_by_section = {}
     for section in catalog['sections']:
         cards = []
+        document_cards = {'current': []}
         for item in catalog['downloads']:
             if section['id'] != 'packages':
                 continue
@@ -39,17 +41,25 @@ def render_cards(catalog):
                 continue
             search = ' '.join(str(item.get(k, '')) for k in ('title', 'description', 'audience', 'tags'))
             pdf = f' · <a class="download-link" href="{item["pdf"]["path"]}" target="_blank" rel="noopener">PDF ↗</a>' if item.get('pdf') else ''
-            cards.append(f'''<article class="resource" data-category="{escaped(item['category'])}" data-search="{escaped(search)}">
+            card = f'''<article class="resource" data-category="{escaped(item['category'])}" data-search="{escaped(search)}">
 <div class="resource-top"><span class="tag">{escaped(item['type'])}</span><span class="format">{escaped(item['format'])}</span></div>
 <h3><a href="{item['reader']}">{escaped(item['title'])}</a></h3><p>{escaped(item['description'])}</p>
 <div class="audience"><strong>For:</strong> {escaped(item['audience'])}</div>
 <div class="resource-actions"><a href="{item['reader']}">Read guide →</a><a class="download-link" href="{item['download']}" download>.md ↓</a>{pdf}</div>
-<div class="file-meta">{item['size']} · Reviewed {escaped(item.get('reviewed', item['date']))}{' · HISTORICAL SNAPSHOT' if item.get('historical') else ''}</div></article>''')
+<div class="file-meta">{item['size']} · Reviewed {escaped(item.get('reviewed', item['date']))}{' · HISTORICAL SNAPSHOT' if item.get('historical') else ''}</div></article>'''
+            if item.get('historical'):
+                historical_by_section.setdefault(item['section'], []).append(card)
+            else:
+                document_cards['current'].append(card)
+        cards.extend(document_cards['current'])
         for item in catalog['media']:
             if item['section'] != section['id'] or item.get('video'):
                 continue
             cards.append(f'''<article class="resource" data-category="marketing" data-search="{escaped(item['title'] + ' ' + item['description'] + ' visual asset')}"><div class="resource-top"><span class="tag">visual asset</span><span class="format">{escaped(item['type'])}</span></div><h3><a href="{item['download']}">{escaped(item['title'])}</a></h3><p>{escaped(item['description'])}</p><div class="resource-actions"><a href="{item['download']}">Open asset →</a></div><div class="file-meta">{item['size']}</div></article>''')
         sections.append(f'''<section class="resource-section" id="{section['id']}"><div class="section-head"><div><div class="eyebrow">{section['kicker']}</div><h2>{section['title']}</h2><p>{section['description']}</p></div></div><div class="cards">{''.join(cards)}</div>''')
+        historical = historical_by_section.get(section['id'], [])
+        if historical:
+            sections[-1] += f'''<details class="resource-archive" id="historicalArchive-{section['id']}"><summary><span>Historical archive</span><span class="audit-small">{len(historical)} dated snapshot{'s' if len(historical) > 1 else ''} · older four-screen build and setup</span></summary><p>Original dated evidence is retained. Use the current guides above for operation; these records are not current instructions or new product claims.</p><div class="cards">{''.join(historical)}</div></details>'''
         if section['id'] == 'videos':
             videos = []
             for item in catalog['media']:
@@ -80,9 +90,9 @@ def reader_page(item, files, docs):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escaped(item['title'])} | Meridian Resources</title><meta name="description" content="{escaped(item['description'])}">
 <link rel="stylesheet" href="../../styles.css"></head>
-<body class="reader-page"><header class="mini-header"><a class="wordmark" href="../../">M<span>MERIDIAN</span></a><nav aria-label="Reader navigation"><a href="../../">Resource hub</a><a href="../../../">Open prototype</a></nav></header>
-<main class="reader-layout"><aside class="reader-aside"><a href="../../">&larr; All resources</a><div class="eyebrow">{escaped(item['category'])}</div><h1>{escaped(item['title'])}</h1><p>{escaped(item['audience'])}</p><div class="guide-status">{'Historical record · original dated material retained below' if item.get('historical') else 'Current implementation guide'} · reviewed {escaped(item.get('reviewed', item['date']))}</div><a class="button" href="../../files/{escaped(item['source'])}" download>Download Markdown .md</a><div class="small-note">Source file {source} · reviewed {item.get('reviewed', item['date'])}. The current release is v12 with v13 staged; the six-screen product is synthetic. Links to source scripts and private files are shown as plain text. Supporting reproduction packages are listed in the hub.</div></aside>
-<article class="article-body">{body}<footer class="article-footer"><p>Meridian is a synthetic prototype, not a deployed legal product. Guides describe local evidence and proposed production requirements; they are not legal advice, a security certification or legal-release permission.</p><a href="../../">Return to the resource hub &rarr;</a></footer></article></main>
+<body class="reader-page"><div class="trust-strip" role="note"><div><span class="trust-symbol" aria-hidden="true">◇</span><strong>SIMULATION · SYNTHETIC DATA · READ-ONLY CONCEPT</strong></div><a href="../../files/read/deployment.html">Readiness &amp; limits ↗</a></div><header class="mini-header"><a class="wordmark" href="../../">M<span>MERIDIAN</span></a><nav aria-label="Reader navigation"><a href="../../">Resource hub</a><a href="../../../">Open prototype</a></nav></header>
+<main class="reader-layout"><aside class="reader-aside"><a href="../../">&larr; All resources</a><div class="eyebrow">{escaped(item['category'])}</div><h1>{escaped(item['title'])}</h1><p>{escaped(item['audience'])}</p><div class="guide-status">{'Historical record · original dated material retained below' if item.get('historical') else 'Current implementation guide'} · reviewed {escaped(item.get('reviewed', item['date']))}</div><a class="button" href="../../files/{escaped(item['source'])}" download>Download Markdown .md</a><div class="small-note">Source file {source} · reviewed {item.get('reviewed', item['date'])}. The current release is v12 with v13 staged; the six-screen product is synthetic. Links to source scripts and private files are shown as plain text. Supporting reproduction packages are listed in the resource hub.</div></aside>
+<article class="article-body">{body}<footer class="article-footer"><p>Readiness evidence and proposed production requirements are documented in the deployment guide; see Readiness &amp; limits above.</p><a href="../../">Return to the resource hub &rarr;</a></footer></article></main>
 <footer class="site-footer"><span>MERIDIAN / RESOURCE ARCHIVE</span><span>Built for legal operations, product evaluation and governed pilot planning.</span></footer>
 <script src="../../app.js" defer></script></body></html>'''
 
@@ -110,7 +120,7 @@ def main():
         item['format'] = 'Markdown / web reader'
         shutil.copy2(src, OUT / 'files' / src.name)
         if item.get('pdf'):
-            item['pdf']['path'] = item['pdf']['path'].removeprefix('/guides/')
+            item['pdf']['path'] = re.sub(r'^/(?:guides|resources)/', '', item['pdf']['path'])
             pdfsrc = SOURCE / item['pdf']['path']
             pdftarget = OUT / item['pdf']['path']
             pdftarget.parent.mkdir(parents=True, exist_ok=True)
@@ -129,7 +139,7 @@ def main():
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(src, target)
         for caption in item.get('captions', []):
-            relative = caption['path'].removeprefix('/guides/')
+            relative = re.sub(r'^/(?:guides|resources)/', '', caption['path'])
             caption['path'] = relative
             caption_target = OUT / relative
             caption_target.parent.mkdir(parents=True, exist_ok=True)
@@ -149,7 +159,8 @@ def main():
     (OUT / 'index.html').write_text(page)
     all_files = sorted(p for p in OUT.rglob('*') if p.is_file())
     manifest = {
-        'resource_path': '/guides/',
+        'resource_path': '/resources/',
+        'legacy_resource_path': '/guides/',
         'documents': len(catalog['documents']),
         'media': len(catalog['media']),
         'downloads': len(catalog['downloads']),
