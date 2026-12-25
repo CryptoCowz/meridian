@@ -29,12 +29,6 @@
       "kicker": "DOWNLOADS / <span>TAKE THE WORK FURTHER</span>",
       "title": "Source packages and the current release.",
       "description": "Reproducible artifacts for firm review. These are not production certifications or proof that a live legal-service connector exists."
-    },
-    {
-      "id": "packages",
-      "kicker": "DOWNLOADS / <span>TAKE THE WORK FURTHER</span>",
-      "title": "Source packages and the current release.",
-      "description": "Reproducible artifacts for firm review. These are not production certifications or proof that a live legal-service connector exists."
     }
   ],
   "documents": [
@@ -42,407 +36,438 @@
       "id": "start-here",
       "source": "start-here.md",
       "title": "Start here: a 15-minute walkthrough",
-      "description": "Seven steps from the Command decision queue to the Evidence Library and governed AI Controls. Includes keyboard use, phone navigation and demo limits.",
+      "description": "Seven steps from the Command decision queue to the Evidence Library and governed AI Controls. Includes keyboard use, phone navigation and demo limits. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Anyone trying Meridian for the first time.",
       "category": "start",
       "section": "guides",
       "date": "24 December 2026",
       "type": "Quickstart",
       "tags": "getting started demo keyboard mobile walkthrough",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "product-overview",
       "source": "product-overview.md",
       "title": "Product overview and current evidence",
-      "description": "The six-screen product story, iManage opportunity, BYO-AI concept and current local acceptance snapshot in one concise overview.",
+      "description": "The six-screen product story, iManage opportunity, BYO-AI concept and current local acceptance snapshot in one concise overview. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Partners, legal operations, product evaluators and procurement reviewers.",
       "category": "start",
       "section": "guides",
       "date": "24 December 2026",
       "type": "Overview",
       "tags": "six screens BYO AI legal operations evidence",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "navigation-booklet",
       "source": "navigation-booklet.md",
       "title": "Navigation and keyboard companion booklet",
-      "description": "Explains native-button navigation, focus, selection, Escape and screen shortcuts. Originally written for the four-screen build; its counts are a historical snapshot, not today’s inventory.",
+      "description": "Explains native-button navigation, focus, selection, Escape and screen shortcuts. Originally written for the four-screen build; its counts are a historical snapshot, not today’s inventory. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Demonstrators, keyboard users and interaction reviewers.",
       "category": "start",
       "section": "guides",
-      "date": "December 2026",
+      "date": "24 December 2026",
       "type": "Companion manual",
       "tags": "keyboard accessibility navigation focus",
-      "historical": true
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "matter-cards",
       "source": "matter-cards.md",
       "title": "Mobile matter-card design and integration",
-      "description": "Replaces the compressed six-column matter table with identity, stage, status, deadline and owner. Includes acceptance tests and integration notes.",
+      "description": "Replaces the compressed six-column matter table with identity, stage, status, deadline and owner. Includes acceptance tests and integration notes. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Mobile readers and front-end integrators.",
       "category": "start",
       "section": "guides",
-      "date": "December 2026",
+      "date": "24 December 2026",
       "type": "Guide",
       "tags": "mobile responsive cards deadline owner",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "responsive",
       "source": "responsive.md",
       "title": "Responsive implementation and acceptance guide",
-      "description": "Phone/tablet navigation, accessible overlays, responsive tables and video-player checks. Explains the tested Chromium surfaces and remaining device limits.",
+      "description": "Phone/tablet navigation, accessible overlays, responsive tables and video-player checks. Explains the tested Chromium surfaces and remaining device limits. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "QA reviewers and front-end teams.",
       "category": "start",
       "section": "guides",
-      "date": "December 2026",
+      "date": "24 December 2026",
       "type": "Guide",
       "tags": "responsive phone tablet video accessibility",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "deployment",
       "source": "deployment.md",
       "title": "Deploy the current six-screen website",
-      "description": "The current clean-browser archive, installation instructions, strict-404 requirements, metadata and verification commands. This describes the December 24 six-screen build.",
+      "description": "The current clean-browser archive, installation instructions, strict-404 requirements, metadata and verification commands. This describes the December 24 six-screen build. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Firm administrators, IT and website operators.",
       "category": "operations",
       "section": "guides",
       "date": "24 December 2026",
       "type": "Deployment manual",
       "tags": "deployment static hosting nginx apache routes",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "webserver-manual",
       "source": "webserver-manual.md",
       "title": "Complete webserver setup: earlier package",
-      "description": "Historical manual for the four-screen website plus instructional videos. Useful for Apache/Nginx, video MIME, upload limits and playback considerations; do not treat its old paths or counts as current.",
+      "description": "Historical manual for the four-screen website plus instructional videos. Useful for Apache/Nginx, video MIME, upload limits and playback considerations; do not treat its old paths or counts as current. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation.",
       "audience": "Website operators adapting the prototype to their own server.",
       "category": "operations",
       "section": "guides",
-      "date": "22 December 2026",
+      "date": "24 December 2026",
       "type": "Operations manual",
       "tags": "webserver video MIME Nginx Apache upload",
-      "historical": true
+      "historical": true,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "private-harness-run",
       "source": "private-harness-run.md",
       "title": "Private test-harness: run guide",
-      "description": "Four synthetic stages: read-only retrieval, adversarial permissions, document fixtures and controlled writes/reconciliation. Step-by-step run instructions and fixture identities.",
+      "description": "Four synthetic stages: read-only retrieval, adversarial permissions, document fixtures and controlled writes/reconciliation. Step-by-step run instructions and fixture identities. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Technical reviewers preparing a governed integration pilot.",
       "category": "operations",
       "section": "guides",
-      "date": "December 2026",
+      "date": "24 December 2026",
       "type": "Test manual",
       "tags": "iManage harness permissions source checksum reconciliation",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "private-harness-architecture",
       "source": "private-harness-architecture.md",
       "title": "Private test-harness: architecture and limits",
-      "description": "Explains the permission matrix, synthetic adapter boundary, approval expiry/single-use behavior, reconciliation and audit evidence. No live tenant is accessed.",
+      "description": "Explains the permission matrix, synthetic adapter boundary, approval expiry/single-use behavior, reconciliation and audit evidence. No live tenant is accessed. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "IT, security and integration architects.",
       "category": "operations",
       "section": "guides",
-      "date": "December 2026",
+      "date": "24 December 2026",
       "type": "Architecture note",
       "tags": "permissions architecture security audit",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "ux-audit",
       "source": "ux-audit.md",
       "title": "iManage UX audit: 14 actionable issues",
-      "description": "Distilled first-hand complaints, vendor evidence and verified cases mapped to Meridian improvements and remaining production dependencies.",
+      "description": "Distilled first-hand complaints, vendor evidence and verified cases mapped to Meridian improvements and remaining production dependencies. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Product strategy, partners and legal-operations leaders.",
       "category": "research",
       "section": "research",
       "date": "24 December 2026",
       "type": "Audit",
       "tags": "iManage UX audit action priorities",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "blueprint",
       "source": "blueprint.md",
       "title": "Meridian product blueprint",
-      "description": "The original product strategy and design rationale: launch-control experience, matter-as-document concept, opportunity map and production constraints.",
+      "description": "The original product strategy and design rationale: launch-control experience, matter-as-document concept, opportunity map and production constraints. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Product designers, partners and investors reviewing the concept.",
       "category": "research",
       "section": "research",
-      "date": "December 2026",
+      "date": "24 December 2026",
       "type": "Product blueprint",
       "tags": "SpaceX blueprint design vision",
       "historical": false,
       "pdf": {
         "path": "/guides/media/blueprint/imanage-product-blueprint.pdf"
-      }
+      },
+      "reviewed": "24 December 2026"
     },
     {
       "id": "competitive-ux",
       "source": "competitive-ux.md",
       "title": "Competitive UX opportunities",
-      "description": "Research on iManage and legal-workspace friction, competing UX patterns and opportunities Meridian can test. Includes source-based observations rather than a prevalence claim.",
+      "description": "Research on iManage and legal-workspace friction, competing UX patterns and opportunities Meridian can test. Includes source-based observations rather than a prevalence claim. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Competitive analysis, product discovery and design research.",
       "category": "research",
       "section": "research",
-      "date": "December 2026",
+      "date": "24 December 2026",
       "type": "Research report",
       "tags": "iManage competitors UX benchmark",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "ux-gaps",
       "source": "ux-gaps.md",
       "title": "The four UX gaps and competitor benchmark",
-      "description": "Concise extract of the initial twelve gaps and competitor comparisons. A historical discovery snapshot supporting the current UX audit.",
+      "description": "Concise extract of the initial twelve gaps and competitor comparisons. A historical discovery snapshot supporting the current UX audit. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Readers who want the short research summary.",
       "category": "research",
       "section": "research",
-      "date": "December 2026",
+      "date": "24 December 2026",
       "type": "Research extract",
       "tags": "twelve gaps benchmark competitor",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "imanage-research",
       "source": "imanage-research.md",
       "title": "iManage and Meridian: full research report",
-      "description": "Long-form research foundation with public-forum evidence, requirements, weaknesses, opportunities and the reasoning behind the alternative workspace concept.",
+      "description": "Long-form research foundation with public-forum evidence, requirements, weaknesses, opportunities and the reasoning behind the alternative workspace concept. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Product researchers and reviewers seeking source detail.",
       "category": "research",
       "section": "research",
-      "date": "December 2026",
+      "date": "24 December 2026",
       "type": "Research report",
       "tags": "iManage weaknesses public forum legal operations",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "four-screen-build-notes",
       "source": "four-screen-build-notes.md",
       "title": "Four-screen flow: build and design notes",
-      "description": "Historical design/build decisions behind the original prototype, validated-answer abstention, readiness and implementation boundaries.",
+      "description": "Historical design/build decisions behind the original prototype, validated-answer abstention, readiness and implementation boundaries. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation.",
       "audience": "Designers and developers following the concept history.",
       "category": "research",
       "section": "research",
-      "date": "December 2026",
+      "date": "24 December 2026",
       "type": "Build notes",
       "tags": "four screen abstention build history",
-      "historical": true
+      "historical": true,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "citation-access-specification",
       "source": "citation-access-specification.md",
       "title": "Citation provenance and authorized evidence",
-      "description": "Proposed technical specification for canonical excerpts, authorization before retrieval, claim validation and review freshness. Explicitly not an implemented production backend.",
+      "description": "Proposed technical specification for canonical excerpts, authorization before retrieval, claim validation and review freshness. Explicitly not an implemented production backend. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Security architects, engineering and legal-ops production planning.",
       "category": "governance",
       "section": "research",
-      "date": "15 December 2026",
+      "date": "24 December 2026",
       "type": "Technical specification",
       "tags": "citation permission evidence source review",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "ai-governance",
       "source": "ai-governance.md",
       "title": "BYO AI: enterprise architecture and firm rules",
-      "description": "Verified provider terms, no-training versus zero-data-retention distinctions and the proposed firm-owned policy, consent and human-review architecture.",
+      "description": "Verified provider terms, no-training versus zero-data-retention distinctions and the proposed firm-owned policy, consent and human-review architecture. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Firm administrators, IT, security and AI governance reviewers.",
       "category": "governance",
       "section": "research",
       "date": "24 December 2026",
       "type": "Architecture note",
       "tags": "BYO AI enterprise policy retention consent",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "01-core-ux",
       "source": "01-core-ux.md",
       "title": "Core UX research: first-hand complaints",
-      "description": "Capterra, Reddit and G2 accounts on retrieval, ownership, navigation and click burden with attribution.",
+      "description": "Capterra, Reddit and G2 accounts on retrieval, ownership, navigation and click burden with attribution. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Researchers and reviewers checking public-source provenance.",
       "category": "research",
       "section": "research",
       "date": "24 December 2026",
       "type": "Evidence note",
       "tags": "iManage UX complaints navigation check-out",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "02-performance-search",
       "source": "02-performance-search.md",
       "title": "Performance and search research",
-      "description": "Dated user accounts and vendor documentation on indexing freshness, Office/desktop latency and search behavior.",
+      "description": "Dated user accounts and vendor documentation on indexing freshness, Office/desktop latency and search behavior. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Researchers and reviewers checking public-source provenance.",
       "category": "research",
       "section": "research",
       "date": "24 December 2026",
       "type": "Evidence note",
       "tags": "iManage performance search indexing",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "03-security-ai",
       "source": "03-security-ai.md",
       "title": "Security, sharing and AI research",
-      "description": "Verified permission/security guidance, sharing friction, ABA Opinion 512 and Mata. No unverified breach or hallucination incident is asserted.",
+      "description": "Verified permission/security guidance, sharing friction, ABA Opinion 512 and Mata. No unverified breach or hallucination incident is asserted. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Researchers and reviewers checking public-source provenance.",
       "category": "research",
       "section": "research",
       "date": "24 December 2026",
       "type": "Evidence note",
       "tags": "security sharing AI Mata permissions",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "04-integration-versions",
       "source": "04-integration-versions.md",
       "title": "Integration and version research",
-      "description": "Outlook COM/Mapi failure accounts, filing friction, sync expectations and version-selection risks.",
+      "description": "Outlook COM/Mapi failure accounts, filing friction, sync expectations and version-selection risks. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Researchers and reviewers checking public-source provenance.",
       "category": "research",
       "section": "research",
       "date": "24 December 2026",
       "type": "Evidence note",
       "tags": "Outlook Office integration version sync",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "05-mobile-admin-migration",
       "source": "05-mobile-admin-migration.md",
       "title": "Mobile, administration and migration research",
-      "description": "Offline dependence, migration disruption, onboarding friction and distinctions between vendor Mobility claims and tested behavior.",
+      "description": "Offline dependence, migration disruption, onboarding friction and distinctions between vendor Mobility claims and tested behavior. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Researchers and reviewers checking public-source provenance.",
       "category": "research",
       "section": "research",
       "date": "24 December 2026",
       "type": "Evidence note",
       "tags": "mobile migration onboarding administration",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "06-public-cases",
       "source": "06-public-cases.md",
       "title": "Verified public cases and corrected assumptions",
-      "description": "Six research candidates with court/docket/date locators, partial-source limits and exclusions. Four cases are included in the app library.",
+      "description": "Six research candidates with court/docket/date locators, partial-source limits and exclusions. Four cases are included in the app library. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Researchers and reviewers checking public-source provenance.",
       "category": "research",
       "section": "research",
       "date": "24 December 2026",
       "type": "Evidence note",
       "tags": "court cases authority citations public records",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "viewing-guide",
       "source": "viewing-guide.md",
       "title": "Instructional videos: viewing and follow-along guide",
-      "description": "Chapters and prerequisite steps for lessons 02–04: version/consent, validated answers and benchmark uncertainty.",
+      "description": "Chapters and prerequisite steps for lessons 02–04: version/consent, validated answers and benchmark uncertainty. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Demonstrators and evaluators using the training walkthroughs.",
       "category": "start",
       "section": "videos",
-      "date": "18 December 2026",
+      "date": "24 December 2026",
       "type": "Viewing guide",
       "tags": "videos viewing version answers benchmark",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "instructional-storyboard",
       "source": "instructional-storyboard.md",
       "title": "Instructional video storyboard and capture plan",
-      "description": "Twenty-three real interface holds, narration and scene timing for the three training lessons.",
+      "description": "Twenty-three real interface holds, narration and scene timing for the three training lessons. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Video producers, demonstrators and QA teams.",
       "category": "operations",
       "section": "videos",
-      "date": "18 December 2026",
+      "date": "24 December 2026",
       "type": "Storyboard",
       "tags": "video storyboard narration UI states",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "instructional-server-setup",
       "source": "instructional-server-setup.md",
       "title": "Instructional video server setup (earlier)",
-      "description": "Historical MIME and upload guide for the original video library; the current hub is nested at /guides/ and uses relative assets.",
+      "description": "Historical MIME and upload guide for the original video library; the current hub is nested at /guides/ and uses relative assets. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation. Historical record retained; use the dated current-release notice and current guides for operation.",
       "audience": "Operators adapting older instructional-video packages.",
       "category": "operations",
       "section": "videos",
-      "date": "18 December 2026",
+      "date": "24 December 2026",
       "type": "Setup note",
       "tags": "video server MIME legacy",
-      "historical": true
+      "historical": true,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "marketing-playbook",
       "source": "marketing-playbook.md",
       "title": "Marketing playbook and claims guardrails",
-      "description": "Audience-specific positioning, safe copy, claims to avoid, asset selection and pre-promotion boundaries for legal-community sharing.",
+      "description": "Audience-specific positioning, safe copy, claims to avoid, asset selection and pre-promotion boundaries for legal-community sharing. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Marketing, partnerships and firm business-development teams.",
       "category": "marketing",
       "section": "marketing",
       "date": "24 December 2026",
       "type": "Playbook",
       "tags": "marketing copy claims social assets",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "marketing-video-series",
       "source": "marketing-video-series.md",
       "title": "Marketing video series: package guide",
-      "description": "Three stories, six masters, social cut-downs, native captions and production reproduction. Historical evidence counts are labeled, not current guarantees.",
+      "description": "Three stories, six masters, social cut-downs, native captions and production reproduction. Historical evidence counts are labeled, not current guarantees. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Marketing teams distributing the legal-community concept.",
       "category": "marketing",
       "section": "marketing",
-      "date": "22 December 2026",
+      "date": "24 December 2026",
       "type": "Media guide",
       "tags": "marketing videos social 45 seconds",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "marketing-script",
       "source": "marketing-script.md",
       "title": "Marketing series: narration and script",
-      "description": "The approved three-episode narration and storyline for trust, command and the governed pilot invitation.",
+      "description": "The approved three-episode narration and storyline for trust, command and the governed pilot invitation. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Narrators, video editors and marketing reviewers.",
       "category": "marketing",
       "section": "marketing",
-      "date": "December 2026",
+      "date": "24 December 2026",
       "type": "Script",
       "tags": "marketing narration script story",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "marketing-production-brief",
       "source": "marketing-production-brief.md",
       "title": "Marketing series: production brief",
-      "description": "Visual direction, launch-control aesthetic, audio plan and synthetic-product constraints for the three episodes.",
+      "description": "Visual direction, launch-control aesthetic, audio plan and synthetic-product constraints for the three episodes. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Creative producers and designers.",
       "category": "marketing",
       "section": "marketing",
-      "date": "December 2026",
+      "date": "24 December 2026",
       "type": "Production brief",
       "tags": "production visual creative brief",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     },
     {
       "id": "marketing-storyboard",
       "source": "marketing-storyboard.md",
       "title": "Marketing series: storyboard",
-      "description": "Shot-by-shot visual story and 45-second social edits.",
+      "description": "Shot-by-shot visual story and 45-second social edits. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Video producers and social distribution teams.",
       "category": "marketing",
       "section": "marketing",
-      "date": "December 2026",
+      "date": "24 December 2026",
       "type": "Storyboard",
       "tags": "storyboard social scenes marketing",
-      "historical": false
+      "historical": false,
+      "reviewed": "24 December 2026"
     }
   ],
   "media": [
@@ -703,5 +728,6 @@
       "description": "Full and 45-second masters, captions, storyboard, scripts, production references and verification.",
       "type": "Marketing package"
     }
-  ]
+  ],
+  "last_updated": "24 December 2026"
 }

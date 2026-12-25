@@ -1,0 +1,59 @@
+PASS verified public dataset contains four records 4
+PASS all four public cards rendered 
+PASS reader starts with Akorn attributed opinion 
+PASS reader identifies court and docket 
+PASS public source URL is HTTPS: akorn-fresenius https://courts.delaware.gov/Opinions/Download.aspx?id=279250
+PASS public record has passage and locator: akorn-fresenius 
+PASS public source URL is HTTPS: ab-stable https://courts.delaware.gov/Opinions/Download.aspx?id=313600
+PASS public record has passage and locator: ab-stable 
+PASS public source URL is HTTPS: mata-avianca https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1:2022cv01461/575368/54/0.pdf
+PASS public record has passage and locator: mata-avianca 
+PASS public source URL is HTTPS: lola-skadden https://law.justia.com/cases/federal/appellate-courts/ca2/14-3845/14-3845-2015-07-23.html
+PASS public record has passage and locator: lola-skadden 
+PASS unsupported merger-financing/NuVasive claim excluded 
+PASS research state does not alter client matter 
+PASS Mata sanctions passage correctly attributed 
+PASS selected card has native pressed state 
+PASS research does not alter client matter 
+PASS court filter shows only New York records 2
+PASS issue filter combined with court narrows to Lola 
+PASS empty state is announced 
+PASS empty-state reset restores all four records 
+PASS source-policy modal opens 
+PASS three public guidance documents rendered 
+PASS modal has dialog semantics 
+PASS focus contained inside source-policy modal 
+PASS Tab keeps focus within modal 
+PASS Escape closes policy modal 
+PASS Escape restores opener focus 
+PASS modal closure keeps public research screen {'screen': 5, 'active': '5'}
+PASS research does not alter client matter 
+PASS research brief opens AI Controls 
+PASS research brief pre-fills explicit public-record task 
+PASS local AI cannot run before demo policy approval 
+PASS saved policy still requires client-use approval 
+PASS saved policy plus consent allows local preview 
+PASS local draft is generated 
+PASS draft is explicitly human-review gated 
+PASS review action becomes available only after draft 
+PASS provider change invalidates draft approval 
+PASS stale draft cannot be approved 
+PASS provider return still requires fresh review 
+PASS review records a named local action only 
+PASS task change invalidates an existing reviewed approval 
+PASS discard removes current draft pair and preserves reviewed history {'current': 0, 'approval_hidden': True}
+PASS render-mode review suppresses all session writes 
+PASS session review record is explicitly unsigned and undelivered {'time': '2026-12-25T04:33:27.632Z', 'policyVersion': 1, 'provider': 'OpenAI Enterprise', 'reviewer': 'Maya Chen', 'action': 'local_review_only', 'signed': False, 'delivered': False}
+PASS local AI changes no client matter state 
+PASS no external network request occurs in this test []
+PASS rail AI-to-Evidence navigation preserves research 
+PASS X-button close clears modal lock and inert states 
+PASS deployment guide distinguishes training and retention 
+PASS flow step 6 has restart rather than an empty seventh screen 
+PASS Restart returns to Command 
+PASS six-screen controller rejects screen 7 
+PASS deep link opens Evidence Library 
+PASS render-mode review preserves existing record without any session write 
+PASS browser has no JavaScript errors []
+PASS browser has no failed asset requests []
+58/58 expansion checks passed

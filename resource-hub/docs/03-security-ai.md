@@ -1,5 +1,17 @@
 # Security, access, sharing, sync, audit, and AI-risk evidence
 
+<!-- guide-refresh-2026-12-24 -->
+
+> **Current implementation guide — reviewed 24 December 2026.** Original research/source dates remain labeled; this refresh updates the prototype response, not the external evidence base. The refreshed AI & Firm Controls screen opens with firm-owned server-held keys, no tenant data leaving the synthetic workspace, and human sign-off for every legal delivery. Flight Deck supports local review/exception/export without transmitting legal materials to a model; Client Room shows signing/upload readiness before history; Evidence Library never modifies Atlas. These demonstrations do not implement live provider connection, tenant SSO, ethical walls, authenticated permissions, encryption verification, SOC 2 certification or production audit retention. The private harness's historical synthetic checks must remain distinct from current public audit/live checks. Original security and AI sources remain evidence at their original dates, not a new legal or security assessment.
+
+## Current security/AI response — 24 December 2026
+
+**Current product:** SPA **v12 is the current body**; **v13 is a staged amendment**, never the operative version before human approval. The source document has 42 pages; displayed numbered excerpts end at page 12 (7.1/7.2 p.7; 7.3/7.4 p.8; 9.1 p.10; 10.2 p.11; 11.1 p.12; Exhibit A p.12). The scenario snapshot is **Wednesday 9 December 2026, 09:42:18 ET**, in a 09:00–11:00 ET decision window. Closing is 18 December 2026; access runs 09–18 December, ending at 23:59 ET.
+
+The six screens are **Command, Matter Control, Flight Deck, Client Room, Evidence Library, and AI & Firm Controls**. Command is partner-first, with detailed source health on demand. The contextual rail is compact by default and expands through the persistent trust strip's **Navigation** control. The single synthetic-workspace trust strip includes buyer entry to [the pilot brief](../../pilot.html). Flight Deck handles sign-off, exception routing and audit export—not a duplicate drafting document. Client Room puts signing readiness and outstanding uploads before its collapsed activity history. Evidence Library offers an explicit clause/precedent comparison workflow and does not modify Atlas. AI Controls opens with three boundaries: **firm-owned server-held keys; no tenant data leaves in the synthetic prototype; human sign-off for every legal delivery**.
+
+Meridian remains synthetic and self-contained. This is not live-connector, real-legal-model, credential-storage, migration, SOC 2, pricing or production-release proof. A **Week 1 read-only discovery pilot is proposed**, not completed work.
+
 **Research date:** 2026-12-24  
 **Scope:** Publicly reported iManage user concerns; iManage security and AI safeguards; lawyer confidentiality policy; public hallucination case evidence.  
 **Status:** Complete within the requested search/fetch budget. The evidence below is not a prevalence estimate and does not establish a systemic iManage defect or breach.

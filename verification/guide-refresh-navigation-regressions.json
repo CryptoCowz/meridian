@@ -1,0 +1,1966 @@
+{
+  "source_commit": "6604ff442b0cde8c4499b6a537e6f8ab2d09f4e9",
+  "environment": "local browser navigation audit; synthetic data only",
+  "base_url": "http://127.0.0.1:3002",
+  "browser": "Chromium 156.0.8078.114",
+  "baseline_navigation_controls": 59,
+  "distinct_destinations": 15,
+  "total_checks": 390,
+  "passed": 390,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "all 59 primary navigation controls exist",
+      "passed": true,
+      "detail": "59"
+    },
+    {
+      "name": "all navigation controls are native buttons",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all navigation buttons have an explicit button type",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all navigation buttons have accessible labels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all navigation buttons have destination tooltips",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "15 distinct destination labels are mapped",
+      "passed": true,
+      "detail": "['AI Controls \u2014 Open firm-owned AI policy', 'Access \u2014 Open local Access boundary checks', 'Approvals \u2014 Open Board Consent', 'Client Rooms \u2014 Open the Atlas Client Room', 'Clients \u2014 Open the Atlas Client Room', 'Command \u2014 Open the Command decision queue', 'Deadlines \u2014 Open deadline-ranked decisions', 'Documents \u2014 Open Matter Control', 'Economics \u2014 Open Matter Economics', 'Evidence \u2014 Open the public case library', 'Flight Deck \u2014 Open the Flight Deck', 'Matters \u2014 Open Project Atlas in Matter Control', 'Security \u2014 Open the SPM Security Wall', 'Sources \u2014 Open local Sources & access checks', 'Work Inbox \u2014 Open the decision queue']"
+    },
+    {
+      "name": "15 distinct destinations cover every button",
+      "passed": true,
+      "detail": "['access', 'ai-controls', 'approvals', 'client-rooms', 'clients', 'command', 'deadlines', 'documents', 'economics', 'evidence', 'flight-deck', 'matters', 'security', 'sources', 'work-inbox']"
+    },
+    {
+      "name": "no legacy non-interactive navigation items remain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all six rails expose navigation landmarks",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "every navigation button exposes the button role",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "navigation controller destinations match acceptance mapping",
+      "passed": true,
+      "detail": "{'command': {'screen': 1, 'focus': '.command-header h1'}, 'work-inbox': {'screen': 1, 'focus': '.queue'}, 'matters': {'screen': 2}, 'documents': {'screen': 2}, 'approvals': {'screen': 2, 'material': 'board'}, 'sources': {'screen': 2, 'readiness': 'sources'}, 'clients': {'screen': 4}, 'client-rooms': {'screen': 4}, 'flight-deck': {'screen': 3}, 'access': {'screen': 2, 'readiness': 'sources'}, 'economics': {'screen': 2, 'modal': 'cost'}, 'deadlines': {'screen': 1, 'focus': '.queue'}, 'security': {'screen': 2, 'material': 'spm'}, 'evidence': {'screen': 5, 'focus': '#caseSearch'}, 'ai-controls': {'screen': 6, 'focus': '#screen-ai-controls h1'}}"
+    },
+    {
+      "name": "screen 1: complete expected rail inventory",
+      "passed": true,
+      "detail": "10 / 10"
+    },
+    {
+      "name": "01 Command: opens screen 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Command: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Command: selected destination is visible and current",
+      "passed": true,
+      "detail": "['command', 'deadlines', 'matters', 'work-inbox']"
+    },
+    {
+      "name": "01 Command: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Command: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Command: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Matters: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Matters: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Matters: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "01 Matters: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Matters: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Documents: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Documents: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Documents: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "01 Documents: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Documents: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Approvals: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Approvals: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Approvals: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "01 Approvals: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Approvals: opens Board Consent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Sources: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Sources: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Sources: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "01 Sources: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Sources: opens Sources & access readiness",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Clients: opens screen 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Clients: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Clients: selected destination is visible and current",
+      "passed": true,
+      "detail": "['client-rooms', 'clients']"
+    },
+    {
+      "name": "01 Clients: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Clients: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Deadlines: opens screen 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Deadlines: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Deadlines: selected destination is visible and current",
+      "passed": true,
+      "detail": "['command', 'deadlines', 'matters', 'work-inbox']"
+    },
+    {
+      "name": "01 Deadlines: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Deadlines: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Deadlines: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Security: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Security: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Security: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "01 Security: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Security: opens SPM Security Wall",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Evidence: opens screen 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Evidence: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Evidence: selected destination is visible and current",
+      "passed": true,
+      "detail": "['evidence']"
+    },
+    {
+      "name": "01 Evidence: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Evidence: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Evidence: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 AI Controls: opens screen 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 AI Controls: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 AI Controls: selected destination is visible and current",
+      "passed": true,
+      "detail": "['ai-controls']"
+    },
+    {
+      "name": "01 AI Controls: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 AI Controls: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 AI Controls: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "screen 2: complete expected rail inventory",
+      "passed": true,
+      "detail": "9 / 9"
+    },
+    {
+      "name": "02 Command: opens screen 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Command: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Command: selected destination is visible and current",
+      "passed": true,
+      "detail": "['command', 'deadlines', 'matters', 'work-inbox']"
+    },
+    {
+      "name": "02 Command: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Command: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Command: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Work Inbox: opens screen 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Work Inbox: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Work Inbox: selected destination is visible and current",
+      "passed": true,
+      "detail": "['command', 'deadlines', 'matters', 'work-inbox']"
+    },
+    {
+      "name": "02 Work Inbox: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Work Inbox: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Work Inbox: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Matters: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Matters: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Matters: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "02 Matters: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Matters: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Documents: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Documents: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Documents: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "02 Documents: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Documents: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Clients: opens screen 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Clients: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Clients: selected destination is visible and current",
+      "passed": true,
+      "detail": "['client-rooms', 'clients']"
+    },
+    {
+      "name": "02 Clients: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Clients: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Client Rooms: opens screen 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Client Rooms: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Client Rooms: selected destination is visible and current",
+      "passed": true,
+      "detail": "['client-rooms', 'clients']"
+    },
+    {
+      "name": "02 Client Rooms: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Client Rooms: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Flight Deck: opens screen 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Flight Deck: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Flight Deck: selected destination is visible and current",
+      "passed": true,
+      "detail": "['documents']"
+    },
+    {
+      "name": "02 Flight Deck: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Flight Deck: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Access: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Access: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Access: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "02 Access: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Access: opens Sources & access readiness",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Economics: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Economics: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Economics: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "02 Economics: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Economics: opens the economics explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "screen 3: complete expected rail inventory",
+      "passed": true,
+      "detail": "10 / 10"
+    },
+    {
+      "name": "03 Command: opens screen 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Command: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Command: selected destination is visible and current",
+      "passed": true,
+      "detail": "['command', 'deadlines', 'matters', 'work-inbox']"
+    },
+    {
+      "name": "03 Command: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Command: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Command: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Matters: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Matters: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Matters: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "03 Matters: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Matters: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Documents: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Documents: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Documents: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "03 Documents: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Documents: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Approvals: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Approvals: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Approvals: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "03 Approvals: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Approvals: opens Board Consent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Sources: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Sources: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Sources: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "03 Sources: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Sources: opens Sources & access readiness",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Clients: opens screen 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Clients: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Clients: selected destination is visible and current",
+      "passed": true,
+      "detail": "['client-rooms', 'clients']"
+    },
+    {
+      "name": "03 Clients: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Clients: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Deadlines: opens screen 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Deadlines: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Deadlines: selected destination is visible and current",
+      "passed": true,
+      "detail": "['command', 'deadlines', 'matters', 'work-inbox']"
+    },
+    {
+      "name": "03 Deadlines: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Deadlines: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Deadlines: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Security: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Security: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Security: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "03 Security: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Security: opens SPM Security Wall",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Evidence: opens screen 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Evidence: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Evidence: selected destination is visible and current",
+      "passed": true,
+      "detail": "['ai-controls']"
+    },
+    {
+      "name": "03 Evidence: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Evidence: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 Evidence: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 AI Controls: opens screen 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 AI Controls: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 AI Controls: selected destination is visible and current",
+      "passed": true,
+      "detail": "['evidence']"
+    },
+    {
+      "name": "03 AI Controls: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 AI Controls: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "03 AI Controls: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "screen 4: complete expected rail inventory",
+      "passed": true,
+      "detail": "10 / 10"
+    },
+    {
+      "name": "04 Command: opens screen 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Command: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Command: selected destination is visible and current",
+      "passed": true,
+      "detail": "['command', 'deadlines', 'matters', 'work-inbox']"
+    },
+    {
+      "name": "04 Command: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Command: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Command: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Matters: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Matters: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Matters: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "04 Matters: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Matters: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Documents: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Documents: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Documents: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "04 Documents: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Documents: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Approvals: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Approvals: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Approvals: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "04 Approvals: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Approvals: opens Board Consent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Sources: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Sources: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Sources: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "04 Sources: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Sources: opens Sources & access readiness",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Clients: opens screen 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Clients: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Clients: selected destination is visible and current",
+      "passed": true,
+      "detail": "['client-rooms', 'clients']"
+    },
+    {
+      "name": "04 Clients: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Clients: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Deadlines: opens screen 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Deadlines: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Deadlines: selected destination is visible and current",
+      "passed": true,
+      "detail": "['command', 'deadlines', 'matters', 'work-inbox']"
+    },
+    {
+      "name": "04 Deadlines: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Deadlines: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Deadlines: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Security: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Security: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Security: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "04 Security: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Security: opens SPM Security Wall",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Evidence: opens screen 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Evidence: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Evidence: selected destination is visible and current",
+      "passed": true,
+      "detail": "['ai-controls']"
+    },
+    {
+      "name": "04 Evidence: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Evidence: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 Evidence: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 AI Controls: opens screen 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 AI Controls: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 AI Controls: selected destination is visible and current",
+      "passed": true,
+      "detail": "['evidence']"
+    },
+    {
+      "name": "04 AI Controls: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 AI Controls: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "04 AI Controls: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "screen 5: complete expected rail inventory",
+      "passed": true,
+      "detail": "10 / 10"
+    },
+    {
+      "name": "05 Command: opens screen 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Command: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Command: selected destination is visible and current",
+      "passed": true,
+      "detail": "['command', 'deadlines', 'matters', 'work-inbox']"
+    },
+    {
+      "name": "05 Command: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Command: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Command: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Matters: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Matters: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Matters: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "05 Matters: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Matters: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Documents: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Documents: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Documents: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "05 Documents: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Documents: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Approvals: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Approvals: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Approvals: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "05 Approvals: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Approvals: opens Board Consent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Sources: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Sources: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Sources: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "05 Sources: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Sources: opens Sources & access readiness",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Clients: opens screen 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Clients: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Clients: selected destination is visible and current",
+      "passed": true,
+      "detail": "['client-rooms', 'clients']"
+    },
+    {
+      "name": "05 Clients: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Clients: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Deadlines: opens screen 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Deadlines: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Deadlines: selected destination is visible and current",
+      "passed": true,
+      "detail": "['command', 'deadlines', 'matters', 'work-inbox']"
+    },
+    {
+      "name": "05 Deadlines: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Deadlines: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Deadlines: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Security: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Security: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Security: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "05 Security: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Security: opens SPM Security Wall",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Evidence: opens screen 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Evidence: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Evidence: selected destination is visible and current",
+      "passed": true,
+      "detail": "['evidence']"
+    },
+    {
+      "name": "05 Evidence: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Evidence: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 Evidence: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 AI Controls: opens screen 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 AI Controls: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 AI Controls: selected destination is visible and current",
+      "passed": true,
+      "detail": "['ai-controls']"
+    },
+    {
+      "name": "05 AI Controls: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 AI Controls: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 AI Controls: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "screen 6: complete expected rail inventory",
+      "passed": true,
+      "detail": "10 / 10"
+    },
+    {
+      "name": "06 Command: opens screen 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Command: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Command: selected destination is visible and current",
+      "passed": true,
+      "detail": "['command', 'deadlines', 'matters', 'work-inbox']"
+    },
+    {
+      "name": "06 Command: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Command: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Command: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Matters: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Matters: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Matters: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "06 Matters: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Matters: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Documents: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Documents: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Documents: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "06 Documents: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Documents: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Approvals: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Approvals: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Approvals: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "06 Approvals: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Approvals: opens Board Consent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Sources: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Sources: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Sources: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "06 Sources: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Sources: opens Sources & access readiness",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Clients: opens screen 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Clients: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Clients: selected destination is visible and current",
+      "passed": true,
+      "detail": "['client-rooms', 'clients']"
+    },
+    {
+      "name": "06 Clients: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Clients: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Deadlines: opens screen 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Deadlines: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Deadlines: selected destination is visible and current",
+      "passed": true,
+      "detail": "['command', 'deadlines', 'matters', 'work-inbox']"
+    },
+    {
+      "name": "06 Deadlines: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Deadlines: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Deadlines: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Security: opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Security: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Security: selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "06 Security: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Security: opens SPM Security Wall",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Evidence: opens screen 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Evidence: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Evidence: selected destination is visible and current",
+      "passed": true,
+      "detail": "['evidence']"
+    },
+    {
+      "name": "06 Evidence: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Evidence: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 Evidence: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 AI Controls: opens screen 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 AI Controls: navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 AI Controls: selected destination is visible and current",
+      "passed": true,
+      "detail": "['ai-controls']"
+    },
+    {
+      "name": "06 AI Controls: target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 AI Controls: no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "06 AI Controls: focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: command button receives focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: Tab reaches the next visible native navigation button",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Matters (Tab + Enter): opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Matters (Tab + Enter): navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Matters (Tab + Enter): selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "01 Matters (Tab + Enter): target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Matters (Tab + Enter): no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: work-inbox button receives focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Work Inbox (keyboard): opens screen 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Work Inbox (keyboard): navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Work Inbox (keyboard): selected destination is visible and current",
+      "passed": true,
+      "detail": "['command', 'deadlines', 'matters', 'work-inbox']"
+    },
+    {
+      "name": "01 Work Inbox (keyboard): target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Work Inbox (keyboard): no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Work Inbox (keyboard): focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: documents button receives focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Documents (Space): opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Documents (Space): navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Documents (Space): selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "02 Documents (Space): target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Documents (Space): no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: command button receives focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Command (Enter): opens screen 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Command (Enter): navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Command (Enter): selected destination is visible and current",
+      "passed": true,
+      "detail": "['command', 'deadlines', 'matters', 'work-inbox']"
+    },
+    {
+      "name": "01 Command (Enter): target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Command (Enter): no unrelated overlay is left open",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "01 Command (Enter): focus lands on the destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: sources button receives focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Sources (keyboard): opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Sources (keyboard): navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Sources (keyboard): selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "02 Sources (keyboard): target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Sources (keyboard): opens Sources & access readiness",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: sources button receives focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: Escape closes Sources without leaving its screen",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: security button receives focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Security (keyboard): opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Security (keyboard): navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Security (keyboard): selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "02 Security (keyboard): target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Security (keyboard): opens SPM Security Wall",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: security button receives focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: Escape closes the SPM wall without leaving Matter Control",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: economics button receives focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Economics (keyboard): opens screen 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Economics (keyboard): navigation does not change shared state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Economics (keyboard): selected destination is visible and current",
+      "passed": true,
+      "detail": "['access', 'approvals', 'documents', 'economics', 'security', 'sources']"
+    },
+    {
+      "name": "02 Economics (keyboard): target section is visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "02 Economics (keyboard): opens the economics explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: economics button receives focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "focused navigation does not trigger flow arrow shortcuts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: Escape closes the economics view",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "navigation screenshots contain rendered application pixels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "navigation actions do not seed render-mode audit writes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "browser has no JavaScript errors",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "browser has no failed asset requests",
+      "passed": true,
+      "detail": "[]"
+    }
+  ],
+  "javascript_errors": [],
+  "failed_requests": [],
+  "publication_performed": false
+}

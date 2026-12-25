@@ -1,5 +1,17 @@
 # The Matter Operating Layer
 
+<!-- guide-refresh-2026-12-24 -->
+
+> **Current implementation guide — reviewed 24 December 2026.** Original research/source dates remain labeled; this refresh updates the prototype response, not the external evidence base. The current six-screen build is an illustrative implementation of the blueprint's thesis, not a replacement for the original research. The cockpit has a compact contextual rail, partner-first Command, a single trust strip, explicit staged-version/readiness states, sign-off gating and an evidence comparison workflow. Buyer-facing material now begins with a proposed **read-only Week 1 discovery** path. The public prototype remains synthetic and cannot establish actual tenant indexing, live migration, cost savings, enterprise scale, SOC 2 status or model performance. Original research dates, vendor claims and citations below remain historical evidence; no new competitor evaluation was performed for this guide refresh. Treat metrics as local fixtures unless a specifically dated verification record identifies the system actually tested.
+
+## Prototype refresh — not a new research round — 24 December 2026
+
+**Current product:** SPA **v12 is the current body**; **v13 is a staged amendment**, never the operative version before human approval. The source document has 42 pages; displayed numbered excerpts end at page 12 (7.1/7.2 p.7; 7.3/7.4 p.8; 9.1 p.10; 10.2 p.11; 11.1 p.12; Exhibit A p.12). The scenario snapshot is **Wednesday 9 December 2026, 09:42:18 ET**, in a 09:00–11:00 ET decision window. Closing is 18 December 2026; access runs 09–18 December, ending at 23:59 ET.
+
+The six screens are **Command, Matter Control, Flight Deck, Client Room, Evidence Library, and AI & Firm Controls**. Command is partner-first, with detailed source health on demand. The contextual rail is compact by default and expands through the persistent trust strip's **Navigation** control. The single synthetic-workspace trust strip includes buyer entry to [the pilot brief](../../pilot.html). Flight Deck handles sign-off, exception routing and audit export—not a duplicate drafting document. Client Room puts signing readiness and outstanding uploads before its collapsed activity history. Evidence Library offers an explicit clause/precedent comparison workflow and does not modify Atlas. AI Controls opens with three boundaries: **firm-owned server-held keys; no tenant data leaves in the synthetic prototype; human sign-off for every legal delivery**.
+
+Meridian remains synthetic and self-contained. This is not live-connector, real-legal-model, credential-storage, migration, SOC 2, pricing or production-release proof. A **Week 1 read-only discovery pilot is proposed**, not completed work.
+
 **A product blueprint for beating iManage on the surface that lawyers actually use**
 
 **Research date:** 13 December 2026

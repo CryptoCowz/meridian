@@ -1,5 +1,17 @@
 # Meridian instructional video series
 
+<!-- guide-refresh-2026-12-24 -->
+
+> **Current implementation guide — reviewed 24 December 2026.** Original research/source dates remain labeled; this refresh updates the prototype response, not the external evidence base. All nine masters now play in the live resource hub's **Video library**, with separate MP4 downloads and existing VTT/SRT captions. The old standalone `instructional-videos/index.html` viewer is not part of the current release. Use each player's controls to play, pause, seek, change volume and enable captions; keep phone playback upright and expand Navigation only when exploring the prototype. The three instructional masters explain the original four-screen build, while the current prototype has six screens and the refinements in the navigation booklet. The legal-community episodes remain synthetic-preview marketing, not a live iManage comparison. No video was re-rendered for this refresh: do not assume its frames or narration depict the current six-screen layout, v12/v13 policy or current readiness state. Follow the updated written guides for current product behavior.
+
+## Current viewing instructions — 24 December 2026
+
+**Current product:** SPA **v12 is the current body**; **v13 is a staged amendment**, never the operative version before human approval. The source document has 42 pages; displayed numbered excerpts end at page 12 (7.1/7.2 p.7; 7.3/7.4 p.8; 9.1 p.10; 10.2 p.11; 11.1 p.12; Exhibit A p.12). The scenario snapshot is **Wednesday 9 December 2026, 09:42:18 ET**, in a 09:00–11:00 ET decision window. Closing is 18 December 2026; access runs 09–18 December, ending at 23:59 ET.
+
+The six screens are **Command, Matter Control, Flight Deck, Client Room, Evidence Library, and AI & Firm Controls**. Command is partner-first, with detailed source health on demand. The contextual rail is compact by default and expands through the persistent trust strip's **Navigation** control. The single synthetic-workspace trust strip includes buyer entry to [the pilot brief](../../pilot.html). Flight Deck handles sign-off, exception routing and audit export—not a duplicate drafting document. Client Room puts signing readiness and outstanding uploads before its collapsed activity history. Evidence Library offers an explicit clause/precedent comparison workflow and does not modify Atlas. AI Controls opens with three boundaries: **firm-owned server-held keys; no tenant data leaves in the synthetic prototype; human sign-off for every legal delivery**.
+
+Meridian remains synthetic and self-contained. This is not live-connector, real-legal-model, credential-storage, migration, SOC 2, pricing or production-release proof. A **Week 1 read-only discovery pilot is proposed**, not completed work.
+
 ## Scope
 
 These three lessons cover **production gaps 2, 3 and 4** from the build notes: **Version and consent**, **Validated source-bound answers**, and **Benchmark uncertainty**. The first production gap, Sources and access, is a prerequisite covered elsewhere. These are instructional walkthroughs of the working local prototype, not a legal-training course or a deployment certification.

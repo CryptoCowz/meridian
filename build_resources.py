@@ -44,7 +44,7 @@ def render_cards(catalog):
 <h3><a href="{item['reader']}">{escaped(item['title'])}</a></h3><p>{escaped(item['description'])}</p>
 <div class="audience"><strong>For:</strong> {escaped(item['audience'])}</div>
 <div class="resource-actions"><a href="{item['reader']}">Read guide →</a><a class="download-link" href="{item['download']}" download>.md ↓</a>{pdf}</div>
-<div class="file-meta">{item['size']} · {escaped(item['date'])}{' · HISTORICAL SNAPSHOT' if item.get('historical') else ''}</div></article>''')
+<div class="file-meta">{item['size']} · Reviewed {escaped(item.get('reviewed', item['date']))}{' · HISTORICAL SNAPSHOT' if item.get('historical') else ''}</div></article>''')
         for item in catalog['media']:
             if item['section'] != section['id'] or item.get('video'):
                 continue
@@ -79,12 +79,12 @@ def reader_page(item, files, docs):
     body = markdown.markdown(raw, extensions=['markdown.extensions.tables', 'markdown.extensions.fenced_code', 'markdown.extensions.toc', 'markdown.extensions.sane_lists'])
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escaped(item['title'])} | Meridian Resources</title><meta name="description" content="{escaped(item['description'])}">
-<link rel="stylesheet" href="../styles.css"></head>
-<body class="reader-page"><header class="mini-header"><a class="wordmark" href="../">M<span>MERIDIAN</span></a><nav aria-label="Reader navigation"><a href="../">Resource hub</a><a href="../../">Open prototype</a></nav></header>
-<main class="reader-layout"><aside class="reader-aside"><a href="../">&larr; All resources</a><div class="eyebrow">{escaped(item['category'])}</div><h1>{escaped(item['title'])}</h1><p>{escaped(item['audience'])}</p><a class="button" href="../files/{escaped(item['source'])}" download>Download original .md</a><div class="small-note">Original {source} · {item['date']}. Links to source scripts and private files are shown as plain text. The downloadable reproduction packages contain the supporting material.</div></aside>
-<article class="article-body">{body}<footer class="article-footer"><p>Meridian is a synthetic prototype, not a deployed legal product. Guides describe local evidence and proposed production requirements; they are not legal advice, a security certification or legal-release permission.</p><a href="../">Return to the resource hub &rarr;</a></footer></article></main>
+<link rel="stylesheet" href="../../styles.css"></head>
+<body class="reader-page"><header class="mini-header"><a class="wordmark" href="../../">M<span>MERIDIAN</span></a><nav aria-label="Reader navigation"><a href="../../">Resource hub</a><a href="../../../">Open prototype</a></nav></header>
+<main class="reader-layout"><aside class="reader-aside"><a href="../../">&larr; All resources</a><div class="eyebrow">{escaped(item['category'])}</div><h1>{escaped(item['title'])}</h1><p>{escaped(item['audience'])}</p><div class="guide-status">{'Historical record · original dated material retained below' if item.get('historical') else 'Current implementation guide'} · reviewed {escaped(item.get('reviewed', item['date']))}</div><a class="button" href="../../files/{escaped(item['source'])}" download>Download Markdown .md</a><div class="small-note">Source file {source} · reviewed {item.get('reviewed', item['date'])}. The current release is v12 with v13 staged; the six-screen product is synthetic. Links to source scripts and private files are shown as plain text. Supporting reproduction packages are listed in the hub.</div></aside>
+<article class="article-body">{body}<footer class="article-footer"><p>Meridian is a synthetic prototype, not a deployed legal product. Guides describe local evidence and proposed production requirements; they are not legal advice, a security certification or legal-release permission.</p><a href="../../">Return to the resource hub &rarr;</a></footer></article></main>
 <footer class="site-footer"><span>MERIDIAN / RESOURCE ARCHIVE</span><span>Built for legal operations, product evaluation and governed pilot planning.</span></footer>
-<script src="../app.js" defer></script></body></html>'''
+<script src="../../app.js" defer></script></body></html>'''
 
 
 def main():

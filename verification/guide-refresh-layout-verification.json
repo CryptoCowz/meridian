@@ -1,0 +1,23 @@
+{
+  "passed": 2,
+  "failed": 0,
+  "javascript_errors": [],
+  "failed_requests": [],
+  "checks": [
+    {
+      "viewport": 1440,
+      "page": "files/read/navigation-booklet.html",
+      "stylesheet_applied": true,
+      "overflow": false,
+      "review_status": "Current implementation guide \u00b7 reviewed 24 December 2026"
+    },
+    {
+      "viewport": 390,
+      "page": "files/read/start-here.html",
+      "stylesheet_applied": true,
+      "overflow": false,
+      "review_status": "Current implementation guide \u00b7 reviewed 24 December 2026"
+    }
+  ],
+  "final_wordmark_polished": true
+}

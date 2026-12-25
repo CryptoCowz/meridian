@@ -1,5 +1,17 @@
 # Four-Screen Flow: Build Notes
 
+<!-- guide-refresh-2026-12-24 -->
+
+> **Historical snapshot — refreshed 24 December 2026.** The original dated record below is retained for provenance. Follow the current-release section and current guides for operation; legacy counts, root paths and four-screen descriptions must not be treated as current. The original four-screen controls and acceptance evidence below are retained as a dated engineering snapshot. The current product has **six screens** and **59 native navigation controls across 15 destinations**, with a compact contextual rail expanded by Navigation. Flight Deck is no longer a duplicate drafting workspace; Client Room collapses detailed history below signing/upload readiness; Evidence Library provides precedent comparison without modifying Atlas; and AI Controls leads with the three-row boundary matrix. The current current/staged distinction is **v12 current / v13 staged**. Current public resource/video playback is verified through the live hub, not the absent standalone `instructional-videos/index.html` viewer. Original local harness and browser counts below describe that earlier build, not a newly rerun test or production certification. Do not infer current four-screen narration, ROI, connectors, live writes or migration proof from this snapshot.
+
+## Current successor to these historical build notes — 24 December 2026
+
+**Current product:** SPA **v12 is the current body**; **v13 is a staged amendment**, never the operative version before human approval. The source document has 42 pages; displayed numbered excerpts end at page 12 (7.1/7.2 p.7; 7.3/7.4 p.8; 9.1 p.10; 10.2 p.11; 11.1 p.12; Exhibit A p.12). The scenario snapshot is **Wednesday 9 December 2026, 09:42:18 ET**, in a 09:00–11:00 ET decision window. Closing is 18 December 2026; access runs 09–18 December, ending at 23:59 ET.
+
+The six screens are **Command, Matter Control, Flight Deck, Client Room, Evidence Library, and AI & Firm Controls**. Command is partner-first, with detailed source health on demand. The contextual rail is compact by default and expands through the persistent trust strip's **Navigation** control. The single synthetic-workspace trust strip includes buyer entry to [the pilot brief](../../pilot.html). Flight Deck handles sign-off, exception routing and audit export—not a duplicate drafting document. Client Room puts signing readiness and outstanding uploads before its collapsed activity history. Evidence Library offers an explicit clause/precedent comparison workflow and does not modify Atlas. AI Controls opens with three boundaries: **firm-owned server-held keys; no tenant data leaves in the synthetic prototype; human sign-off for every legal delivery**.
+
+Meridian remains synthetic and self-contained. This is not live-connector, real-legal-model, credential-storage, migration, SOC 2, pricing or production-release proof. A **Week 1 read-only discovery pilot is proposed**, not completed work.
+
 **Date:** 15 December 2026  
 **Prototype:** Meridian, Project Atlas  
 **Scope:** Command → Matter Control → Flight Deck → Client Room

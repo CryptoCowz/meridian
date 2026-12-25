@@ -1,5 +1,17 @@
 # Verified public cases for synthetic matters and AI failure audit
 
+<!-- guide-refresh-2026-12-24 -->
+
+> **Current implementation guide — reviewed 24 December 2026.** Original research/source dates remain labeled; this refresh updates the prototype response, not the external evidence base. The refreshed prototype retains the public-case-derived synthetic fixtures and their source provenance. Use the material as examples for a governed matter workspace, not as an actual case's legal advice, live source bytes, client entitlement or current court status. Current v12/v13 and December 9 snapshot dates are synthetic fixture dates; public-document citations retain their original collection dates. Evidence Library's clause/precedent comparison is an illustrative local workflow and never modifies Atlas. No live legal-model call, legal-release authorization, authentic tenant indexing or certified legal accuracy is implied. Review original sources before repurposing any example; this guide refresh does not silently update the public corpus or invent new case facts.
+
+## Current use of the public corpus — 24 December 2026
+
+**Current product:** SPA **v12 is the current body**; **v13 is a staged amendment**, never the operative version before human approval. The source document has 42 pages; displayed numbered excerpts end at page 12 (7.1/7.2 p.7; 7.3/7.4 p.8; 9.1 p.10; 10.2 p.11; 11.1 p.12; Exhibit A p.12). The scenario snapshot is **Wednesday 9 December 2026, 09:42:18 ET**, in a 09:00–11:00 ET decision window. Closing is 18 December 2026; access runs 09–18 December, ending at 23:59 ET.
+
+The six screens are **Command, Matter Control, Flight Deck, Client Room, Evidence Library, and AI & Firm Controls**. Command is partner-first, with detailed source health on demand. The contextual rail is compact by default and expands through the persistent trust strip's **Navigation** control. The single synthetic-workspace trust strip includes buyer entry to [the pilot brief](../../pilot.html). Flight Deck handles sign-off, exception routing and audit export—not a duplicate drafting document. Client Room puts signing readiness and outstanding uploads before its collapsed activity history. Evidence Library offers an explicit clause/precedent comparison workflow and does not modify Atlas. AI Controls opens with three boundaries: **firm-owned server-held keys; no tenant data leaves in the synthetic prototype; human sign-off for every legal delivery**.
+
+Meridian remains synthetic and self-contained. This is not live-connector, real-legal-model, credential-storage, migration, SOC 2, pricing or production-release proof. A **Week 1 read-only discovery pilot is proposed**, not completed work.
+
 Research date: 2026-12-24. Scope: public opinions, judgments, and court-hosted or reliable case-law copies. The named candidates contain two apparent mismatches. The public NuVasive authority located is an Eleventh Circuit arbitration-vacatur case, not a merger-financing case. The public Lola authority located is a Second Circuit document-review/overtime case decided in 2015, not a 2021 SDNY public-access case. Those mismatches are recorded rather than silently corrected.
 
 ## Verified candidate table

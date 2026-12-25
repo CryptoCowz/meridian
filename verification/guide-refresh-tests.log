@@ -1,0 +1,26 @@
+PASS all 31 catalog guide identities are unique 
+PASS every guide is reviewed on the current date 
+PASS every source contains one refresh notice and current section 
+PASS three original legacy snapshots remain historical ['four-screen-build-notes.md', 'instructional-server-setup.md', 'webserver-manual.md']
+PASS all current product notices state v12 current and v13 staged 
+PASS all refreshed sections name the six-screen flow 
+PASS all refreshed sections preserve the synthetic and human-approval boundary 
+PASS no future 09:44 timestamps appear in refreshed sections 
+PASS every refreshed paragraph is separated from the source body 
+PASS navigation instructions now describe 59 controls and 15 destinations 
+PASS navigation instructions identify the compact expandable rail 
+PASS every catalog description is refreshed 
+PASS catalog has exactly five current sections and three source packages 
+PASS nine video masters are retained without adding replacement videos 
+PASS marketing storyboard explicitly archives the four-screen rendering 
+PASS marketing production brief uses the six-screen product order 
+PASS guide readers are generated for every guide 
+PASS every reader labels its current or historical review status 
+PASS every downloadable Markdown byte identity matches its refreshed source 
+PASS every reader relative link resolves beside its bundled assets 217
+PASS readers load the bundled styled layout and reader behavior 
+PASS reader Markdown downloads target the matching refreshed files 
+PASS manifest includes exact source and PDF hashes 
+PASS refreshed blueprint PDF contains the full document and new notice 24 pages
+PASS hub first visit explains guide reviews and historical records 
+GUIDE REFRESH: 25/25

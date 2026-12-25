@@ -1,0 +1,14 @@
+{
+  "file": "meridian-guides-20261224.zip",
+  "bytes": 852784,
+  "sha256": "48af85c5345bd9ea357f4e7d004c686da51cebd86c684117be4ae1342c08512f",
+  "guides": 31,
+  "videos_included": false,
+  "videos_unchanged": true,
+  "historical_snapshots": [
+    "webserver-manual.md",
+    "four-screen-build-notes.md",
+    "instructional-server-setup.md"
+  ],
+  "package_boundary": "Guide-only readers/sources/PDF; complete prototype and unchanged videos remain in the full site/archive."
+}

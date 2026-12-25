@@ -1,5 +1,17 @@
 # iManage UX Gaps and Competitor Benchmark
 
+<!-- guide-refresh-2026-12-24 -->
+
+> **Current implementation guide — reviewed 24 December 2026.** Original research/source dates remain labeled; this refresh updates the prototype response, not the external evidence base. The refreshed six-screen prototype closes presentation gaps where possible: compact contextual navigation; partner-first Command; one trust strip; coherent v12/v13 states; collapsed Client Room history with readiness above it; explicit Evidence Library comparison; and AI Controls' three-boundary matrix. Each is a local interface response, not a production guarantee. The benchmark's vendor observations retain their original source dates. Legacy DMS path/name mapping, tenant migration, authenticated walls, real external sharing, evaluation latency and cost-effectiveness remain proposed production work. The approved $480K budget and $512K/$518K forecasts are synthetic fixtures, not measured market costs or pricing. A buyer should evaluate the [proposed Week 1 read-only discovery pilot](../../pilot.html) before procurement claims; no measured savings or iManage superiority is established.
+
+## Current gap responses — 24 December 2026
+
+**Current product:** SPA **v12 is the current body**; **v13 is a staged amendment**, never the operative version before human approval. The source document has 42 pages; displayed numbered excerpts end at page 12 (7.1/7.2 p.7; 7.3/7.4 p.8; 9.1 p.10; 10.2 p.11; 11.1 p.12; Exhibit A p.12). The scenario snapshot is **Wednesday 9 December 2026, 09:42:18 ET**, in a 09:00–11:00 ET decision window. Closing is 18 December 2026; access runs 09–18 December, ending at 23:59 ET.
+
+The six screens are **Command, Matter Control, Flight Deck, Client Room, Evidence Library, and AI & Firm Controls**. Command is partner-first, with detailed source health on demand. The contextual rail is compact by default and expands through the persistent trust strip's **Navigation** control. The single synthetic-workspace trust strip includes buyer entry to [the pilot brief](../../pilot.html). Flight Deck handles sign-off, exception routing and audit export—not a duplicate drafting document. Client Room puts signing readiness and outstanding uploads before its collapsed activity history. Evidence Library offers an explicit clause/precedent comparison workflow and does not modify Atlas. AI Controls opens with three boundaries: **firm-owned server-held keys; no tenant data leaves in the synthetic prototype; human sign-off for every legal delivery**.
+
+Meridian remains synthetic and self-contained. This is not live-connector, real-legal-model, credential-storage, migration, SOC 2, pricing or production-release proof. A **Week 1 read-only discovery pilot is proposed**, not completed work.
+
 **Extraction from** [The Matter Layer](./imanage-ux-competitive-opportunities.md), research date 9 December 2026.
 
 The 63-item weakness register in the first report remains the baseline. The twelve gaps below are new at the user-experience level, or they sharpen an earlier finding into a missing surface. The core distinction is synthesis and surface, not absence: iManage has notifications, security controls, tasks, external sharing and retention, but it does not combine them into a matter operating picture.
