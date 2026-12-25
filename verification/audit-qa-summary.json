@@ -1,0 +1,15 @@
+{
+  "reviewed_checkpoint": "39188cb5b93d6dfb543366ffeafd1286aeec2ad2",
+  "environment": "Local Chromium against current source preview and exported static dist; no Network Solutions upload or Manus publication performed in this verification run.",
+  "checks": {
+    "navigation": {"passed": 390, "total": 390},
+    "public_evidence_and_ai": {"passed": 58, "total": 58},
+    "resource_hub": {"passed": 165, "total": 165, "base_url": "http://127.0.0.1:3002", "media_metadata_cancellations_excluded": 18},
+    "matter_cards": {"passed": 261, "total": 261, "widths": [320, 390, 600, 768, 1440]},
+    "audit_regressions": {"passed": 39, "total": 39},
+    "responsive_layout": {"passed": 89, "total": 93, "note": "The final four checks target a historical standalone instructional-videos/index.html viewer that is not present in the current project. The current resource hub's nine video masters, captions and live lesson playback are covered by its 165 passing checks. This historical viewer gap is not represented as a passing video check."}
+  },
+  "visual_evidence": ["audit-desktop.png", "audit-phone.png", "audit-flightdeck.png", "audit-client.png", "audit-evidence.png", "audit-controls.png", "audit-phone-pilot.png"],
+  "scope": "Synthetic/self-contained prototype; public attributed court opinions and local fixtures only. No live legal-system connectors, tenant writes, credential storage, real legal-model calls, SOC 2 certification, migration proof or published price added.",
+  "deployment": "Public release files are staged in dist and meridian-prototype.zip. The archive is a prototype browser-source package, not a complete guide/video release. Live Manus and Network Solutions releases remain unchanged pending explicit publication/deployment authorization."
+}
