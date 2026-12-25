@@ -2,6 +2,21 @@
 
 An interactive launch-style matter-operations prototype with **Command → Matter Control → Flight Deck → Client Room → Evidence Library → AI Controls**. The agreement itself is the workspace, not a document image behind a dashboard.
 
+Live prototype: https://semajhtims.com/meridian/  
+Resource library: https://semajhtims.com/meridian/resources/  
+Buyer and pilot brief: https://semajhtims.com/meridian/pilot.html
+
+The GitHub source repository is private: https://github.com/CryptoCowz/meridian
+
+```bash
+git clone https://github.com/CryptoCowz/meridian.git
+cd meridian
+python3 build_resources.py
+python3 build_static.py
+```
+
+Repository access follows the connected GitHub account's permissions. Grant collaborators access explicitly; visiting the public website does not grant access to this private repository.
+
 Open Preview or run the local server. No database, model API, API key or live legal-service connection is required. The preview server uses Python's standard library; it serves static files and health/manifest endpoints only.
 
 ```bash
@@ -64,7 +79,9 @@ Chromium acceptance covers six screens, 59 rail controls, 15 destinations and re
 
 ## Public resource hub
 
-Visit `/guides/` for 31 guides with on-page readers, nine videos, six visual assets and three source/download packages. The hub provides native search and purpose filters, role-specific starting paths, captions and clearly explained demo/production boundaries. Its source is curated in `resource-hub/`; `build_resources.py` renders the readers and export catalog. The latest local checks and hashes are in `resource-hub-manifest.json` and `verification/resource-hub-verification.json`.
+Visit `https://semajhtims.com/meridian/resources/` for 31 guides with on-page readers, nine instructional video masters, six visual assets and three source/download packages. The hub provides native search and purpose filters, role-specific starting paths, captions and clearly explained demo/production boundaries. Three historical manuals and their dated records live in independent collapsed archives. `/guides/` remains a browser-compatible link for older readers; it is not an HTTP 301 server redirect on Network Solutions.
+
+The hub source is curated in `resource-hub/`; `build_resources.py` renders the readers and export catalog. The latest local checks and hashes are in `resource-hub-manifest.json` and `verification/resource-hub-verification.json`.
 
 ## Project files
 
@@ -74,15 +91,17 @@ Visit `/guides/` for 31 guides with on-page readers, nine videos, six visual ass
 
 ## Deployable web archive
 
-Build a clean browser-only ZIP from the saved HEAD checkpoint, without changing or publishing the hosted site:
+Build a browser-only ZIP from the saved HEAD checkpoint without changing the hosted site:
 
 ```bash
-python3 package_web_deployment.py --output-dir /home/ubuntu/meridian-delivery
+python3 build_static.py
 ```
 
-The delivery directory receives `meridian-web-deployment.zip`, a SHA-256 checksum, a deployment guide and a package manifest. The ZIP contains 148 browser files including /guides/, its documentation, videos and download packages at the website root, including `index.html`, `navigation.js`, the manifest, bundled fonts and the social image. Git history, test scripts, evidence logs and local state are not in the web archive. The script verifies clean-checkpoint export identity, ZIP CRC and extracted bytes.
+The static export contains 152 browser files, including the six-screen demo, `/resources/`, readers, videos, captions and download packages. Git history, test scripts, evidence logs and local state are not in the web archive. The export script validates ZIP CRC and extracted bytes.
 
-Use a static host with missing routes returning 404 and no SPA fallback. The saved Manus build exports `dist/` with `python3 build_static.py`; its routes are `/*` → `static`. Publishing remains disabled and requires an owner action or a new explicit request. The archive targets the confirmed Manus canonical origin; a different domain requires matching canonical/Open Graph URL updates. Deployed responses still require verification on the actual host.
+Use a static host with missing routes returning 404 and no SPA fallback. The Manus build exports `dist/` with `python3 build_static.py`; its routes are `/*` → `static`. The public semajhtims.com archive uses `.htaccess` rules for 404 responses, media MIME types and browser-compatible guide aliases. A different domain requires matching canonical and Open Graph URL updates. Reverify deployed responses after every upload.
+
+The December 25 Network Solutions check downloaded all exported files with cache-busting HTTPS GET and compared SHA-256 hashes. All 150 runtime files matched byte-for-byte; overall result was 150/152. Two ancillary exceptions are documented: the unreferenced legacy root `styles.css` differs from the current export, and maintainer-only `build_benchmark.py` is blocked by the host. See `verification/network-solutions-public-release-verification.json` and `verification/front-door-refresh-plan.md`. These exceptions do not affect the current interactive demo or resource library.
 
 ## Publishing copy
 
