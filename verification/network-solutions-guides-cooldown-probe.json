@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-25T06:37:05.056575+00:00",
+  "method": "Spaced read-only HTTP availability probe after rate-limit cooldown.",
+  "checks": [
+    {
+      "path": "files/read/navigation-booklet.html",
+      "status": 200,
+      "bytes": 18749,
+      "matches_release": false,
+      "mime": "text/html"
+    },
+    {
+      "path": "styles.css",
+      "status": 200,
+      "bytes": 11031,
+      "matches_release": false,
+      "mime": "text/css"
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 56991,
+      "matches_release": false,
+      "mime": "text/html"
+    }
+  ],
+  "passed": 0,
+  "total": 3,
+  "note": "Not a substitute for browser/playback acceptance; previous burst exceeded Network Solutions HTTP request limits."
+}
