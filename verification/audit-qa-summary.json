@@ -1,5 +1,5 @@
 {
-  "reviewed_checkpoint": "39188cb5b93d6dfb543366ffeafd1286aeec2ad2",
+  "reviewed_checkpoint": "ade3ca87fb4262a8fc6b4ff37bd177f671773980",
   "environment": "Local Chromium against current source preview and exported static dist; no Network Solutions upload or Manus publication performed in this verification run.",
   "checks": {
     "navigation": {"passed": 390, "total": 390},
