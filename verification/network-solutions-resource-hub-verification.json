@@ -1,0 +1,975 @@
+{
+  "checked_at": "2026-12-25T01:31:23.741315+00:00",
+  "base_url": "https://semajhtims.com/meridian/",
+  "tested_commit": "502f3d9e18178091102cd6def0a22777f666372e",
+  "total_checks": 172,
+  "passed": 172,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "six-screen root available",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "name": "resource hub live on its own /guides/ path",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "name": "live asset available: app.js",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'application/javascript', 'bytes': None, 'expected_bytes': 2716}"
+    },
+    {
+      "name": "live asset available: downloads/meridian-legal-community-video-series.zip",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'application/zip', 'bytes': '32122020', 'expected_bytes': 32122020}"
+    },
+    {
+      "name": "live asset available: downloads/meridian-private-test-harness.zip",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'application/zip', 'bytes': '2048345', 'expected_bytes': 2048345}"
+    },
+    {
+      "name": "live asset available: downloads/meridian-web-deployment.zip",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'application/zip', 'bytes': '1567780', 'expected_bytes': 1567780}"
+    },
+    {
+      "name": "live asset available: files/01-core-ux.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '4343', 'expected_bytes': 11445}"
+    },
+    {
+      "name": "live asset available: files/02-performance-search.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '4404', 'expected_bytes': 12139}"
+    },
+    {
+      "name": "live asset available: files/03-security-ai.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '4147', 'expected_bytes': 10778}"
+    },
+    {
+      "name": "live asset available: files/04-integration-versions.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '3686', 'expected_bytes': 10159}"
+    },
+    {
+      "name": "live asset available: files/05-mobile-admin-migration.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '3987', 'expected_bytes': 10680}"
+    },
+    {
+      "name": "live asset available: files/06-public-cases.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '20710', 'expected_bytes': 20710}"
+    },
+    {
+      "name": "live asset available: files/ai-governance.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '2675', 'expected_bytes': 2675}"
+    },
+    {
+      "name": "live asset available: files/blueprint.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '73723', 'expected_bytes': 73723}"
+    },
+    {
+      "name": "live asset available: files/citation-access-specification.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '29434', 'expected_bytes': 29434}"
+    },
+    {
+      "name": "live asset available: files/competitive-ux.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '54694', 'expected_bytes': 54694}"
+    },
+    {
+      "name": "live asset available: files/deployment.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '6227', 'expected_bytes': 6227}"
+    },
+    {
+      "name": "live asset available: files/four-screen-build-notes.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '11850', 'expected_bytes': 11850}"
+    },
+    {
+      "name": "live asset available: files/imanage-research.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '129517', 'expected_bytes': 129517}"
+    },
+    {
+      "name": "live asset available: files/instructional-server-setup.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '6838', 'expected_bytes': 6838}"
+    },
+    {
+      "name": "live asset available: files/instructional-storyboard.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '4770', 'expected_bytes': 4770}"
+    },
+    {
+      "name": "live asset available: files/marketing-playbook.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '3882', 'expected_bytes': 3882}"
+    },
+    {
+      "name": "live asset available: files/marketing-production-brief.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '3694', 'expected_bytes': 3694}"
+    },
+    {
+      "name": "live asset available: files/marketing-script.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '3941', 'expected_bytes': 3941}"
+    },
+    {
+      "name": "live asset available: files/marketing-storyboard.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '6325', 'expected_bytes': 6325}"
+    },
+    {
+      "name": "live asset available: files/marketing-video-series.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '5485', 'expected_bytes': 5485}"
+    },
+    {
+      "name": "live asset available: files/matter-cards.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '3413', 'expected_bytes': 3413}"
+    },
+    {
+      "name": "live asset available: files/navigation-booklet.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '14180', 'expected_bytes': 14180}"
+    },
+    {
+      "name": "live asset available: files/private-harness-architecture.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '6005', 'expected_bytes': 6005}"
+    },
+    {
+      "name": "live asset available: files/private-harness-run.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '4679', 'expected_bytes': 4679}"
+    },
+    {
+      "name": "live asset available: files/product-overview.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '4035', 'expected_bytes': 4035}"
+    },
+    {
+      "name": "live asset available: files/read/01-core-ux.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 17071}"
+    },
+    {
+      "name": "live asset available: files/read/02-performance-search.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 16047}"
+    },
+    {
+      "name": "live asset available: files/read/03-security-ai.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 14943}"
+    },
+    {
+      "name": "live asset available: files/read/04-integration-versions.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 15119}"
+    },
+    {
+      "name": "live asset available: files/read/05-mobile-admin-migration.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 15268}"
+    },
+    {
+      "name": "live asset available: files/read/06-public-cases.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 28559}"
+    },
+    {
+      "name": "live asset available: files/read/ai-governance.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 4672}"
+    },
+    {
+      "name": "live asset available: files/read/blueprint.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 85190}"
+    },
+    {
+      "name": "live asset available: files/read/citation-access-specification.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 37432}"
+    },
+    {
+      "name": "live asset available: files/read/competitive-ux.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 65712}"
+    },
+    {
+      "name": "live asset available: files/read/deployment.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': '3583', 'expected_bytes': 9057}"
+    },
+    {
+      "name": "live asset available: files/read/four-screen-build-notes.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 14810}"
+    },
+    {
+      "name": "live asset available: files/read/imanage-research.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 147006}"
+    },
+    {
+      "name": "live asset available: files/read/instructional-server-setup.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 9801}"
+    },
+    {
+      "name": "live asset available: files/read/instructional-storyboard.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 7808}"
+    },
+    {
+      "name": "live asset available: files/read/marketing-playbook.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 6283}"
+    },
+    {
+      "name": "live asset available: files/read/marketing-production-brief.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 5759}"
+    },
+    {
+      "name": "live asset available: files/read/marketing-script.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 6096}"
+    },
+    {
+      "name": "live asset available: files/read/marketing-storyboard.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 9230}"
+    },
+    {
+      "name": "live asset available: files/read/marketing-video-series.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 8307}"
+    },
+    {
+      "name": "live asset available: files/read/matter-cards.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 5900}"
+    },
+    {
+      "name": "live asset available: files/read/navigation-booklet.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 18749}"
+    },
+    {
+      "name": "live asset available: files/read/private-harness-architecture.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 9540}"
+    },
+    {
+      "name": "live asset available: files/read/private-harness-run.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 7294}"
+    },
+    {
+      "name": "live asset available: files/read/product-overview.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 6236}"
+    },
+    {
+      "name": "live asset available: files/read/responsive.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 4562}"
+    },
+    {
+      "name": "live asset available: files/read/start-here.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': '2255', 'expected_bytes': 5617}"
+    },
+    {
+      "name": "live asset available: files/read/ux-audit.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 11164}"
+    },
+    {
+      "name": "live asset available: files/read/ux-gaps.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 15365}"
+    },
+    {
+      "name": "live asset available: files/read/viewing-guide.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 7485}"
+    },
+    {
+      "name": "live asset available: files/read/webserver-manual.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 9859}"
+    },
+    {
+      "name": "live asset available: files/responsive.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '2480', 'expected_bytes': 2480}"
+    },
+    {
+      "name": "live asset available: files/start-here.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '3166', 'expected_bytes': 3166}"
+    },
+    {
+      "name": "live asset available: files/ux-audit.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '8418', 'expected_bytes': 8418}"
+    },
+    {
+      "name": "live asset available: files/ux-gaps.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '12366', 'expected_bytes': 12366}"
+    },
+    {
+      "name": "live asset available: files/viewing-guide.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '4883', 'expected_bytes': 4883}"
+    },
+    {
+      "name": "live asset available: files/webserver-manual.md",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '6838', 'expected_bytes': 6838}"
+    },
+    {
+      "name": "live asset available: index.html",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/html', 'bytes': '8963', 'expected_bytes': 56991}"
+    },
+    {
+      "name": "live asset available: media/blueprint/imanage-product-blueprint.pdf",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'application/pdf', 'bytes': '2875398', 'expected_bytes': 2875398}"
+    },
+    {
+      "name": "live asset available: media/instructional/02-version-and-consent.mp4",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'video/mp4', 'bytes': '2828973', 'expected_bytes': 2828973}"
+    },
+    {
+      "name": "live asset available: media/instructional/03-validated-answers.mp4",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'video/mp4', 'bytes': '3209764', 'expected_bytes': 3209764}"
+    },
+    {
+      "name": "live asset available: media/instructional/04-benchmark-uncertainty.mp4",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'video/mp4', 'bytes': '3205498', 'expected_bytes': 3205498}"
+    },
+    {
+      "name": "live asset available: media/instructional/captions/02-version-and-consent.srt",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'application/x-subrip; charset=utf-8', 'bytes': '1938', 'expected_bytes': 1938}"
+    },
+    {
+      "name": "live asset available: media/instructional/captions/02-version-and-consent.vtt",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/vtt; charset=utf-8', 'bytes': '1946', 'expected_bytes': 1946}"
+    },
+    {
+      "name": "live asset available: media/instructional/captions/03-validated-answers.srt",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'application/x-subrip; charset=utf-8', 'bytes': '2022', 'expected_bytes': 2022}"
+    },
+    {
+      "name": "live asset available: media/instructional/captions/03-validated-answers.vtt",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/vtt; charset=utf-8', 'bytes': '2030', 'expected_bytes': 2030}"
+    },
+    {
+      "name": "live asset available: media/instructional/captions/04-benchmark-uncertainty.srt",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'application/x-subrip; charset=utf-8', 'bytes': '2098', 'expected_bytes': 2098}"
+    },
+    {
+      "name": "live asset available: media/instructional/captions/04-benchmark-uncertainty.vtt",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/vtt; charset=utf-8', 'bytes': '2106', 'expected_bytes': 2106}"
+    },
+    {
+      "name": "live asset available: media/marketing/Meridian-Episode-01-Full.mp4",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'video/mp4', 'bytes': '5107569', 'expected_bytes': 5107569}"
+    },
+    {
+      "name": "live asset available: media/marketing/Meridian-Episode-01-Social-45s.mp4",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'video/mp4', 'bytes': '3371149', 'expected_bytes': 3371149}"
+    },
+    {
+      "name": "live asset available: media/marketing/Meridian-Episode-02-Full.mp4",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'video/mp4', 'bytes': '6474063', 'expected_bytes': 6474063}"
+    },
+    {
+      "name": "live asset available: media/marketing/Meridian-Episode-02-Social-45s.mp4",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'video/mp4', 'bytes': '3241094', 'expected_bytes': 3241094}"
+    },
+    {
+      "name": "live asset available: media/marketing/Meridian-Episode-03-Full.mp4",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'video/mp4', 'bytes': '5822891', 'expected_bytes': 5822891}"
+    },
+    {
+      "name": "live asset available: media/marketing/Meridian-Episode-03-Social-45s.mp4",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'video/mp4', 'bytes': '2958260', 'expected_bytes': 2958260}"
+    },
+    {
+      "name": "live asset available: media/marketing/captions/episode-01-social.srt",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'application/x-subrip; charset=utf-8', 'bytes': '803', 'expected_bytes': 803}"
+    },
+    {
+      "name": "live asset available: media/marketing/captions/episode-01-social.vtt",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/vtt; charset=utf-8', 'bytes': '880', 'expected_bytes': 880}"
+    },
+    {
+      "name": "live asset available: media/marketing/captions/episode-01.srt",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'application/x-subrip; charset=utf-8', 'bytes': '1059', 'expected_bytes': 1059}"
+    },
+    {
+      "name": "live asset available: media/marketing/captions/episode-01.vtt",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/vtt; charset=utf-8', 'bytes': '1155', 'expected_bytes': 1155}"
+    },
+    {
+      "name": "live asset available: media/marketing/captions/episode-02-social.srt",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'application/x-subrip; charset=utf-8', 'bytes': '647', 'expected_bytes': 647}"
+    },
+    {
+      "name": "live asset available: media/marketing/captions/episode-02-social.vtt",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/vtt; charset=utf-8', 'bytes': '724', 'expected_bytes': 724}"
+    },
+    {
+      "name": "live asset available: media/marketing/captions/episode-02.srt",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'application/x-subrip; charset=utf-8', 'bytes': '1395', 'expected_bytes': 1395}"
+    },
+    {
+      "name": "live asset available: media/marketing/captions/episode-02.vtt",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/vtt; charset=utf-8', 'bytes': '1479', 'expected_bytes': 1479}"
+    },
+    {
+      "name": "live asset available: media/marketing/captions/episode-03-social.srt",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'application/x-subrip; charset=utf-8', 'bytes': '659', 'expected_bytes': 659}"
+    },
+    {
+      "name": "live asset available: media/marketing/captions/episode-03-social.vtt",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/vtt; charset=utf-8', 'bytes': '736', 'expected_bytes': 736}"
+    },
+    {
+      "name": "live asset available: media/marketing/captions/episode-03.srt",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'application/x-subrip; charset=utf-8', 'bytes': '1252', 'expected_bytes': 1252}"
+    },
+    {
+      "name": "live asset available: media/marketing/captions/episode-03.vtt",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/vtt; charset=utf-8', 'bytes': '1345', 'expected_bytes': 1345}"
+    },
+    {
+      "name": "live asset available: media/screenshots/ai-controls-desktop.png",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'image/png', 'bytes': '359723', 'expected_bytes': 359723}"
+    },
+    {
+      "name": "live asset available: media/screenshots/evidence-desktop.png",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'image/png', 'bytes': '382596', 'expected_bytes': 382596}"
+    },
+    {
+      "name": "live asset available: media/storyboard/episode-01-opening.png",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'image/png', 'bytes': '348539', 'expected_bytes': 348539}"
+    },
+    {
+      "name": "live asset available: media/storyboard/episode-02-opening.png",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'image/png', 'bytes': '366881', 'expected_bytes': 366881}"
+    },
+    {
+      "name": "live asset available: media/storyboard/episode-03-opening.png",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'image/png', 'bytes': '367386', 'expected_bytes': 367386}"
+    },
+    {
+      "name": "live asset available: media/storyboard/instructional-contact-sheet.png",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'image/png', 'bytes': '500275', 'expected_bytes': 500275}"
+    },
+    {
+      "name": "live asset available: styles.css",
+      "passed": true,
+      "detail": "{'status': 200, 'mime': 'text/css', 'bytes': '3005', 'expected_bytes': 11031}"
+    },
+    {
+      "name": "live source/style/script bytes match release: app.js",
+      "passed": true,
+      "detail": "e53548244a173704390e4721cacc0576d860d2b66c190d85cec73b5f26ebb6ce"
+    },
+    {
+      "name": "live source/style/script bytes match release: files/01-core-ux.md",
+      "passed": true,
+      "detail": "56670cfd20c45a598539b748a6081f77bfe67dc074261b842e7ba4c7ce84f88d"
+    },
+    {
+      "name": "live source/style/script bytes match release: files/02-performance-search.md",
+      "passed": true,
+      "detail": "ee0c2ed13117c1446550925db456888502148b029e4a777fe2b395351a5069f9"
+    },
+    {
+      "name": "live source/style/script bytes match release: files/03-security-ai.md",
+      "passed": true,
+      "detail": "6fc777c1043883295be6d805b79be7a75ad456d7a1d18faf0e35e4ecf0779218"
+    },
+    {
+      "name": "live source/style/script bytes match release: files/04-integration-versions.md",
+      "passed": true,
+      "detail": "d98d5f07de54328e5be054e41a4d8793b5362fa959ba6e19383312febea93093"
+    },
+    {
+      "name": "live source/style/script bytes match release: files/05-mobile-admin-migration.md",
+      "passed": true,
+      "detail": "faee2f96d7b0683250388ad4080c49c8f105f1e075bf56c44bdd7cd76b7e3f42"
+    },
+    {
+      "name": "live MIME and media delivery: guides/media/instructional/captions/02-version-and-consent.vtt",
+      "passed": true,
+      "detail": "206 text/vtt; charset=utf-8 bytes 0-1023/1946"
+    },
+    {
+      "name": "live MIME and media delivery: guides/media/marketing/captions/episode-01.srt",
+      "passed": true,
+      "detail": "206 application/x-subrip; charset=utf-8 bytes 0-1023/1059"
+    },
+    {
+      "name": "live MIME and media delivery: guides/downloads/meridian-web-deployment.zip",
+      "passed": true,
+      "detail": "206 application/zip bytes 0-1023/1567780"
+    },
+    {
+      "name": "live MIME and media delivery: guides/media/instructional/02-version-and-consent.mp4",
+      "passed": true,
+      "detail": "206 video/mp4 bytes 0-1023/2828973"
+    },
+    {
+      "name": "video has valid HTTP range or bounded full-file fallback",
+      "passed": true,
+      "detail": "{'status': 206, 'range': 'bytes 0-1023/2828973', 'fallback': False}"
+    },
+    {
+      "name": "missing path returns 404: guides/missing-guide",
+      "passed": true,
+      "detail": "404"
+    },
+    {
+      "name": "missing path returns 404: guides/files/read/missing.html",
+      "passed": true,
+      "detail": "404"
+    },
+    {
+      "name": "missing path returns 404: guides/media/missing.mp4",
+      "passed": true,
+      "detail": "404"
+    },
+    {
+      "name": "missing path returns 404: missing-page",
+      "passed": true,
+      "detail": "404"
+    },
+    {
+      "name": "live hub renders on desktop",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live hub has 40 explained resources on desktop",
+      "passed": true,
+      "detail": "40"
+    },
+    {
+      "name": "live hub has nine video players on desktop",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live hub has no horizontal overflow on desktop",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live first lesson actually plays",
+      "passed": true,
+      "detail": "{'time': 2.087519, 'duration': 86.233333, 'paused': False, 'ready': 4, 'width': 1920}"
+    },
+    {
+      "name": "live lesson duration is complete",
+      "passed": true,
+      "detail": "86.233333"
+    },
+    {
+      "name": "live guide reader renders",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live prototype boots with six-screen controls",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live hub renders on phone",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live hub has 40 explained resources on phone",
+      "passed": true,
+      "detail": "40"
+    },
+    {
+      "name": "live hub has nine video players on phone",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live hub has no horizontal overflow on phone",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live audit release bytes match: audit.js",
+      "passed": true,
+      "detail": "{'status': 200, 'bytes': 20786, 'expected_bytes': 20786}"
+    },
+    {
+      "name": "live audit release bytes match: demo.js",
+      "passed": true,
+      "detail": "{'status': 200, 'bytes': 19738, 'expected_bytes': 19738}"
+    },
+    {
+      "name": "live audit release bytes match: document.js",
+      "passed": true,
+      "detail": "{'status': 200, 'bytes': 49592, 'expected_bytes': 49592}"
+    },
+    {
+      "name": "live audit release bytes match: guides/index.html",
+      "passed": true,
+      "detail": "{'status': 200, 'bytes': 56991, 'expected_bytes': 56991}"
+    },
+    {
+      "name": "live audit release bytes match: guides/styles.css",
+      "passed": true,
+      "detail": "{'status': 200, 'bytes': 11031, 'expected_bytes': 11031}"
+    },
+    {
+      "name": "live audit release bytes match: index.html",
+      "passed": true,
+      "detail": "{'status': 200, 'bytes': 93237, 'expected_bytes': 93237}"
+    },
+    {
+      "name": "live audit release bytes match: manus-routes.json",
+      "passed": true,
+      "detail": "{'status': 200, 'bytes': 324, 'expected_bytes': 324}"
+    },
+    {
+      "name": "live audit release bytes match: pilot.html",
+      "passed": true,
+      "detail": "{'status': 200, 'bytes': 14083, 'expected_bytes': 14083}"
+    },
+    {
+      "name": "live audit release bytes match: production.js",
+      "passed": true,
+      "detail": "{'status': 200, 'bytes': 34155, 'expected_bytes': 34155}"
+    },
+    {
+      "name": "live audit release bytes match: public/manus-routes.json",
+      "passed": true,
+      "detail": "{'status': 200, 'bytes': 324, 'expected_bytes': 324}"
+    },
+    {
+      "name": "live audit release bytes match: styles-audit.css",
+      "passed": true,
+      "detail": "{'status': 200, 'bytes': 11687, 'expected_bytes': 11687}"
+    },
+    {
+      "name": "live audit Command is partner-first",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live navigation starts compact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live navigation expands with keyboard",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live Matter Control ends at excerpt p12",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live document footer is excerpt, not page42of42",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live v12 is current and v13 staged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live redlines expose text labels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live Flight Deck is a human sign-off queue",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live Flight Deck pages align",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live sign-off gate blocks missing review",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live sign-off cannot advance without review",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live signing blockers are above the client scroll fold",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live client history starts collapsed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live access deadline stays consistent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live evidence comparison leaves Atlas state unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live AI boundary matrix has three explicit rows",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live AI boundary names server-held keys",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live full AI controls remain available",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live readiness is explicitly unrun",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live no future fixture timestamp",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live buyer pilot modal opens",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live pilot modal contains keyboard focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live pilot Escape restores opener focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live portable buyer brief renders on desktop",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live buyer brief is honest on desktop",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live buyer brief has no horizontal overflow on desktop",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live portable buyer brief renders on phone",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live buyer brief is honest on phone",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live buyer brief has no horizontal overflow on phone",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "live phone buyer brief links portable architecture guide",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "failed_assets": [],
+  "javascript_errors": [],
+  "hash_checks": [
+    {
+      "path": "app.js",
+      "passed": true,
+      "sha256": "e53548244a173704390e4721cacc0576d860d2b66c190d85cec73b5f26ebb6ce"
+    },
+    {
+      "path": "files/01-core-ux.md",
+      "passed": true,
+      "sha256": "56670cfd20c45a598539b748a6081f77bfe67dc074261b842e7ba4c7ce84f88d"
+    },
+    {
+      "path": "files/02-performance-search.md",
+      "passed": true,
+      "sha256": "ee0c2ed13117c1446550925db456888502148b029e4a777fe2b395351a5069f9"
+    },
+    {
+      "path": "files/03-security-ai.md",
+      "passed": true,
+      "sha256": "6fc777c1043883295be6d805b79be7a75ad456d7a1d18faf0e35e4ecf0779218"
+    },
+    {
+      "path": "files/04-integration-versions.md",
+      "passed": true,
+      "sha256": "d98d5f07de54328e5be054e41a4d8793b5362fa959ba6e19383312febea93093"
+    },
+    {
+      "path": "files/05-mobile-admin-migration.md",
+      "passed": true,
+      "sha256": "faee2f96d7b0683250388ad4080c49c8f105f1e075bf56c44bdd7cd76b7e3f42"
+    },
+    {
+      "path": "audit.js",
+      "passed": true,
+      "sha256": "719db14cf85b77fef89e284c6a7bb578897e63e811b5459df9c3741960eb2c72"
+    },
+    {
+      "path": "demo.js",
+      "passed": true,
+      "sha256": "3ff38f5d9e8b8d6d19e2c3e54d006a852eea7b253f69e51de9829528dadcd9e5"
+    },
+    {
+      "path": "document.js",
+      "passed": true,
+      "sha256": "746a40a34d5d1dafc5ea389c8a8711e29cc418c682a34d8f23bff031e2323e26"
+    },
+    {
+      "path": "guides/index.html",
+      "passed": true,
+      "sha256": "f046dbfd0e92ad08bc3370ed57d37d524a9984d9d5151983042f7bf384b225a4"
+    },
+    {
+      "path": "guides/styles.css",
+      "passed": true,
+      "sha256": "528636b38f7dcd27d6ba44a62f6ce2cc42fd9b58eeb3e8d02ceaf7a40e0f8e24"
+    },
+    {
+      "path": "index.html",
+      "passed": true,
+      "sha256": "30c2a28d88ae0235ab03e6d74dd56f9a5415f8c8f9a39a73f7d517701a1f3a7f"
+    },
+    {
+      "path": "manus-routes.json",
+      "passed": true,
+      "sha256": "757571adfaa89889f455e04f643736af71dca086ab88261faa6c8e6f9278a778"
+    },
+    {
+      "path": "pilot.html",
+      "passed": true,
+      "sha256": "e42014d8d124e8a3eb4b9d064f7e5ed2cabb81ae0a1c2fdfcfe9af2bcaa9785a"
+    },
+    {
+      "path": "production.js",
+      "passed": true,
+      "sha256": "6f9649e83f8c0b2dd74bc4c55a8cd4334132d2b2c794cdedbe89dd20ca872a03"
+    },
+    {
+      "path": "public/manus-routes.json",
+      "passed": true,
+      "sha256": "757571adfaa89889f455e04f643736af71dca086ab88261faa6c8e6f9278a778"
+    },
+    {
+      "path": "styles-audit.css",
+      "passed": true,
+      "sha256": "71174adb0af6f0043b1acb6046a3bf548dc12ef614da68dbd775e8531fa24c89"
+    }
+  ],
+  "environment": "Actual Network Solutions HTTP and Chromium verification after the release upload",
+  "remote_file_sizes": {
+    "checked_at": "2026-12-24T23:44:06.493339+00:00",
+    "base_url": "https://semajhtims.com/meridian/",
+    "files": 148,
+    "matching_bytes": 148,
+    "missing": [],
+    "mismatched": [],
+    "method": "Binary-mode FTP SIZE against reviewed local export",
+    "complete": true
+  },
+  "publication_performed": true,
+  "hosted_verified": true,
+  "media_note": "HTTP 206 is preferred when supported. A Content-Length-verified complete-file response is recorded explicitly as a fallback, not claimed as a byte-range response.",
+  "srt_mime_note": "application/x-subrip is a valid SRT MIME type.",
+  "audit_release_scope": "Eleven changed files uploaded; existing unchanged video, caption and guide assets retained. Current audit UI verified live."
+}

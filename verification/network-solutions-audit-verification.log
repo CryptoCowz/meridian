@@ -1,0 +1,173 @@
+PASS six-screen root available 200
+PASS resource hub live on its own /guides/ path 200
+PASS live asset available: app.js {'status': 200, 'mime': 'application/javascript', 'bytes': None, 'expected_bytes': 2716}
+PASS live asset available: downloads/meridian-legal-community-video-series.zip {'status': 200, 'mime': 'application/zip', 'bytes': '32122020', 'expected_bytes': 32122020}
+PASS live asset available: downloads/meridian-private-test-harness.zip {'status': 200, 'mime': 'application/zip', 'bytes': '2048345', 'expected_bytes': 2048345}
+PASS live asset available: downloads/meridian-web-deployment.zip {'status': 200, 'mime': 'application/zip', 'bytes': '1567780', 'expected_bytes': 1567780}
+PASS live asset available: files/01-core-ux.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '4343', 'expected_bytes': 11445}
+PASS live asset available: files/02-performance-search.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '4404', 'expected_bytes': 12139}
+PASS live asset available: files/03-security-ai.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '4147', 'expected_bytes': 10778}
+PASS live asset available: files/04-integration-versions.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '3686', 'expected_bytes': 10159}
+PASS live asset available: files/05-mobile-admin-migration.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '3987', 'expected_bytes': 10680}
+PASS live asset available: files/06-public-cases.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '20710', 'expected_bytes': 20710}
+PASS live asset available: files/ai-governance.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '2675', 'expected_bytes': 2675}
+PASS live asset available: files/blueprint.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '73723', 'expected_bytes': 73723}
+PASS live asset available: files/citation-access-specification.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '29434', 'expected_bytes': 29434}
+PASS live asset available: files/competitive-ux.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '54694', 'expected_bytes': 54694}
+PASS live asset available: files/deployment.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '6227', 'expected_bytes': 6227}
+PASS live asset available: files/four-screen-build-notes.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '11850', 'expected_bytes': 11850}
+PASS live asset available: files/imanage-research.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '129517', 'expected_bytes': 129517}
+PASS live asset available: files/instructional-server-setup.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '6838', 'expected_bytes': 6838}
+PASS live asset available: files/instructional-storyboard.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '4770', 'expected_bytes': 4770}
+PASS live asset available: files/marketing-playbook.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '3882', 'expected_bytes': 3882}
+PASS live asset available: files/marketing-production-brief.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '3694', 'expected_bytes': 3694}
+PASS live asset available: files/marketing-script.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '3941', 'expected_bytes': 3941}
+PASS live asset available: files/marketing-storyboard.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '6325', 'expected_bytes': 6325}
+PASS live asset available: files/marketing-video-series.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '5485', 'expected_bytes': 5485}
+PASS live asset available: files/matter-cards.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '3413', 'expected_bytes': 3413}
+PASS live asset available: files/navigation-booklet.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '14180', 'expected_bytes': 14180}
+PASS live asset available: files/private-harness-architecture.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '6005', 'expected_bytes': 6005}
+PASS live asset available: files/private-harness-run.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '4679', 'expected_bytes': 4679}
+PASS live asset available: files/product-overview.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '4035', 'expected_bytes': 4035}
+PASS live asset available: files/read/01-core-ux.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 17071}
+PASS live asset available: files/read/02-performance-search.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 16047}
+PASS live asset available: files/read/03-security-ai.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 14943}
+PASS live asset available: files/read/04-integration-versions.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 15119}
+PASS live asset available: files/read/05-mobile-admin-migration.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 15268}
+PASS live asset available: files/read/06-public-cases.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 28559}
+PASS live asset available: files/read/ai-governance.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 4672}
+PASS live asset available: files/read/blueprint.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 85190}
+PASS live asset available: files/read/citation-access-specification.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 37432}
+PASS live asset available: files/read/competitive-ux.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 65712}
+PASS live asset available: files/read/deployment.html {'status': 200, 'mime': 'text/html', 'bytes': '3583', 'expected_bytes': 9057}
+PASS live asset available: files/read/four-screen-build-notes.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 14810}
+PASS live asset available: files/read/imanage-research.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 147006}
+PASS live asset available: files/read/instructional-server-setup.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 9801}
+PASS live asset available: files/read/instructional-storyboard.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 7808}
+PASS live asset available: files/read/marketing-playbook.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 6283}
+PASS live asset available: files/read/marketing-production-brief.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 5759}
+PASS live asset available: files/read/marketing-script.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 6096}
+PASS live asset available: files/read/marketing-storyboard.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 9230}
+PASS live asset available: files/read/marketing-video-series.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 8307}
+PASS live asset available: files/read/matter-cards.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 5900}
+PASS live asset available: files/read/navigation-booklet.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 18749}
+PASS live asset available: files/read/private-harness-architecture.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 9540}
+PASS live asset available: files/read/private-harness-run.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 7294}
+PASS live asset available: files/read/product-overview.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 6236}
+PASS live asset available: files/read/responsive.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 4562}
+PASS live asset available: files/read/start-here.html {'status': 200, 'mime': 'text/html', 'bytes': '2255', 'expected_bytes': 5617}
+PASS live asset available: files/read/ux-audit.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 11164}
+PASS live asset available: files/read/ux-gaps.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 15365}
+PASS live asset available: files/read/viewing-guide.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 7485}
+PASS live asset available: files/read/webserver-manual.html {'status': 200, 'mime': 'text/html', 'bytes': None, 'expected_bytes': 9859}
+PASS live asset available: files/responsive.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '2480', 'expected_bytes': 2480}
+PASS live asset available: files/start-here.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '3166', 'expected_bytes': 3166}
+PASS live asset available: files/ux-audit.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '8418', 'expected_bytes': 8418}
+PASS live asset available: files/ux-gaps.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '12366', 'expected_bytes': 12366}
+PASS live asset available: files/viewing-guide.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '4883', 'expected_bytes': 4883}
+PASS live asset available: files/webserver-manual.md {'status': 200, 'mime': 'text/markdown; charset=utf-8', 'bytes': '6838', 'expected_bytes': 6838}
+PASS live asset available: index.html {'status': 200, 'mime': 'text/html', 'bytes': '8963', 'expected_bytes': 56991}
+PASS live asset available: media/blueprint/imanage-product-blueprint.pdf {'status': 200, 'mime': 'application/pdf', 'bytes': '2875398', 'expected_bytes': 2875398}
+PASS live asset available: media/instructional/02-version-and-consent.mp4 {'status': 200, 'mime': 'video/mp4', 'bytes': '2828973', 'expected_bytes': 2828973}
+PASS live asset available: media/instructional/03-validated-answers.mp4 {'status': 200, 'mime': 'video/mp4', 'bytes': '3209764', 'expected_bytes': 3209764}
+PASS live asset available: media/instructional/04-benchmark-uncertainty.mp4 {'status': 200, 'mime': 'video/mp4', 'bytes': '3205498', 'expected_bytes': 3205498}
+PASS live asset available: media/instructional/captions/02-version-and-consent.srt {'status': 200, 'mime': 'application/x-subrip; charset=utf-8', 'bytes': '1938', 'expected_bytes': 1938}
+PASS live asset available: media/instructional/captions/02-version-and-consent.vtt {'status': 200, 'mime': 'text/vtt; charset=utf-8', 'bytes': '1946', 'expected_bytes': 1946}
+PASS live asset available: media/instructional/captions/03-validated-answers.srt {'status': 200, 'mime': 'application/x-subrip; charset=utf-8', 'bytes': '2022', 'expected_bytes': 2022}
+PASS live asset available: media/instructional/captions/03-validated-answers.vtt {'status': 200, 'mime': 'text/vtt; charset=utf-8', 'bytes': '2030', 'expected_bytes': 2030}
+PASS live asset available: media/instructional/captions/04-benchmark-uncertainty.srt {'status': 200, 'mime': 'application/x-subrip; charset=utf-8', 'bytes': '2098', 'expected_bytes': 2098}
+PASS live asset available: media/instructional/captions/04-benchmark-uncertainty.vtt {'status': 200, 'mime': 'text/vtt; charset=utf-8', 'bytes': '2106', 'expected_bytes': 2106}
+PASS live asset available: media/marketing/Meridian-Episode-01-Full.mp4 {'status': 200, 'mime': 'video/mp4', 'bytes': '5107569', 'expected_bytes': 5107569}
+PASS live asset available: media/marketing/Meridian-Episode-01-Social-45s.mp4 {'status': 200, 'mime': 'video/mp4', 'bytes': '3371149', 'expected_bytes': 3371149}
+PASS live asset available: media/marketing/Meridian-Episode-02-Full.mp4 {'status': 200, 'mime': 'video/mp4', 'bytes': '6474063', 'expected_bytes': 6474063}
+PASS live asset available: media/marketing/Meridian-Episode-02-Social-45s.mp4 {'status': 200, 'mime': 'video/mp4', 'bytes': '3241094', 'expected_bytes': 3241094}
+PASS live asset available: media/marketing/Meridian-Episode-03-Full.mp4 {'status': 200, 'mime': 'video/mp4', 'bytes': '5822891', 'expected_bytes': 5822891}
+PASS live asset available: media/marketing/Meridian-Episode-03-Social-45s.mp4 {'status': 200, 'mime': 'video/mp4', 'bytes': '2958260', 'expected_bytes': 2958260}
+PASS live asset available: media/marketing/captions/episode-01-social.srt {'status': 200, 'mime': 'application/x-subrip; charset=utf-8', 'bytes': '803', 'expected_bytes': 803}
+PASS live asset available: media/marketing/captions/episode-01-social.vtt {'status': 200, 'mime': 'text/vtt; charset=utf-8', 'bytes': '880', 'expected_bytes': 880}
+PASS live asset available: media/marketing/captions/episode-01.srt {'status': 200, 'mime': 'application/x-subrip; charset=utf-8', 'bytes': '1059', 'expected_bytes': 1059}
+PASS live asset available: media/marketing/captions/episode-01.vtt {'status': 200, 'mime': 'text/vtt; charset=utf-8', 'bytes': '1155', 'expected_bytes': 1155}
+PASS live asset available: media/marketing/captions/episode-02-social.srt {'status': 200, 'mime': 'application/x-subrip; charset=utf-8', 'bytes': '647', 'expected_bytes': 647}
+PASS live asset available: media/marketing/captions/episode-02-social.vtt {'status': 200, 'mime': 'text/vtt; charset=utf-8', 'bytes': '724', 'expected_bytes': 724}
+PASS live asset available: media/marketing/captions/episode-02.srt {'status': 200, 'mime': 'application/x-subrip; charset=utf-8', 'bytes': '1395', 'expected_bytes': 1395}
+PASS live asset available: media/marketing/captions/episode-02.vtt {'status': 200, 'mime': 'text/vtt; charset=utf-8', 'bytes': '1479', 'expected_bytes': 1479}
+PASS live asset available: media/marketing/captions/episode-03-social.srt {'status': 200, 'mime': 'application/x-subrip; charset=utf-8', 'bytes': '659', 'expected_bytes': 659}
+PASS live asset available: media/marketing/captions/episode-03-social.vtt {'status': 200, 'mime': 'text/vtt; charset=utf-8', 'bytes': '736', 'expected_bytes': 736}
+PASS live asset available: media/marketing/captions/episode-03.srt {'status': 200, 'mime': 'application/x-subrip; charset=utf-8', 'bytes': '1252', 'expected_bytes': 1252}
+PASS live asset available: media/marketing/captions/episode-03.vtt {'status': 200, 'mime': 'text/vtt; charset=utf-8', 'bytes': '1345', 'expected_bytes': 1345}
+PASS live asset available: media/screenshots/ai-controls-desktop.png {'status': 200, 'mime': 'image/png', 'bytes': '359723', 'expected_bytes': 359723}
+PASS live asset available: media/screenshots/evidence-desktop.png {'status': 200, 'mime': 'image/png', 'bytes': '382596', 'expected_bytes': 382596}
+PASS live asset available: media/storyboard/episode-01-opening.png {'status': 200, 'mime': 'image/png', 'bytes': '348539', 'expected_bytes': 348539}
+PASS live asset available: media/storyboard/episode-02-opening.png {'status': 200, 'mime': 'image/png', 'bytes': '366881', 'expected_bytes': 366881}
+PASS live asset available: media/storyboard/episode-03-opening.png {'status': 200, 'mime': 'image/png', 'bytes': '367386', 'expected_bytes': 367386}
+PASS live asset available: media/storyboard/instructional-contact-sheet.png {'status': 200, 'mime': 'image/png', 'bytes': '500275', 'expected_bytes': 500275}
+PASS live asset available: styles.css {'status': 200, 'mime': 'text/css', 'bytes': '3005', 'expected_bytes': 11031}
+PASS live source/style/script bytes match release: app.js e53548244a173704390e4721cacc0576d860d2b66c190d85cec73b5f26ebb6ce
+PASS live source/style/script bytes match release: files/01-core-ux.md 56670cfd20c45a598539b748a6081f77bfe67dc074261b842e7ba4c7ce84f88d
+PASS live source/style/script bytes match release: files/02-performance-search.md ee0c2ed13117c1446550925db456888502148b029e4a777fe2b395351a5069f9
+PASS live source/style/script bytes match release: files/03-security-ai.md 6fc777c1043883295be6d805b79be7a75ad456d7a1d18faf0e35e4ecf0779218
+PASS live source/style/script bytes match release: files/04-integration-versions.md d98d5f07de54328e5be054e41a4d8793b5362fa959ba6e19383312febea93093
+PASS live source/style/script bytes match release: files/05-mobile-admin-migration.md faee2f96d7b0683250388ad4080c49c8f105f1e075bf56c44bdd7cd76b7e3f42
+PASS live MIME and media delivery: guides/media/instructional/captions/02-version-and-consent.vtt 206 text/vtt; charset=utf-8 bytes 0-1023/1946
+PASS live MIME and media delivery: guides/media/marketing/captions/episode-01.srt 206 application/x-subrip; charset=utf-8 bytes 0-1023/1059
+PASS live MIME and media delivery: guides/downloads/meridian-web-deployment.zip 206 application/zip bytes 0-1023/1567780
+PASS live MIME and media delivery: guides/media/instructional/02-version-and-consent.mp4 206 video/mp4 bytes 0-1023/2828973
+PASS video has valid HTTP range or bounded full-file fallback {'status': 206, 'range': 'bytes 0-1023/2828973', 'fallback': False}
+PASS missing path returns 404: guides/missing-guide 404
+PASS missing path returns 404: guides/files/read/missing.html 404
+PASS missing path returns 404: guides/media/missing.mp4 404
+PASS missing path returns 404: missing-page 404
+PASS live hub renders on desktop
+PASS live hub has 40 explained resources on desktop 40
+PASS live hub has nine video players on desktop
+PASS live hub has no horizontal overflow on desktop
+PASS live first lesson actually plays {'time': 2.087519, 'duration': 86.233333, 'paused': False, 'ready': 4, 'width': 1920}
+PASS live lesson duration is complete 86.233333
+PASS live guide reader renders
+PASS live prototype boots with six-screen controls
+PASS live hub renders on phone
+PASS live hub has 40 explained resources on phone 40
+PASS live hub has nine video players on phone
+PASS live hub has no horizontal overflow on phone
+PASS live audit release bytes match: audit.js {'status': 200, 'bytes': 20786, 'expected_bytes': 20786}
+PASS live audit release bytes match: demo.js {'status': 200, 'bytes': 19738, 'expected_bytes': 19738}
+PASS live audit release bytes match: document.js {'status': 200, 'bytes': 49592, 'expected_bytes': 49592}
+PASS live audit release bytes match: guides/index.html {'status': 200, 'bytes': 56991, 'expected_bytes': 56991}
+PASS live audit release bytes match: guides/styles.css {'status': 200, 'bytes': 11031, 'expected_bytes': 11031}
+PASS live audit release bytes match: index.html {'status': 200, 'bytes': 93237, 'expected_bytes': 93237}
+PASS live audit release bytes match: manus-routes.json {'status': 200, 'bytes': 324, 'expected_bytes': 324}
+PASS live audit release bytes match: pilot.html {'status': 200, 'bytes': 14083, 'expected_bytes': 14083}
+PASS live audit release bytes match: production.js {'status': 200, 'bytes': 34155, 'expected_bytes': 34155}
+PASS live audit release bytes match: public/manus-routes.json {'status': 200, 'bytes': 324, 'expected_bytes': 324}
+PASS live audit release bytes match: styles-audit.css {'status': 200, 'bytes': 11687, 'expected_bytes': 11687}
+PASS live audit Command is partner-first
+PASS live navigation starts compact
+PASS live navigation expands with keyboard
+PASS live Matter Control ends at excerpt p12
+PASS live document footer is excerpt, not page42of42
+PASS live v12 is current and v13 staged
+PASS live redlines expose text labels
+PASS live Flight Deck is a human sign-off queue
+PASS live Flight Deck pages align
+PASS live sign-off gate blocks missing review
+PASS live sign-off cannot advance without review
+PASS live signing blockers are above the client scroll fold
+PASS live client history starts collapsed
+PASS live access deadline stays consistent
+PASS live evidence comparison leaves Atlas state unchanged
+PASS live AI boundary matrix has three explicit rows
+PASS live AI boundary names server-held keys
+PASS live full AI controls remain available
+PASS live readiness is explicitly unrun
+PASS live no future fixture timestamp
+PASS live buyer pilot modal opens
+PASS live pilot modal contains keyboard focus
+PASS live pilot Escape restores opener focus
+PASS live portable buyer brief renders on desktop
+PASS live buyer brief is honest on desktop
+PASS live buyer brief has no horizontal overflow on desktop
+PASS live portable buyer brief renders on phone
+PASS live buyer brief is honest on phone
+PASS live buyer brief has no horizontal overflow on phone
+PASS live phone buyer brief links portable architecture guide
+172/172 live Network Solutions checks passed. Evidence: /home/ubuntu/meridian/verification/network-solutions-resource-hub-verification.json

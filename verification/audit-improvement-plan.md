@@ -21,8 +21,12 @@ Requested 24 December 2026: address all issues in the supplied Gemini audit; cha
 
 Six-screen synthetic prototype, 59 native left rail controls/15 destinations, local interactions, 186 original +390 navigation +261 matter cards +93 responsive +58 evidence/AI +165 hub checks. No real model calls/connectors/client writes. Final add regression test_audit.py.
 
+## Delivery completed
+
+The eleven changed release files are live on Network Solutions. The audit UI and buyer/pilot paths passed 172/172 live checks. Temporary FTP credentials were removed. Manus publication remains separate.
+
 ## Delivery context
 
 NS FTP is intermittent: persistent resumable lftp /home/ubuntu/meridian/transfer_ns_release.sh. Standard verified video byte range206 works; WAF challenges rapid automated sweeps but full live verification succeeded with browser UA. Temporary credentials were removed after initial upload; must retrieve user-provided credentials from conversation when updating (do not commit). Existing folder-local .htaccess at ns-public/.htaccess now uploaded with VTT/SRT/MD MIME. JS served x-javascript accepted.
 
-NS live evidence: verification/network-solutions-resource-hub-verification.json (131/131 pre-audit); remote size receipt network-solutions-release-upload-receipt.json. Current audit working tree uncommitted; do not blindly reset resource-hub-manifest small worktree diffs. Resource hub now portable relative links; removed hardcoded Manus canonical/OG URL from hub/reader. Source-only deployment ZIP description clarified.
+NS live evidence: verification/network-solutions-resource-hub-verification.json (131/131 pre-audit); remote size receipt network-solutions-release-upload-receipt.json. Audit release committed to checkpoint 502f3d9; do not blindly reset resource-hub-manifest small worktree diffs. Resource hub now portable relative links; removed hardcoded Manus canonical/OG URL from hub/reader. Source-only deployment ZIP description clarified.

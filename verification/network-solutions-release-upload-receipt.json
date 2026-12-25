@@ -1,0 +1,90 @@
+{
+  "destination": "https://semajhtims.com/meridian/",
+  "completed_at_utc": "2026-12-25T01:31:36.358511+00:00",
+  "tested_commit": "502f3d9e18178091102cd6def0a22777f666372e",
+  "files_uploaded": 11,
+  "complete": true,
+  "method": "Persistent resumable lftp reverse mirror; only eleven changed files uploaded; temporary FTP credentials removed afterward.",
+  "scope": "Only /semajhtims.com/meridian/. Existing unchanged video, caption, guide and archive files retained. Other website folders unchanged.",
+  "files": [
+    {
+      "path": "audit.js",
+      "bytes": 20786,
+      "sha256": "719db14cf85b77fef89e284c6a7bb578897e63e811b5459df9c3741960eb2c72",
+      "previous_sha256": null
+    },
+    {
+      "path": "demo.js",
+      "bytes": 19738,
+      "sha256": "3ff38f5d9e8b8d6d19e2c3e54d006a852eea7b253f69e51de9829528dadcd9e5",
+      "previous_sha256": "24491bccb86e12931e395cc6143f4d238185cdb15edd133c9f53a8782b436f6a"
+    },
+    {
+      "path": "document.js",
+      "bytes": 49592,
+      "sha256": "746a40a34d5d1dafc5ea389c8a8711e29cc418c682a34d8f23bff031e2323e26",
+      "previous_sha256": "c650897b25b7270a3ba16eca635f44d349b59bfed892b9495b19e8a3d6f6b18e"
+    },
+    {
+      "path": "guides/index.html",
+      "bytes": 56991,
+      "sha256": "f046dbfd0e92ad08bc3370ed57d37d524a9984d9d5151983042f7bf384b225a4",
+      "previous_sha256": "a315b9b8b5d505a9628634bd26e525a5e83bfb8414f7a0731c6c070fc00a7a67"
+    },
+    {
+      "path": "guides/styles.css",
+      "bytes": 11031,
+      "sha256": "528636b38f7dcd27d6ba44a62f6ce2cc42fd9b58eeb3e8d02ceaf7a40e0f8e24",
+      "previous_sha256": "3b93dc4656a902ee35fb64a13d4fcdab51cf6e8b22e6a7a707818338e5899eb4"
+    },
+    {
+      "path": "index.html",
+      "bytes": 93237,
+      "sha256": "30c2a28d88ae0235ab03e6d74dd56f9a5415f8c8f9a39a73f7d517701a1f3a7f",
+      "previous_sha256": "d8cdc7682e650e43074b4ef98291b443059ff76530d548427f3ca0fabe2361b8"
+    },
+    {
+      "path": "manus-routes.json",
+      "bytes": 324,
+      "sha256": "757571adfaa89889f455e04f643736af71dca086ab88261faa6c8e6f9278a778",
+      "previous_sha256": "50c4a68d84c846cdc20d9de9c6c45e631724cef350b00c876c784f77fe0bfde7"
+    },
+    {
+      "path": "pilot.html",
+      "bytes": 14083,
+      "sha256": "e42014d8d124e8a3eb4b9d064f7e5ed2cabb81ae0a1c2fdfcfe9af2bcaa9785a",
+      "previous_sha256": null
+    },
+    {
+      "path": "production.js",
+      "bytes": 34155,
+      "sha256": "6f9649e83f8c0b2dd74bc4c55a8cd4334132d2b2c794cdedbe89dd20ca872a03",
+      "previous_sha256": "773dd42888a047ec4504713de29b89d7595a0ba54b787db712c5019b614cb049"
+    },
+    {
+      "path": "public/manus-routes.json",
+      "bytes": 324,
+      "sha256": "757571adfaa89889f455e04f643736af71dca086ab88261faa6c8e6f9278a778",
+      "previous_sha256": "50c4a68d84c846cdc20d9de9c6c45e631724cef350b00c876c784f77fe0bfde7"
+    },
+    {
+      "path": "styles-audit.css",
+      "bytes": 11687,
+      "sha256": "71174adb0af6f0043b1acb6046a3bf548dc12ef614da68dbd775e8531fa24c89",
+      "previous_sha256": null
+    }
+  ],
+  "verification": {
+    "passed": 172,
+    "failed": 0,
+    "total": 172,
+    "hosted_verified": true,
+    "checked_at": "2026-12-25T01:31:23.741315+00:00",
+    "desktop_resources": 40,
+    "phone_resources": 40,
+    "source_bytes_checked": 17,
+    "media_byte_ranges": "HTTP 206 verified for lesson MP4",
+    "audit_ui": "Current audit UI, buyer/pilot page and Client Room readiness verified live."
+  },
+  "remote_sizes_note": "network-solutions-remote-file-sizes.json remains the pre-audit baseline for retained files. The eleven updated files are independently verified by live HTTP SHA-256 in the verification receipt."
+}
