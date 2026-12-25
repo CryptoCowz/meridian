@@ -247,7 +247,7 @@
   }
   function renderVersions() {
     var d = demo(), conf = conflicts();
-    var rows = [['v11', '09:12 ET', '3× cap', 'REFERENCE'], ['v12', '09:41 ET', 'Uncapped', 'CURRENT BODY'], ['v13', '09:44 ET', d.indemnityOpen ? '3× cap · staged' : '3× cap · approved', 'AMENDMENT']];
+    var rows = [['v11', '09:12 ET', '3× cap', 'REFERENCE'], ['v12', '09:41 ET', 'Uncapped', 'CURRENT BODY'], ['v13', 'STAGED', d.indemnityOpen ? '3× cap · staged' : '3× cap · approved', 'AMENDMENT']];
     return '<div class="prod-two-col"><section><h3>Execution-set mapping</h3><p class="prod-copy">The current body and approved change are separate records. A stale board reference or signing set blocks closing readiness.</p><div class="prod-source-list">' +
       rows.map(function (r) { return '<div class="prod-source-row"><span>' + r[0] + '</span><div><b>' + r[2] + '</b><em>' + r[1] + '</em></div><strong class="' + (r[0] === currentDoc() ? 'go' : 'muted') + '">' + r[3] + '</strong></div>'; }).join('') + '</div><div class="prod-rule">Consent: <b>' + store.consent.ref + '</b> → SPA <b>' + store.consent.version + '</b> · ' + store.consent.status + '</div><div class="prod-rule">Signature set: <b>' + store.signatureVersion + '</b> · ' + d.signatures + ' of 8 demo pages</div><div class="prod-actions">' +
       (d.indemnityOpen ? '<button class="btn small" disabled>Approve §7.3 first</button>' : '<button class="btn small primary" data-prod-action="align-consent">Align board record to v13</button>') +
@@ -276,7 +276,7 @@
     $$('[data-prod-tab]', modal).forEach(function (b) { var em = $('em', b); var ok = verified[b.dataset.prodTab]; em.textContent = ok ? 'VERIFIED' : 'CHECK'; em.className = ok ? 'go' : ''; });
     $('#prodBody').innerHTML = tab === 'sources' ? renderSources() : tab === 'versions' ? renderVersions() : tab === 'answers' ? renderAnswers() : renderBenchmark();
     var s = summary();
-    $('#prodChecks').textContent = s.checks + ' / 4 LOCAL CHECKS'; $('#prodChecks').className = s.checks === 4 ? 'go' : '';
+    $('#prodChecks').textContent = (s.checks ? s.checks + ' / 4 CHECKS COMPLETE' : 'UNRUN · 0 / 4 CHECKS'); $('#prodChecks').className = s.checks === 4 ? 'go' : '';
     $('#prodPersist').textContent = RENDER ? 'RENDER MODE' : persistenceOK ? 'LOCAL STORAGE · AUDIT PERSISTS' : 'MEMORY ONLY · STORAGE BLOCKED';
     var clear = $('[data-prod-action="clear"]'); if (clear) clear.textContent = pendingClear ? 'Confirm clear local data' : 'Clear local data';
   }

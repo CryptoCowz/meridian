@@ -8,7 +8,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'dist'
 FILES = [
-    'index.html', 'README.md', 'RESPONSIVE.md',
+    'index.html', 'pilot.html', 'audit.js', 'styles-audit.css', 'README.md', 'RESPONSIVE.md',
     'publishing-metadata.json', 'social-preview.png',
     'styles.css', 'styles-cost.css', 'styles-ux.css', 'styles-flow.css',
     'styles-document.css', 'styles-production.css', 'styles-responsive.css',

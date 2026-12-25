@@ -50,8 +50,8 @@
         "type": "Quickstart",
         "tags": "getting started demo keyboard mobile walkthrough",
         "historical": false,
-        "reader": "/guides/files/read/start-here.html",
-        "download": "/guides/files/start-here.md",
+        "reader": "files/read/start-here.html",
+        "download": "files/start-here.md",
         "bytes": 3166,
         "size": "3 KB",
         "format": "Markdown / web reader"
@@ -68,8 +68,8 @@
         "type": "Overview",
         "tags": "six screens BYO AI legal operations evidence",
         "historical": false,
-        "reader": "/guides/files/read/product-overview.html",
-        "download": "/guides/files/product-overview.md",
+        "reader": "files/read/product-overview.html",
+        "download": "files/product-overview.md",
         "bytes": 4035,
         "size": "4 KB",
         "format": "Markdown / web reader"
@@ -86,8 +86,8 @@
         "type": "Companion manual",
         "tags": "keyboard accessibility navigation focus",
         "historical": true,
-        "reader": "/guides/files/read/navigation-booklet.html",
-        "download": "/guides/files/navigation-booklet.md",
+        "reader": "files/read/navigation-booklet.html",
+        "download": "files/navigation-booklet.md",
         "bytes": 14180,
         "size": "14 KB",
         "format": "Markdown / web reader"
@@ -104,8 +104,8 @@
         "type": "Guide",
         "tags": "mobile responsive cards deadline owner",
         "historical": false,
-        "reader": "/guides/files/read/matter-cards.html",
-        "download": "/guides/files/matter-cards.md",
+        "reader": "files/read/matter-cards.html",
+        "download": "files/matter-cards.md",
         "bytes": 3413,
         "size": "3 KB",
         "format": "Markdown / web reader"
@@ -122,8 +122,8 @@
         "type": "Guide",
         "tags": "responsive phone tablet video accessibility",
         "historical": false,
-        "reader": "/guides/files/read/responsive.html",
-        "download": "/guides/files/responsive.md",
+        "reader": "files/read/responsive.html",
+        "download": "files/responsive.md",
         "bytes": 2480,
         "size": "2 KB",
         "format": "Markdown / web reader"
@@ -140,9 +140,9 @@
         "type": "Deployment manual",
         "tags": "deployment static hosting nginx apache routes",
         "historical": false,
-        "reader": "/guides/files/read/deployment.html",
-        "download": "/guides/files/deployment.md",
-        "bytes": 6198,
+        "reader": "files/read/deployment.html",
+        "download": "files/deployment.md",
+        "bytes": 6227,
         "size": "6 KB",
         "format": "Markdown / web reader"
       },
@@ -158,8 +158,8 @@
         "type": "Operations manual",
         "tags": "webserver video MIME Nginx Apache upload",
         "historical": true,
-        "reader": "/guides/files/read/webserver-manual.html",
-        "download": "/guides/files/webserver-manual.md",
+        "reader": "files/read/webserver-manual.html",
+        "download": "files/webserver-manual.md",
         "bytes": 6838,
         "size": "7 KB",
         "format": "Markdown / web reader"
@@ -176,8 +176,8 @@
         "type": "Test manual",
         "tags": "iManage harness permissions source checksum reconciliation",
         "historical": false,
-        "reader": "/guides/files/read/private-harness-run.html",
-        "download": "/guides/files/private-harness-run.md",
+        "reader": "files/read/private-harness-run.html",
+        "download": "files/private-harness-run.md",
         "bytes": 4679,
         "size": "5 KB",
         "format": "Markdown / web reader"
@@ -194,8 +194,8 @@
         "type": "Architecture note",
         "tags": "permissions architecture security audit",
         "historical": false,
-        "reader": "/guides/files/read/private-harness-architecture.html",
-        "download": "/guides/files/private-harness-architecture.md",
+        "reader": "files/read/private-harness-architecture.html",
+        "download": "files/private-harness-architecture.md",
         "bytes": 6005,
         "size": "6 KB",
         "format": "Markdown / web reader"
@@ -212,8 +212,8 @@
         "type": "Audit",
         "tags": "iManage UX audit action priorities",
         "historical": false,
-        "reader": "/guides/files/read/ux-audit.html",
-        "download": "/guides/files/ux-audit.md",
+        "reader": "files/read/ux-audit.html",
+        "download": "files/ux-audit.md",
         "bytes": 8418,
         "size": "8 KB",
         "format": "Markdown / web reader"
@@ -231,10 +231,10 @@
         "tags": "SpaceX blueprint design vision",
         "historical": false,
         "pdf": {
-          "path": "/guides/media/blueprint/imanage-product-blueprint.pdf"
+          "path": "media/blueprint/imanage-product-blueprint.pdf"
         },
-        "reader": "/guides/files/read/blueprint.html",
-        "download": "/guides/files/blueprint.md",
+        "reader": "files/read/blueprint.html",
+        "download": "files/blueprint.md",
         "bytes": 73723,
         "size": "72 KB",
         "format": "Markdown / web reader"
@@ -251,8 +251,8 @@
         "type": "Research report",
         "tags": "iManage competitors UX benchmark",
         "historical": false,
-        "reader": "/guides/files/read/competitive-ux.html",
-        "download": "/guides/files/competitive-ux.md",
+        "reader": "files/read/competitive-ux.html",
+        "download": "files/competitive-ux.md",
         "bytes": 54694,
         "size": "53 KB",
         "format": "Markdown / web reader"
@@ -269,8 +269,8 @@
         "type": "Research extract",
         "tags": "twelve gaps benchmark competitor",
         "historical": false,
-        "reader": "/guides/files/read/ux-gaps.html",
-        "download": "/guides/files/ux-gaps.md",
+        "reader": "files/read/ux-gaps.html",
+        "download": "files/ux-gaps.md",
         "bytes": 12366,
         "size": "12 KB",
         "format": "Markdown / web reader"
@@ -287,8 +287,8 @@
         "type": "Research report",
         "tags": "iManage weaknesses public forum legal operations",
         "historical": false,
-        "reader": "/guides/files/read/imanage-research.html",
-        "download": "/guides/files/imanage-research.md",
+        "reader": "files/read/imanage-research.html",
+        "download": "files/imanage-research.md",
         "bytes": 129517,
         "size": "126 KB",
         "format": "Markdown / web reader"
@@ -305,8 +305,8 @@
         "type": "Build notes",
         "tags": "four screen abstention build history",
         "historical": true,
-        "reader": "/guides/files/read/four-screen-build-notes.html",
-        "download": "/guides/files/four-screen-build-notes.md",
+        "reader": "files/read/four-screen-build-notes.html",
+        "download": "files/four-screen-build-notes.md",
         "bytes": 11850,
         "size": "12 KB",
         "format": "Markdown / web reader"
@@ -323,8 +323,8 @@
         "type": "Technical specification",
         "tags": "citation permission evidence source review",
         "historical": false,
-        "reader": "/guides/files/read/citation-access-specification.html",
-        "download": "/guides/files/citation-access-specification.md",
+        "reader": "files/read/citation-access-specification.html",
+        "download": "files/citation-access-specification.md",
         "bytes": 29434,
         "size": "29 KB",
         "format": "Markdown / web reader"
@@ -341,8 +341,8 @@
         "type": "Architecture note",
         "tags": "BYO AI enterprise policy retention consent",
         "historical": false,
-        "reader": "/guides/files/read/ai-governance.html",
-        "download": "/guides/files/ai-governance.md",
+        "reader": "files/read/ai-governance.html",
+        "download": "files/ai-governance.md",
         "bytes": 2675,
         "size": "3 KB",
         "format": "Markdown / web reader"
@@ -359,8 +359,8 @@
         "type": "Evidence note",
         "tags": "iManage UX complaints navigation check-out",
         "historical": false,
-        "reader": "/guides/files/read/01-core-ux.html",
-        "download": "/guides/files/01-core-ux.md",
+        "reader": "files/read/01-core-ux.html",
+        "download": "files/01-core-ux.md",
         "bytes": 11445,
         "size": "11 KB",
         "format": "Markdown / web reader"
@@ -377,8 +377,8 @@
         "type": "Evidence note",
         "tags": "iManage performance search indexing",
         "historical": false,
-        "reader": "/guides/files/read/02-performance-search.html",
-        "download": "/guides/files/02-performance-search.md",
+        "reader": "files/read/02-performance-search.html",
+        "download": "files/02-performance-search.md",
         "bytes": 12139,
         "size": "12 KB",
         "format": "Markdown / web reader"
@@ -395,8 +395,8 @@
         "type": "Evidence note",
         "tags": "security sharing AI Mata permissions",
         "historical": false,
-        "reader": "/guides/files/read/03-security-ai.html",
-        "download": "/guides/files/03-security-ai.md",
+        "reader": "files/read/03-security-ai.html",
+        "download": "files/03-security-ai.md",
         "bytes": 10778,
         "size": "11 KB",
         "format": "Markdown / web reader"
@@ -413,8 +413,8 @@
         "type": "Evidence note",
         "tags": "Outlook Office integration version sync",
         "historical": false,
-        "reader": "/guides/files/read/04-integration-versions.html",
-        "download": "/guides/files/04-integration-versions.md",
+        "reader": "files/read/04-integration-versions.html",
+        "download": "files/04-integration-versions.md",
         "bytes": 10159,
         "size": "10 KB",
         "format": "Markdown / web reader"
@@ -431,8 +431,8 @@
         "type": "Evidence note",
         "tags": "mobile migration onboarding administration",
         "historical": false,
-        "reader": "/guides/files/read/05-mobile-admin-migration.html",
-        "download": "/guides/files/05-mobile-admin-migration.md",
+        "reader": "files/read/05-mobile-admin-migration.html",
+        "download": "files/05-mobile-admin-migration.md",
         "bytes": 10680,
         "size": "10 KB",
         "format": "Markdown / web reader"
@@ -449,8 +449,8 @@
         "type": "Evidence note",
         "tags": "court cases authority citations public records",
         "historical": false,
-        "reader": "/guides/files/read/06-public-cases.html",
-        "download": "/guides/files/06-public-cases.md",
+        "reader": "files/read/06-public-cases.html",
+        "download": "files/06-public-cases.md",
         "bytes": 20710,
         "size": "20 KB",
         "format": "Markdown / web reader"
@@ -467,8 +467,8 @@
         "type": "Viewing guide",
         "tags": "videos viewing version answers benchmark",
         "historical": false,
-        "reader": "/guides/files/read/viewing-guide.html",
-        "download": "/guides/files/viewing-guide.md",
+        "reader": "files/read/viewing-guide.html",
+        "download": "files/viewing-guide.md",
         "bytes": 4883,
         "size": "5 KB",
         "format": "Markdown / web reader"
@@ -485,8 +485,8 @@
         "type": "Storyboard",
         "tags": "video storyboard narration UI states",
         "historical": false,
-        "reader": "/guides/files/read/instructional-storyboard.html",
-        "download": "/guides/files/instructional-storyboard.md",
+        "reader": "files/read/instructional-storyboard.html",
+        "download": "files/instructional-storyboard.md",
         "bytes": 4770,
         "size": "5 KB",
         "format": "Markdown / web reader"
@@ -503,8 +503,8 @@
         "type": "Setup note",
         "tags": "video server MIME legacy",
         "historical": true,
-        "reader": "/guides/files/read/instructional-server-setup.html",
-        "download": "/guides/files/instructional-server-setup.md",
+        "reader": "files/read/instructional-server-setup.html",
+        "download": "files/instructional-server-setup.md",
         "bytes": 6838,
         "size": "7 KB",
         "format": "Markdown / web reader"
@@ -521,8 +521,8 @@
         "type": "Playbook",
         "tags": "marketing copy claims social assets",
         "historical": false,
-        "reader": "/guides/files/read/marketing-playbook.html",
-        "download": "/guides/files/marketing-playbook.md",
+        "reader": "files/read/marketing-playbook.html",
+        "download": "files/marketing-playbook.md",
         "bytes": 3882,
         "size": "4 KB",
         "format": "Markdown / web reader"
@@ -539,8 +539,8 @@
         "type": "Media guide",
         "tags": "marketing videos social 45 seconds",
         "historical": false,
-        "reader": "/guides/files/read/marketing-video-series.html",
-        "download": "/guides/files/marketing-video-series.md",
+        "reader": "files/read/marketing-video-series.html",
+        "download": "files/marketing-video-series.md",
         "bytes": 5485,
         "size": "5 KB",
         "format": "Markdown / web reader"
@@ -557,8 +557,8 @@
         "type": "Script",
         "tags": "marketing narration script story",
         "historical": false,
-        "reader": "/guides/files/read/marketing-script.html",
-        "download": "/guides/files/marketing-script.md",
+        "reader": "files/read/marketing-script.html",
+        "download": "files/marketing-script.md",
         "bytes": 3941,
         "size": "4 KB",
         "format": "Markdown / web reader"
@@ -575,8 +575,8 @@
         "type": "Production brief",
         "tags": "production visual creative brief",
         "historical": false,
-        "reader": "/guides/files/read/marketing-production-brief.html",
-        "download": "/guides/files/marketing-production-brief.md",
+        "reader": "files/read/marketing-production-brief.html",
+        "download": "files/marketing-production-brief.md",
         "bytes": 3694,
         "size": "4 KB",
         "format": "Markdown / web reader"
@@ -593,8 +593,8 @@
         "type": "Storyboard",
         "tags": "storyboard social scenes marketing",
         "historical": false,
-        "reader": "/guides/files/read/marketing-storyboard.html",
-        "download": "/guides/files/marketing-storyboard.md",
+        "reader": "files/read/marketing-storyboard.html",
+        "download": "files/marketing-storyboard.md",
         "bytes": 6325,
         "size": "6 KB",
         "format": "Markdown / web reader"
@@ -608,7 +608,7 @@
         "section": "marketing",
         "type": "Still image",
         "kind": "Visual asset",
-        "download": "/guides/media/storyboard/instructional-contact-sheet.png",
+        "download": "media/storyboard/instructional-contact-sheet.png",
         "bytes": 500275,
         "size": "489 KB"
       },
@@ -619,7 +619,7 @@
         "section": "marketing",
         "type": "Still image",
         "kind": "Visual asset",
-        "download": "/guides/media/storyboard/episode-01-opening.png",
+        "download": "media/storyboard/episode-01-opening.png",
         "bytes": 348539,
         "size": "340 KB"
       },
@@ -630,7 +630,7 @@
         "section": "marketing",
         "type": "Still image",
         "kind": "Visual asset",
-        "download": "/guides/media/storyboard/episode-02-opening.png",
+        "download": "media/storyboard/episode-02-opening.png",
         "bytes": 366881,
         "size": "358 KB"
       },
@@ -641,7 +641,7 @@
         "section": "marketing",
         "type": "Still image",
         "kind": "Visual asset",
-        "download": "/guides/media/storyboard/episode-03-opening.png",
+        "download": "media/storyboard/episode-03-opening.png",
         "bytes": 367386,
         "size": "359 KB"
       },
@@ -652,7 +652,7 @@
         "section": "videos",
         "type": "Still image",
         "kind": "Visual asset",
-        "download": "/guides/media/screenshots/evidence-desktop.png",
+        "download": "media/screenshots/evidence-desktop.png",
         "bytes": 382596,
         "size": "374 KB"
       },
@@ -663,7 +663,7 @@
         "section": "videos",
         "type": "Still image",
         "kind": "Visual asset",
-        "download": "/guides/media/screenshots/ai-controls-desktop.png",
+        "download": "media/screenshots/ai-controls-desktop.png",
         "bytes": 359723,
         "size": "351 KB"
       },
@@ -679,15 +679,15 @@
         "duration": "67.17 seconds",
         "captions": [
           {
-            "path": "/guides/media/marketing/captions/episode-01.srt",
+            "path": "media/marketing/captions/episode-01.srt",
             "type": "SRT"
           },
           {
-            "path": "/guides/media/marketing/captions/episode-01.vtt",
+            "path": "media/marketing/captions/episode-01.vtt",
             "type": "VTT"
           }
         ],
-        "download": "/guides/media/marketing/Meridian-Episode-01-Full.mp4",
+        "download": "media/marketing/Meridian-Episode-01-Full.mp4",
         "bytes": 5107569,
         "size": "4.9 MB"
       },
@@ -703,15 +703,15 @@
         "duration": "45.00 seconds",
         "captions": [
           {
-            "path": "/guides/media/marketing/captions/episode-01-social.srt",
+            "path": "media/marketing/captions/episode-01-social.srt",
             "type": "SRT"
           },
           {
-            "path": "/guides/media/marketing/captions/episode-01-social.vtt",
+            "path": "media/marketing/captions/episode-01-social.vtt",
             "type": "VTT"
           }
         ],
-        "download": "/guides/media/marketing/Meridian-Episode-01-Social-45s.mp4",
+        "download": "media/marketing/Meridian-Episode-01-Social-45s.mp4",
         "bytes": 3371149,
         "size": "3.2 MB"
       },
@@ -727,15 +727,15 @@
         "duration": "92.13 seconds",
         "captions": [
           {
-            "path": "/guides/media/marketing/captions/episode-02.srt",
+            "path": "media/marketing/captions/episode-02.srt",
             "type": "SRT"
           },
           {
-            "path": "/guides/media/marketing/captions/episode-02.vtt",
+            "path": "media/marketing/captions/episode-02.vtt",
             "type": "VTT"
           }
         ],
-        "download": "/guides/media/marketing/Meridian-Episode-02-Full.mp4",
+        "download": "media/marketing/Meridian-Episode-02-Full.mp4",
         "bytes": 6474063,
         "size": "6.2 MB"
       },
@@ -751,15 +751,15 @@
         "duration": "45.00 seconds",
         "captions": [
           {
-            "path": "/guides/media/marketing/captions/episode-02-social.srt",
+            "path": "media/marketing/captions/episode-02-social.srt",
             "type": "SRT"
           },
           {
-            "path": "/guides/media/marketing/captions/episode-02-social.vtt",
+            "path": "media/marketing/captions/episode-02-social.vtt",
             "type": "VTT"
           }
         ],
-        "download": "/guides/media/marketing/Meridian-Episode-02-Social-45s.mp4",
+        "download": "media/marketing/Meridian-Episode-02-Social-45s.mp4",
         "bytes": 3241094,
         "size": "3.1 MB"
       },
@@ -775,15 +775,15 @@
         "duration": "88.17 seconds",
         "captions": [
           {
-            "path": "/guides/media/marketing/captions/episode-03.srt",
+            "path": "media/marketing/captions/episode-03.srt",
             "type": "SRT"
           },
           {
-            "path": "/guides/media/marketing/captions/episode-03.vtt",
+            "path": "media/marketing/captions/episode-03.vtt",
             "type": "VTT"
           }
         ],
-        "download": "/guides/media/marketing/Meridian-Episode-03-Full.mp4",
+        "download": "media/marketing/Meridian-Episode-03-Full.mp4",
         "bytes": 5822891,
         "size": "5.6 MB"
       },
@@ -799,15 +799,15 @@
         "duration": "45.00 seconds",
         "captions": [
           {
-            "path": "/guides/media/marketing/captions/episode-03-social.srt",
+            "path": "media/marketing/captions/episode-03-social.srt",
             "type": "SRT"
           },
           {
-            "path": "/guides/media/marketing/captions/episode-03-social.vtt",
+            "path": "media/marketing/captions/episode-03-social.vtt",
             "type": "VTT"
           }
         ],
-        "download": "/guides/media/marketing/Meridian-Episode-03-Social-45s.mp4",
+        "download": "media/marketing/Meridian-Episode-03-Social-45s.mp4",
         "bytes": 2958260,
         "size": "2.8 MB"
       },
@@ -823,15 +823,15 @@
         "duration": "86.23 seconds",
         "captions": [
           {
-            "path": "/guides/media/instructional/captions/02-version-and-consent.srt",
+            "path": "media/instructional/captions/02-version-and-consent.srt",
             "type": "SRT"
           },
           {
-            "path": "/guides/media/instructional/captions/02-version-and-consent.vtt",
+            "path": "media/instructional/captions/02-version-and-consent.vtt",
             "type": "VTT"
           }
         ],
-        "download": "/guides/media/instructional/02-version-and-consent.mp4",
+        "download": "media/instructional/02-version-and-consent.mp4",
         "bytes": 2828973,
         "size": "2.7 MB"
       },
@@ -847,15 +847,15 @@
         "duration": "90.75 seconds",
         "captions": [
           {
-            "path": "/guides/media/instructional/captions/03-validated-answers.srt",
+            "path": "media/instructional/captions/03-validated-answers.srt",
             "type": "SRT"
           },
           {
-            "path": "/guides/media/instructional/captions/03-validated-answers.vtt",
+            "path": "media/instructional/captions/03-validated-answers.vtt",
             "type": "VTT"
           }
         ],
-        "download": "/guides/media/instructional/03-validated-answers.mp4",
+        "download": "media/instructional/03-validated-answers.mp4",
         "bytes": 3209764,
         "size": "3.1 MB"
       },
@@ -871,15 +871,15 @@
         "duration": "95.83 seconds",
         "captions": [
           {
-            "path": "/guides/media/instructional/captions/04-benchmark-uncertainty.srt",
+            "path": "media/instructional/captions/04-benchmark-uncertainty.srt",
             "type": "SRT"
           },
           {
-            "path": "/guides/media/instructional/captions/04-benchmark-uncertainty.vtt",
+            "path": "media/instructional/captions/04-benchmark-uncertainty.vtt",
             "type": "VTT"
           }
         ],
-        "download": "/guides/media/instructional/04-benchmark-uncertainty.mp4",
+        "download": "media/instructional/04-benchmark-uncertainty.mp4",
         "bytes": 3205498,
         "size": "3.1 MB"
       }
@@ -887,10 +887,10 @@
     "downloads": [
       {
         "source": "downloads/meridian-web-deployment.zip",
-        "title": "Current browser deployment archive",
-        "description": "Six-screen static prototype, bundled assets and strict-404 deployment notes. This is the current December 24 release; unzip at the site root.",
-        "type": "Current release",
-        "download": "/guides/downloads/meridian-web-deployment.zip",
+        "title": "Prototype browser-source archive",
+        "description": "Application HTML, CSS, JavaScript, bundled fonts and deployment notes. Source-only: videos, guide readers and other download bundles are hosted separately in this hub. Unzip at the site root.",
+        "type": "Developer package",
+        "download": "downloads/meridian-web-deployment.zip",
         "bytes": 1567780,
         "size": "1.5 MB"
       },
@@ -899,7 +899,7 @@
         "title": "Private synthetic test harness",
         "description": "Four-stage local harness, realistic fixtures, tests, run/architecture guides and evidence. No live iManage tenant or credentials.",
         "type": "Technical package",
-        "download": "/guides/downloads/meridian-private-test-harness.zip",
+        "download": "downloads/meridian-private-test-harness.zip",
         "bytes": 2048345,
         "size": "2.0 MB"
       },
@@ -908,7 +908,7 @@
         "title": "Complete legal-community video package",
         "description": "Full and 45-second masters, captions, storyboard, scripts, production references and verification.",
         "type": "Marketing package",
-        "download": "/guides/downloads/meridian-legal-community-video-series.zip",
+        "download": "downloads/meridian-legal-community-video-series.zip",
         "bytes": 32122020,
         "size": "30.6 MB"
       }
@@ -987,8 +987,8 @@
     },
     {
       "path": "files/deployment.md",
-      "bytes": 6198,
-      "sha256": "ee677a7264abbc9dfe35592bc51778875d687ea31ec1136757c29c189ff41879"
+      "bytes": 6227,
+      "sha256": "18642fd44f0fc0096e021999685db7e31f8078ac8bbe98c75ca04a4da9eafbf5"
     },
     {
       "path": "files/four-screen-build-notes.md",
@@ -1062,158 +1062,158 @@
     },
     {
       "path": "files/read/01-core-ux.html",
-      "bytes": 17167,
-      "sha256": "8b0eac9b2e59e4aa0c4e6b8c2672e14fb850f0b4bcb7d72b797580486131d6d9"
+      "bytes": 17071,
+      "sha256": "46d55d13610ae90b7375f5d0351fa5138b9b9da055237fb2fc040fc5a7b1faa6"
     },
     {
       "path": "files/read/02-performance-search.html",
-      "bytes": 16154,
-      "sha256": "230ffe3808d2683059f76e12197b5144db1a67f5732c9f6deb89ca2a97fd9ff0"
+      "bytes": 16047,
+      "sha256": "d791cf1145fbc02ae7ea61d93da9abefb4d6d0cfb46ef4d16afe7b78a61c568e"
     },
     {
       "path": "files/read/03-security-ai.html",
-      "bytes": 15043,
-      "sha256": "2a94ee4158fbe7cb87a91455dfa09270d5ed7a3ea8515bb143e1a170a2c11725"
+      "bytes": 14943,
+      "sha256": "8b6c991a531f68618a7e8395e75bbef21a4e4ca979e3df8440e0296cd18d8ac8"
     },
     {
       "path": "files/read/04-integration-versions.html",
-      "bytes": 15228,
-      "sha256": "212732f68e3a066fbeb7bf19e8bed81a337c3fe9951c9396b196700c9043f398"
+      "bytes": 15119,
+      "sha256": "4fde89c95a89e38225cbbc2994bba8a6cc7224ad6878c0b5712e60f85a2ef478"
     },
     {
       "path": "files/read/05-mobile-admin-migration.html",
-      "bytes": 15379,
-      "sha256": "008b5441427dd3f62dd8c9e2f133d4e8ba4685c7ad997275ab7184cedfa4d0ba"
+      "bytes": 15268,
+      "sha256": "33f77bc947021568ad1dcf16a29d89ede81baf0b5e3411c0c7d94795786153eb"
     },
     {
       "path": "files/read/06-public-cases.html",
-      "bytes": 28660,
-      "sha256": "9221dc836bd3155147539cb2f7abaa6314ef9a47d5b3547632139cbc6777cff8"
+      "bytes": 28559,
+      "sha256": "5a20df3f581f463c6483f91e70862492637a9a7f2b7c60dc14ba3b8d56503566"
     },
     {
       "path": "files/read/ai-governance.html",
-      "bytes": 4771,
-      "sha256": "033dc5c457da8d62b2b152d955483e61db07d0393547a0fd1b6ef76e09b95096"
+      "bytes": 4672,
+      "sha256": "43e139c277ab5d0827161471792709a8166ebb959f8adcc68c3c926883a08d29"
     },
     {
       "path": "files/read/blueprint.html",
-      "bytes": 85285,
-      "sha256": "25559c159e8bf0ab2bef8947fa6f25a80363de23b3c8df2d77f9d982c8d9389d"
+      "bytes": 85190,
+      "sha256": "9676196efc8641755c380914955afc05c9ccb950531709ae6b6060b649ef7b6a"
     },
     {
       "path": "files/read/citation-access-specification.html",
-      "bytes": 37547,
-      "sha256": "25633487a54a129bee163cf588f04c22c80321683e91ac7cb6499cec5d726761"
+      "bytes": 37432,
+      "sha256": "801710ea0f6335cf3614b549b62dbf48e53997a1b1cf2978f88ef416e9076b3a"
     },
     {
       "path": "files/read/competitive-ux.html",
-      "bytes": 65812,
-      "sha256": "83bd9817e977a0752268f11fcf2ebdf75f27a215d278a079b46ce40403e87221"
+      "bytes": 65712,
+      "sha256": "7b793832364ee956bd8e9bd9db698015a33861377fb092ebdd0b6f3afdddd19c"
     },
     {
       "path": "files/read/deployment.html",
-      "bytes": 9124,
-      "sha256": "6d9db02be04a9cdbc58634b3f0f5bbd8ffb5b8306f48b823ed7261e40af95c6f"
+      "bytes": 9057,
+      "sha256": "c05d3d42d27a789787a76998a4a66b38fb28dc82b756cd0859091aaf950f9d49"
     },
     {
       "path": "files/read/four-screen-build-notes.html",
-      "bytes": 14919,
-      "sha256": "6385ada3dd00c447dbb4df190e6e5989bedb0b8307dcca8140110321242bedc7"
+      "bytes": 14810,
+      "sha256": "c97ca5579d4da5447236e1c0577ff3a07bb5e9895019b2bf24eedc97d679544e"
     },
     {
       "path": "files/read/imanage-research.html",
-      "bytes": 147108,
-      "sha256": "25e6d9c403a6a97d058de5fc8e744fb9d847bf55caee8ffded08a34a7e4d7662"
+      "bytes": 147006,
+      "sha256": "4e2ce021e8c0cd3a5698638fe54a37acaadda98b891fee0fb1ad78f9a47e504c"
     },
     {
       "path": "files/read/instructional-server-setup.html",
-      "bytes": 9913,
-      "sha256": "e00d03be8a425e2039e6e7b2f517d4005674da65f099280a9664f7359d83b2d5"
+      "bytes": 9801,
+      "sha256": "1b796af4c5e13bcf278efab0736059a9f223e68b3564298a5eec597dc0dd1071"
     },
     {
       "path": "files/read/instructional-storyboard.html",
-      "bytes": 7918,
-      "sha256": "d6b6026bc09b8808c5c9b776bf6da4c5f8177fe181d436dfbda408a4bf0907e7"
+      "bytes": 7808,
+      "sha256": "437a95842c907b4bedb84b9d5ad3c27abdea2d7aff05a27e3a5f6b525bb0894c"
     },
     {
       "path": "files/read/marketing-playbook.html",
-      "bytes": 6387,
-      "sha256": "fb76ec4c2c4858b8d1676f02345b10da4eabe5855adcd71df1b72b1dc929b631"
+      "bytes": 6283,
+      "sha256": "a604aef9251eb2db27c99cea97b74f311d33c43c8e9cae6dd8e1f58e911d7206"
     },
     {
       "path": "files/read/marketing-production-brief.html",
-      "bytes": 5871,
-      "sha256": "7cf92eee38ddd23b8857e2edc035410e542faf9c149788edde2cf88333bb0e2d"
+      "bytes": 5759,
+      "sha256": "9361e22a8c2f2f9decd8ecc7fab1e4a95124328fa4ccb761d09cd2dff9b7c1eb"
     },
     {
       "path": "files/read/marketing-script.html",
-      "bytes": 6198,
-      "sha256": "1ccd6f376ead607ae63c1bbe4aba73dd498ed0f090e448b9ea1662ef2273406b"
+      "bytes": 6096,
+      "sha256": "dc1f883742ce28700752bd252653bc072ee8c12b0350393f03d6e4010a68d230"
     },
     {
       "path": "files/read/marketing-storyboard.html",
-      "bytes": 9336,
-      "sha256": "9e91e50bc18099c22314f018521e4458c96d65988dd09cebec785d3c20212769"
+      "bytes": 9230,
+      "sha256": "238a53caa85542cb290b0cf634249cb8ccedc550cd67c66880ab696f1f8edd0d"
     },
     {
       "path": "files/read/marketing-video-series.html",
-      "bytes": 8415,
-      "sha256": "0877790161d0e3c7282e183a4ffed83c6efcc949b866000bd0a1fa01fb89090d"
+      "bytes": 8307,
+      "sha256": "51212dc08987b0e1809b04d739f785ee8b6cf49289e08e3459b78a723fed1636"
     },
     {
       "path": "files/read/matter-cards.html",
-      "bytes": 5998,
-      "sha256": "b47cca517cbdeb6c84dc35f879e12f1c8c8a4b700fb64b5ab485d51cabc571e0"
+      "bytes": 5900,
+      "sha256": "9ff29613aae4b44670a4a1a43a8bac9222a0d8c70522336386b2a598c062819b"
     },
     {
       "path": "files/read/navigation-booklet.html",
-      "bytes": 18853,
-      "sha256": "a84a44ed1bf1965c833e2d1ac71403989052fcf1b3ad9a156e0ba2c02007534b"
+      "bytes": 18749,
+      "sha256": "0c002dbdf4ba006dcd7e7f0b071e236b396c825f8623c3c5faf3c114e270a530"
     },
     {
       "path": "files/read/private-harness-architecture.html",
-      "bytes": 9654,
-      "sha256": "a4f9c71f072c0fb5e52a51f95dac5f174d5220f7682d137d5531d999bab64e08"
+      "bytes": 9540,
+      "sha256": "b09b55cf43f9f458db34cfb157c791cead3e096231a4eaf6b91cc493ceff1355"
     },
     {
       "path": "files/read/private-harness-run.html",
-      "bytes": 7399,
-      "sha256": "628f14f397930bc1701a60a1a25e1917da674fd9b366560cf750bb0923bcd7eb"
+      "bytes": 7294,
+      "sha256": "201e55dc8662fe863f07d63bbf773e9c57cfa68fd89cccc64a1eac157c8b4a3c"
     },
     {
       "path": "files/read/product-overview.html",
-      "bytes": 6338,
-      "sha256": "35055aad81cb6178f2f11f33e25cb60f1b80a79eb9d74cb2423b3e33650a3cd6"
+      "bytes": 6236,
+      "sha256": "d2e979acca098c3d419d1ec7f5fbfc90e7117ae6c7b8982ecdec7f1117feddca"
     },
     {
       "path": "files/read/responsive.html",
-      "bytes": 4658,
-      "sha256": "647a05aca2e5dedd6056149800d5d59f073e42cafdb22d82a3977ae693151729"
+      "bytes": 4562,
+      "sha256": "6cf65b18915623cc031dface3752a64ea079b634d61da071ee07c1ce8e25c791"
     },
     {
       "path": "files/read/start-here.html",
-      "bytes": 5713,
-      "sha256": "99fcf335d05da8c77cdbc6782a6afd58d88cdcc05e4e76c506a3cf3113ece87f"
+      "bytes": 5617,
+      "sha256": "1814a329ca5bbc5f53591375a80433b0fa7e531f6145b66214d5eb5ff37c7de3"
     },
     {
       "path": "files/read/ux-audit.html",
-      "bytes": 11258,
-      "sha256": "e309e06fd5f6b0c73b64cb1726fccdc7c47dd65704b305ed297fbb8c41a7263e"
+      "bytes": 11164,
+      "sha256": "124a3ed08986c5dc1759d73c64459c47d61f1107360ee718705c26363d5f0631"
     },
     {
       "path": "files/read/ux-gaps.html",
-      "bytes": 15458,
-      "sha256": "5d1406603fa184b7003d91d91c68df74cfab6664f9ea192b9ae60f41364f2dc0"
+      "bytes": 15365,
+      "sha256": "e6fa9b0fbd02186bc286ac784b2c2867b66b623741de209a7c61b5b81b288bac"
     },
     {
       "path": "files/read/viewing-guide.html",
-      "bytes": 7584,
-      "sha256": "ae67c35058e2d8451897f764a3e06738d6dce82fd0a2946ff07ff44ce4aaf088"
+      "bytes": 7485,
+      "sha256": "a01622f2169eef47fa6b73ee1a1eb0f0481ab0436e932f47f55f731ed42a6655"
     },
     {
       "path": "files/read/webserver-manual.html",
-      "bytes": 9961,
-      "sha256": "56e221453982ae9c1f5e311abcc2c246484e316db0ef687ba994c7f2669d17c6"
+      "bytes": 9859,
+      "sha256": "ceac2e03bc85c1e22c2c8d18a7c1315752bf0735bd07b05e61017b5b68b49816"
     },
     {
       "path": "files/responsive.md",
@@ -1247,8 +1247,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 58091,
-      "sha256": "f57e7c34a7355e302b3a3210e13a8765dce85744fd62bb4e3cc18284df792dd9"
+      "bytes": 56991,
+      "sha256": "f046dbfd0e92ad08bc3370ed57d37d524a9984d9d5151983042f7bf384b225a4"
     },
     {
       "path": "media/blueprint/imanage-product-blueprint.pdf",
@@ -1422,8 +1422,8 @@
     },
     {
       "path": "styles.css",
-      "bytes": 10665,
-      "sha256": "3b93dc4656a902ee35fb64a13d4fcdab51cf6e8b22e6a7a707818338e5899eb4"
+      "bytes": 11031,
+      "sha256": "528636b38f7dcd27d6ba44a62f6ce2cc42fd9b58eeb3e8d02ceaf7a40e0f8e24"
     }
   ]
 }

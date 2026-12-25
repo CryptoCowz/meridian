@@ -143,7 +143,7 @@
     },
     board: {
       title: 'Board Consent', kicker: 'RELATED MATERIAL / APPROVAL', status: function (s) { return s.reviewApproved ? 'APPROVED' : 'REVIEW · ELENA PARK'; }, icon: 'check',
-      meta: function (s) { return s.reviewApproved ? 'Approved · Elena Park · 09:44 ET' : s.aiComplete ? 'AI review complete · Elena sign-off pending' : 'Elena Park · review in progress'; },
+      meta: function (s) { return s.reviewApproved ? 'Approved · Elena Park · 09:42 ET' : s.aiComplete ? 'AI review complete · Elena sign-off pending' : 'Elena Park · review in progress'; },
       build: function (s) {
         return sheet('NORTHSTAR ROBOTICS · BOARD RECORD', 'Written consent of the Board', 'Draft consent · 7 resolutions · ILLUSTRATIVE',
           row('Series B issuance', 'Resolution 3', 'CONSENTED', true) + row('Appointment of directors', 'Resolution 4', 'CONSENTED', true) + row('Indemnity approval', 'Resolution 5', s.reviewApproved ? 'APPROVED' : 'PENDING', s.reviewApproved) + row('Chair signature', 'Elena Park', s.reviewApproved ? 'RECORDED' : 'AWAITING', s.reviewApproved) +
@@ -185,8 +185,8 @@
     versions: {
       title: 'Version History', kicker: 'RELATED MATERIAL / VERSIONS', status: function (s) { return s.indemnityOpen ? 'v13 · STAGED' : 'v13 · APPROVED · LOCAL'; }, icon: 'refresh', meta: function (s) { return s.indemnityOpen ? 'v12 current body · v13 proposed 3× cap' : 'v12 current body · v13 approved cap'; },
       build: function (s) { return sheet('SPA · IMMUTABLE VERSION REFERENCES', 'Version history', 'SPA v12 · current body · iManage Cloud',
-          '<div class="md-sheet-table">' + row('v11 · executed draft', '09:12 ET', '3× CAP', true) + row('v12 · current draft', '09:41 ET', 'UNCAPPED', false) + row('v13 · proposed', '09:44 ET', s.indemnityOpen ? 'STAGED' : 'APPROVED', !s.indemnityOpen) + '</div><h4>V13 · PROPOSED AMENDMENT</h4><p>Data-breach liability shall be capped at three times annual fees. Consequential damages and the uncapped exception are removed.</p>' +
-          callout(s.indemnityOpen ? 'The partner has not approved the 3× cap.<br>The v12 body remains unchanged.' : 'Approval recorded locally at 09:44 ET.<br>v12 remains the source body.<br>v13 stages the approved change; execution is not complete.', !s.indemnityOpen) +
+          '<div class="md-sheet-table">' + row('v11 · executed draft', '09:12 ET', '3× CAP', true) + row('v12 · current draft', '09:41 ET', 'UNCAPPED', false) + row('v13 · proposed', '09:42 ET', s.indemnityOpen ? 'STAGED' : 'APPROVED', !s.indemnityOpen) + '</div><h4>V13 · PROPOSED AMENDMENT</h4><p>Data-breach liability shall be capped at three times annual fees. Consequential damages and the uncapped exception are removed.</p>' +
+          callout(s.indemnityOpen ? 'The partner has not approved the 3× cap.<br>The v12 body remains unchanged.' : 'Approval recorded locally at 09:42 ET.<br>v12 remains the source body.<br>v13 stages the approved change; execution is not complete.', !s.indemnityOpen) +
           '<p class="md-sheet-mini">v11 → v12 → v13 are linked by version IDs. No document content is moved out of the repository.</p>', 'No silent rewriting: the inspector annotates the decision and stages the change in v13.');
       },
       foot: function () { return foot('Version ID 7f3a…c91e', button('Compare v11 → v12', 'view', 'redline', true) + button('Inspect §7.3', 'clause', '7.3')); }
@@ -318,7 +318,7 @@
     $('#mdClauseStatus').textContent = status;
     $('#mdClauseSummary').textContent = client ? 'Client-safe view of ' + c.title + '. Internal notes, playbook rules and privileged source notes are hidden.' : c.summary;
     $('#mdIssueHead').textContent = client ? 'CLIENT CONTEXT' : selectedClause === '7.3' && !s.indemnityOpen ? 'DECISION RECORDED' : c.head;
-    $('#mdIssueText').textContent = client ? 'This view shows the Agreement terms and client-visible status only. It does not expose internal legal reasoning, margins or the internal decision log.' : selectedClause === '7.3' && !s.indemnityOpen ? 'Approved locally at 09:44 ET. The v12 text is unchanged; v13 stages the 3× fee cap. Forecast $498K, P70.' : c.issue;
+    $('#mdIssueText').textContent = client ? 'This view shows the Agreement terms and client-visible status only. It does not expose internal legal reasoning, margins or the internal decision log.' : selectedClause === '7.3' && !s.indemnityOpen ? 'Approved locally at 09:42 ET. The v12 text is unchanged; v13 stages the 3× fee cap. Forecast $498K, P70.' : c.issue;
     $('#mdSourceTitle').textContent = c.sourceTitle;
     $('#mdSourceMeta').textContent = c.sourceMeta;
     var related = client ? [['disclosure', 'Disclosure Schedule', 'Client-safe schedule'], ['versions', 'Version history', 'Source references'], ['clientroom', 'Client Room preview', 'Client-safe view']] : c.related;
@@ -338,7 +338,7 @@
     var nextAnswerKey = selectedClause + '|' + (client ? 'client' : 'draft') + '|' + s.indemnityOpen + '|' + s.aiComplete + '|' + s.reviewApproved;
     if (nextAnswerKey !== answerKey) {
       answerKey = nextAnswerKey;
-      var q = client ? chips[0][1] : selectedClause === '7.3' && !s.indemnityOpen ? 'Approved locally at 09:44 ET. SPA v12 remains the source body; v13 stages the 3× fee cap. The forecast moves to $498K and P70 in this illustrative prototype.' : c.question;
+      var q = client ? chips[0][1] : selectedClause === '7.3' && !s.indemnityOpen ? 'Approved locally at 09:42 ET. SPA v12 remains the source body; v13 stages the 3× fee cap. The forecast moves to $498K and P70 in this illustrative prototype.' : c.question;
       answerText.textContent = q;
     }
     answerKicker.textContent = 'DEMO · SOURCE-BOUND' + (client ? ' · CLIENT-SAFE' : '');

@@ -79,8 +79,8 @@ def reader_page(item, files, docs):
     body = markdown.markdown(raw, extensions=['markdown.extensions.tables', 'markdown.extensions.fenced_code', 'markdown.extensions.toc', 'markdown.extensions.sane_lists'])
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escaped(item['title'])} | Meridian Resources</title><meta name="description" content="{escaped(item['description'])}">
-<link rel="canonical" href="{ORIGIN}{item['reader']}"><link rel="stylesheet" href="../styles.css"></head>
-<body class="reader-page"><header class="mini-header"><a class="wordmark" href="../">M<span>MERIDIAN</span></a><nav aria-label="Reader navigation"><a href="../">Resource hub</a><a href="/">Open prototype</a></nav></header>
+<link rel="stylesheet" href="../styles.css"></head>
+<body class="reader-page"><header class="mini-header"><a class="wordmark" href="../">M<span>MERIDIAN</span></a><nav aria-label="Reader navigation"><a href="../">Resource hub</a><a href="../../">Open prototype</a></nav></header>
 <main class="reader-layout"><aside class="reader-aside"><a href="../">&larr; All resources</a><div class="eyebrow">{escaped(item['category'])}</div><h1>{escaped(item['title'])}</h1><p>{escaped(item['audience'])}</p><a class="button" href="../files/{escaped(item['source'])}" download>Download original .md</a><div class="small-note">Original {source} · {item['date']}. Links to source scripts and private files are shown as plain text. The downloadable reproduction packages contain the supporting material.</div></aside>
 <article class="article-body">{body}<footer class="article-footer"><p>Meridian is a synthetic prototype, not a deployed legal product. Guides describe local evidence and proposed production requirements; they are not legal advice, a security certification or legal-release permission.</p><a href="../">Return to the resource hub &rarr;</a></footer></article></main>
 <footer class="site-footer"><span>MERIDIAN / RESOURCE ARCHIVE</span><span>Built for legal operations, product evaluation and governed pilot planning.</span></footer>
@@ -103,15 +103,16 @@ def main():
         src = SOURCE / 'docs' / item['source']
         if not src.is_file():
             raise SystemExit(f'Missing guide source: {item["source"]}')
-        item['reader'] = f'/guides/files/read/{src.stem}.html'
-        item['download'] = f'/guides/files/{src.name}'
+        item['reader'] = f'files/read/{src.stem}.html'
+        item['download'] = f'files/{src.name}'
         item['bytes'] = src.stat().st_size
         item['size'] = human_size(item['bytes'])
         item['format'] = 'Markdown / web reader'
         shutil.copy2(src, OUT / 'files' / src.name)
         if item.get('pdf'):
-            pdfsrc = SOURCE / 'media' / item['pdf']['path'].removeprefix('/guides/media/')
-            pdftarget = OUT / 'media' / item['pdf']['path'].removeprefix('/guides/media/')
+            item['pdf']['path'] = item['pdf']['path'].removeprefix('/guides/')
+            pdfsrc = SOURCE / item['pdf']['path']
+            pdftarget = OUT / item['pdf']['path']
             pdftarget.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(pdfsrc, pdftarget)
         read = OUT / 'files' / 'read' / f'{src.stem}.html'
@@ -121,7 +122,7 @@ def main():
         src = SOURCE / item['source']
         if not src.is_file():
             raise SystemExit(f'Missing media source: {item["source"]}')
-        item['download'] = f'/guides/{item["source"]}'
+        item['download'] = item['source']
         item['bytes'] = src.stat().st_size
         item['size'] = human_size(item['bytes'])
         target = OUT / 'media' / item['source'].removeprefix('media/')
@@ -129,6 +130,7 @@ def main():
         shutil.copy2(src, target)
         for caption in item.get('captions', []):
             relative = caption['path'].removeprefix('/guides/')
+            caption['path'] = relative
             caption_target = OUT / relative
             caption_target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(SOURCE / relative, caption_target)
@@ -136,7 +138,7 @@ def main():
         src = SOURCE / item['source']
         if not src.is_file():
             raise SystemExit(f'Missing download source: {item["source"]}')
-        item['download'] = f'/guides/{item["source"]}'
+        item['download'] = item['source']
         item['bytes'] = src.stat().st_size
         item['size'] = human_size(item['bytes'])
         target = OUT / 'downloads' / item['source'].removeprefix('downloads/')

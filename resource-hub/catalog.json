@@ -687,9 +687,9 @@
   "downloads": [
     {
       "source": "downloads/meridian-web-deployment.zip",
-      "title": "Current browser deployment archive",
-      "description": "Six-screen static prototype, bundled assets and strict-404 deployment notes. This is the current December 24 release; unzip at the site root.",
-      "type": "Current release"
+      "title": "Prototype browser-source archive",
+      "description": "Application HTML, CSS, JavaScript, bundled fonts and deployment notes. Source-only: videos, guide readers and other download bundles are hosted separately in this hub. Unzip at the site root.",
+      "type": "Developer package"
     },
     {
       "source": "downloads/meridian-private-test-harness.zip",

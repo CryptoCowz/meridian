@@ -245,7 +245,7 @@
     var body = demo.indemnityOpen
       ? 'Update: we are tracking the remaining signature pages against the 10:30 ET deadline. The indemnity cap decision is still open on our side; we will confirm as soon as it is resolved.'
       : 'Update: the indemnity cap is approved. The forecast is now $498K (+9.5% vs median, P70), and the signing checklist is ' + progress() + '/47 complete. We are tracking the remaining signature pages against the 10:30 ET deadline.';
-    msg.innerHTML = '<div class="msg-head"><span><b>Maya Chen</b> · 09:44 ET</span><span>COUNSEL UPDATE</span></div><div class="msg-body">' + body + '</div>';
+    msg.innerHTML = '<div class="msg-head"><span><b>Maya Chen</b> · 09:42 ET</span><span>COUNSEL UPDATE</span></div><div class="msg-body">' + body + '</div>';
     var existing = $('.client-message');
     if (existing && existing.parentNode) existing.parentNode.insertBefore(msg, existing.nextSibling);
     addReceipt('<b>Maya Chen</b> posted a client-safe update', 'INTERNAL · CLIENT ROOM');

@@ -34,7 +34,7 @@ with requests.Session() as session:
         response = session.get(BASE + '/guides/' + suffix, timeout=10)
         check('missing hub path returns 404: ' + suffix, response.status_code == 404, response.status_code)
     routes = session.get(BASE + '/manus-routes.json', timeout=10).json()
-    check('route manifest declares prototype and resource directory', [x['path'] for x in routes['routes']] == ['/', '/guides/'])
+    check('route manifest declares prototype, portable hub and buyer brief', [x['path'] for x in routes['routes']] == ['/', '/guides/', '/pilot.html'])
 
 with sync_playwright() as p:
     browser = p.chromium.launch(executable_path='/usr/bin/chromium', headless=True, args=['--no-sandbox'])
@@ -51,7 +51,7 @@ with sync_playwright() as p:
     check('nine playable masters appear', page.locator('.video-card video').count() == 9)
     check('all six major sections render', page.locator('.resource-section').count() == 5)
     check('resource count is explicit', page.locator('#resourceCount').inner_text().startswith('40 of 40'))
-    check('prototype is one click away', page.locator('header a[href="/"]').count() >= 1)
+    check('prototype is one click away using portable relative navigation', page.locator('header a[href="../"]').count() >= 1)
     check('the resource hub has category navigation', page.locator('.sidebar a').count() == 6)
     page.get_by_role('button', name='Design & governance', exact=True).click()
     visible = page.locator('.resource:visible')

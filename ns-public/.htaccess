@@ -1,0 +1,13 @@
+<IfModule mod_mime.c>
+  AddType video/mp4 .mp4
+  AddType text/vtt .vtt
+  AddType application/x-subrip .srt
+  AddType text/markdown .md
+  AddType application/javascript .js
+  AddType image/png .png
+  AddType application/pdf .pdf
+  AddCharset UTF-8 .vtt .srt .md
+</IfModule>
+
+DirectoryIndex index.html
+Options -Indexes
