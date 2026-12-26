@@ -6,7 +6,7 @@ Live prototype: https://semajhtims.com/meridian/
 Resource library: https://semajhtims.com/meridian/resources/  
 Buyer and pilot brief: https://semajhtims.com/meridian/pilot.html
 
-The GitHub source repository is private: https://github.com/CryptoCowz/meridian
+The GitHub source repository is public: https://github.com/CryptoCowz/meridian
 
 ```bash
 git clone https://github.com/CryptoCowz/meridian.git
@@ -15,7 +15,7 @@ python3 build_resources.py
 python3 build_static.py
 ```
 
-Repository access follows the connected GitHub account's permissions. Grant collaborators access explicitly; visiting the public website does not grant access to this private repository.
+Anyone can view and clone the source. Contributions follow GitHub's fork-and-pull-request workflow; write access requires explicit collaborator permission.
 
 Open Preview or run the local server. No database, model API, API key or live legal-service connection is required. The preview server uses Python's standard library; it serves static files and health/manifest endpoints only.
 
