@@ -1,0 +1,47 @@
+MERIDIAN — PROPRIETARY SOURCE-AVAILABLE LICENSE
+
+Version 1.0 — 27 December 2026
+
+Copyright © 2026 CryptoCowz. All rights reserved.
+
+1. PROPRIETARY STATUS
+
+Meridian is proprietary, source-available software, not open-source software. The owner retains all rights in the software, source code, documentation, designs, fixtures, media, guides and associated materials (the “Materials”), except for third-party components governed by their own notices. Repository visibility, public availability, cloning, downloading and review do not grant an open-source license or permission for commercial use, redistribution, sublicensing or incorporation into another product.
+
+2. LIMITED EVALUATION PERMISSION
+
+Subject to compliance with this license, the owner grants a limited, revocable, non-exclusive, non-transferable permission to:
+
+(a) access and download one copy of the unmodified Materials solely for inspection and personal, non-commercial evaluation; and
+
+(b) evaluate the owner-authorized public Meridian demonstration in a web browser and run the unmodified prototype locally, solely for personal, non-commercial evaluation and without entering real client or confidential data.
+
+This permission is for evaluation only. It does not authorize external hosting, production use, a client-service offering, commercial pilot deployment or access to private or confidential information.
+
+3. ALL OTHER RIGHTS RESERVED
+
+Except for the limited permission in Section 2, no permission is granted to copy, reproduce, modify, adapt, translate, merge, create derivative works from, fork for redistribution, publish, transmit, distribute, share, sublicense, sell, rent, lease, commercialize or incorporate the Materials into another product, repository, website, service, training program or deliverable.
+
+Commercial use, production deployment and the creation, publication or distribution of a modified version or competing distribution require prior written permission from the copyright owner. An issue, pull-request proposal or unanswered request does not itself grant permission. Copyright, license and attribution notices must not be removed or altered.
+
+No source code or other Materials may be submitted as a contribution for inclusion in Meridian unless the owner has separately agreed in writing to the submission and applicable rights terms. This license does not require the owner to accept any contribution.
+
+4. THIRD-PARTY COMPONENTS
+
+Meridian includes or depends on third-party components with their own copyright and license notices. Those components remain subject to their respective licenses; this proprietary license does not override, restrict or relicense those components. The vendored Python Markdown renderer retains its separate BSD license notice in `vendor/markdown/LICENSE.md`. Developer and optional fixture dependencies retain the licenses provided by their respective projects.
+
+5. NO OPEN-SOURCE OR COMMERCIAL PROMISE
+
+Meridian is not offered under the MIT, Apache-2.0 or another open-source license. This notice does not represent legal certification, security approval, regulatory compliance or production readiness. The demonstration is synthetic and is not legal advice. Do not use it for real client matters or as a production legal-system substitute without separately authorized deployment and appropriate review.
+
+6. DISCLAIMERS AND LIMITATIONS
+
+To the maximum extent permitted by applicable law, the Materials are provided “AS IS” and “AS AVAILABLE,” without warranties or representations of any kind, express or implied, including warranties of merchantability, fitness for a particular purpose, non-infringement, accuracy, availability or suitability for legal or production use. The owner is not liable for indirect, incidental, special or consequential damages, or for loss of data, profits or goodwill, arising from access to, evaluation of or use of the Materials, to the extent such limitations are legally permitted.
+
+Nothing in this license excludes rights or liabilities that applicable law does not permit to be excluded or limited. No permission is granted beyond the express terms above.
+
+7. WRITTEN PERMISSION
+
+Requests for commercial licensing, production deployment, modification or other permissions must be directed to the copyright owner through the repository’s issue tracker or another owner-designated written contact. Permission is effective only when expressly granted in writing by the owner. Meridian and its accompanying notices are maintained at:
+
+https://github.com/CryptoCowz/meridian

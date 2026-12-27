@@ -8,7 +8,7 @@ import os
 import requests
 from browser_helpers import chromium_launch_options
 from playwright.sync_api import sync_playwright
-from public_metadata import SOCIAL_IMAGE
+from public_metadata import SOCIAL_IMAGE, LICENSE_URL
 
 ROOT = Path(__file__).resolve().parent
 BASE = os.environ.get('MERIDIAN_URL', 'http://127.0.0.1:3003').rstrip('/')
@@ -75,12 +75,12 @@ with sync_playwright() as p:
     check('first-visit path starts with the demo and pilot', page.locator('.path-step').nth(0).get_attribute('href') == '../' and page.locator('.path-step').nth(1).get_attribute('href') == '../pilot.html')
     check('hub exposes the current release date', 'UPDATED 27 DECEMBER 2026' in page.locator('.hero-meta').inner_text())
     canonical = 'https://semajhtims.com/meridian/resources/'
-    check('hub has one matching canonical and social URL', page.locator('link[rel="canonical"]').count() == 1 and page.locator('link[rel="canonical"]').get_attribute('href') == canonical and page.locator('meta[property="og:url"]').get_attribute('content') == canonical)
+    check('hub has one matching canonical, social URL and proprietary license', page.locator('link[rel="canonical"]').count() == 1 and page.locator('link[rel="canonical"]').get_attribute('href') == canonical and page.locator('meta[property="og:url"]').get_attribute('content') == canonical and page.locator('link[rel="license"]').count() == 1 and page.locator('link[rel="license"]').get_attribute('href') == LICENSE_URL)
     reader = page.locator('.resource h3 a').first.get_attribute('href')
     reader_url = 'https://semajhtims.com/meridian/resources/' + reader.replace('../', '', 1)
     reader_test_url = page.url.replace('/index.html', '/').rstrip('/') + '/' + reader.replace('../', '', 1)
-    reader_meta = page.evaluate(r"""(url)=>fetch(url).then(r=>r.text()).then(t=>{const d=new DOMParser().parseFromString(t,'text/html');return [d.querySelector('link[rel=canonical]').getAttribute('href'),d.querySelector('meta[property="og:url"]').getAttribute('content'),d.querySelector('meta[property="og:image"]').getAttribute('content')].join('|')})""", reader_test_url)
-    expected_meta = '|'.join([reader_url, reader_url, SOCIAL_IMAGE])
+    reader_meta = page.evaluate(r"""(url)=>fetch(url).then(r=>r.text()).then(t=>{const d=new DOMParser().parseFromString(t,'text/html');return [d.querySelector('link[rel=canonical]').getAttribute('href'),d.querySelector('meta[property="og:url"]').getAttribute('content'),d.querySelector('meta[property="og:image"]').getAttribute('content'),d.querySelector('link[rel=license]').getAttribute('href')].join('|')})""", reader_test_url)
+    expected_meta = '|'.join([reader_url, reader_url, SOCIAL_IMAGE, LICENSE_URL])
     check('guide reader canonical uses its stable resources path', reader_meta == expected_meta, repr({'actual': reader_meta, 'expected': expected_meta}))
     check('buyer brief has a developer guide entry', page.evaluate('()=>fetch("../pilot.html").then(r=>r.text()).then(t=>t.includes("https://github.com/CryptoCowz/meridian#run-it-locally"))'))
     check('the resource hub has category navigation', page.locator('.sidebar a').count() == 6)

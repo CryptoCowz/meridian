@@ -23,7 +23,7 @@ python3 build_resources.py
 python3 build_static.py
 ```
 
-`build_resources.py` renders the resource readers and manifest from `resource-hub/`. `build_static.py` also performs that step, replaces `dist/`, and validates the ZIP at `meridian-prototype.zip`. The current export contains 152 browser files. `dist/`, the ZIP and Python caches are generated and excluded from Git.
+`build_resources.py` renders the resource readers and manifest from `resource-hub/`. `build_static.py` also performs that step, replaces `dist/`, and validates the ZIP at `meridian-prototype.zip`. The current export contains 153 browser files. `dist/`, the ZIP and Python caches are generated and excluded from Git.
 
 To review the export locally:
 
@@ -81,4 +81,4 @@ Do not enter client documents, real credentials or sensitive information. Hostin
 
 ## Repository and licensing
 
-Use [GitHub](https://github.com/CryptoCowz/meridian) for the current source, contributor setup and issues. The source is publicly visible, but redistribution and commercial-use rights remain pending an explicit owner license decision. Do not assume an open-source license from repository visibility.
+Use [GitHub](https://github.com/CryptoCowz/meridian) for the current source, contributor setup and issues. Meridian is proprietary and source-available under the root LICENSE: all rights are reserved, with limited personal non-commercial evaluation permission for the unmodified synthetic demo. Commercial use, hosting, deployment, modification and redistribution require prior written permission. This is not an open-source license. Third-party notices remain separate.

@@ -5,6 +5,7 @@ from urllib.parse import quote
 
 PUBLIC_ORIGIN = "https://semajhtims.com/meridian"
 SOCIAL_IMAGE = PUBLIC_ORIGIN + "/social-preview.png"
+LICENSE_URL = PUBLIC_ORIGIN + "/LICENSE"
 
 
 def site_url(path="/"):
@@ -17,10 +18,12 @@ def metadata_tags(title, description, path="/"):
         "description": escape(description, quote=True),
         "url": escape(site_url(path), quote=True),
         "image": escape(SOCIAL_IMAGE, quote=True),
+        "license": escape(LICENSE_URL, quote=True),
     }
     tags = [
         '<meta name="description" content="{description}">',
         '<link rel="canonical" href="{url}">',
+        '<link rel="license" href="{license}">',
         '<meta property="og:type" content="website">',
         '<meta property="og:site_name" content="Meridian">',
         '<meta property="og:title" content="{title}">',

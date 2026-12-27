@@ -1,5 +1,5 @@
 {
-  "status": "documentation-release-2026-12-27-unpublished",
+  "status": "documentation-and-license-release-2026-12-27-unpublished",
   "public_origin": "https://semajhtims.com/meridian/",
   "product": {
     "name": "Meridian",
@@ -83,12 +83,12 @@
       "The product boundary accurately identifies synthetic data, local readiness demonstrations and absent production integrations.",
       "Confirmed public canonical and og:url match the permanent deployment origin; sitemap and robots are publicly served.",
       "Strict static catch-all routing is configured without SPA fallback. Configuration is saved but the live missing-route fix awaits publication.",
-      "Automatic publishing is disabled. Saving a checkpoint is not publication."
+      "Automatic publishing is disabled. Saving a checkpoint is not publication.",
+      "Proprietary source-available license selected on December 27, 2026: all rights reserved, with limited personal non-commercial evaluation permission. Other uses require prior written permission."
     ],
     "pending_or_open": [
       "The December 27 documentation/export changes are not published. A new release needs explicit owner approval and public verification.",
       "The December 25 public baseline passed 150/152; current MIME, redirect, canonical and byte checks must be rerun after upload.",
-      "The license decision remains pending. Source visibility does not grant reuse rights.",
       "Safari, screen-reader behavior and production performance remain unvalidated; hosted analytics requires a consent/privacy decision."
     ],
     "current_public_baseline": {
@@ -107,5 +107,17 @@
     "media_files": 15,
     "downloads": 3,
     "update_date": "2026-12-27"
+  },
+  "license": {
+    "status": "proprietary-source-available",
+    "path": "LICENSE",
+    "copyright_holder": "CryptoCowz",
+    "copyright_year": 2026,
+    "selected_on": "2026-12-27",
+    "all_rights_reserved": true,
+    "open_source": false,
+    "limited_permission": "Personal, non-commercial inspection and local evaluation of the unmodified synthetic prototype only.",
+    "other_use": "External hosting, commercial use, deployment, modification, redistribution and derivative or competing distributions require prior written permission.",
+    "third_party_notices": "vendor/markdown/LICENSE.md and dependency licenses remain in effect."
   }
 }

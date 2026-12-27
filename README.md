@@ -62,7 +62,7 @@ python3 build_resources.py  # Render /resources/ and its catalog from resource-h
 python3 build_static.py     # Export dist/ and validate meridian-prototype.zip
 ```
 
-`build_static.py` also renders the resources, replaces `dist/` and writes a CRC-tested ZIP at the project root. The current export contains 152 browser files. `dist/`, ZIPs and `__pycache__/` are generated outputs and are ignored by Git.
+`build_static.py` also renders the resources, replaces `dist/` and writes a CRC-tested ZIP at the project root. The current export contains 153 browser files, including LICENSE. `dist/`, ZIPs and `__pycache__/` are generated outputs and are ignored by Git.
 
 Use a static host with missing routes returning 404 and no SPA fallback. The `ns-public/.htaccess` template supplies the Network Solutions 404, media MIME-type and legacy-guide rules; it is deployment configuration, not bundled into the browser ZIP. Configure the target host’s equivalent rules and verify them after upload.
 
@@ -89,6 +89,7 @@ Source files live in `resource-hub/`. Edit curated sources and regenerate the re
 | `requirements.md`, `architecture.md` | Approved product scope and design/serving boundaries |
 | `integration-harness/` | Local source/access, version/consent and governance harnesses |
 | `pilot.html`, `publishing-metadata.json`, `social-preview.png` | Buyer brief and publishing assets |
+| `LICENSE`, `vendor/markdown/LICENSE.md` | Proprietary source-available terms and the separate vendored-renderer license |
 | `verification/`, `instructional-videos/` | Dated acceptance evidence and instructional-video production sources |
 
 ## Contributor setup
@@ -150,11 +151,11 @@ Production would need server-side permissions before retrieval, canonical source
 
 ## Contribute
 
-Fork the repository, create a focused branch and open a pull request. Explain the user-visible change, affected screens, test commands and any changed boundaries. Keep commits limited to reviewed source, fixtures, assets and evidence; never commit credentials, hosting passwords, private keys or new live integrations.
+Meridian is proprietary and source-available; no permission to fork for redistribution or modify it is granted by default. Contact the owner before proposing a change and obtain prior written permission for any source contribution or patch. A public issue can describe a proposal, but neither an issue nor an unanswered request grants rights. Keep any authorized change limited to reviewed source, fixtures, assets and evidence; never commit credentials, hosting passwords, private keys or new live integrations.
 
 Regenerate `dist/` and resource readers when their sources change. Leave historical dated evidence intact unless explicitly correcting a documented error. New claims should distinguish a guided demonstration from a measured production capability. Browser regressions should retain pointer and keyboard coverage.
 
-A license has not yet been selected. Repository visibility does not grant redistribution or commercial-use rights; the owner should choose and add an explicit `LICENSE` before treating this as an open-source or commercially reusable project.
+The selected license is proprietary, source-available and all rights reserved: see [LICENSE](LICENSE). Personal, non-commercial inspection and local evaluation of the unmodified synthetic demo are permitted; external hosting, commercial use, deployment, modification, redistribution and derivative or competing distributions require prior written permission. Repository visibility does not create an open-source license. Third-party components retain their separate licenses.
 
 ## Publication record
 
@@ -173,4 +174,4 @@ The separate Manus deployment and publishing metadata describe an earlier public
 
 ## License and contact
 
-License: not yet specified. Use the [GitHub issue tracker](https://github.com/CryptoCowz/meridian/issues) for project questions and pull-request feedback.
+Copyright © 2026 CryptoCowz. All rights reserved. [Read the proprietary source-available license](LICENSE). Use the [GitHub issue tracker](https://github.com/CryptoCowz/meridian/issues) for project questions and requests for written permission; an issue alone does not grant permission.

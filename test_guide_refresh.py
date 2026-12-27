@@ -64,7 +64,7 @@ check('every downloadable Markdown byte identity matches its refreshed source', 
 reader_paths = [ROOT / 'dist/resources' / manifest_docs[d['source']]['reader'] for d in docs]
 reader_links = [(p, href) for p in reader_paths for href in re.findall(r'href="([^"]+)"', p.read_text()) if not href.startswith(('#', 'http:', 'https:', 'mailto:'))]
 check('every reader relative link resolves beside its bundled assets', all((p.parent / href.split('#', 1)[0]).exists() for p, href in reader_links), len(reader_links))
-check('readers load the bundled styled layout and reader behavior', all('"../../../styles.css"' in p.read_text() and '"../../../app.js"' in p.read_text() for p in reader_paths) and '.guide-status{' in (ROOT / 'dist/resources/styles.css').read_text())
+check('readers load the bundled styled layout and reader behavior', all('"../../../styles.css"' in p.read_text() and '"../../../app.js"' in p.read_text() and '<link rel="license" href="https://semajhtims.com/meridian/LICENSE">' in p.read_text() for p in reader_paths) and '.guide-status{' in (ROOT / 'dist/resources/styles.css').read_text())
 check('reader Markdown downloads target the matching refreshed files', all('../../files/' + d['source'] in (ROOT / 'dist/resources' / manifest_docs[d['source']]['reader']).read_text() for d in docs))
 entries = {x['path']: x for x in manifest['files']}
 check('manifest includes exact source and PDF hashes', all(entries.get('files/' + d['source'], {}).get('sha256') == hashlib.sha256((HUB / 'docs' / d['source']).read_bytes()).hexdigest() for d in docs) and entries.get('media/blueprint/imanage-product-blueprint.pdf', {}).get('sha256') == hashlib.sha256((HUB / 'media/blueprint/imanage-product-blueprint.pdf').read_bytes()).hexdigest())
