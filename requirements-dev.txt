@@ -1,0 +1,4 @@
+# Meridian browser acceptance tests. The application and static builders use
+# Python's standard library and the vendored Markdown renderer only.
+playwright>=1.45,<2
+requests>=2.31,<3

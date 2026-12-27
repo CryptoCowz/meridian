@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Responsive portfolio-card acceptance; synthetic local prototype only."""
 import asyncio,json,pathlib
+from browser_helpers import chromium_launch_options
 from playwright.async_api import async_playwright
 ROOT=pathlib.Path(__file__).resolve().parent
 EVIDENCE=ROOT/'verification/matter-cards';EVIDENCE.mkdir(parents=True,exist_ok=True)
 async def main():
  results=[]
  async with async_playwright() as p:
-  browser=await p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox','--disable-dev-shm-usage'])
+  browser=await p.chromium.launch(**chromium_launch_options(headless=True,args=['--no-sandbox','--disable-dev-shm-usage']))
   for width,height in [(320,844),(390,844),(600,900),(768,1024),(1440,900)]:
    page=await browser.new_page(viewport={'width':width,'height':height},device_scale_factor=1)
    await page.goto('http://127.0.0.1:3000/#screen-1',wait_until='networkidle')

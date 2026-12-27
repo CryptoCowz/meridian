@@ -6,6 +6,7 @@ import hashlib
 import json
 import os
 import requests
+from browser_helpers import chromium_launch_options
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent
@@ -41,7 +42,7 @@ with requests.Session() as session:
     check('legacy guide media and reader URLs map to the same resource subtree', legacy_asset.headers.get('Location') == '/resources/media/lesson-02-walkthrough.mp4', legacy_asset.headers.get('Location'))
 
 with sync_playwright() as p:
-    browser = p.chromium.launch(executable_path='/usr/bin/chromium', headless=True, args=['--no-sandbox'])
+    browser = p.chromium.launch(**chromium_launch_options(headless=True, args=['--no-sandbox']))
     context = browser.new_context(viewport={'width': 1600, 'height': 1000}, reduced_motion='reduce')
     page = context.new_page()
     page.set_default_timeout(10000)

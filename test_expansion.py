@@ -5,6 +5,7 @@ import json, os
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
+from browser_helpers import chromium_launch_options
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parent
 BASE=os.environ.get('MERIDIAN_URL','http://127.0.0.1:3000').rstrip('/')
@@ -14,7 +15,7 @@ def check(name,passed,detail=''):
     checks.append({'name':name,'passed':bool(passed),'detail':str(detail)});print(('PASS' if passed else 'FAIL'),name,detail,flush=True)
 def run():
     with sync_playwright() as p:
-        b=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox'])
+        b=p.chromium.launch(**chromium_launch_options(headless=True,args=['--no-sandbox']))
         c=b.new_context(viewport={'width':1600,'height':1000},reduced_motion='reduce')
         page=c.new_page();page.set_default_timeout(5000)
         page.on('pageerror',lambda e:errors.append(e.stack or str(e)))

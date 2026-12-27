@@ -2,6 +2,7 @@
 """Responsive browser acceptance; local-only, no FTP or hosted writes."""
 import json, os
 from pathlib import Path
+from browser_helpers import chromium_launch_options
 from playwright.sync_api import sync_playwright
 
 BASE = os.environ.get('MERIDIAN_URL', 'http://127.0.0.1:8765').rstrip('/')
@@ -14,7 +15,7 @@ def check(name, ok, detail=''):
 
 def main():
     with sync_playwright() as p:
-        browser = p.chromium.launch(executable_path='/usr/bin/chromium', headless=True, args=['--no-sandbox'])
+        browser = p.chromium.launch(**chromium_launch_options(headless=True, args=['--no-sandbox']))
         for width, height in [(390,844),(768,1024),(1440,900)]:
             ctx = browser.new_context(viewport={'width':width,'height':height}, reduced_motion='reduce', is_mobile=width <= 900, has_touch=width <= 900)
             ctx.add_init_script('try { localStorage.clear(); } catch (e) {}')

@@ -3,6 +3,7 @@
 from __future__ import annotations
 import json, os, re
 from pathlib import Path
+from browser_helpers import chromium_launch_options
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent
@@ -13,7 +14,7 @@ def check(name, condition, detail=''):
     checks.append({'name': name, 'passed': bool(condition), 'detail': str(detail)})
 
 with sync_playwright() as p:
-    browser = p.chromium.launch(executable_path='/usr/bin/chromium', headless=True, args=['--no-sandbox'])
+    browser = p.chromium.launch(**chromium_launch_options(headless=True, args=['--no-sandbox']))
     page = browser.new_page(viewport={'width': 1440, 'height': 960}, device_scale_factor=1)
     errors = []
     page.on('pageerror', lambda e: errors.append(str(e)))

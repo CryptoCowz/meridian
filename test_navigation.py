@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 import subprocess
 
+from browser_helpers import chromium_launch_options
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent
@@ -49,7 +50,7 @@ def check(name, passed, detail=''):
 def main():
     OUT.parent.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as playwright:
-        browser = playwright.chromium.launch(executable_path='/usr/bin/chromium', headless=True, args=['--no-sandbox'])
+        browser = playwright.chromium.launch(**chromium_launch_options(headless=True, args=['--no-sandbox']))
         context = browser.new_context(viewport={'width': 1600, 'height': 1000}, reduced_motion='reduce')
         context.add_init_script('try { localStorage.clear(); } catch (e) {}')
         page = context.new_page()

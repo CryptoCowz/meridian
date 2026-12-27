@@ -3,6 +3,7 @@
 import asyncio, json, hashlib
 from pathlib import Path
 from datetime import datetime, timezone
+from browser_helpers import chromium_launch_options
 from playwright.async_api import async_playwright
 
 URL = 'https://semajhtims.com/meridian/'
@@ -27,7 +28,7 @@ async def reset(page):
 
 async def main():
     async with async_playwright() as p:
-        browser = await p.chromium.launch(executable_path='/usr/bin/chromium', headless=True, args=['--no-sandbox', '--disable-dev-shm-usage'])
+        browser = await p.chromium.launch(**chromium_launch_options(headless=True, args=['--no-sandbox', '--disable-dev-shm-usage']))
         context = await browser.new_context(viewport={'width':1440,'height':1000}, reduced_motion='reduce')
         page = await context.new_page(); page.set_default_timeout(20000)
         page.on('pageerror', lambda e: errors.append(str(e)))

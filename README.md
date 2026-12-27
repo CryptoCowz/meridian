@@ -1,120 +1,176 @@
 # Meridian — Matter Control
 
-An interactive launch-style matter-operations prototype with **Command → Matter Control → Flight Deck → Client Room → Evidence Library → AI Controls**. The agreement itself is the workspace, not a document image behind a dashboard.
+Meridian is a synthetic, document-first legal-matter control prototype and an iManage alternative concept, with a SpaceX Starship launch-console-inspired interface. The agreement is the workspace, rather than a document image behind a dashboard.
 
-Live prototype: https://semajhtims.com/meridian/  
-Resource library: https://semajhtims.com/meridian/resources/  
-Buyer and pilot brief: https://semajhtims.com/meridian/pilot.html
+[Live prototype](https://semajhtims.com/meridian/) · [Resource library](https://semajhtims.com/meridian/resources/) · [Buyer and pilot brief](https://semajhtims.com/meridian/pilot.html)
 
-The GitHub source repository is public: https://github.com/CryptoCowz/meridian
+![Meridian’s synthetic Command and Matter Control workspace](social-preview.png)
+
+**SIMULATION · SYNTHETIC DATA · READ-ONLY CONCEPT.** Every party, clause, source excerpt, permission, signature record, message and historical cohort is fictional. This is a local UX and governance demonstration, not legal advice, a production case-management system or a certified security boundary. It does not connect to iManage or call a legal AI model.
+
+## Run it locally
+
+Clone the repository and start the dependency-free preview. The browser demo itself has no database, account, model API or API-key requirement.
 
 ```bash
 git clone https://github.com/CryptoCowz/meridian.git
 cd meridian
 python3 build_resources.py
-python3 build_static.py
-```
-
-Anyone can view and clone the source. Contributions follow GitHub's fork-and-pull-request workflow; write access requires explicit collaborator permission.
-
-Open Preview or run the local server. No database, model API, API key or live legal-service connection is required. The preview server uses Python's standard library; it serves static files and health/manifest endpoints only.
-
-```bash
 python3 server.py
-# Port 3000 by default; override with PORT.
 ```
 
-For a standalone offline copy, open `index.html` in desktop Chromium. The existing fonts and datasets are bundled. `?render=1` gives write-free deterministic captures while preserving document interactions.
+Open <http://127.0.0.1:3000/>. Set `PORT` to change the default port. `index.html` also opens directly in desktop Chromium for an offline demonstration; `?render=1` gives write-free deterministic captures while retaining document interactions.
 
-## Try the workflow
+The preview server exposes `/health`, the route manifest and the generated `/resources/` library. `/guides/` redirects locally for older links. A standalone file does not reproduce server redirects.
 
-Use the four step tabs, Next/Previous or keys 1–4. In Matter Control, select clauses and inline references, open related materials, try the outline search and switch Draft, Redline and Client-safe views. The upper-right economics capsule explains the forecast and scope drivers.
+## Six screens, one matter
 
-Every left-rail item is a native button, on all four screens. Shared `navigation.js` opens the relevant local view, material drawer, readiness tab or economics explanation. Buttons work with a pointer and Enter/Space; the selected destination has an active state and `aria-current`, and keyboard focus is visible. Escape dismisses the active overlay without leaving its screen.
+| Screen | What to explore |
+|---|---|
+| **Command** | A synthetic portfolio, priority matters, deadlines, status and the economics capsule |
+| **Matter Control** | Select clauses and references, open related material, search the outline, compare Draft/Redline/Client-safe views |
+| **Flight Deck** | Human sign-off and local readiness checks before a matter can show GO |
+| **Client Room** | Client-safe presentation without internal notes |
+| **Evidence Library** | Source-bound public-case research, filters and citation readers |
+| **AI Controls** | Synthetic adapter contracts, policy checks and local answer-validation boundaries |
 
-1. Approve §7.3. Complete the Flight Deck review locally and record human approval. Upload the original eight signature pages.
-2. Open **Readiness**. Run six local adapter checks and three access-boundary tests.
-3. Align the board record to v13, record its local approval, confirm the signing-set restart and upload eight new pages.
-4. Run a source-bound answer, review its citations and record source review. Unknown questions, missing dates, unsupported execution claims and client-only requests abstain.
-5. Run benchmark uncertainty analysis; inspect matched/excluded cohorts and intervals, then acknowledge the limits. Switch modes to see the previous review invalidate.
-6. Once all four local readiness checks pass, Command and Client Room can show GO. Reload restores the local demonstration.
+GO / HOLD / WATCH describe this demonstration’s local state. They are not legal-release approval or evidence of production enforcement. “Flight Deck” means a review and sign-off queue here, not an actual launch operation.
 
-**Reset demo** returns matter/control state to baseline and retains audit. **Clear local data** requires two clicks and removes both storage keys. Storage keys are `meridian.matter.v1` and `meridian.production.v1`; storage failure falls back to memory for the session.
+## Walk through the demonstration
 
-## What is implemented
+Use the screen tabs, Next/Previous or keys 1–4 to navigate the main workflow. Evidence Library and AI Controls are additional screens available from the primary navigation.
 
-The source/access, version/consent, validated-answer and benchmark-uncertainty harnesses work locally. The project includes the original **186-check Playwright regression suite**, a dedicated `test_navigation.py` browser suite and a deterministic benchmark generator. The December 16 checkpoint passed 186/186 on both workspace and portable extraction. The current navigation suite passes 390/390 checks; the original 186 checks and evidence/AI acceptance 53/53 also pass. See `verification/` and `resource-hub-manifest.json`. Historical December 16/17 verification reports are superseded, not current publication evidence.
+1. **Approve §7.3.** Review the staged change in Matter Control and record a local human approval. Inspect the eight original signature pages.
+2. **Check readiness.** Open Readiness and run six synthetic adapter checks and three access-boundary tests.
+3. **Align the amendment.** Inspect the staged board record against v13. Record its local approval, confirm the signing-set restart and upload eight new pages.
+4. **Review a supported answer.** Ask a source-bound question, inspect its citations and record source review. Unknown questions, missing dates, unsupported execution claims and client-only requests abstain.
+5. **Examine benchmark uncertainty.** Inspect matched and excluded cohorts, median intervals and forecast uncertainty. Acknowledge the limits, then change cohort mode to see the previous review invalidate.
+6. **Return to Command.** Once all four local readiness checks pass, Command and the Client Room can show GO. Reload restores the demonstration.
+
+All 59 left-rail controls are native buttons with pointer, Enter and Space activation, visible focus and an active state. The 15 distinct destinations open local views, materials, readiness or economics. Escape dismisses the active overlay.
+
+**Reset demo** restores baseline matter/control state and retains audit. **Clear local data** requires two clicks and removes `meridian.matter.v1` and `meridian.production.v1`. If storage is unavailable, the demonstration falls back to memory for that session.
+
+The economics example is synthetic calibration, not measured market fees: 32 records, a default New York cohort of 24, median $455K and interval $401K–$497K, using 3,000 deterministic bootstrap draws. The $512K and $498K scenarios are guided local scenarios. They are not live-model retraining or billing evidence.
+
+## Build the browser-only site
+
+Python 3 and Git run the preview and builders. There is no package-manager setup for the application: Python’s standard library and the pinned, vendored Markdown renderer are sufficient.
 
 ```bash
-# Requires Playwright and Chromium.
-MERIDIAN_HTML=/home/ubuntu/meridian/index.html python3 test-final.py
-python3 test_navigation.py
-# Start the preview first; the navigation suite uses /?render=1 on port 3000.
-python3 build_benchmark.py
+python3 build_resources.py  # Render /resources/ and its catalog from resource-hub/
+python3 build_static.py     # Export dist/ and validate meridian-prototype.zip
 ```
 
-For strict-static staging checks, export to a separate directory and serve only that export on a loopback port:
+`build_static.py` also renders the resources, replaces `dist/` and writes a CRC-tested ZIP at the project root. The current export contains 152 browser files. `dist/`, ZIPs and `__pycache__/` are generated outputs and are ignored by Git.
+
+Use a static host with missing routes returning 404 and no SPA fallback. The `ns-public/.htaccess` template supplies the Network Solutions 404, media MIME-type and legacy-guide rules; it is deployment configuration, not bundled into the browser ZIP. Configure the target host’s equivalent rules and verify them after upload.
+
+The current public site is <https://semajhtims.com/meridian/>. Do not upload, change hosting credentials or publish deployment configuration without explicit owner approval. For a different domain, update the canonical and social-preview URLs first.
+
+## Resource library
+
+The [library](https://semajhtims.com/meridian/resources/) contains 31 guides with on-page readers, nine instructional video masters with captions, six visual assets and three source/download packages. Search and purpose filters, role-specific starting paths and clearly labeled historical archives are built in.
+
+The three historical manuals are collapsed in independent archives. Older `/guides/` links reach `/resources/` through a browser-compatible page on Network Solutions, not a claimed HTTP 301 server redirect. The demo’s shared resource links use `/resources/`.
+
+Source files live in `resource-hub/`. Edit curated sources and regenerate the readers and manifest with `build_resources.py`; do not treat generated reader HTML as the authoritative source.
+
+## Project map
+
+| Path | Purpose |
+|---|---|
+| `index.html`, `demo.js`, `document.js`, `production.js` | The six-screen browser application and local interaction state |
+| `navigation.js`, `matter-cards.js`, `audit.js` and matching CSS | Shared navigation, responsive matter cards and presentation refinements |
+| `public-case-data.js` | Synthetic case fixtures with attributed public-source URLs and excerpt locators |
+| `resource-hub/` | Curated guide sources, visual assets, captions and downloadable media |
+| `build_resources.py`, `build_static.py`, `vendor/markdown/` | Resource generation, static export, ZIP validation and the vendored renderer |
+| `server.py`, `serve_export.py` | Source preview and export preview with local legacy redirects |
+| `requirements.md`, `architecture.md` | Approved product scope and design/serving boundaries |
+| `integration-harness/` | Local source/access, version/consent and governance harnesses |
+| `pilot.html`, `publishing-metadata.json`, `social-preview.png` | Buyer brief and publishing assets |
+| `verification/`, `instructional-videos/` | Dated acceptance evidence and instructional-video production sources |
+
+## Contributor setup
+
+You need Python 3, Git and a local Chromium installation. Use a virtual environment for test dependencies. The current suites are validated in desktop and phone/tablet Chromium at widths from 320–1440px; Safari and screen-reader behavior are not validated.
 
 ```bash
+python3 -m venv .venv
+source .venv/bin/activate             # Windows: .venv\Scripts\activate
+python3 -m pip install -U pip
+python3 -m pip install -r requirements-dev.txt
+python3 -m playwright install chromium
+```
+
+The launcher uses Playwright’s installed Chromium by default. On Linux it prefers an existing `/usr/bin/chromium` for compatibility. Override it with `MERIDIAN_CHROMIUM=/path/to/chromium` when needed.
+
+`integration-harness/requirements.txt` contains only optional PDF/fixture-generation dependencies; it is not the browser-test dependency list.
+
+### Run the acceptance suites
+
+The tests are standalone Python scripts, not pytest tests. Run only reviewed local code: several scripts use `--no-sandbox` and should not be run against an untrusted fork. Build the resources before starting the preview. Open a separate terminal for each server.
+
+```bash
+# Terminal 1: source preview on port 3000
+python3 build_resources.py
+python3 server.py
+```
+
+```bash
+# Terminal 2: source and offline browser acceptance
+python3 test-final.py                    # offline index.html; 186 checks
+python3 test_navigation.py               # port 3000; 390 checks
+python3 test_expansion.py                # port 3000; 58 checks
+python3 test_matter_cards.py             # port 3000; responsive cards at five widths
+```
+
+```bash
+# Terminal 3: plain static export on port 3002
 python3 build_static.py
-cp -a dist /tmp/meridian-staging-site
-python3 -m http.server 3100 --bind 127.0.0.1 --directory /tmp/meridian-staging-site
-# In another terminal:
-python3 verify_staging_routes.py --base-url http://127.0.0.1:3100 \
-  --export-dir /tmp/meridian-staging-site \
-  --output /tmp/meridian-staging-verification/route-results.json
+python3 -m http.server 3002 --bind 127.0.0.1 --directory dist
 ```
 
-The route suite tests all exported files with GET/HEAD, body identity, MIME types, initial HTML/CSS dependencies, bundled font loading, missing-route 404s, crawler user agents, query handling, unsupported methods and traversal rejection. It uses Chromium and requires the application's existing Python dependencies. This isolated static server models strict 404 semantics; it does not verify the hosted platform's route matcher, generated sitemap/robots, published cache headers or HTML enrichment. Those checks require a published deployment. Local Python 404 pages are not asserted empty.
+```bash
+# Terminal 4: export acceptance with the local /guides/ redirect contract
+python3 test_audit.py                    # port 3002; 40 checks
+python3 serve_export.py                  # port 3003; PORT can override it
+python3 test_resources.py                # port 3003; 173 checks
+```
 
-Benchmark calibration is synthetic: 32 records, default NY cohort n=24, median $455K, interval $401K–$497K, 3,000 deterministic bootstrap draws. The $512K and $498K scenarios are local guided scenarios, not live-model retraining or billing evidence. Full source/access controls remain the original measured synthetic cohort workflow, not a market-fee guarantee.
+The output files under `verification/` record the latest local runs. Numeric totals are test counts, not a claim of hosted performance or production readiness. Use `MERIDIAN_URL` only with the reviewed suite that supports it. Run `python3 verify_staging_routes.py --help` for the isolated strict-404 route checker.
+
+Optional `test_live_interactions.py`, `test_responsive.py` and `test_guide_refresh.py` cover additional interaction, responsive and guide-catalog checks. Check their entry points and environment variables before running them; they are not part of the four-server sequence above. Fixture regeneration additionally needs `pip install -r integration-harness/requirements.txt`; it rewrites committed benchmark outputs, so inspect the diff afterward.
 
 ## Production boundary
 
-All parties, agreement clauses, source excerpts, permissions, board/signature records, messages and cohorts are fictional or synthetic. Six adapter contracts, three policy tests, citation navigation, answer validation and checksummed audit demonstrate a local pattern. They do not establish live-provider authorization, authenticated identity, independent claim correctness, durable signed receipts or real execution evidence.
+Six adapter contracts, three policy tests, citation navigation, answer validation and checksummed audit demonstrate a local pattern. They do not establish live-provider authorization, authenticated identity, independent claim correctness, durable signed receipts or real execution evidence. No live iManage, Outlook, Teams, Billing, SPM or Client Room connection is implemented.
 
-Production requires server-side permissions before retrieval, canonical source/revision/excerpt identity, explicit atomic claim validation, freshness-bound review invalidation, durable signed append-only audit and governed historical cohort data. No live iManage/Outlook/Teams/Billing/SPM/Client Room connection, real model call, external write or production backend is implemented by this prototype. The citation/access specification is a proposed contract, not an implemented backend.
+Production would need server-side permissions before retrieval, canonical source/revision/excerpt identity, atomic claim validation, freshness-bound review invalidation, durable signed append-only audit and governed historical cohort data. `resource-hub/docs/` includes the proposed citation/access contract; it is not an implemented production backend.
 
-Chromium acceptance covers six screens, 59 rail controls, 15 destinations and responsive layouts at 320–1440px, including overlays and the public resource hub. Safari and screen-reader behavior are not validated. See resource-hub-manifest.json and verification/ for the latest evidence.
+## Contribute
 
-## Public resource hub
+Fork the repository, create a focused branch and open a pull request. Explain the user-visible change, affected screens, test commands and any changed boundaries. Keep commits limited to reviewed source, fixtures, assets and evidence; never commit credentials, hosting passwords, private keys or new live integrations.
 
-Visit `https://semajhtims.com/meridian/resources/` for 31 guides with on-page readers, nine instructional video masters, six visual assets and three source/download packages. The hub provides native search and purpose filters, role-specific starting paths, captions and clearly explained demo/production boundaries. Three historical manuals and their dated records live in independent collapsed archives. `/guides/` remains a browser-compatible link for older readers; it is not an HTTP 301 server redirect on Network Solutions.
+Regenerate `dist/` and resource readers when their sources change. Leave historical dated evidence intact unless explicitly correcting a documented error. New claims should distinguish a guided demonstration from a measured production capability. Browser regressions should retain pointer and keyboard coverage.
 
-The hub source is curated in `resource-hub/`; `build_resources.py` renders the readers and export catalog. The latest local checks and hashes are in `resource-hub-manifest.json` and `verification/resource-hub-verification.json`.
+A license has not yet been selected. Repository visibility does not grant redistribution or commercial-use rights; the owner should choose and add an explicit `LICENSE` before treating this as an open-source or commercially reusable project.
 
-## Project files
+## Publication record
 
-`requirements.md` records the approved product scope; `architecture.md` records serving, architecture and design. `index.html` is the port of the verified standalone `meridian-flow.html`. `navigation.js` maps the 15 distinct left-rail destinations to existing local views. `demo.js`, `document.js`, `production.js`, CSS, fonts, datasets and benchmark utilities retain the verified behavior.
+<details>
+<summary>Current public checks and dated limitations</summary>
 
-`build_static.py` exports only the browser application and dependencies to `dist/`. `server.py` provides a dependency-free preview. `app.config.ts` sets committed project branding. `public/manus-routes.json` declares the single entry route.
+The December 25 Network Solutions release check used cache-busting HTTPS GET and SHA-256 comparisons for all 152 exported files. All 150 runtime assets matched the local release, including the demo, hub, readers, videos, captions and downloads. Overall result: **150/152**, not 152/152.
 
-## Deployable web archive
+Two ancillary exceptions were recorded: the unreferenced legacy root `styles.css` differed from the local export, and maintainer-only `build_benchmark.py` returned a host-blocked error. Neither affects current runtime functionality. Missing routes returned 404 and canonical lesson video delivery returned a valid MP4 range response. Temporary FTP credentials were removed after the upload.
 
-Build a browser-only ZIP from the saved HEAD checkpoint without changing the hosted site:
+Evidence: [public release verification](verification/network-solutions-public-release-verification.json), [front-door completion record](verification/front-door-refresh-plan.md) and [playback/MIME checks](verification/network-solutions-mime-playback-verification.json).
 
-```bash
-python3 build_static.py
-```
+The separate Manus deployment and publishing metadata describe an earlier publication checkpoint. Its analytics and hosting settings are separate from the self-contained local application. Confirm the active target, consent and current route behavior before any new publication. December 16/17 staging reports are historical; see [the staging record](STAGING_VERIFICATION_2026-12-16.md).
 
-The static export contains 152 browser files, including the six-screen demo, `/resources/`, readers, videos, captions and download packages. Git history, test scripts, evidence logs and local state are not in the web archive. The export script validates ZIP CRC and extracted bytes.
+</details>
 
-Use a static host with missing routes returning 404 and no SPA fallback. The Manus build exports `dist/` with `python3 build_static.py`; its routes are `/*` → `static`. The public semajhtims.com archive uses `.htaccess` rules for 404 responses, media MIME types and browser-compatible guide aliases. A different domain requires matching canonical and Open Graph URL updates. Reverify deployed responses after every upload.
+## License and contact
 
-The December 25 Network Solutions check downloaded all exported files with cache-busting HTTPS GET and compared SHA-256 hashes. All 150 runtime files matched byte-for-byte; overall result was 150/152. Two ancillary exceptions are documented: the unreferenced legacy root `styles.css` differs from the current export, and maintainer-only `build_benchmark.py` is blocked by the host. See `verification/network-solutions-public-release-verification.json` and `verification/front-door-refresh-plan.md`. These exceptions do not affect the current interactive demo or resource library.
-
-## Publishing copy
-
-`publishing-metadata.json` contains the product description, audience and boundary, title, short description, tagline, six keywords, social-preview copy and review results. The title is 35 characters, the description is 122 characters, and all six keywords meet the platform SEO panel's pass range. `social-preview.png` is a 1200 × 630 composition using the existing actual Command and Matter Control screenshots; it does not depict a newly implemented production service. The HTML includes descriptive title/description and Open Graph/Twitter text metadata.
-
-The project has an existing public deployment at `https://meridian-zez4kldj.manus.space/`, serving the December 24 six-screen checkpoint after publication. The initial published HTML supplies matching canonical and `og:url` tags; the metadata record uses that confirmed permanent origin, not the local or embedded Preview address. The six-screen update was published December 24; public response checks follow the resource-hub release. Absolute social-image URLs remain pending until the image is publicly reachable and matching `og:image`/`twitter:image` tags can be verified. Do not point those tags at a missing asset.
-
-Platform analytics is enabled. Confirm the privacy/consent decision before further external promotion; the app adds no external legal-service or model-call integration.
-
-Published routing is configured as `/*` → `static` without `spaFallback`. This removes the application-document fallback for unknown routes and makes them return 404. Static routing supplies an empty error body, not a styled error page; a styled page or clean directory URLs would require a separately approved server upgrade. The routing configuration and checkpoint are saved, but the live public deployment must be checked after publication for root and asset availability as well as missing-route status. Check the sitemap/robots and social preview after release. Desktop and phone/tablet Chromium are locally validated; Safari remains unvalidated. The separate semajhtims.com Meridian subfolder can be refreshed independently of Manus routing and publication settings.
-
-The December 16 staging run passed **441/441 route checks** and **186/186 browser checks on both the workspace and an independent clean-checkpoint export**. The report and machine-readable evidence are in `STAGING_VERIFICATION_2026-12-16.md` and `verification/`. These results apply to the isolated strict-static staging environment, not the existing hosted deployment. No publication was performed.
-
-Keep the synthetic-data and interactive-concept boundaries in the publishing description. The image file is not a claim of certified security or production enforcement.
-
-Run the deliverable checker on explicit browser files and export ZIP if desired. It checks local HTML/CSS assets, JSON specimens, CRC and hashes; it is a consistency tool, not a production security audit.
+License: not yet specified. Use the [GitHub issue tracker](https://github.com/CryptoCowz/meridian/issues) for project questions and pull-request feedback.

@@ -1,6 +1,7 @@
 import os
 from pathlib import Path
 from playwright.sync_api import sync_playwright
+from browser_helpers import chromium_launch_options
 
 HTML = Path(os.environ.get('MERIDIAN_HTML', 'index.html')).resolve().as_uri()
 errors, checks = [], []
@@ -11,7 +12,7 @@ def check(name, cond, detail=''):
 
 def run():
     with sync_playwright() as p:
-        browser = p.chromium.launch(executable_path='/usr/bin/chromium')
+        browser = p.chromium.launch(**chromium_launch_options())
         page = browser.new_page(viewport={'width': 1440, 'height': 900})
         page.set_default_timeout(4000)
         page.on('pageerror', lambda exc: errors.append(str(exc)))
@@ -51,7 +52,7 @@ def run():
         check('command baseline HOLD', 'HOLD' in text('.queue-title .chip'))
         check('command matter row linked', page.locator('.matter-row[data-goto="2"]').count() == 1)
         check('six flow steps', page.locator('.flow-step').count() == 6)
-        check('step 2 document label', 'Matter Control' in text('[data-step="2"]') and 'document' in text('[data-step="2"]').lower())
+        check('step 2 document label', 'Matter Control' in text('[data-step="2"]') and 'DRAFT & INSPECT' in text('[data-step="2"]'))
         check('baseline client progress', '42 / 47' in text('.progress-meta'))
         check('baseline client signatures', '3 OF 8' in text('.bundle-row:nth-child(3) .bundle-meta'))
         check('baseline client waiting', '5 signature pages' in text('.dock-waiting .txt'))
@@ -214,7 +215,7 @@ def run():
         check('partner approval unlocked', page.locator('#fdApprove').get_attribute('data-gated') == 'false')
         page.click('#fdApprove')
         page.wait_for_timeout(250)
-        check('flight approval navigates client room', page.evaluate('current') == 4 and state()['reviewApproved'])
+        check('flight approval stays on sign-off screen', page.evaluate('current') == 3 and state()['reviewApproved'])
         check('client room HOLD before production checks', 'HOLD' in text('.client-hero .chip') and not state()['ready'])
         check('client room names remaining control checks', 'Production controls: 0 of 4 verified' in text('.client-hero .sub'))
         check('client room forecast carried', '$498K' in text('.dock-proof .proof-big'))
@@ -238,7 +239,7 @@ def run():
         check('access tests gated by source checks', page.locator('[data-prod-action="test-access"]').is_disabled())
         page.click('[data-prod-action="run-sources"]')
         page.wait_for_timeout(180)
-        check('six adapter checks recorded', page.evaluate('MeridianProduction.summary().sources') is False and '0 / 4 LOCAL CHECKS' in text('#prodChecks'))
+        check('six adapter checks recorded', page.evaluate('MeridianProduction.summary().sources') is False and '0 / 4 CHECKS' in text('#prodChecks'))
         check('all six adapters pass', page.locator('.prod-source-row strong.go').count() == 6)
         check('access test enabled after adapter checks', not page.locator('[data-prod-action="test-access"]').is_disabled())
         page.click('[data-prod-action="test-access"]')
