@@ -2,7 +2,7 @@
 
 <!-- guide-refresh-2026-12-27 -->
 
-> **Current deployment guide — reviewed 27 December 2026.** This is the practical build and static-hosting guide for the synthetic six-screen prototype. Source lives at https://github.com/CryptoCowz/meridian. Current public routes are `/`, `/resources/` and `/pilot.html`, under https://semajhtims.com/meridian/. Do not deploy without the owner's explicit approval. The source repository is public; a license has not yet been selected.
+> **Current deployment guide — reviewed 27 December 2026.** This is the practical build and static-hosting guide for the synthetic six-screen prototype. Source lives at https://github.com/CryptoCowz/meridian. Current public routes are `/`, `/resources/` and `/pilot.html`, under https://semajhtims.com/meridian/. Do not deploy without the owner's explicit approval. Meridian is proprietary and source-available under the root LICENSE; all rights are reserved, with limited personal non-commercial evaluation permission. See the licensing section below.
 
 ## Current product and source — 27 December 2026
 

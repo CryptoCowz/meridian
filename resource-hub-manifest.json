@@ -149,7 +149,7 @@
         "reviewed": "27 December 2026",
         "reader": "files/read/deployment.html",
         "download": "files/deployment.md",
-        "bytes": 7786,
+        "bytes": 7903,
         "size": "8 KB",
         "format": "Markdown / web reader"
       },
@@ -1020,8 +1020,8 @@
     },
     {
       "path": "files/deployment.md",
-      "bytes": 7786,
-      "sha256": "c4284defefbd3f99d22d5f9c8603f862bf220bec22c85145f809052f9b0015ce"
+      "bytes": 7903,
+      "sha256": "384f2187425203ab9057cdac20d22363529b80499c0d8931487dde3b12330bc3"
     },
     {
       "path": "files/four-screen-build-notes.md",
@@ -1145,8 +1145,8 @@
     },
     {
       "path": "files/read/deployment.html",
-      "bytes": 12589,
-      "sha256": "12ebcd01fa59698d3652e08044c155584cd92f96012ed71952555d7302e923e3"
+      "bytes": 12706,
+      "sha256": "b86efb6d613a9e174ef3bad6f18769b2d7cbc3f176733a98772d2f8f538a12ab"
     },
     {
       "path": "files/read/four-screen-build-notes.html",
