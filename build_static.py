@@ -4,6 +4,7 @@ from pathlib import Path
 import shutil
 from build_resources import main as build_resources_main
 from zipfile import ZIP_DEFLATED, ZipFile
+from public_metadata import metadata_tags, inject_metadata
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'dist'
@@ -36,6 +37,12 @@ def main():
         dest = OUT / name
         dest.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(src, dest)
+    public = __import__('json').loads((OUT / 'publishing-metadata.json').read_text())
+    for name in ('index.html', 'pilot.html'):
+        source = OUT / name
+        metadata_path = '' if name == 'index.html' else name
+        tags = metadata_tags(public['product']['title'], public['product']['short_description'], metadata_path)
+        source.write_text(inject_metadata(source.read_text(), tags, name))
     shutil.copy2(OUT / 'public/manus-routes.json', OUT / 'manus-routes.json')
     legacy = OUT / 'guides/index.html'
     legacy.parent.mkdir(parents=True, exist_ok=True)

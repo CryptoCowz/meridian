@@ -2,9 +2,11 @@
 
 <!-- guide-refresh-2026-12-24 -->
 
-> **Current implementation guide — reviewed 24 December 2026.** Original research/source dates remain labeled; this refresh updates the prototype response, not the external evidence base. This architecture record remains the local synthetic-harness design, distinct from the browser prototype's six-screen experience and new buyer brief. The latest prototype audit refinements do not certify the harness, its earlier acceptance counts, durable audit guarantees or real legal-tenant onboarding. Keep all write demonstrations on loopback and behind explicit approval, with no external connector credentials or real legal-model calls. The current public archive's private synthetic-harness download is a reproduction package, not a production deployment or migration proof. Read the run guide for current reproducible commands, and use the buyer brief only for the proposed Week 1 read-only discovery discussion.
+> **Current implementation guide — reviewed 27 December 2026.** Original research/source dates remain labeled; this refresh updates the prototype response, not the external evidence base. This architecture record remains the local synthetic-harness design, distinct from the browser prototype's six-screen experience and new buyer brief. The latest prototype audit refinements do not certify the harness, its earlier acceptance counts, durable audit guarantees or real legal-tenant onboarding. Keep all write demonstrations on loopback and behind explicit approval, with no external connector credentials or real legal-model calls. The current public archive's private synthetic-harness download is a reproduction package, not a production deployment or migration proof. Read the run guide for current reproducible commands, and use the buyer brief only for the proposed Week 1 read-only discovery discussion.
 
-## Current guide scope — 24 December 2026
+## Current guide scope — 27 December 2026
+
+Four current implementation guides were refreshed on 27 December 2026. The private lab retains its separate frozen acceptance record; this date does not certify new harness or production results.
 
 **Current product:** SPA **v12 is the current body**; **v13 is a staged amendment**, never the operative version before human approval. The source document has 42 pages; displayed numbered excerpts end at page 12 (7.1/7.2 p.7; 7.3/7.4 p.8; 9.1 p.10; 10.2 p.11; 11.1 p.12; Exhibit A p.12). The scenario snapshot is **Wednesday 9 December 2026, 09:42:18 ET**, in a 09:00–11:00 ET decision window. Closing is 18 December 2026; access runs 09–18 December, ending at 23:59 ET.
 

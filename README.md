@@ -135,7 +135,7 @@ python3 -m http.server 3002 --bind 127.0.0.1 --directory dist
 # Terminal 4: export acceptance with the local /guides/ redirect contract
 python3 test_audit.py                    # port 3002; 40 checks
 python3 serve_export.py                  # port 3003; PORT can override it
-python3 test_resources.py                # port 3003; 173 checks
+python3 test_resources.py                # port 3003; 179 checks
 ```
 
 The output files under `verification/` record the latest local runs. Numeric totals are test counts, not a claim of hosted performance or production readiness. Use `MERIDIAN_URL` only with the reviewed suite that supports it. Run `python3 verify_staging_routes.py --help` for the isolated strict-404 route checker.

@@ -8,7 +8,7 @@
       "detail": ""
     },
     {
-      "name": "every guide is reviewed on the current date",
+      "name": "every guide preserves its documented review date",
       "passed": true,
       "detail": ""
     },
@@ -100,7 +100,7 @@
     {
       "name": "every reader relative link resolves beside its bundled assets",
       "passed": true,
-      "detail": "217"
+      "detail": "248"
     },
     {
       "name": "readers load the bundled styled layout and reader behavior",

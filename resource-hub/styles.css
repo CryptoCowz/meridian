@@ -26,3 +26,8 @@
 /* Slim global trust boundary, shared by hub and guide readers. */
 .trust-strip{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:8px 44px;background:#070f14;color:var(--muted);font:10px/1.6 var(--mono);letter-spacing:.04em}.trust-strip strong{font-weight:500;color:var(--text2)}.trust-strip .trust-symbol{color:var(--cyan);margin-right:10px}.trust-strip a{text-decoration:none;white-space:nowrap}
 @media(max-width:700px){.trust-strip{padding:8px 20px;font-size:9px}.trust-strip>div{display:flex;flex:1}.trust-strip strong{flex:1}.trust-strip a{margin-left:16px}}
+
+/* Buyer and developer entry points. */
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}
+.start .hero-actions .button{margin-top:0}
+.review-note{font-size:12px;line-height:1.7;margin:18px 0 0;max-width:900px}

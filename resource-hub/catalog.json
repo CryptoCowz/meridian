@@ -40,11 +40,11 @@
       "audience": "Anyone trying Meridian for the first time.",
       "category": "start",
       "section": "guides",
-      "date": "24 December 2026",
+      "date": "27 December 2026",
       "type": "Quickstart",
       "tags": "getting started demo keyboard mobile walkthrough",
       "historical": false,
-      "reviewed": "24 December 2026"
+      "reviewed": "27 December 2026"
     },
     {
       "id": "product-overview",
@@ -106,15 +106,15 @@
       "id": "deployment",
       "source": "deployment.md",
       "title": "Deploy the current six-screen website",
-      "description": "The current clean-browser archive, installation instructions, strict-404 requirements, metadata and verification commands. This describes the December 24 six-screen build. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
+      "description": "Current GitHub source build, browser ZIP, Network Solutions static-host rules, one public origin and post-upload verification. Refreshed 27 December 2026; synthetic data only.",
       "audience": "Firm administrators, IT and website operators.",
       "category": "operations",
       "section": "guides",
-      "date": "24 December 2026",
+      "date": "27 December 2026",
       "type": "Deployment manual",
       "tags": "deployment static hosting nginx apache routes",
       "historical": false,
-      "reviewed": "24 December 2026"
+      "reviewed": "27 December 2026"
     },
     {
       "id": "webserver-manual",
@@ -134,29 +134,29 @@
       "id": "private-harness-run",
       "source": "private-harness-run.md",
       "title": "Private test-harness: run guide",
-      "description": "Four synthetic stages: read-only retrieval, adversarial permissions, document fixtures and controlled writes/reconciliation. Step-by-step run instructions and fixture identities. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
+      "description": "Reviewed 27 December 2026; frozen private-harness evidence remains separate. Four synthetic stages: read-only retrieval, adversarial permissions, document fixtures and controlled writes/reconciliation. Local loopback instructions; the private lab has separate frozen acceptance evidence.",
       "audience": "Technical reviewers preparing a governed integration pilot.",
       "category": "operations",
       "section": "guides",
-      "date": "24 December 2026",
+      "date": "27 December 2026",
       "type": "Test manual",
       "tags": "iManage harness permissions source checksum reconciliation",
       "historical": false,
-      "reviewed": "24 December 2026"
+      "reviewed": "27 December 2026"
     },
     {
       "id": "private-harness-architecture",
       "source": "private-harness-architecture.md",
       "title": "Private test-harness: architecture and limits",
-      "description": "Explains the permission matrix, synthetic adapter boundary, approval expiry/single-use behavior, reconciliation and audit evidence. No live tenant is accessed. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
+      "description": "Reviewed 27 December 2026; frozen private-harness evidence remains separate. Permission matrix, synthetic adapters, approval expiry/single-use behavior, reconciliation and local audit evidence. No live tenant is accessed; local checks are not production certification.",
       "audience": "IT, security and integration architects.",
       "category": "operations",
       "section": "guides",
-      "date": "24 December 2026",
+      "date": "27 December 2026",
       "type": "Architecture note",
       "tags": "permissions architecture security audit",
       "historical": false,
-      "reviewed": "24 December 2026"
+      "reviewed": "27 December 2026"
     },
     {
       "id": "ux-audit",
@@ -729,5 +729,5 @@
       "type": "Marketing package"
     }
   ],
-  "last_updated": "24 December 2026"
+  "last_updated": "2026-12-27"
 }

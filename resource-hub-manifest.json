@@ -47,11 +47,11 @@
         "audience": "Anyone trying Meridian for the first time.",
         "category": "start",
         "section": "guides",
-        "date": "24 December 2026",
+        "date": "27 December 2026",
         "type": "Quickstart",
         "tags": "getting started demo keyboard mobile walkthrough",
         "historical": false,
-        "reviewed": "24 December 2026",
+        "reviewed": "27 December 2026",
         "reader": "files/read/start-here.html",
         "download": "files/start-here.md",
         "bytes": 6080,
@@ -138,19 +138,19 @@
         "id": "deployment",
         "source": "deployment.md",
         "title": "Deploy the current six-screen website",
-        "description": "The current clean-browser archive, installation instructions, strict-404 requirements, metadata and verification commands. This describes the December 24 six-screen build. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
+        "description": "Current GitHub source build, browser ZIP, Network Solutions static-host rules, one public origin and post-upload verification. Refreshed 27 December 2026; synthetic data only.",
         "audience": "Firm administrators, IT and website operators.",
         "category": "operations",
         "section": "guides",
-        "date": "24 December 2026",
+        "date": "27 December 2026",
         "type": "Deployment manual",
         "tags": "deployment static hosting nginx apache routes",
         "historical": false,
-        "reviewed": "24 December 2026",
+        "reviewed": "27 December 2026",
         "reader": "files/read/deployment.html",
         "download": "files/deployment.md",
-        "bytes": 8954,
-        "size": "9 KB",
+        "bytes": 7615,
+        "size": "7 KB",
         "format": "Markdown / web reader"
       },
       {
@@ -176,18 +176,18 @@
         "id": "private-harness-run",
         "source": "private-harness-run.md",
         "title": "Private test-harness: run guide",
-        "description": "Four synthetic stages: read-only retrieval, adversarial permissions, document fixtures and controlled writes/reconciliation. Step-by-step run instructions and fixture identities. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
+        "description": "Reviewed 27 December 2026; frozen private-harness evidence remains separate. Four synthetic stages: read-only retrieval, adversarial permissions, document fixtures and controlled writes/reconciliation. Local loopback instructions; the private lab has separate frozen acceptance evidence.",
         "audience": "Technical reviewers preparing a governed integration pilot.",
         "category": "operations",
         "section": "guides",
-        "date": "24 December 2026",
+        "date": "27 December 2026",
         "type": "Test manual",
         "tags": "iManage harness permissions source checksum reconciliation",
         "historical": false,
-        "reviewed": "24 December 2026",
+        "reviewed": "27 December 2026",
         "reader": "files/read/private-harness-run.html",
         "download": "files/private-harness-run.md",
-        "bytes": 7259,
+        "bytes": 7499,
         "size": "7 KB",
         "format": "Markdown / web reader"
       },
@@ -195,19 +195,19 @@
         "id": "private-harness-architecture",
         "source": "private-harness-architecture.md",
         "title": "Private test-harness: architecture and limits",
-        "description": "Explains the permission matrix, synthetic adapter boundary, approval expiry/single-use behavior, reconciliation and audit evidence. No live tenant is accessed. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
+        "description": "Reviewed 27 December 2026; frozen private-harness evidence remains separate. Permission matrix, synthetic adapters, approval expiry/single-use behavior, reconciliation and local audit evidence. No live tenant is accessed; local checks are not production certification.",
         "audience": "IT, security and integration architects.",
         "category": "operations",
         "section": "guides",
-        "date": "24 December 2026",
+        "date": "27 December 2026",
         "type": "Architecture note",
         "tags": "permissions architecture security audit",
         "historical": false,
-        "reviewed": "24 December 2026",
+        "reviewed": "27 December 2026",
         "reader": "files/read/private-harness-architecture.html",
         "download": "files/private-harness-architecture.md",
-        "bytes": 8583,
-        "size": "8 KB",
+        "bytes": 8780,
+        "size": "9 KB",
         "format": "Markdown / web reader"
       },
       {
@@ -945,7 +945,7 @@
         "size": "30.6 MB"
       }
     ],
-    "last_updated": "24 December 2026"
+    "last_updated": "2026-12-27"
   },
   "files": [
     {
@@ -1020,8 +1020,8 @@
     },
     {
       "path": "files/deployment.md",
-      "bytes": 8954,
-      "sha256": "3b4d1c941821074b5e0578dbd6beb30d94a47095b1ba40290c0c392ab0c4e90f"
+      "bytes": 7615,
+      "sha256": "d14648df1b48c82f7d2f9c59324db6df63a24b6200a9afe2f8b9683e37265d4c"
     },
     {
       "path": "files/four-screen-build-notes.md",
@@ -1080,13 +1080,13 @@
     },
     {
       "path": "files/private-harness-architecture.md",
-      "bytes": 8583,
-      "sha256": "e2392d2b0c2fbbde785238bf366a9c8a220afe95b5728286c51c28becedce7a8"
+      "bytes": 8780,
+      "sha256": "38b462dddeb8f6a0041811ca0f68cfa58b327fdaa1ddf989f48949fa130a1277"
     },
     {
       "path": "files/private-harness-run.md",
-      "bytes": 7259,
-      "sha256": "cc58a1d014e51eac2bb729366a9cb9d4fd1fee7fb9880318b129d396a104b33c"
+      "bytes": 7499,
+      "sha256": "45e92ddcd0d6cb4811d74efa08d11273b5d1477fe86a7a974e172a59785f07f8"
     },
     {
       "path": "files/product-overview.md",
@@ -1095,158 +1095,158 @@
     },
     {
       "path": "files/read/01-core-ux.html",
-      "bytes": 20335,
-      "sha256": "e9d27c808ad1b1740d7787c35427e22b7c53503b3704c6659a2844852f2f270b"
+      "bytes": 21719,
+      "sha256": "f41d0369186dcaa33d697b7e8439669c2c561c88f25f3ec02f5d418a1f5fd2a1"
     },
     {
       "path": "files/read/02-performance-search.html",
-      "bytes": 19361,
-      "sha256": "c7fefd5d0dbc244999d2230ba3ee38a04a9d851515fed5e6d59672009e531a0b"
+      "bytes": 20767,
+      "sha256": "035aa4feb9fce66bce704cfd6a283a840ed61531973dff4b16e46f699959ea0d"
     },
     {
       "path": "files/read/03-security-ai.html",
-      "bytes": 18283,
-      "sha256": "d10f1521abbcb9e57d22530041669a4799af6f285303012ae62949ec14f74e88"
+      "bytes": 19741,
+      "sha256": "2180adc50e6ae4349f7ac029157526a1fc5fe2bcae39c6a8a204e9bc4b5d678b"
     },
     {
       "path": "files/read/04-integration-versions.html",
-      "bytes": 18532,
-      "sha256": "b4cd18cf24d2220995310c8f4f984d0c0d01bb0e823dd5fbbf07ee8309a11573"
+      "bytes": 19918,
+      "sha256": "9c53a5efc8eb8f62495e1d153a79d29cfc121de62f47b1ef07d8096175b1c26d"
     },
     {
       "path": "files/read/05-mobile-admin-migration.html",
-      "bytes": 18603,
-      "sha256": "dd90cf85b39f4026e18622e8d5586851ee08982177116002bc7888c2c825804c"
+      "bytes": 20083,
+      "sha256": "c5607b6a18faa4eb9adced8b542e6de3096d559e68619a381aecc56f54e76f19"
     },
     {
       "path": "files/read/06-public-cases.html",
-      "bytes": 31895,
-      "sha256": "918d4942aa0088fca2bb865bf8fe5cf1264940b7f90cfb946e45c2ce14f92b89"
+      "bytes": 33375,
+      "sha256": "0bfcf3f3b9cc3cfb8a10050df4165d64a07bac0ed9f83c28cd2e03d1385eafc4"
     },
     {
       "path": "files/read/ai-governance.html",
-      "bytes": 7964,
-      "sha256": "d9e00aa0f16694c929e1bd09759ee82e72f4a99990c9cb4fb93c8fc0ddc1f6de"
+      "bytes": 9464,
+      "sha256": "28137812e6e77adfd128a6714c3aaeff34f69ffcb345d48fb0399221e5846695"
     },
     {
       "path": "files/read/blueprint.html",
-      "bytes": 88630,
-      "sha256": "5e023b98bcfc3f4e82481a3c0976736b7da7edce88d338eccc32e547ccd8d3ab"
+      "bytes": 90080,
+      "sha256": "326101de8ba516304b0dfbfb9d4f7e87fae22f2cfa5a84e4df6d9ecab9eb1ba5"
     },
     {
       "path": "files/read/citation-access-specification.html",
-      "bytes": 40938,
-      "sha256": "071f35ee8e0c3bfc27efa3087175abd637f09a3bc753dc79f363e086603b588f"
+      "bytes": 42516,
+      "sha256": "f9ceaf95d6eeedc254303e083801d9e78b6ef03b654fe09758c3a54ca8d328b8"
     },
     {
       "path": "files/read/competitive-ux.html",
-      "bytes": 69303,
-      "sha256": "b53f842bfcccdc4ff90b005659cdffd64823be4af1efaf905c65da4f03e12ab5"
+      "bytes": 70817,
+      "sha256": "790b5518a5e6f782212ce30cc49b6e2dda7380e07043c1e2b72e29975dccdca5"
     },
     {
       "path": "files/read/deployment.html",
-      "bytes": 12586,
-      "sha256": "bfc8cd7aefe0bd81a0bea7a1079ce62a23286d4ca87057e9a2caa899254e88f0"
+      "bytes": 12350,
+      "sha256": "beb4172f50fde88008698abd455a8bb3eaa9c36a35e42e76bc93d27b13384987"
     },
     {
       "path": "files/read/four-screen-build-notes.html",
-      "bytes": 18569,
-      "sha256": "bac48d164074240c09b4e9d63800544f74c5728d29766dfec10ae0ee19b8c949"
+      "bytes": 20087,
+      "sha256": "0bed5b12fe3068702bb2aad16d2fa6867a28a4184f97b086dfb4c71db656cd11"
     },
     {
       "path": "files/read/imanage-research.html",
-      "bytes": 150585,
-      "sha256": "020e71afafc21c51a329085d8b4fdd783c3515b80080b65b470cd4b20f132872"
+      "bytes": 152095,
+      "sha256": "6e7682a42b276e4d2d506d64bf3a66d1f4c7c5f0b1c40bb211632726a1a61b0b"
     },
     {
       "path": "files/read/instructional-server-setup.html",
-      "bytes": 13276,
-      "sha256": "fcbeb99790e875b9c1f3c505ed7731ae687af7373fc97e00a2ad8c5bb11e9713"
+      "bytes": 14792,
+      "sha256": "7d73d83844d79b5c756c5333089df7b165c941a9ad499ff7f7dba89315930077"
     },
     {
       "path": "files/read/instructional-storyboard.html",
-      "bytes": 11101,
-      "sha256": "9cef19f1b72312a7ac6f12157c6e68699cd12e5c2304ac25053d8690cbc5a6cb"
+      "bytes": 12509,
+      "sha256": "a816610e92d5fd68cb6d7ff50650e0c7e85d8e3127349e7a19427878e9b0cee3"
     },
     {
       "path": "files/read/marketing-playbook.html",
-      "bytes": 9768,
-      "sha256": "a7ca14755c68b8a76b4fba68ba7ff06db7ff530e79fa61ef66c2c364608ac35d"
+      "bytes": 11228,
+      "sha256": "9e960f2b125047ee4dfd8bb8a992a2c6f721b97194f01e3af3d787089e09f09d"
     },
     {
       "path": "files/read/marketing-production-brief.html",
-      "bytes": 9775,
-      "sha256": "469d0af35dace8c949824ed85b77bf8e9469ce69a1024246cc6a2a26e63ae482"
+      "bytes": 11199,
+      "sha256": "ee4768cc2491888fc150eefeaeefc512e40b4f4753d354a7e9d33e4e237e6c7f"
     },
     {
       "path": "files/read/marketing-script.html",
-      "bytes": 9430,
-      "sha256": "b2b3d251a340c4ef832624a33631ff3c7ae905bffe792a06c9cd71f474ccecbe"
+      "bytes": 10826,
+      "sha256": "824478b6b34b0508b170699d8069417a69b6b8717996a41d99eb6a9a8473de6c"
     },
     {
       "path": "files/read/marketing-storyboard.html",
-      "bytes": 12840,
-      "sha256": "f8c696803c7189075632a669f1992bab753344ffec44817654cf8af4f6a724d0"
+      "bytes": 14122,
+      "sha256": "5c273b48f6f2cc39ba56d373a48be414bafd3ac65ac579a224504ba7ebf03b13"
     },
     {
       "path": "files/read/marketing-video-series.html",
-      "bytes": 11686,
-      "sha256": "0c1b0c4d55d6c6440a4e59145dec78ba70fea1a4ae99271168980682b4f062c7"
+      "bytes": 13192,
+      "sha256": "9a189f3acc376636619d0f6f7972a56313b4ba1a569a11e6e75dc72369170434"
     },
     {
       "path": "files/read/matter-cards.html",
-      "bytes": 9107,
-      "sha256": "b5fb2401b104d9d835a8db956ceb74b15a1144129c5a846a577efc1b780d219f"
+      "bytes": 10585,
+      "sha256": "44d2c56b8ee22c6d83f93b10b8eb673fa45e19305e0645e47c2c2d16614c13ee"
     },
     {
       "path": "files/read/navigation-booklet.html",
-      "bytes": 7720,
-      "sha256": "a742a11537df06e5fce8c8acb9ec3ab56e81ed0bbecfdcdbcdb5311eee02f62e"
+      "bytes": 9300,
+      "sha256": "e7497c4bd4a37ed2f543baec8e9dff9aadee45d2a2e1e648222959c09337e3be"
     },
     {
       "path": "files/read/private-harness-architecture.html",
-      "bytes": 12795,
-      "sha256": "84c329e15e36397f137f1152e30f6f37d206a2846a537c1009399d299605b0b6"
+      "bytes": 14638,
+      "sha256": "09e50505de9af48fd942bec960d93428a01b2704381dd84813b28437f7a858bd"
     },
     {
       "path": "files/read/private-harness-run.html",
-      "bytes": 10590,
-      "sha256": "6db691a3c92837316c94cc48fa2cc5653bf3d2bf9ef106df58da77379ea41081"
+      "bytes": 12468,
+      "sha256": "d10bbfb125eb9ebc89e7447e53cbaa0c5f8cfe7ca7c000f6c48311cb36b90fe5"
     },
     {
       "path": "files/read/product-overview.html",
-      "bytes": 9612,
-      "sha256": "cbd4b15be379c3753f799d3ede886dab84c696e4365965514cdc22ec69cc6cb7"
+      "bytes": 11054,
+      "sha256": "53490555e8a9ac8fff5adec8abe5700a5b975bef23ea49766426b6b4602d9734"
     },
     {
       "path": "files/read/responsive.html",
-      "bytes": 8151,
-      "sha256": "14e517955e22ca3c457e9c424bf5994fdb3519e546c60d918fbbf12f9575b04a"
+      "bytes": 9653,
+      "sha256": "7f49a641cdc886a781f033b842a982206c9973247f546075a68e9790e5a27dcf"
     },
     {
       "path": "files/read/start-here.html",
-      "bytes": 9239,
-      "sha256": "a6716ef4f4b403e197369fb7bba9e9aade6654c6ca858a41e63092f61def7ad0"
+      "bytes": 10709,
+      "sha256": "02bde3004d278b794a230fbd3b3f3068d7b3a5dfe9333565ceded18802341508"
     },
     {
       "path": "files/read/ux-audit.html",
-      "bytes": 15465,
-      "sha256": "e28e6c884ca5628919f9f04549731a400ee2cea27451b8c4dcf75d95941966a8"
+      "bytes": 16913,
+      "sha256": "073ee8750f2b6f6a42a00da19ee90f46a5de5df8231cf20c8371209ed3c0d77b"
     },
     {
       "path": "files/read/ux-gaps.html",
-      "bytes": 18817,
-      "sha256": "b9e33078ff9c99a3a8ebbc4035809d0c48eee00cbbf1c0e1bb10471dacd6207c"
+      "bytes": 20263,
+      "sha256": "3c8d8766be7c04f535588bba3c5c2e1f0815a02be39f73022ea5c8a7a741662d"
     },
     {
       "path": "files/read/viewing-guide.html",
-      "bytes": 10938,
-      "sha256": "552663852de62be8162f613b606480d8b5d6801528218645b4fa24dec74084bc"
+      "bytes": 12376,
+      "sha256": "46335e941f9361f602d254de18076587ff2e735894ec7fdd256daecb112525dc"
     },
     {
       "path": "files/read/webserver-manual.html",
-      "bytes": 13575,
-      "sha256": "a9d8dc632b9ae374e36250eeae3be0b7bbb4bef00a27928b474a0fc2a88b6b9b"
+      "bytes": 15215,
+      "sha256": "404ff15e20ab9663af7961ac0e3ca285296bd8d105ae6de3cbc141d48a30191c"
     },
     {
       "path": "files/responsive.md",
@@ -1256,7 +1256,7 @@
     {
       "path": "files/start-here.md",
       "bytes": 6080,
-      "sha256": "996fa3ffbcdce8681239fb0d9ffa3c2be265e01440b4ad4e48e059f27d346313"
+      "sha256": "f0ada2cf14a7783ca822c7cb58ddce0549aa4861a9003ae765c91031c03b0b4d"
     },
     {
       "path": "files/ux-audit.md",
@@ -1280,8 +1280,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 63298,
-      "sha256": "d388148ab17fcb1ddac3e8f6d6a634f677b9b433ad88b1cdb71ca909d1175941"
+      "bytes": 64991,
+      "sha256": "a5eb38143591f1c79182372a05f83d1fe27129ae9db159540c3f813ea05f1192"
     },
     {
       "path": "media/blueprint/imanage-product-blueprint.pdf",
@@ -1455,8 +1455,8 @@
     },
     {
       "path": "styles.css",
-      "bytes": 12982,
-      "sha256": "d9e21f17bc49ed3ac71f91f76a349b8e8c436184fd32faf1791068bbfc523e9f"
+      "bytes": 13209,
+      "sha256": "9ed5c79dfeab9aa64ab25c420ac8fae7ac334bfbcdc9348fe84fc1fa80bac889"
     }
   ]
 }
