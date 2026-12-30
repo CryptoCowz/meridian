@@ -1,10 +1,10 @@
 {
   "resource_path": "/resources/",
   "legacy_resource_path": "/guides/",
-  "documents": 32,
-  "media": 15,
-  "downloads": 3,
-  "browser_files": 104,
+  "documents": 33,
+  "media": 21,
+  "downloads": 4,
+  "browser_files": 125,
   "catalog": {
     "sections": [
       {
@@ -23,13 +23,13 @@
         "id": "videos",
         "kicker": "MEDIA / <span>WATCH &amp; FOLLOW ALONG</span>",
         "title": "See the experience in motion.",
-        "description": "Three real-UI training lessons and three legal-community episodes, with editable captions. Videos document the synthetic concept\u2014not production connectors."
+        "description": "Three new mission-readiness briefings and vertical cuts, plus three real-UI training lessons and three legal-community episodes. Every video includes editable captions and clearly labeled synthetic boundaries."
       },
       {
         "id": "marketing",
         "kicker": "MARKETING / <span>TELL THE STORY ACCURATELY</span>",
         "title": "Assets that invite a conversation.",
-        "description": "Audience-specific framing, claims guardrails, scripts and production visuals for sharing the idea with the legal community."
+        "description": "Open the dedicated public campaign, executive materials, original infographics, launch copy and buyer toolkit. Ready to inspect and share accurately."
       },
       {
         "id": "packages",
@@ -649,6 +649,25 @@
         "bytes": 9183,
         "size": "9 KB",
         "format": "Markdown / web reader"
+      },
+      {
+        "id": "mission-readiness-campaign",
+        "source": "marketing-page.md",
+        "title": "Public mission-readiness marketing campaign",
+        "description": "A dedicated page for the six mechanics, source-bound judgment, original infographics, three landscape briefings, three vertical cuts, captions, transcripts and buyer materials. All assets are published with the December 30 release.",
+        "audience": "Partners, legal operations, marketing teams and legal-technology buyers.",
+        "category": "marketing",
+        "section": "marketing",
+        "date": "30 December 2026",
+        "type": "Campaign page",
+        "tags": "public marketing videos infographics launch toolkit",
+        "historical": false,
+        "reviewed": "30 December 2026",
+        "reader": "files/read/marketing-page.html",
+        "download": "files/marketing-page.md",
+        "bytes": 2929,
+        "size": "3 KB",
+        "format": "Markdown / web reader"
       }
     ],
     "media": [
@@ -933,18 +952,153 @@
         "download": "media/instructional/04-benchmark-uncertainty.mp4",
         "bytes": 3205498,
         "size": "3.1 MB"
+      },
+      {
+        "source": "media/marketing/mission-readiness/videos/meridian-01-readiness-over-clicks-master-16x9.mp4",
+        "title": "Readiness over clicks \u00b7 Landscape briefing",
+        "description": "The five-stage practice mission, source discipline and the human review gate.",
+        "section": "videos",
+        "type": "MP4",
+        "kind": "Mission-readiness briefing",
+        "video": true,
+        "landscape": true,
+        "duration": "74.5 seconds",
+        "captions": [
+          {
+            "path": "media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-master-16x9.srt",
+            "type": "SRT"
+          },
+          {
+            "path": "media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-master-16x9.vtt",
+            "type": "VTT"
+          }
+        ],
+        "download": "media/marketing/mission-readiness/videos/meridian-01-readiness-over-clicks-master-16x9.mp4",
+        "bytes": 4106724,
+        "size": "3.9 MB"
+      },
+      {
+        "source": "media/marketing/mission-readiness/videos/meridian-01-readiness-over-clicks-social-9x16.mp4",
+        "title": "Readiness over clicks \u00b7 Vertical social cut",
+        "description": "The five-stage practice mission, source discipline and the human review gate.",
+        "section": "videos",
+        "type": "MP4",
+        "kind": "Mission-readiness briefing",
+        "video": true,
+        "landscape": false,
+        "duration": "Under 45 seconds",
+        "captions": [
+          {
+            "path": "media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-social-9x16.srt",
+            "type": "SRT"
+          },
+          {
+            "path": "media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-social-9x16.vtt",
+            "type": "VTT"
+          }
+        ],
+        "download": "media/marketing/mission-readiness/videos/meridian-01-readiness-over-clicks-social-9x16.mp4",
+        "bytes": 2185137,
+        "size": "2.1 MB"
+      },
+      {
+        "source": "media/marketing/mission-readiness/videos/meridian-02-uncertainty-is-a-skill-master-16x9.mp4",
+        "title": "Uncertainty is a skill \u00b7 Landscape briefing",
+        "description": "Correct abstention, source permissions and the difference between confidence and evidence.",
+        "section": "videos",
+        "type": "MP4",
+        "kind": "Mission-readiness briefing",
+        "video": true,
+        "landscape": true,
+        "duration": "66.3 seconds",
+        "captions": [
+          {
+            "path": "media/marketing/mission-readiness/captions/meridian-02-uncertainty-is-a-skill-master-16x9.srt",
+            "type": "SRT"
+          },
+          {
+            "path": "media/marketing/mission-readiness/captions/meridian-02-uncertainty-is-a-skill-master-16x9.vtt",
+            "type": "VTT"
+          }
+        ],
+        "download": "media/marketing/mission-readiness/videos/meridian-02-uncertainty-is-a-skill-master-16x9.mp4",
+        "bytes": 3520434,
+        "size": "3.4 MB"
+      },
+      {
+        "source": "media/marketing/mission-readiness/videos/meridian-02-uncertainty-is-a-skill-social-9x16.mp4",
+        "title": "Uncertainty is a skill \u00b7 Vertical social cut",
+        "description": "Correct abstention, source permissions and the difference between confidence and evidence.",
+        "section": "videos",
+        "type": "MP4",
+        "kind": "Mission-readiness briefing",
+        "video": true,
+        "landscape": false,
+        "duration": "Under 45 seconds",
+        "captions": [
+          {
+            "path": "media/marketing/mission-readiness/captions/meridian-02-uncertainty-is-a-skill-social-9x16.srt",
+            "type": "SRT"
+          },
+          {
+            "path": "media/marketing/mission-readiness/captions/meridian-02-uncertainty-is-a-skill-social-9x16.vtt",
+            "type": "VTT"
+          }
+        ],
+        "download": "media/marketing/mission-readiness/videos/meridian-02-uncertainty-is-a-skill-social-9x16.mp4",
+        "bytes": 1972891,
+        "size": "1.9 MB"
+      },
+      {
+        "source": "media/marketing/mission-readiness/videos/meridian-03-governed-missions-master-16x9.mp4",
+        "title": "Governed missions \u00b7 Landscape briefing",
+        "description": "Governed AI, cooperative practice and a four-week read-only-to-exit buyer pilot.",
+        "section": "videos",
+        "type": "MP4",
+        "kind": "Mission-readiness briefing",
+        "video": true,
+        "landscape": true,
+        "duration": "72.6 seconds",
+        "captions": [
+          {
+            "path": "media/marketing/mission-readiness/captions/meridian-03-governed-missions-master-16x9.srt",
+            "type": "SRT"
+          },
+          {
+            "path": "media/marketing/mission-readiness/captions/meridian-03-governed-missions-master-16x9.vtt",
+            "type": "VTT"
+          }
+        ],
+        "download": "media/marketing/mission-readiness/videos/meridian-03-governed-missions-master-16x9.mp4",
+        "bytes": 4325825,
+        "size": "4.1 MB"
+      },
+      {
+        "source": "media/marketing/mission-readiness/videos/meridian-03-governed-missions-social-9x16.mp4",
+        "title": "Governed missions \u00b7 Vertical social cut",
+        "description": "Governed AI, cooperative practice and a four-week read-only-to-exit buyer pilot.",
+        "section": "videos",
+        "type": "MP4",
+        "kind": "Mission-readiness briefing",
+        "video": true,
+        "landscape": false,
+        "duration": "Under 45 seconds",
+        "captions": [
+          {
+            "path": "media/marketing/mission-readiness/captions/meridian-03-governed-missions-social-9x16.srt",
+            "type": "SRT"
+          },
+          {
+            "path": "media/marketing/mission-readiness/captions/meridian-03-governed-missions-social-9x16.vtt",
+            "type": "VTT"
+          }
+        ],
+        "download": "media/marketing/mission-readiness/videos/meridian-03-governed-missions-social-9x16.mp4",
+        "bytes": 2466697,
+        "size": "2.4 MB"
       }
     ],
     "downloads": [
-      {
-        "source": "downloads/meridian-web-deployment.zip",
-        "title": "Prototype browser-source archive",
-        "description": "Application HTML, CSS, JavaScript, bundled fonts and deployment notes. Source-only: videos, guide readers and other download bundles are hosted separately in this hub. Unzip at the site root.",
-        "type": "Developer package",
-        "download": "downloads/meridian-web-deployment.zip",
-        "bytes": 1567780,
-        "size": "1.5 MB"
-      },
       {
         "source": "downloads/meridian-private-test-harness.zip",
         "title": "Private synthetic test harness",
@@ -962,15 +1116,43 @@
         "download": "downloads/meridian-legal-community-video-series.zip",
         "bytes": 32122020,
         "size": "30.6 MB"
+      },
+      {
+        "source": "downloads/meridian-browser-source-2026-12-30.zip",
+        "title": "Current prototype source \u2014 December 30, 2026",
+        "description": "157 browser files with the six professional mission-readiness mechanics, local practice persistence and resets, 32-guide resource library, marketing campaign, videos and captions. Unzip at the site root; serve over local HTTP.",
+        "type": "Developer package",
+        "bytes": 121517982,
+        "download": "downloads/meridian-browser-source-2026-12-30.zip",
+        "size": "115.9 MB"
+      },
+      {
+        "source": "downloads/meridian-gamification-marketing-package.zip",
+        "title": "Professional mission-readiness marketing package",
+        "description": "Responsive campaign, executive brief, launch and social copy, CIO FAQ, brand guardrails, original infographics, captions and timestamped transcripts. Videos are downloaded individually from the campaign.",
+        "type": "Marketing package",
+        "download": "downloads/meridian-gamification-marketing-package.zip",
+        "bytes": 4576250,
+        "size": "4.4 MB"
       }
     ],
-    "last_updated": "2026-12-27"
+    "last_updated": "2026-12-30"
   },
   "files": [
     {
       "path": "app.js",
       "bytes": 3004,
       "sha256": "93d7a8c649ec01e0c09a848c95ec15b544e39cf3d12b6d56b77008e2c91c0cc0"
+    },
+    {
+      "path": "downloads/meridian-browser-source-2026-12-30.zip",
+      "bytes": 121517982,
+      "sha256": "4f4a88ea7b18f1ebe1549e97e00b2da60509110146bc8a6bd23df14b3892d2a3"
+    },
+    {
+      "path": "downloads/meridian-gamification-marketing-package.zip",
+      "bytes": 4576250,
+      "sha256": "90523947baf30292cceb20000d1f5018a82595a54aacf5bf7d4aecdd2c9f0c3a"
     },
     {
       "path": "downloads/meridian-legal-community-video-series.zip",
@@ -981,11 +1163,6 @@
       "path": "downloads/meridian-private-test-harness.zip",
       "bytes": 2048345,
       "sha256": "08f2356a172856fe1d2e3916b99872f86a44a17502e5b6ac53abc5734b803822"
-    },
-    {
-      "path": "downloads/meridian-web-deployment.zip",
-      "bytes": 1567780,
-      "sha256": "23da0d052474ab87d42754da7a3e30595daeaec525b7dc90f42476dc54528df8"
     },
     {
       "path": "files/01-core-ux.md",
@@ -1063,6 +1240,11 @@
       "sha256": "fb9027c4f4f7ebe42c3d4121d5f35b6d9e24a21bf9fb5f1a94f8d94017c12872"
     },
     {
+      "path": "files/marketing-page.md",
+      "bytes": 2929,
+      "sha256": "629a825971509e6bb783c16c8688f756deca8601503e022cea35f3500657528e"
+    },
+    {
       "path": "files/marketing-playbook.md",
       "bytes": 6651,
       "sha256": "4499ea36fcf201c141e91b0ff2e8a613ac2ef560ba01b03ab91cea638d50bfd4"
@@ -1119,163 +1301,168 @@
     },
     {
       "path": "files/read/01-core-ux.html",
-      "bytes": 21787,
-      "sha256": "57def7a48a197b59e008207b375c6e9c734f2697b6b9a6f8a5d50523bf530e90"
+      "bytes": 21861,
+      "sha256": "6a0d0ec1a65609ee57d4ef9f35e283a7986825e676c92a48eaa8731fd48f187a"
     },
     {
       "path": "files/read/02-performance-search.html",
-      "bytes": 20835,
-      "sha256": "a815b3b6b56ab52854cbbd34087aa56cfa44171f76bf3c6b7fe1bdfccaab0dab"
+      "bytes": 20909,
+      "sha256": "2e0830d106b3dbd6200b40e3e94c4ac57ee7b196c6f3a2b5e1c8e643931ca683"
     },
     {
       "path": "files/read/03-security-ai.html",
-      "bytes": 19809,
-      "sha256": "36456bdbdf29101416d01d652f8a6e03e86bc68188688c4b370363e2e2b45767"
+      "bytes": 19883,
+      "sha256": "6dbcb3ca78b67c3b9751cc540a52b93cb1b8dfe66560ef76903542aa9c7e0d8c"
     },
     {
       "path": "files/read/04-integration-versions.html",
-      "bytes": 19986,
-      "sha256": "f3524a4273f7c07ee440f1d1cd31f31ed45f8a15ff25c91d396c07b002e9ae93"
+      "bytes": 20060,
+      "sha256": "9f7b9a37c3fe0b3b7e3ab793e14f7eadd8f52700984d06fa6bcd24aafad01ff3"
     },
     {
       "path": "files/read/05-mobile-admin-migration.html",
-      "bytes": 20151,
-      "sha256": "3d0a04e6a5ad4ed7569d64cc92dcc436106aad4e61ffd3e5138ec8bba5d08c97"
+      "bytes": 20225,
+      "sha256": "f049ca46cc3b95f7a63d58147edc25a1341a472d0ad5bea1b260a176752a33fe"
     },
     {
       "path": "files/read/06-public-cases.html",
-      "bytes": 33443,
-      "sha256": "149766700e1991aad89040ce0501a6cc73466f78c3b6e7b4caa52a224e610c73"
+      "bytes": 33517,
+      "sha256": "7d05b37f924566fa90c37ad2649f9bb54c98207250bb5d4f1a2b9772c8602a84"
     },
     {
       "path": "files/read/ai-governance.html",
-      "bytes": 9532,
-      "sha256": "30915f79a5e61d27973026bf7955efa7e75535250c2ef0e406eee34ac5d5da31"
+      "bytes": 9606,
+      "sha256": "c41b2de8493fee9cb0910c104062e18e1110ecb7f0bb641f9a70944646e8fe27"
     },
     {
       "path": "files/read/blueprint.html",
-      "bytes": 90148,
-      "sha256": "b45222e87bfd226e91d447f1709fd350d019e7d07afe1823267f484dcee8aedd"
+      "bytes": 90222,
+      "sha256": "80043c732a0d94d9fa667ee4c43e61cfeeac22503061ef0e7445b98aca9b014b"
     },
     {
       "path": "files/read/citation-access-specification.html",
-      "bytes": 42584,
-      "sha256": "ce2a0acb64b9a839c0ae755d42770120a08afa15c8e2777b6307202b6e57643e"
+      "bytes": 42658,
+      "sha256": "2eefb7d82a5f8eb474b06a63ad4cb3426717483e3ad0822eb9801ee5c1a0facd"
     },
     {
       "path": "files/read/competitive-ux.html",
-      "bytes": 70885,
-      "sha256": "4be3b8466c8605747a851d56281763931bd30d7e2917546d17cd1c862cf8f731"
+      "bytes": 70959,
+      "sha256": "06de08660ca08a31c9c0beaca39d638f4bc6724516354b82fa15a02a326aee3c"
     },
     {
       "path": "files/read/deployment.html",
-      "bytes": 12706,
-      "sha256": "b86efb6d613a9e174ef3bad6f18769b2d7cbc3f176733a98772d2f8f538a12ab"
+      "bytes": 12780,
+      "sha256": "3d8a307892e5a63e22a2b275d3bb983f2aae557061f1694046f3b26b9c72c9eb"
     },
     {
       "path": "files/read/four-screen-build-notes.html",
-      "bytes": 20155,
-      "sha256": "2aa05e56d2246d6338e5e4abaec75f04db9fd16c17fefa0471ac8b1f5d90f4c1"
+      "bytes": 20229,
+      "sha256": "f58c3f34a93ede6b0e6d801a6e0333209d0a82861075ead9313fd243e323ae48"
     },
     {
       "path": "files/read/imanage-research.html",
-      "bytes": 152163,
-      "sha256": "21476af7a5a183019a7d1563b521f3f656ed7c2b03f0e3b5b2680e22238a6eca"
+      "bytes": 152237,
+      "sha256": "f1b4e9c5b787881bbf0873baf9499282328eefdf6d2aeb142f24f14d34ed2345"
     },
     {
       "path": "files/read/instructional-server-setup.html",
-      "bytes": 14860,
-      "sha256": "56400e1338a93b892e1cee36294886476cdc2a729535a1286ee21e5b8d9f9106"
+      "bytes": 14934,
+      "sha256": "e51c6a625a1772e792b8b5b79192fb0a7556637835c46a5741ddae2d414cbb8e"
     },
     {
       "path": "files/read/instructional-storyboard.html",
-      "bytes": 12577,
-      "sha256": "1f41a0502902d723aa1907466c5f1729840de412701e070bded5ad19e5ea7331"
+      "bytes": 12651,
+      "sha256": "8db8397dfaf2c3586093d026f8553e6b4ca686624f7fcf8e1d114cbb60762426"
+    },
+    {
+      "path": "files/read/marketing-page.html",
+      "bytes": 7136,
+      "sha256": "f55a7071b2969118c4382f8cf03b72c4fc35b4fe80e9a9b66f5cf6c3522424b2"
     },
     {
       "path": "files/read/marketing-playbook.html",
-      "bytes": 11296,
-      "sha256": "3f6c7b721dcfa6e6f0ec29acf04e8680eddbbfaeffab88f4c47204dbd0377373"
+      "bytes": 11370,
+      "sha256": "4958baeb62073d2a2adfaca9db09346171defa4b605226fb4658d40d45f3638b"
     },
     {
       "path": "files/read/marketing-production-brief.html",
-      "bytes": 11267,
-      "sha256": "2e92ae54536fceeb1e67d78f2a7cba070f3a436f231cf8f3bc927018500cf7d0"
+      "bytes": 11341,
+      "sha256": "13ebaad53f8cdfcc71c78f92a663fed8452a9c911bbf9bc4d639cf2c8fd41114"
     },
     {
       "path": "files/read/marketing-script.html",
-      "bytes": 10894,
-      "sha256": "49511f5ad17926220fe01fbc8e60e71ceaa20bb8eed11c97d4ef346db1ad6527"
+      "bytes": 10968,
+      "sha256": "b8961255034922fb4662da599c1a5be93732edf583498c42c0fb2afd10c5e9f4"
     },
     {
       "path": "files/read/marketing-storyboard.html",
-      "bytes": 14190,
-      "sha256": "88b15134d675bb7f71e38e3b44ccdafab0cbe100bd431e25a0a9a25e20c4f89d"
+      "bytes": 14264,
+      "sha256": "21edde1ed270998793a93c411ff81c8fc09e658f5f6762b506f64dd94e8a2d17"
     },
     {
       "path": "files/read/marketing-video-series.html",
-      "bytes": 13260,
-      "sha256": "907cf41f6d927b3d1c3c76d5d8d8ca2f2dcecef0e4c3d84c16d30f0a5ce96bae"
+      "bytes": 13334,
+      "sha256": "1ce1207d70ed6c24f51f33730eb6290ecae99d569e8496be30e15b946c8f7fe9"
     },
     {
       "path": "files/read/matter-cards.html",
-      "bytes": 10653,
-      "sha256": "44f11bdb9fe7eb65604fe9f8b5a51d33bbbb017e07dbc2b796310de1dbf4db44"
+      "bytes": 10727,
+      "sha256": "498bae057227e608da4aac7f4ef9b5a59baf3a408b4149191da3bec9fa537398"
     },
     {
       "path": "files/read/navigation-booklet.html",
-      "bytes": 9368,
-      "sha256": "3ca2e03c5dc5522c37744060e65e073fa100a676c5431a710c38c8b73b930af4"
+      "bytes": 9442,
+      "sha256": "1d83b734907ef2470860e68002356c86236a6670aaefcaf6d84e4e728aa5e88d"
     },
     {
       "path": "files/read/private-harness-architecture.html",
-      "bytes": 14706,
-      "sha256": "993b823589ff5e3ae8c74db4cb309fc18f847dd92ce23d93cbd6c3cb7d4f740a"
+      "bytes": 14780,
+      "sha256": "7eb2a6ffc173f3082731d51d70e55c1ca2bfac4aa34bf4003d4660f662739ae2"
     },
     {
       "path": "files/read/private-harness-run.html",
-      "bytes": 12536,
-      "sha256": "aa7451f39b91ebdab3ad9edf46051239596642311e6445d03e60690905f2467a"
+      "bytes": 12610,
+      "sha256": "f4362c7e1a36950b4936f09c388600711a4f2d6248f1a90d23d8b434062780cb"
     },
     {
       "path": "files/read/product-overview.html",
-      "bytes": 11122,
-      "sha256": "37b4312296dafc15352ed586c091993c2503f3d4002fa1594b148a6f3651be3f"
+      "bytes": 11196,
+      "sha256": "1a2ac9d5e4f0578c01752f97985b112a69d5b0167b0d0fbbb879c6434563cb6c"
     },
     {
       "path": "files/read/professional-missions.html",
-      "bytes": 12425,
-      "sha256": "32a747749bb8a75b4e0cb98a390a92f11e1323b2d7c64e93e1825d65bbb28c82"
+      "bytes": 12499,
+      "sha256": "c2c0c69cb83255dd26b268a675ec5f6e88c81a764e480c4e3d278044e1933d7e"
     },
     {
       "path": "files/read/responsive.html",
-      "bytes": 9721,
-      "sha256": "caeb81b41f2aebba73949a50fc6764255f54995b624f9bc40959cef5f49ed30f"
+      "bytes": 9795,
+      "sha256": "1b669cda79a1b6d090ca0c20a3a61b7611d431d54c1faf2b8d17c517d4a02fa9"
     },
     {
       "path": "files/read/start-here.html",
-      "bytes": 10777,
-      "sha256": "726ead2c67012f2faee174efdf52119a9f78e6249c3c1c9204d31b063ea636e3"
+      "bytes": 10851,
+      "sha256": "746de1f1da54126b3a04544a9204ad5a03e9d1214f1111b5f254cdbaa94dd1ad"
     },
     {
       "path": "files/read/ux-audit.html",
-      "bytes": 16981,
-      "sha256": "eb736776a11890d5872393bd5610617cbbdfe6c2da0388f8230d831b12361896"
+      "bytes": 17055,
+      "sha256": "0e5a49d01b2be9159d97e1ece85fc51c6d5d6f28d8c7f0b03d56c2c9c955f874"
     },
     {
       "path": "files/read/ux-gaps.html",
-      "bytes": 20331,
-      "sha256": "5af360c532f634ed8c43a2c6252715becd419940824e5d0072f2dfad04384c03"
+      "bytes": 20405,
+      "sha256": "fdfc9903587ac4ded569cb1ad239b361e042025382a26c86c41f3f4ec7765f3c"
     },
     {
       "path": "files/read/viewing-guide.html",
-      "bytes": 12444,
-      "sha256": "ec472e7b7b56baaff9bc01820ec5c77f2ed8394ba5b3e729c865fe270a5595da"
+      "bytes": 12518,
+      "sha256": "69d228ebe45845520df7f5df920dd082ce09d882e01484d15d5e1fb519f0954f"
     },
     {
       "path": "files/read/webserver-manual.html",
-      "bytes": 15283,
-      "sha256": "97289c316592a7c517e44da6927db429f0eb496c17a68363c27edc0d930ba539"
+      "bytes": 15357,
+      "sha256": "921c23252e13f277adb702b42963a6fb8f757b2069eb53f17bbcdb11d454c77d"
     },
     {
       "path": "files/responsive.md",
@@ -1309,8 +1496,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 66462,
-      "sha256": "a3b8c6a04efa133477ee35a17b5039291bccd06b04450eff846f98d482fe3f0b"
+      "bytes": 77015,
+      "sha256": "02e60ceb4c7279fcb290f0ded33883da481a933bad15c9a4f9b89a2d6e4226b6"
     },
     {
       "path": "media/blueprint/imanage-product-blueprint.pdf",
@@ -1451,6 +1638,96 @@
       "path": "media/marketing/captions/episode-03.vtt",
       "bytes": 1345,
       "sha256": "d23922e94a757270158b8d08759d29abae8ea6e52df0fedfd14f2d2424ee4408"
+    },
+    {
+      "path": "media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-master-16x9.srt",
+      "bytes": 2085,
+      "sha256": "882c1668304140958754a922ec339e30dd6d560dffed0b8fb625689abe8199a9"
+    },
+    {
+      "path": "media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-master-16x9.vtt",
+      "bytes": 2006,
+      "sha256": "55cab8435b48c1b5f2caf77e1c8ad46869c40e40959b88917b9701a0a1d7df54"
+    },
+    {
+      "path": "media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-social-9x16.srt",
+      "bytes": 979,
+      "sha256": "38e4407c43b77ddaa2d688961f00ca4a2e41794fb28333dfb774a55ca4a466be"
+    },
+    {
+      "path": "media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-social-9x16.vtt",
+      "bytes": 954,
+      "sha256": "8726d0a382baaeac05071e37b229a26c4bf4170f63dd67ae0100b232bf739118"
+    },
+    {
+      "path": "media/marketing/mission-readiness/captions/meridian-02-uncertainty-is-a-skill-master-16x9.srt",
+      "bytes": 1527,
+      "sha256": "d28d1258f889df4252531781192752fbb3cb8a818331ebea0dc07266bc62d7c3"
+    },
+    {
+      "path": "media/marketing/mission-readiness/captions/meridian-02-uncertainty-is-a-skill-master-16x9.vtt",
+      "bytes": 1487,
+      "sha256": "01d7e01b5c173c66c3f62c0173f00dbb116d351edb0379e8a6f12e1792e77714"
+    },
+    {
+      "path": "media/marketing/mission-readiness/captions/meridian-02-uncertainty-is-a-skill-social-9x16.srt",
+      "bytes": 873,
+      "sha256": "4a81cfac48d3827cac331b012433095aecbc8ee35af74f6a6371ee516885d749"
+    },
+    {
+      "path": "media/marketing/mission-readiness/captions/meridian-02-uncertainty-is-a-skill-social-9x16.vtt",
+      "bytes": 854,
+      "sha256": "b75e17d7073257af22d5ea37032364731f12c5e85f85fc9180b1f544de3e7ffd"
+    },
+    {
+      "path": "media/marketing/mission-readiness/captions/meridian-03-governed-missions-master-16x9.srt",
+      "bytes": 1926,
+      "sha256": "a87d33f40bc0bc7a4f2abd0ce5632726874185740f2f8cbdd72f5deb2b8311ed"
+    },
+    {
+      "path": "media/marketing/mission-readiness/captions/meridian-03-governed-missions-master-16x9.vtt",
+      "bytes": 1865,
+      "sha256": "3b00d1dbca47ea89ebac9c7782cc535d5d0f21a4562c856489020c96d4198c6d"
+    },
+    {
+      "path": "media/marketing/mission-readiness/captions/meridian-03-governed-missions-social-9x16.srt",
+      "bytes": 1012,
+      "sha256": "d17738fd1e1d2c3d17b9e628a7b46d2fec7a4a934f726b3f5c79e2125c0d0edc"
+    },
+    {
+      "path": "media/marketing/mission-readiness/captions/meridian-03-governed-missions-social-9x16.vtt",
+      "bytes": 987,
+      "sha256": "55b66f5f762bb161477d7133aa48f1e69ab1b26a90defac7bfad7324670002a1"
+    },
+    {
+      "path": "media/marketing/mission-readiness/videos/meridian-01-readiness-over-clicks-master-16x9.mp4",
+      "bytes": 4106724,
+      "sha256": "c613adbf896bbc4b6c1e063f292997a0631a355292e0e470641f9aae1b2db3a4"
+    },
+    {
+      "path": "media/marketing/mission-readiness/videos/meridian-01-readiness-over-clicks-social-9x16.mp4",
+      "bytes": 2185137,
+      "sha256": "09ed1a6b7d56da88a20d6edaadf72d0cd8e6bc3d29a24d369af0e0d2c3158f01"
+    },
+    {
+      "path": "media/marketing/mission-readiness/videos/meridian-02-uncertainty-is-a-skill-master-16x9.mp4",
+      "bytes": 3520434,
+      "sha256": "f85715552138a66985c918fd215b85132b2d6de39f5494afb614b5e01721190d"
+    },
+    {
+      "path": "media/marketing/mission-readiness/videos/meridian-02-uncertainty-is-a-skill-social-9x16.mp4",
+      "bytes": 1972891,
+      "sha256": "d007c76c0cbaca982d3118863d1914c69a712cd4c89aa954ed7e369fbe86d87d"
+    },
+    {
+      "path": "media/marketing/mission-readiness/videos/meridian-03-governed-missions-master-16x9.mp4",
+      "bytes": 4325825,
+      "sha256": "54db8fbda668d5975900a1d4dfaa90f2001a1306ceb616b1ea92c4e3ac9a553d"
+    },
+    {
+      "path": "media/marketing/mission-readiness/videos/meridian-03-governed-missions-social-9x16.mp4",
+      "bytes": 2466697,
+      "sha256": "52b4c7fd7ff67d2f43bdb62d196ff17b548fe530295432f247844d1b3b00ff1a"
     },
     {
       "path": "media/screenshots/ai-controls-desktop.png",

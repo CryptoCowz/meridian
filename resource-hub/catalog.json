@@ -16,13 +16,13 @@
       "id": "videos",
       "kicker": "MEDIA / <span>WATCH &amp; FOLLOW ALONG</span>",
       "title": "See the experience in motion.",
-      "description": "Three real-UI training lessons and three legal-community episodes, with editable captions. Videos document the synthetic concept\u2014not production connectors."
+      "description": "Three new mission-readiness briefings and vertical cuts, plus three real-UI training lessons and three legal-community episodes. Every video includes editable captions and clearly labeled synthetic boundaries."
     },
     {
       "id": "marketing",
       "kicker": "MARKETING / <span>TELL THE STORY ACCURATELY</span>",
       "title": "Assets that invite a conversation.",
-      "description": "Audience-specific framing, claims guardrails, scripts and production visuals for sharing the idea with the legal community."
+      "description": "Open the dedicated public campaign, executive materials, original infographics, launch copy and buyer toolkit. Ready to inspect and share accurately."
     },
     {
       "id": "packages",
@@ -78,7 +78,7 @@
       "id": "navigation-booklet",
       "source": "navigation-booklet.md",
       "title": "Navigation and keyboard companion booklet",
-      "description": "Explains native-button navigation, focus, selection, Escape and screen shortcuts. Originally written for the four-screen build; its counts are a historical snapshot, not today\u2019s inventory.  Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
+      "description": "Explains native-button navigation, focus, selection, Escape and screen shortcuts. Originally written for the four-screen build; its counts are a historical snapshot, not today’s inventory.  Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Demonstrators, keyboard users and interaction reviewers.",
       "category": "start",
       "section": "guides",
@@ -375,7 +375,7 @@
       "id": "viewing-guide",
       "source": "viewing-guide.md",
       "title": "Instructional videos: viewing and follow-along guide",
-      "description": "Chapters and prerequisite steps for lessons 02\u201304: version/consent, validated answers and benchmark uncertainty. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
+      "description": "Chapters and prerequisite steps for lessons 02–04: version/consent, validated answers and benchmark uncertainty. Refreshed against the six-screen v12-current/v13-staged synthetic prototype.",
       "audience": "Demonstrators and evaluators using the training walkthroughs.",
       "category": "start",
       "section": "videos",
@@ -482,6 +482,20 @@
       "tags": "storyboard social scenes marketing",
       "historical": false,
       "reviewed": "24 December 2026"
+    },
+    {
+      "id": "mission-readiness-campaign",
+      "source": "marketing-page.md",
+      "title": "Public mission-readiness marketing campaign",
+      "description": "A dedicated page for the six mechanics, source-bound judgment, original infographics, three landscape briefings, three vertical cuts, captions, transcripts and buyer materials. All assets are published with the December 30 release.",
+      "audience": "Partners, legal operations, marketing teams and legal-technology buyers.",
+      "category": "marketing",
+      "section": "marketing",
+      "date": "30 December 2026",
+      "type": "Campaign page",
+      "tags": "public marketing videos infographics launch toolkit",
+      "historical": false,
+      "reviewed": "30 December 2026"
     }
   ],
   "media": [
@@ -535,7 +549,7 @@
     },
     {
       "source": "media/marketing/Meridian-Episode-01-Full.mp4",
-      "title": "Episode 01 \u2014 The matter moves. Your workspace should.",
+      "title": "Episode 01 — The matter moves. Your workspace should.",
       "description": "The agreement as workspace, four views and version/consent decisions.",
       "section": "videos",
       "type": "MP4",
@@ -556,7 +570,7 @@
     },
     {
       "source": "media/marketing/Meridian-Episode-01-Social-45s.mp4",
-      "title": "Episode 01 \u2014 The matter moves. Your workspace should. \u00b7 45-second social cut",
+      "title": "Episode 01 — The matter moves. Your workspace should. · 45-second social cut",
       "description": "The agreement as workspace, four views and version/consent decisions.",
       "section": "videos",
       "type": "MP4",
@@ -577,7 +591,7 @@
     },
     {
       "source": "media/marketing/Meridian-Episode-02-Full.mp4",
-      "title": "Episode 02 \u2014 Trust before speed.",
+      "title": "Episode 02 — Trust before speed.",
       "description": "Source identity, abstention, role boundaries and synthetic private testing.",
       "section": "videos",
       "type": "MP4",
@@ -598,7 +612,7 @@
     },
     {
       "source": "media/marketing/Meridian-Episode-02-Social-45s.mp4",
-      "title": "Episode 02 \u2014 Trust before speed. \u00b7 45-second social cut",
+      "title": "Episode 02 — Trust before speed. · 45-second social cut",
       "description": "Source identity, abstention, role boundaries and synthetic private testing.",
       "section": "videos",
       "type": "MP4",
@@ -619,7 +633,7 @@
     },
     {
       "source": "media/marketing/Meridian-Episode-03-Full.mp4",
-      "title": "Episode 03 \u2014 Beyond documents. Toward command.",
+      "title": "Episode 03 — Beyond documents. Toward command.",
       "description": "Human approvals, governed production and a design-partner pilot invitation.",
       "section": "videos",
       "type": "MP4",
@@ -640,7 +654,7 @@
     },
     {
       "source": "media/marketing/Meridian-Episode-03-Social-45s.mp4",
-      "title": "Episode 03 \u2014 Beyond documents. Toward command. \u00b7 45-second social cut",
+      "title": "Episode 03 — Beyond documents. Toward command. · 45-second social cut",
       "description": "Human approvals, governed production and a design-partner pilot invitation.",
       "section": "videos",
       "type": "MP4",
@@ -661,7 +675,7 @@
     },
     {
       "source": "media/instructional/02-version-and-consent.mp4",
-      "title": "Lesson 02 \u2014 Version and consent",
+      "title": "Lesson 02 — Version and consent",
       "description": "Distinguish the agreement, board record, consent and the fresh signing set.",
       "section": "videos",
       "type": "MP4",
@@ -682,7 +696,7 @@
     },
     {
       "source": "media/instructional/03-validated-answers.mp4",
-      "title": "Lesson 03 \u2014 Validated source-bound answers",
+      "title": "Lesson 03 — Validated source-bound answers",
       "description": "Inspect citations and distinguish missing, unknown and unauthorized evidence from a generated answer.",
       "section": "videos",
       "type": "MP4",
@@ -703,7 +717,7 @@
     },
     {
       "source": "media/instructional/04-benchmark-uncertainty.mp4",
-      "title": "Lesson 04 \u2014 Benchmark uncertainty",
+      "title": "Lesson 04 — Benchmark uncertainty",
       "description": "Inspect intervals, cohort exclusions and the effect of changing inclusion rules.",
       "section": "videos",
       "type": "MP4",
@@ -721,15 +735,135 @@
           "type": "VTT"
         }
       ]
+    },
+    {
+      "source": "media/marketing/mission-readiness/videos/meridian-01-readiness-over-clicks-master-16x9.mp4",
+      "title": "Readiness over clicks · Landscape briefing",
+      "description": "The five-stage practice mission, source discipline and the human review gate.",
+      "section": "videos",
+      "type": "MP4",
+      "kind": "Mission-readiness briefing",
+      "video": true,
+      "landscape": true,
+      "duration": "74.5 seconds",
+      "captions": [
+        {
+          "path": "media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-master-16x9.srt",
+          "type": "SRT"
+        },
+        {
+          "path": "media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-master-16x9.vtt",
+          "type": "VTT"
+        }
+      ]
+    },
+    {
+      "source": "media/marketing/mission-readiness/videos/meridian-01-readiness-over-clicks-social-9x16.mp4",
+      "title": "Readiness over clicks · Vertical social cut",
+      "description": "The five-stage practice mission, source discipline and the human review gate.",
+      "section": "videos",
+      "type": "MP4",
+      "kind": "Mission-readiness briefing",
+      "video": true,
+      "landscape": false,
+      "duration": "Under 45 seconds",
+      "captions": [
+        {
+          "path": "media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-social-9x16.srt",
+          "type": "SRT"
+        },
+        {
+          "path": "media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-social-9x16.vtt",
+          "type": "VTT"
+        }
+      ]
+    },
+    {
+      "source": "media/marketing/mission-readiness/videos/meridian-02-uncertainty-is-a-skill-master-16x9.mp4",
+      "title": "Uncertainty is a skill · Landscape briefing",
+      "description": "Correct abstention, source permissions and the difference between confidence and evidence.",
+      "section": "videos",
+      "type": "MP4",
+      "kind": "Mission-readiness briefing",
+      "video": true,
+      "landscape": true,
+      "duration": "66.3 seconds",
+      "captions": [
+        {
+          "path": "media/marketing/mission-readiness/captions/meridian-02-uncertainty-is-a-skill-master-16x9.srt",
+          "type": "SRT"
+        },
+        {
+          "path": "media/marketing/mission-readiness/captions/meridian-02-uncertainty-is-a-skill-master-16x9.vtt",
+          "type": "VTT"
+        }
+      ]
+    },
+    {
+      "source": "media/marketing/mission-readiness/videos/meridian-02-uncertainty-is-a-skill-social-9x16.mp4",
+      "title": "Uncertainty is a skill · Vertical social cut",
+      "description": "Correct abstention, source permissions and the difference between confidence and evidence.",
+      "section": "videos",
+      "type": "MP4",
+      "kind": "Mission-readiness briefing",
+      "video": true,
+      "landscape": false,
+      "duration": "Under 45 seconds",
+      "captions": [
+        {
+          "path": "media/marketing/mission-readiness/captions/meridian-02-uncertainty-is-a-skill-social-9x16.srt",
+          "type": "SRT"
+        },
+        {
+          "path": "media/marketing/mission-readiness/captions/meridian-02-uncertainty-is-a-skill-social-9x16.vtt",
+          "type": "VTT"
+        }
+      ]
+    },
+    {
+      "source": "media/marketing/mission-readiness/videos/meridian-03-governed-missions-master-16x9.mp4",
+      "title": "Governed missions · Landscape briefing",
+      "description": "Governed AI, cooperative practice and a four-week read-only-to-exit buyer pilot.",
+      "section": "videos",
+      "type": "MP4",
+      "kind": "Mission-readiness briefing",
+      "video": true,
+      "landscape": true,
+      "duration": "72.6 seconds",
+      "captions": [
+        {
+          "path": "media/marketing/mission-readiness/captions/meridian-03-governed-missions-master-16x9.srt",
+          "type": "SRT"
+        },
+        {
+          "path": "media/marketing/mission-readiness/captions/meridian-03-governed-missions-master-16x9.vtt",
+          "type": "VTT"
+        }
+      ]
+    },
+    {
+      "source": "media/marketing/mission-readiness/videos/meridian-03-governed-missions-social-9x16.mp4",
+      "title": "Governed missions · Vertical social cut",
+      "description": "Governed AI, cooperative practice and a four-week read-only-to-exit buyer pilot.",
+      "section": "videos",
+      "type": "MP4",
+      "kind": "Mission-readiness briefing",
+      "video": true,
+      "landscape": false,
+      "duration": "Under 45 seconds",
+      "captions": [
+        {
+          "path": "media/marketing/mission-readiness/captions/meridian-03-governed-missions-social-9x16.srt",
+          "type": "SRT"
+        },
+        {
+          "path": "media/marketing/mission-readiness/captions/meridian-03-governed-missions-social-9x16.vtt",
+          "type": "VTT"
+        }
+      ]
     }
   ],
   "downloads": [
-    {
-      "source": "downloads/meridian-web-deployment.zip",
-      "title": "Prototype browser-source archive",
-      "description": "Application HTML, CSS, JavaScript, bundled fonts and deployment notes. Source-only: videos, guide readers and other download bundles are hosted separately in this hub. Unzip at the site root.",
-      "type": "Developer package"
-    },
     {
       "source": "downloads/meridian-private-test-harness.zip",
       "title": "Private synthetic test harness",
@@ -741,7 +875,20 @@
       "title": "Complete legal-community video package",
       "description": "Full and 45-second masters, captions, storyboard, scripts, production references and verification.",
       "type": "Marketing package"
+    },
+    {
+      "source": "downloads/meridian-browser-source-2026-12-30.zip",
+      "title": "Current prototype source — December 30, 2026",
+      "description": "157 browser files with the six professional mission-readiness mechanics, local practice persistence and resets, 32-guide resource library, marketing campaign, videos and captions. Unzip at the site root; serve over local HTTP.",
+      "type": "Developer package",
+      "bytes": 121517982
+    },
+    {
+      "source": "downloads/meridian-gamification-marketing-package.zip",
+      "title": "Professional mission-readiness marketing package",
+      "description": "Responsive campaign, executive brief, launch and social copy, CIO FAQ, brand guardrails, original infographics, captions and timestamped transcripts. Videos are downloaded individually from the campaign.",
+      "type": "Marketing package"
     }
   ],
-  "last_updated": "2026-12-27"
+  "last_updated": "2026-12-30"
 }

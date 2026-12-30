@@ -72,7 +72,7 @@ python3 build_resources.py  # Render /resources/ and its catalog from resource-h
 python3 build_static.py     # Export dist/ and validate meridian-prototype.zip
 ```
 
-`build_static.py` also renders the resources, replaces `dist/` and writes a CRC-tested ZIP at the project root. The current export contains **157 browser files**, including LICENSE. `dist/`, ZIPs and `__pycache__/` are generated outputs and are ignored by Git.
+`build_static.py` also renders the resources, replaces `dist/` and writes a CRC-tested ZIP at the project root. The current export contains **246 browser files**, including LICENSE, the public marketing campaign, six final mission-readiness videos, captions and downloadable source packages. `dist/`, ZIPs and `__pycache__/` are generated outputs and are ignored by Git.
 
 Use a static host with missing routes returning 404 and no SPA fallback. The `ns-public/.htaccess` template supplies the Network Solutions 404, media MIME-type and legacy-guide rules; it is deployment configuration, not bundled into the browser ZIP. Configure the target host’s equivalent rules and verify them after upload.
 
@@ -80,7 +80,7 @@ The current public site is <https://semajhtims.com/meridian/>. Do not upload, ch
 
 ## Resource library
 
-The local library contains **32 guides** with on-page readers, nine instructional video masters with captions, six visual assets and three source/download packages. Search and purpose filters, role-specific starting paths and clearly labeled historical archives are built in. The new professional-mission guide is in the current source; it reaches the public library only after a separately authorized release. The hosted library remains the December 27 publication until then.
+The published library contains **33 guides** with on-page readers, fifteen videos (nine earlier walkthroughs/stories plus six mission-readiness briefings), six visual assets and four source/download packages. Search and purpose filters, role-specific starting paths and clearly labeled historical archives are built in. `/marketing/` publishes the dedicated campaign with landscape and vertical video playback, optional English captions, timestamped transcripts, original infographics and the buyer toolkit. Source-only and generated outputs remain excluded from Git.
 
 The three historical manuals are collapsed in independent archives. Older `/guides/` links reach `/resources/` through a browser-compatible page on Network Solutions, not a claimed HTTP 301 server redirect. The demo’s shared resource links use `/resources/`.
 
@@ -151,7 +151,7 @@ python3 serve_export.py                  # port 3003; PORT can override it
 python3 test_resources.py                # port 3003; 182 checks
 ```
 
-The December 30 run used `PORT=3004 python3 serve_export.py` for a fresh host serving the rebuilt `dist/`, avoiding stale server processes. All six suites passed: **186 + 40 + 390 + 58 + 182 + 38 = 894 checks**. The professional suite covers real UI actions, negative redaction, persistence, reset/clear, four responsive widths, keyboard focus/containment, reduced motion, no external runtime requests and write-free render mode. This is synthetic local acceptance, not a production security or legal-release assessment.
+The December 30 mission-readiness run used a fresh static host for the rebuilt `dist/`. All six browser suites passed: **186 + 40 + 390 + 58 + 182 + 38 = 894 checks**. The published marketing release adds **51/51 public campaign checks** and **203/204 hub checks**; the remaining local Python-host assertion is the historical `/guides/` HTTP redirect, which the production rewrite verifies separately. Public tests cover all six MP4 byte identities, captions, transcripts, ZIPs, optional caption toggles, real playback/pause, toolkit links and four responsive widths. The professional suite covers real UI actions, negative redaction, persistence, reset/clear, four responsive widths, keyboard focus/containment, reduced motion, no external runtime requests and write-free render mode. This is synthetic local acceptance, not a production security or legal-release assessment.
 
 The output files under `verification/` record the latest local runs. Numeric totals are test counts, not a claim of hosted performance or production readiness. Use `MERIDIAN_URL` only with the reviewed suite that supports it. Run `python3 verify_staging_routes.py --help` for the isolated strict-404 route checker.
 
