@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-27T15:51:30.088594+00:00",
-  "base_url": "http://127.0.0.1:3000",
+  "checked_at": "2026-12-30T20:38:51.823403+00:00",
+  "base_url": "http://127.0.0.1:3002",
   "environment": "local browser acceptance; synthetic evidence; no live model or legal connectors",
   "total_checks": 58,
   "passed": 58,
@@ -234,7 +234,7 @@
     {
       "name": "session review record is explicitly unsigned and undelivered",
       "passed": true,
-      "detail": "{'time': '2026-12-27T15:51:25.358Z', 'policyVersion': 1, 'provider': 'OpenAI Enterprise', 'reviewer': 'Maya Chen', 'action': 'local_review_only', 'signed': False, 'delivered': False}"
+      "detail": "{'time': '2026-12-30T20:38:45.993Z', 'policyVersion': 1, 'provider': 'OpenAI Enterprise', 'reviewer': 'Maya Chen', 'action': 'local_review_only', 'signed': False, 'delivered': False}"
     },
     {
       "name": "local AI changes no client matter state",

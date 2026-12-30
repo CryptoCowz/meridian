@@ -1,12 +1,22 @@
 {
-  "total_checks": 179,
-  "passed": 179,
-  "failed": 0,
+  "total_checks": 204,
+  "passed": 201,
+  "failed": 3,
   "checks": [
     {
       "name": "resource export file responds with verified identity: app.js",
       "passed": true,
       "detail": "200 3004"
+    },
+    {
+      "name": "resource export file responds with verified identity: downloads/meridian-browser-source-2026-12-30.zip",
+      "passed": false,
+      "detail": "200 0"
+    },
+    {
+      "name": "resource export file responds with verified identity: downloads/meridian-gamification-marketing-package.zip",
+      "passed": true,
+      "detail": "200 4576250"
     },
     {
       "name": "resource export file responds with verified identity: downloads/meridian-legal-community-video-series.zip",
@@ -17,11 +27,6 @@
       "name": "resource export file responds with verified identity: downloads/meridian-private-test-harness.zip",
       "passed": true,
       "detail": "200 2048345"
-    },
-    {
-      "name": "resource export file responds with verified identity: downloads/meridian-web-deployment.zip",
-      "passed": true,
-      "detail": "200 1567780"
     },
     {
       "name": "resource export file responds with verified identity: files/01-core-ux.md",
@@ -76,7 +81,7 @@
     {
       "name": "resource export file responds with verified identity: files/deployment.md",
       "passed": true,
-      "detail": "200 7786"
+      "detail": "200 7903"
     },
     {
       "name": "resource export file responds with verified identity: files/four-screen-build-notes.md",
@@ -97,6 +102,11 @@
       "name": "resource export file responds with verified identity: files/instructional-storyboard.md",
       "passed": true,
       "detail": "200 7381"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/marketing-page.md",
+      "passed": true,
+      "detail": "200 2929"
     },
     {
       "name": "resource export file responds with verified identity: files/marketing-playbook.md",
@@ -149,159 +159,174 @@
       "detail": "200 6704"
     },
     {
+      "name": "resource export file responds with verified identity: files/professional-missions.md",
+      "passed": true,
+      "detail": "200 7494"
+    },
+    {
       "name": "resource export file responds with verified identity: files/read/01-core-ux.html",
       "passed": true,
-      "detail": "200 21787"
+      "detail": "200 21861"
     },
     {
       "name": "resource export file responds with verified identity: files/read/02-performance-search.html",
       "passed": true,
-      "detail": "200 20835"
+      "detail": "200 20909"
     },
     {
       "name": "resource export file responds with verified identity: files/read/03-security-ai.html",
       "passed": true,
-      "detail": "200 19809"
+      "detail": "200 19883"
     },
     {
       "name": "resource export file responds with verified identity: files/read/04-integration-versions.html",
       "passed": true,
-      "detail": "200 19986"
+      "detail": "200 20060"
     },
     {
       "name": "resource export file responds with verified identity: files/read/05-mobile-admin-migration.html",
       "passed": true,
-      "detail": "200 20151"
+      "detail": "200 20225"
     },
     {
       "name": "resource export file responds with verified identity: files/read/06-public-cases.html",
       "passed": true,
-      "detail": "200 33443"
+      "detail": "200 33517"
     },
     {
       "name": "resource export file responds with verified identity: files/read/ai-governance.html",
       "passed": true,
-      "detail": "200 9532"
+      "detail": "200 9606"
     },
     {
       "name": "resource export file responds with verified identity: files/read/blueprint.html",
       "passed": true,
-      "detail": "200 90148"
+      "detail": "200 90222"
     },
     {
       "name": "resource export file responds with verified identity: files/read/citation-access-specification.html",
       "passed": true,
-      "detail": "200 42584"
+      "detail": "200 42658"
     },
     {
       "name": "resource export file responds with verified identity: files/read/competitive-ux.html",
       "passed": true,
-      "detail": "200 70885"
+      "detail": "200 70959"
     },
     {
       "name": "resource export file responds with verified identity: files/read/deployment.html",
       "passed": true,
-      "detail": "200 12589"
+      "detail": "200 12780"
     },
     {
       "name": "resource export file responds with verified identity: files/read/four-screen-build-notes.html",
       "passed": true,
-      "detail": "200 20155"
+      "detail": "200 20229"
     },
     {
       "name": "resource export file responds with verified identity: files/read/imanage-research.html",
       "passed": true,
-      "detail": "200 152163"
+      "detail": "200 152237"
     },
     {
       "name": "resource export file responds with verified identity: files/read/instructional-server-setup.html",
       "passed": true,
-      "detail": "200 14860"
+      "detail": "200 14934"
     },
     {
       "name": "resource export file responds with verified identity: files/read/instructional-storyboard.html",
       "passed": true,
-      "detail": "200 12577"
+      "detail": "200 12651"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/marketing-page.html",
+      "passed": true,
+      "detail": "200 7136"
     },
     {
       "name": "resource export file responds with verified identity: files/read/marketing-playbook.html",
       "passed": true,
-      "detail": "200 11296"
+      "detail": "200 11370"
     },
     {
       "name": "resource export file responds with verified identity: files/read/marketing-production-brief.html",
       "passed": true,
-      "detail": "200 11267"
+      "detail": "200 11341"
     },
     {
       "name": "resource export file responds with verified identity: files/read/marketing-script.html",
       "passed": true,
-      "detail": "200 10894"
+      "detail": "200 10968"
     },
     {
       "name": "resource export file responds with verified identity: files/read/marketing-storyboard.html",
       "passed": true,
-      "detail": "200 14190"
+      "detail": "200 14264"
     },
     {
       "name": "resource export file responds with verified identity: files/read/marketing-video-series.html",
       "passed": true,
-      "detail": "200 13260"
+      "detail": "200 13334"
     },
     {
       "name": "resource export file responds with verified identity: files/read/matter-cards.html",
       "passed": true,
-      "detail": "200 10653"
+      "detail": "200 10727"
     },
     {
       "name": "resource export file responds with verified identity: files/read/navigation-booklet.html",
       "passed": true,
-      "detail": "200 9368"
+      "detail": "200 9442"
     },
     {
       "name": "resource export file responds with verified identity: files/read/private-harness-architecture.html",
       "passed": true,
-      "detail": "200 14706"
+      "detail": "200 14780"
     },
     {
       "name": "resource export file responds with verified identity: files/read/private-harness-run.html",
       "passed": true,
-      "detail": "200 12536"
+      "detail": "200 12610"
     },
     {
       "name": "resource export file responds with verified identity: files/read/product-overview.html",
       "passed": true,
-      "detail": "200 11122"
+      "detail": "200 11196"
+    },
+    {
+      "name": "resource export file responds with verified identity: files/read/professional-missions.html",
+      "passed": true,
+      "detail": "200 12499"
     },
     {
       "name": "resource export file responds with verified identity: files/read/responsive.html",
       "passed": true,
-      "detail": "200 9721"
+      "detail": "200 9795"
     },
     {
       "name": "resource export file responds with verified identity: files/read/start-here.html",
       "passed": true,
-      "detail": "200 10777"
+      "detail": "200 10851"
     },
     {
       "name": "resource export file responds with verified identity: files/read/ux-audit.html",
       "passed": true,
-      "detail": "200 16981"
+      "detail": "200 17055"
     },
     {
       "name": "resource export file responds with verified identity: files/read/ux-gaps.html",
       "passed": true,
-      "detail": "200 20331"
+      "detail": "200 20405"
     },
     {
       "name": "resource export file responds with verified identity: files/read/viewing-guide.html",
       "passed": true,
-      "detail": "200 12444"
+      "detail": "200 12518"
     },
     {
       "name": "resource export file responds with verified identity: files/read/webserver-manual.html",
       "passed": true,
-      "detail": "200 15283"
+      "detail": "200 15357"
     },
     {
       "name": "resource export file responds with verified identity: files/responsive.md",
@@ -336,7 +361,7 @@
     {
       "name": "resource export file responds with verified identity: index.html",
       "passed": true,
-      "detail": "200 65127"
+      "detail": "200 77015"
     },
     {
       "name": "resource export file responds with verified identity: media/blueprint/imanage-product-blueprint.pdf",
@@ -479,6 +504,96 @@
       "detail": "200 1345"
     },
     {
+      "name": "resource export file responds with verified identity: media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-master-16x9.srt",
+      "passed": true,
+      "detail": "200 2085"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-master-16x9.vtt",
+      "passed": true,
+      "detail": "200 2006"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-social-9x16.srt",
+      "passed": true,
+      "detail": "200 979"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-social-9x16.vtt",
+      "passed": true,
+      "detail": "200 954"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/mission-readiness/captions/meridian-02-uncertainty-is-a-skill-master-16x9.srt",
+      "passed": true,
+      "detail": "200 1527"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/mission-readiness/captions/meridian-02-uncertainty-is-a-skill-master-16x9.vtt",
+      "passed": true,
+      "detail": "200 1487"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/mission-readiness/captions/meridian-02-uncertainty-is-a-skill-social-9x16.srt",
+      "passed": true,
+      "detail": "200 873"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/mission-readiness/captions/meridian-02-uncertainty-is-a-skill-social-9x16.vtt",
+      "passed": true,
+      "detail": "200 854"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/mission-readiness/captions/meridian-03-governed-missions-master-16x9.srt",
+      "passed": true,
+      "detail": "200 1926"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/mission-readiness/captions/meridian-03-governed-missions-master-16x9.vtt",
+      "passed": true,
+      "detail": "200 1865"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/mission-readiness/captions/meridian-03-governed-missions-social-9x16.srt",
+      "passed": true,
+      "detail": "200 1012"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/mission-readiness/captions/meridian-03-governed-missions-social-9x16.vtt",
+      "passed": true,
+      "detail": "200 987"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/mission-readiness/videos/meridian-01-readiness-over-clicks-master-16x9.mp4",
+      "passed": true,
+      "detail": "200 4106724"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/mission-readiness/videos/meridian-01-readiness-over-clicks-social-9x16.mp4",
+      "passed": true,
+      "detail": "200 2185137"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/mission-readiness/videos/meridian-02-uncertainty-is-a-skill-master-16x9.mp4",
+      "passed": true,
+      "detail": "200 3520434"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/mission-readiness/videos/meridian-02-uncertainty-is-a-skill-social-9x16.mp4",
+      "passed": true,
+      "detail": "200 1972891"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/mission-readiness/videos/meridian-03-governed-missions-master-16x9.mp4",
+      "passed": true,
+      "detail": "200 4325825"
+    },
+    {
+      "name": "resource export file responds with verified identity: media/marketing/mission-readiness/videos/meridian-03-governed-missions-social-9x16.mp4",
+      "passed": true,
+      "detail": "200 2466697"
+    },
+    {
       "name": "resource export file responds with verified identity: media/screenshots/ai-controls-desktop.png",
       "passed": true,
       "detail": "200 359723"
@@ -529,19 +644,19 @@
       "detail": "404"
     },
     {
-      "name": "route manifest keeps the demo first, then library, compatibility path and buyer brief",
+      "name": "route manifest keeps the demo first, then published campaign, library, compatibility path and buyer brief",
       "passed": true,
       "detail": ""
     },
     {
       "name": "legacy library path preserves a permanent redirect to resources",
-      "passed": true,
-      "detail": "301"
+      "passed": false,
+      "detail": "200"
     },
     {
       "name": "legacy guide media and reader URLs map to the same resource subtree",
-      "passed": true,
-      "detail": "/resources/media/lesson-02-walkthrough.mp4"
+      "passed": false,
+      "detail": "None"
     },
     {
       "name": "resource hub returns 200",
@@ -556,10 +671,10 @@
     {
       "name": "all explained resource cards render",
       "passed": true,
-      "detail": "40"
+      "detail": "43"
     },
     {
-      "name": "nine playable masters appear",
+      "name": "fifteen playable masters appear",
       "passed": true,
       "detail": ""
     },
@@ -614,7 +729,7 @@
       "detail": ""
     },
     {
-      "name": "first-visit path starts with the demo and pilot",
+      "name": "first-visit path starts with the published campaign, demo and pilot",
       "passed": true,
       "detail": ""
     },
@@ -631,7 +746,7 @@
     {
       "name": "guide reader canonical uses its stable resources path",
       "passed": true,
-      "detail": "{'actual': 'https://semajhtims.com/meridian/resources/files/read/start-here.html|https://semajhtims.com/meridian/resources/files/read/start-here.html|https://semajhtims.com/meridian/social-preview.png|https://semajhtims.com/meridian/LICENSE', 'expected': 'https://semajhtims.com/meridian/resources/files/read/start-here.html|https://semajhtims.com/meridian/resources/files/read/start-here.html|https://semajhtims.com/meridian/social-preview.png|https://semajhtims.com/meridian/LICENSE'}"
+      "detail": "{'actual': 'https://semajhtims.com/meridian/resources/files/read/professional-missions.html|https://semajhtims.com/meridian/resources/files/read/professional-missions.html|https://semajhtims.com/meridian/social-preview.png|https://semajhtims.com/meridian/LICENSE', 'expected': 'https://semajhtims.com/meridian/resources/files/read/professional-missions.html|https://semajhtims.com/meridian/resources/files/read/professional-missions.html|https://semajhtims.com/meridian/social-preview.png|https://semajhtims.com/meridian/LICENSE'}"
     },
     {
       "name": "buyer brief has a developer guide entry",
@@ -685,6 +800,11 @@
     },
     {
       "name": "every guide has a rendered reader",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "guide reader has substantive rendered content: professional-missions",
       "passed": true,
       "detail": ""
     },
@@ -844,6 +964,11 @@
       "detail": ""
     },
     {
+      "name": "guide reader has substantive rendered content: mission-readiness-campaign",
+      "passed": true,
+      "detail": ""
+    },
+    {
       "name": "lesson has a native MP4 source",
       "passed": true,
       "detail": ""
@@ -896,10 +1021,10 @@
     {
       "name": "no failed non-media runtime requests occur",
       "passed": true,
-      "detail": "['http://127.0.0.1:3003/resources/media/instructional/03-validated-answers.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-01-Full.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-02-Full.mp4', 'http://127.0.0.1:3003/resources/media/instructional/02-version-and-consent.mp4', 'http://127.0.0.1:3003/resources/media/instructional/04-benchmark-uncertainty.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-01-Social-45s.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-02-Social-45s.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-03-Full.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-03-Social-45s.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-01-Social-45s.mp4', 'http://127.0.0.1:3003/resources/media/instructional/04-benchmark-uncertainty.mp4', 'http://127.0.0.1:3003/resources/media/instructional/03-validated-answers.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-02-Full.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-01-Full.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-02-Social-45s.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-03-Full.mp4', 'http://127.0.0.1:3003/resources/media/instructional/02-version-and-consent.mp4', 'http://127.0.0.1:3003/resources/media/marketing/Meridian-Episode-03-Social-45s.mp4']"
+      "detail": "[]"
     }
   ],
-  "base_url": "http://127.0.0.1:3003",
+  "base_url": "http://127.0.0.1:3013",
   "environment": "Local Chromium + loopback strict static HTTP; not hosted verification",
   "hosted_verified": false
 }

@@ -1,0 +1,264 @@
+{
+  "total": 51,
+  "passed": 51,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "final MP4 byte identity over HTTP (local Python returns 200, live host Range verified separately): meridian-01-readiness-over-clicks-master-16x9.mp4",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "name": "native optional VTT available: meridian-01-readiness-over-clicks-master-16x9.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timestamped transcript available: meridian-01-readiness-over-clicks-master-16x9.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "final MP4 byte identity over HTTP (local Python returns 200, live host Range verified separately): meridian-01-readiness-over-clicks-social-9x16.mp4",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "name": "native optional VTT available: meridian-01-readiness-over-clicks-social-9x16.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timestamped transcript available: meridian-01-readiness-over-clicks-social-9x16.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "final MP4 byte identity over HTTP (local Python returns 200, live host Range verified separately): meridian-02-uncertainty-is-a-skill-master-16x9.mp4",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "name": "native optional VTT available: meridian-02-uncertainty-is-a-skill-master-16x9.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timestamped transcript available: meridian-02-uncertainty-is-a-skill-master-16x9.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "final MP4 byte identity over HTTP (local Python returns 200, live host Range verified separately): meridian-02-uncertainty-is-a-skill-social-9x16.mp4",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "name": "native optional VTT available: meridian-02-uncertainty-is-a-skill-social-9x16.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timestamped transcript available: meridian-02-uncertainty-is-a-skill-social-9x16.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "final MP4 byte identity over HTTP (local Python returns 200, live host Range verified separately): meridian-03-governed-missions-master-16x9.mp4",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "name": "native optional VTT available: meridian-03-governed-missions-master-16x9.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timestamped transcript available: meridian-03-governed-missions-master-16x9.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "final MP4 byte identity over HTTP (local Python returns 200, live host Range verified separately): meridian-03-governed-missions-social-9x16.mp4",
+      "passed": true,
+      "detail": "200"
+    },
+    {
+      "name": "native optional VTT available: meridian-03-governed-missions-social-9x16.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timestamped transcript available: meridian-03-governed-missions-social-9x16.mp4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "public ZIP integrity and no HTML autoplay: meridian-browser-source-2026-12-30.zip",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "public ZIP exact file identity: meridian-browser-source-2026-12-30.zip",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "public ZIP integrity and no HTML autoplay: meridian-gamification-marketing-package.zip",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "public ZIP exact file identity: meridian-gamification-marketing-package.zip",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "public marketing route returns 200",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "marketing title and canonical URL",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "campaign has three nonautoplay landscape masters",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "final video plays from public route: 1",
+      "passed": true,
+      "detail": "{'w': 1920, 'h': 1080, 'duration': 74.466667, 'captions': 'disabled'}"
+    },
+    {
+      "name": "optional English captions enable on request: 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "on-demand video progresses with optional captions: 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pause works for public final video: 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "final video plays from public route: 2",
+      "passed": true,
+      "detail": "{'w': 1920, 'h': 1080, 'duration': 66.34, 'captions': 'disabled'}"
+    },
+    {
+      "name": "optional English captions enable on request: 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "on-demand video progresses with optional captions: 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pause works for public final video: 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "final video plays from public route: 3",
+      "passed": true,
+      "detail": "{'w': 1920, 'h': 1080, 'duration': 72.582, 'captions': 'disabled'}"
+    },
+    {
+      "name": "optional English captions enable on request: 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "on-demand video progresses with optional captions: 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pause works for public final video: 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "three public vertical downloads",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "six timestamped transcript links",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all campaign asset links resolve",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "public toolkit links executive brief and buyer materials",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "public toolkit three infographics and source download",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all toolkit asset links resolve",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "campaign fits 320px without horizontal overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "campaign fits 390px without horizontal overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "campaign fits 768px without horizontal overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "campaign fits 1440px without horizontal overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "campaign has no JavaScript errors",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "campaign has no failed non-media requests",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "campaign has no external runtime requests",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "source-available proprietary license is public",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "base_url": "http://127.0.0.1:3015",
+  "synthetic_local_only": true
+}

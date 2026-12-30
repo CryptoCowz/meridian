@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-27",
+  "scope": "Meridian guide compatibility and one stale file only",
+  "source_commit": "4dcd42852a88de3bf102ee2a9b79323cedc8e755",
+  "files": [
+    {
+      "path": "resources/files/start-here.md",
+      "bytes": 6080,
+      "sha256": "f0ada2cf14a7783ca822c7cb58ddce0549aa4861a9003ae765c91031c03b0b4d",
+      "remote_download_matches": true
+    }
+  ],
+  "completed_at_utc": "2026-12-27T18:38:46.379694+00:00",
+  "video_series_zip_server_hash_match": true,
+  "video_series_zip_sha256": "4f5ea601d916bd99c0ef19bd91872094599030940b7bac61a189281d91b652dd",
+  "empty_test_guides_htaccess_removed": true
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-30",
+  "status": "incomplete_live_publication",
+  "publication_authorized": true,
+  "host": "Network Solutions / iPage FTP semajhtims.com",
+  "destination": "/semajhtims.com/meridian/",
+  "changed_new_files_reviewed": 133,
+  "uploaded_and_verified_complete_files": [
+    "README.md"
+  ],
+  "readme_bytes": 18311,
+  "readme_sha256": "e3a653d4a973a7391c6e08490ab4d93a9ed914e0f55da3baa3bf676466ff7ec7",
+  "browser_zip_expected_bytes": 121517982,
+  "browser_zip_expected_sha256": "4f4a88ea7b18f1ebe1549e97e00b2da60509110146bc8a6bd23df14b3892d2a3",
+  "browser_zip_remote_partial_bytes": 37040200,
+  "marketing_zip_remote_size_last_checked": null,
+  "ftp_failure": "Passive FTP data channels repeatedly timed out after successful login/control commands; APPE appends partially succeeded, then the transfer service stopped responding. A three-minute quiet cooldown did not restore it.",
+  "backup_manifest": "/home/ubuntu/meridian/.meridian-deploy-backup-20261230/backup-manifest.json",
+  "prepublication_backups_verified": 37,
+  "unchanged_live_files_retained": 115,
+  "host_security_configuration_changed": false,
+  "drive_release_complete": true,
+  "drive_files_verified": 43,
+  "temporary_credentials_removed": true,
+  "next_step": "After the host restores FTP transfer availability, complete both ZIPs with verified FTP appends, finish remaining reviewed assets with exact remote SHA checks, then perform hosted HTTPS/browser acceptance. The dedicated public campaign is not yet live-complete.",
+  "completed_at_utc": "2026-12-30T22:59:44.012268+00:00",
+  "browser_zip_last_observed_partial_bytes": 37040200,
+  "browser_zip_last_observed_at_utc": "2026-12-30T22:27:04Z",
+  "marketing_zip_last_observed_bytes": 0,
+  "marketing_zip_last_observed_at_utc": "2026-12-30T17:24:13-05:00"
+}

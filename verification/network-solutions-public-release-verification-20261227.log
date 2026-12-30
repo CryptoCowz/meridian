@@ -1,0 +1,158 @@
+Public byte verification: 153 exported files
+Verified 10/153; 1 exceptions
+Verified 20/153; 1 exceptions
+Verified 30/153; 1 exceptions
+Verified 40/153; 1 exceptions
+Public byte verification: 113 unchecked files; 39 already verified
+Checked 40/153 total; 1 exceptions
+Checked 41/153 total; 1 exceptions
+Checked 42/153 total; 1 exceptions
+Checked 43/153 total; 1 exceptions
+Checked 44/153 total; 1 exceptions
+Checked 45/153 total; 1 exceptions
+Checked 46/153 total; 1 exceptions
+Checked 47/153 total; 1 exceptions
+Checked 48/153 total; 1 exceptions
+Checked 49/153 total; 1 exceptions
+Checked 50/153 total; 1 exceptions
+Checked 51/153 total; 1 exceptions
+Checked 52/153 total; 1 exceptions
+Checked 53/153 total; 1 exceptions
+Checked 54/153 total; 1 exceptions
+Checked 55/153 total; 1 exceptions
+Checked 56/153 total; 1 exceptions
+Checked 57/153 total; 1 exceptions
+Checked 58/153 total; 1 exceptions
+Checked 59/153 total; 1 exceptions
+Checked 60/153 total; 1 exceptions
+Checked 61/153 total; 1 exceptions
+Checked 62/153 total; 1 exceptions
+Checked 63/153 total; 1 exceptions
+Checked 64/153 total; 1 exceptions
+Checked 65/153 total; 1 exceptions
+Checked 66/153 total; 1 exceptions
+Checked 67/153 total; 1 exceptions
+Checked 68/153 total; 1 exceptions
+Checked 69/153 total; 1 exceptions
+Checked 70/153 total; 1 exceptions
+Checked 71/153 total; 1 exceptions
+Checked 72/153 total; 1 exceptions
+Checked 73/153 total; 1 exceptions
+Checked 74/153 total; 1 exceptions
+Checked 75/153 total; 1 exceptions
+Checked 76/153 total; 1 exceptions
+Checked 77/153 total; 1 exceptions
+Checked 78/153 total; 1 exceptions
+Checked 79/153 total; 1 exceptions
+Checked 80/153 total; 1 exceptions
+Checked 81/153 total; 1 exceptions
+Checked 82/153 total; 1 exceptions
+Checked 83/153 total; 1 exceptions
+Checked 84/153 total; 1 exceptions
+Checked 85/153 total; 1 exceptions
+Checked 86/153 total; 1 exceptions
+Checked 87/153 total; 1 exceptions
+Checked 88/153 total; 1 exceptions
+Checked 89/153 total; 1 exceptions
+Checked 90/153 total; 1 exceptions
+Checked 91/153 total; 1 exceptions
+Checked 92/153 total; 1 exceptions
+Checked 93/153 total; 1 exceptions
+Checked 94/153 total; 1 exceptions
+Checked 95/153 total; 1 exceptions
+Checked 96/153 total; 1 exceptions
+Checked 97/153 total; 1 exceptions
+Checked 98/153 total; 1 exceptions
+Checked 99/153 total; 1 exceptions
+Checked 100/153 total; 2 exceptions
+Checked 101/153 total; 2 exceptions
+Checked 102/153 total; 2 exceptions
+Checked 103/153 total; 2 exceptions
+Checked 104/153 total; 2 exceptions
+Checked 105/153 total; 2 exceptions
+Checked 106/153 total; 2 exceptions
+Checked 107/153 total; 2 exceptions
+Checked 108/153 total; 2 exceptions
+Checked 109/153 total; 2 exceptions
+Checked 110/153 total; 2 exceptions
+Checked 111/153 total; 2 exceptions
+Checked 112/153 total; 2 exceptions
+Checked 113/153 total; 2 exceptions
+Checked 114/153 total; 2 exceptions
+Checked 115/153 total; 2 exceptions
+Checked 116/153 total; 2 exceptions
+Checked 117/153 total; 2 exceptions
+Checked 118/153 total; 2 exceptions
+Checked 119/153 total; 2 exceptions
+Checked 120/153 total; 2 exceptions
+Checked 121/153 total; 2 exceptions
+Checked 122/153 total; 2 exceptions
+Checked 123/153 total; 2 exceptions
+Checked 124/153 total; 2 exceptions
+Checked 125/153 total; 2 exceptions
+Checked 126/153 total; 2 exceptions
+Checked 127/153 total; 2 exceptions
+Checked 128/153 total; 2 exceptions
+Checked 129/153 total; 2 exceptions
+Checked 130/153 total; 2 exceptions
+Checked 131/153 total; 2 exceptions
+Checked 132/153 total; 2 exceptions
+Checked 133/153 total; 2 exceptions
+Checked 134/153 total; 2 exceptions
+Checked 135/153 total; 2 exceptions
+Checked 136/153 total; 2 exceptions
+Checked 137/153 total; 2 exceptions
+Checked 138/153 total; 2 exceptions
+Checked 139/153 total; 2 exceptions
+Checked 140/153 total; 2 exceptions
+Checked 141/153 total; 2 exceptions
+Checked 142/153 total; 2 exceptions
+Checked 143/153 total; 2 exceptions
+Checked 144/153 total; 2 exceptions
+Checked 145/153 total; 2 exceptions
+Checked 146/153 total; 2 exceptions
+Checked 147/153 total; 2 exceptions
+Checked 148/153 total; 2 exceptions
+Checked 149/153 total; 2 exceptions
+Checked 150/153 total; 2 exceptions
+Checked 151/153 total; 2 exceptions
+Checked 152/153 total; 3 exceptions
+FAIL only the two documented ancillary files remain unverified ['resources/downloads/meridian-legal-community-video-series.zip', 'resources/files/start-here.md', 'styles.css']
+FAIL all current runtime styles, scripts, pages and readers match exact bytes 
+PASS proprietary LICENSE is publicly downloadable and byte-identical {'path': 'LICENSE', 'status': 200, 'bytes': 4562, 'expected_bytes': 4562, 'sha256': '0d02adad7b95da1bbe091472385709485505f6a2cf4d5249561fbfcfb615d2fa', 'expected_sha256': '0d02adad7b95da1bbe091472385709485505f6a2cf4d5249561fbfcfb615d2fa', 'passed': True, 'attempts': 1}
+PASS unknown routes return 404 404
+FAIL legacy guide path redirects to resources (200, None)
+FAIL legacy guide media maps to the same resource (404, None)
+PASS matching canonical, social and license metadata: demo {'canonical': 'https://semajhtims.com/meridian/', 'license': 'https://semajhtims.com/meridian/LICENSE', 'og:url': 'https://semajhtims.com/meridian/', 'og:image': 'https://semajhtims.com/meridian/social-preview.png'}
+PASS matching canonical, social and license metadata: pilot.html {'canonical': 'https://semajhtims.com/meridian/pilot.html', 'license': 'https://semajhtims.com/meridian/LICENSE', 'og:url': 'https://semajhtims.com/meridian/pilot.html', 'og:image': 'https://semajhtims.com/meridian/social-preview.png'}
+PASS matching canonical, social and license metadata: resources/ {'canonical': 'https://semajhtims.com/meridian/resources/', 'license': 'https://semajhtims.com/meridian/LICENSE', 'og:url': 'https://semajhtims.com/meridian/resources/', 'og:image': 'https://semajhtims.com/meridian/social-preview.png'}
+PASS guide reader retains its stable canonical and license identity {'canonical': 'https://semajhtims.com/meridian/resources/files/read/start-here.html', 'license': 'https://semajhtims.com/meridian/LICENSE', 'og:url': 'https://semajhtims.com/meridian/resources/files/read/start-here.html', 'og:image': 'https://semajhtims.com/meridian/social-preview.png'}
+FAIL published hub is the current December 27 resource catalog 
+PASS MP4 byte-range playback: Episode 01 — The matter moves. Your workspace should. {'status': 206, 'type': 'video/mp4', 'range': 'bytes 0-1023/5107569'}
+PASS MP4 byte-range playback: Episode 01 — The matter moves. Your workspace should. · 45-second social cut {'status': 206, 'type': 'video/mp4', 'range': 'bytes 0-1023/3371149'}
+PASS MP4 byte-range playback: Episode 02 — Trust before speed. {'status': 206, 'type': 'video/mp4', 'range': 'bytes 0-1023/6474063'}
+PASS MP4 byte-range playback: Episode 02 — Trust before speed. · 45-second social cut {'status': 206, 'type': 'video/mp4', 'range': 'bytes 0-1023/3241094'}
+PASS MP4 byte-range playback: Episode 03 — Beyond documents. Toward command. {'status': 206, 'type': 'video/mp4', 'range': 'bytes 0-1023/5822891'}
+PASS MP4 byte-range playback: Episode 03 — Beyond documents. Toward command. · 45-second social cut {'status': 206, 'type': 'video/mp4', 'range': 'bytes 0-1023/2958260'}
+PASS MP4 byte-range playback: Lesson 02 — Version and consent {'status': 206, 'type': 'video/mp4', 'range': 'bytes 0-1023/2828973'}
+PASS MP4 byte-range playback: Lesson 03 — Validated source-bound answers {'status': 206, 'type': 'video/mp4', 'range': 'bytes 0-1023/3209764'}
+PASS MP4 byte-range playback: Lesson 04 — Benchmark uncertainty {'status': 206, 'type': 'video/mp4', 'range': 'bytes 0-1023/3205498'}
+PASS Caption MIME and exact bytes: media/marketing/captions/episode-01.srt application/x-subrip; charset=utf-8
+PASS Caption MIME and exact bytes: media/marketing/captions/episode-01.vtt text/vtt; charset=utf-8
+PASS Caption MIME and exact bytes: media/marketing/captions/episode-01-social.srt application/x-subrip; charset=utf-8
+PASS Caption MIME and exact bytes: media/marketing/captions/episode-01-social.vtt text/vtt; charset=utf-8
+PASS Caption MIME and exact bytes: media/marketing/captions/episode-02.srt application/x-subrip; charset=utf-8
+PASS Caption MIME and exact bytes: media/marketing/captions/episode-02.vtt text/vtt; charset=utf-8
+PASS Caption MIME and exact bytes: media/marketing/captions/episode-02-social.srt application/x-subrip; charset=utf-8
+PASS Caption MIME and exact bytes: media/marketing/captions/episode-02-social.vtt text/vtt; charset=utf-8
+PASS Caption MIME and exact bytes: media/marketing/captions/episode-03.srt application/x-subrip; charset=utf-8
+PASS Caption MIME and exact bytes: media/marketing/captions/episode-03.vtt text/vtt; charset=utf-8
+PASS Caption MIME and exact bytes: media/marketing/captions/episode-03-social.srt application/x-subrip; charset=utf-8
+PASS Caption MIME and exact bytes: media/marketing/captions/episode-03-social.vtt text/vtt; charset=utf-8
+PASS Caption MIME and exact bytes: media/instructional/captions/02-version-and-consent.srt application/x-subrip; charset=utf-8
+PASS Caption MIME and exact bytes: media/instructional/captions/02-version-and-consent.vtt text/vtt; charset=utf-8
+PASS Caption MIME and exact bytes: media/instructional/captions/03-validated-answers.srt application/x-subrip; charset=utf-8
+PASS Caption MIME and exact bytes: media/instructional/captions/03-validated-answers.vtt text/vtt; charset=utf-8
+PASS Caption MIME and exact bytes: media/instructional/captions/04-benchmark-uncertainty.srt application/x-subrip; charset=utf-8
+PASS Caption MIME and exact bytes: media/instructional/captions/04-benchmark-uncertainty.vtt text/vtt; charset=utf-8
+PUBLIC RELEASE: 149/113 files; 33/38 route/metadata/media checks

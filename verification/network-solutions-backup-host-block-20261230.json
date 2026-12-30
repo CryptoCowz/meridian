@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-30",
+  "scope": "Scoped FTP backup of existing Meridian files",
+  "backed_up_and_identity_verified": 6,
+  "affected_file": "resources/files/read/02-performance-search.html",
+  "passive_test": "FTP login succeeded in 0.19s; data retrieval received 0 bytes for 90s; curl exit 28",
+  "active_test_pending": false,
+  "live_changes_made": false,
+  "files_uploaded": 0,
+  "note": "Deployment abort before manifest or upload. Existing live files and host configuration were not changed.",
+  "active_test": "FTP control/data active test failed: curl exit 56 response reading failed in 0.78s; 0 bytes",
+  "https_read": "Existing guide returned HTTP 200, 20,835 bytes, 1.73s",
+  "backup_recovery": "Public HTTPS GET backup collection started; host/security configuration untouched."
+}

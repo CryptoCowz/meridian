@@ -1,0 +1,123 @@
+[
+  {
+    "url": "https://semajhtims.com/meridian/",
+    "status": 200,
+    "bytes": 94524,
+    "headers": {
+      "Date": "Sun, 27 Dec 2026 18:48:23 GMT",
+      "Content-Type": "text/html",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Set-Cookie": "request_id=2c2601eb-e0fd-4a7a-b5c9-2b2a08dafa3c; Max-Age=3600; Path=/; HttpOnly",
+      "Last-Modified": "Sun, 27 Dec 2026 18:01:54 GMT",
+      "ETag": "\"1713c-663a15a2f8027-df\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "max-age=3600",
+      "Expires": "Sun, 27 Dec 2026 19:48:23 GMT",
+      "Vary": "Accept-Encoding",
+      "Content-Encoding": "br",
+      "Age": "0",
+      "X-Request-ID": "2c2601eb-e0fd-4a7a-b5c9-2b2a08dafa3c"
+    },
+    "body_preview": "<!DOCTYPE html>\n\n<html lang=\"en\">\n<head>\n<meta name=\"description\" content=\"Explore a document-first legal workspace with public-case evidence, governed AI controls and synthetic budget signals.\">\n<link rel=\"canonical\" href=\"https://semajhtims.com/meridian/\">\n<link rel=\"license\" href=\"https://semajhtims.com/meridian/LICENSE\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:site_name\" content=\"Meridian\">\n<meta property=\"og:title\" content=\"Meridian | Six-Screen Matter Control Prototype\">\n<meta property=\"og:description\" content=\"Explore a document-first legal workspace with public-c"
+  },
+  {
+    "url": "https://semajhtims.com/meridian/LICENSE",
+    "status": 200,
+    "bytes": 4562,
+    "headers": {
+      "Date": "Sun, 27 Dec 2026 18:48:40 GMT",
+      "Content-Type": "text/plain",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Last-Modified": "Sun, 27 Dec 2026 16:38:34 GMT",
+      "ETag": "\"11d2-663a030303b09-df\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "max-age=14400",
+      "Expires": "Sun, 27 Dec 2026 22:48:40 GMT",
+      "Vary": "Accept-Encoding",
+      "Content-Encoding": "br",
+      "Age": "0",
+      "X-Request-ID": "2c2601eb-e0fd-4a7a-b5c9-2b2a08dafa3c"
+    },
+    "body_preview": "MERIDIAN \u00e2\u0080\u0094 PROPRIETARY SOURCE-AVAILABLE LICENSE\n\nVersion 1.0 \u00e2\u0080\u0094 27 December 2026\n\nCopyright \u00c2\u00a9 2026 CryptoCowz. All rights reserved.\n\n1. PROPRIETARY STATUS\n\nMeridian is proprietary, source-available software, not open-source software. The owner retains all rights in the software, source code, documentation, designs, fixtures, media, guides and associated materials (the \u00e2\u0080\u009cMaterials\u00e2\u0080\u009d), except for third-party components governed by their own notices. Repository visibility, public availability, cloning, downloading and review do not grant an open-source license or permission for commercial u"
+  },
+  {
+    "url": "https://semajhtims.com/",
+    "status": 200,
+    "bytes": 25336,
+    "headers": {
+      "Date": "Sun, 27 Dec 2026 18:48:56 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "7622",
+      "Connection": "keep-alive",
+      "Last-Modified": "Fri, 18 Dec 2026 02:10:41 GMT",
+      "ETag": "\"62f8-662df03d4774b-df\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "max-age=3600",
+      "Expires": "Sun, 27 Dec 2026 19:10:56 GMT",
+      "Vary": "Accept-Encoding",
+      "Content-Encoding": "br",
+      "Age": "2281",
+      "X-Request-ID": "2c2601eb-e0fd-4a7a-b5c9-2b2a08dafa3c"
+    },
+    "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>James Smith | Lead UX & Service Designer</title>\n<meta name=\"description\" content=\"UX and service designer with 15 years in regulated financial services. Onboarding flows, enterprise platforms, accessibility at scale, and AI-assisted design workflows.\">\n<link rel=\"canonical\" href=\"https://semajhtims.com/\">\n<meta property=\"og:title\" content=\"James Smith | Lead UX & Service Designer\">\n<meta property=\"og:description\" content=\"UX and service designer with 15 ye"
+  },
+  {
+    "url": "https://semajhtims.com/meridian/unknown-troubleshooting-probe",
+    "status": 404,
+    "bytes": 4613,
+    "headers": {
+      "Date": "Sun, 27 Dec 2026 18:49:13 GMT",
+      "Content-Type": "text/html",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Last-Modified": "Thu, 26 Nov 2026 20:48:17 GMT",
+      "ETag": "W/\"1205-661341022cb53\"",
+      "Age": "0",
+      "X-Request-ID": "2c2601eb-e0fd-4a7a-b5c9-2b2a08dafa3c",
+      "Content-Encoding": "br"
+    },
+    "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Page not found | James Smith</title>\n<meta name=\"description\" content=\"That page could not be found. Browse the selected work or the about page instead.\">\n<link rel=\"canonical\" href=\"https://semajhtims.com/404.html\">\n<meta property=\"og:title\" content=\"Page not found | James Smith\">\n<meta property=\"og:description\" content=\"That page could not be found. Browse the selected work or the about page instead.\">\n<meta property=\"og:type\" content=\"website\">\n<meta pro"
+  },
+  {
+    "url": "https://www.semajhtims.com/meridian/",
+    "status": 200,
+    "bytes": 94524,
+    "headers": {
+      "Date": "Sun, 27 Dec 2026 18:49:31 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "19999",
+      "Connection": "keep-alive",
+      "Last-Modified": "Sun, 27 Dec 2026 18:01:54 GMT",
+      "ETag": "\"1713c-663a15a2f8027-df\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "max-age=3600",
+      "Expires": "Sun, 27 Dec 2026 19:48:23 GMT",
+      "Vary": "Accept-Encoding",
+      "Content-Encoding": "br",
+      "Age": "68",
+      "X-Request-ID": "2c2601eb-e0fd-4a7a-b5c9-2b2a08dafa3c"
+    },
+    "body_preview": "<!DOCTYPE html>\n\n<html lang=\"en\">\n<head>\n<meta name=\"description\" content=\"Explore a document-first legal workspace with public-case evidence, governed AI controls and synthetic budget signals.\">\n<link rel=\"canonical\" href=\"https://semajhtims.com/meridian/\">\n<link rel=\"license\" href=\"https://semajhtims.com/meridian/LICENSE\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:site_name\" content=\"Meridian\">\n<meta property=\"og:title\" content=\"Meridian | Six-Screen Matter Control Prototype\">\n<meta property=\"og:description\" content=\"Explore a document-first legal workspace with public-c"
+  },
+  {
+    "url": "https://semajhtims.com/meridian/social-preview.png",
+    "status": 200,
+    "bytes": 217797,
+    "headers": {
+      "Date": "Sun, 27 Dec 2026 18:49:48 GMT",
+      "Content-Type": "image/png",
+      "Content-Length": "217797",
+      "Connection": "keep-alive",
+      "Last-Modified": "Tue, 22 Dec 2026 08:45:41 GMT",
+      "ETag": "\"352c5-66334ffce6054\"",
+      "Accept-Ranges": "bytes",
+      "Cache-Control": "max-age=14400",
+      "Expires": "Sun, 27 Dec 2026 22:49:48 GMT",
+      "Age": "0",
+      "X-Request-ID": "2c2601eb-e0fd-4a7a-b5c9-2b2a08dafa3c"
+    },
+    "body_preview": "\ufffdPNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0004\ufffd\u0000\u0000\u0002v\b\u0002\u0000\u0000\u0000\ufffd\"\ufffd\u000b\u0000\u0001\u0000\u0000IDATx\ufffd\ufffdu\ufffd\ufffd\ufffd\ufffd\ufffdg\ufffd\ufffd\ufffd\u04dc%\ufffd\ufffd\ufffd\u00031\u001c\ufffd\u0010 \u0010\u0721x\ufffd\ufffdP\ufffd\u000b\ufffdR(\u0014J\ufffd\u0006\ufffd\ufffd\u0012B\ufffd\u0002\u0001\ufffd\u0010#!\ufffdr\u0279\ufffd\ufffd\ufffdk\ufffd|\u007f\ufffd\ufffd{\ufffdw9%\ufffd\ufffd\ufffdK\ufffd\u079dwv\ufffd\ufffdg\ufffdg\ufffd\ufffd\ufffd!\b\ufffd \b\ufffd \b\ufffd \u0211\u0007\ufffd\"@\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004A\ufffd\u0010A\u0010\u0004A\u0010\u0004A\u0010\u0004\u0015B\u0004A\u0010\u0004A\u0010\u0004A\u0010\u0004\u0015B\u0004A\u0010\u0004A\u0010\u0004A\u0010\u0004\u0015B\u0004A\u0010\u0004A\u0010\u0004A\u0010\u0004\u0015B\u0004A\u0010\u0004A\u0010\u0004A\u0010\u0004\u0015B\u0004A\u0010\u0004A\u0010\u0004A\u0010\u0004\u0015B\u0004A\u0010\u0004A\u0010\u0004A\u0010\ufffd\ufffd\"\ufffd\ufffdo46\u0518\u001f8\ufffd\ufffd'L\ufffd\ufffd\ufffd\ufffd|\ufffd\ufffd\u0003\ufffd]u\ufffd\u0015\ufffd\ufffd\u007f=\ufffd\ufffd\u001dw\ufffd5:|\u001c\ufffd\ufffd{\ufffd=\ufffd\ufffd\u0017\ufffd-\u0000465\ufffdX\ufffd\ufffd\ufffd\u007f\u0737m\ufffd\ufffd\ufffdK\u001a\ufffda\u001855\ufffd\u001b7n|\ufffd\ufffd\ufffd>\ufffd\ufffd\ufffd\u0014F^\ufffd\ufffd\ufffd\ufffd\ufffdw\ufffd\ufffd\ufffd\ufffd\ufffdG?\ufffd\ufffd\ufffdW^"
+  }
+]

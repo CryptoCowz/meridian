@@ -1,0 +1,161 @@
+{
+  "url": "https://semajhtims.com/meridian/resources/",
+  "requests": [
+    {
+      "url": "https://semajhtims.com/meridian/resources/",
+      "type": "document",
+      "headers": {
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "is_navigation": true
+    },
+    {
+      "url": "https://semajhtims.com/meridian/resources/styles.css",
+      "type": "stylesheet",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://semajhtims.com/meridian/resources/",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "is_navigation": false
+    },
+    {
+      "url": "https://semajhtims.com/meridian/resources/app.js",
+      "type": "script",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://semajhtims.com/meridian/resources/",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "is_navigation": false
+    },
+    {
+      "url": "https://semajhtims.com/meridian/resources/media/instructional/02-version-and-consent.mp4",
+      "type": "media",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://semajhtims.com/meridian/resources/",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "is_navigation": false
+    },
+    {
+      "url": "https://semajhtims.com/meridian/resources/media/instructional/03-validated-answers.mp4",
+      "type": "media",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://semajhtims.com/meridian/resources/",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "is_navigation": false
+    },
+    {
+      "url": "https://semajhtims.com/meridian/resources/media/instructional/04-benchmark-uncertainty.mp4",
+      "type": "media",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://semajhtims.com/meridian/resources/",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "is_navigation": false
+    },
+    {
+      "url": "https://semajhtims.com/meridian/resources/media/marketing/Meridian-Episode-01-Full.mp4",
+      "type": "media",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://semajhtims.com/meridian/resources/",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "is_navigation": false
+    },
+    {
+      "url": "https://semajhtims.com/meridian/resources/media/marketing/Meridian-Episode-01-Social-45s.mp4",
+      "type": "media",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://semajhtims.com/meridian/resources/",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "is_navigation": false
+    },
+    {
+      "url": "https://semajhtims.com/meridian/resources/media/marketing/Meridian-Episode-02-Full.mp4",
+      "type": "media",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://semajhtims.com/meridian/resources/",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "is_navigation": false
+    },
+    {
+      "url": "https://semajhtims.com/meridian/resources/media/marketing/Meridian-Episode-02-Social-45s.mp4",
+      "type": "media",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://semajhtims.com/meridian/resources/",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "is_navigation": false
+    },
+    {
+      "url": "https://semajhtims.com/meridian/resources/media/marketing/Meridian-Episode-03-Full.mp4",
+      "type": "media",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://semajhtims.com/meridian/resources/",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "is_navigation": false
+    },
+    {
+      "url": "https://semajhtims.com/meridian/resources/media/marketing/Meridian-Episode-03-Social-45s.mp4",
+      "type": "media",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://semajhtims.com/meridian/resources/",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "range": "bytes=0-",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "is_navigation": false
+    }
+  ],
+  "status": 200,
+  "document_visible_text": "Skip to resources\nM\nMERIDIAN\nStart here\nGuides\nVideos\nMarketing\nResearch\nBuyer & pilot brief\n\u2197\nLive Command demo\n\u2197\n\u25c7SIMULATION \u00b7 SYNTHETIC DATA \u00b7 READ-ONLY CONCEPT\nReadiness & pilot brief \u2197\nMERIDIAN / RESOURCE COMMAND CENTER\nEverything to explore.\nOne place to understand.\n\nGuides, interactive evidence and legal-community videos for a six-screen matter workspace. Try the synthetic demo, evaluate the proposed pilot or inspect the source behind the concept.\n\nTry the six-screen demo \u2192\nBuild from source \u2197\nLIVE RESOURCE LIBRARY\n31 GUIDES \u00b7 9 VIDEOS \u00b7 6 VISUALS \u00b7 3 DOWNLOADS\nUPDATED 27 DECEMBER 2026\nEXPLORE / BY PURPOSE\n01 / Start here\n02 / Guides & manuals\n03 / Research & UX\n04 / Video library\n05 / Marketing toolkit\n06 / Source packages\nLooking for a specific topic?\nSearch titles, explanations and audiences, or filter by purpose.\nFIRST VISIT / YOUR QUICK PATH\nUnderstand the idea. Try the experience. Ask better questions.\n\nStart with the buyer brief for the product thesis, proposed read-only ",
+  "title": "Meridian Resource Library | Guides, videos and product evidence"
+}

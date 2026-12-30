@@ -1,0 +1,19 @@
+248 reviewed files; 133 changed/new; backup begins
+Backups verified: /home/ubuntu/meridian/.meridian-deploy-backup-20261230/backup-manifest.json
+Checking already-published changed/new files before resuming
+PUBLIC_CHECK 10 / 133
+PUBLIC_CHECK 20 / 133
+PUBLIC_CHECK 30 / 133
+PUBLIC_CHECK 40 / 133
+PUBLIC_CHECK 50 / 133
+PUBLIC_CHECK 60 / 133
+PUBLIC_CHECK 70 / 133
+PUBLIC_CHECK 80 / 133
+PUBLIC_CHECK 90 / 133
+PUBLIC_CHECK 100 / 133
+PUBLIC_CHECK 110 / 133
+PUBLIC_CHECK 120 / 133
+PUBLIC_CHECK 130 / 133
+Already verified: 37 pending: 92
+Publishing 133 files; all unchanged assets retained
+RETRY marketing/README.md attempt 1 transfer or hash not yet verified

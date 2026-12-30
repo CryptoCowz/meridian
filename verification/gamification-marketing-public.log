@@ -1,0 +1,52 @@
+PASS final MP4 byte identity over HTTP (local Python returns 200, live host Range verified separately): meridian-01-readiness-over-clicks-master-16x9.mp4 200
+PASS native optional VTT available: meridian-01-readiness-over-clicks-master-16x9.mp4 
+PASS timestamped transcript available: meridian-01-readiness-over-clicks-master-16x9.mp4 
+PASS final MP4 byte identity over HTTP (local Python returns 200, live host Range verified separately): meridian-01-readiness-over-clicks-social-9x16.mp4 200
+PASS native optional VTT available: meridian-01-readiness-over-clicks-social-9x16.mp4 
+PASS timestamped transcript available: meridian-01-readiness-over-clicks-social-9x16.mp4 
+PASS final MP4 byte identity over HTTP (local Python returns 200, live host Range verified separately): meridian-02-uncertainty-is-a-skill-master-16x9.mp4 200
+PASS native optional VTT available: meridian-02-uncertainty-is-a-skill-master-16x9.mp4 
+PASS timestamped transcript available: meridian-02-uncertainty-is-a-skill-master-16x9.mp4 
+PASS final MP4 byte identity over HTTP (local Python returns 200, live host Range verified separately): meridian-02-uncertainty-is-a-skill-social-9x16.mp4 200
+PASS native optional VTT available: meridian-02-uncertainty-is-a-skill-social-9x16.mp4 
+PASS timestamped transcript available: meridian-02-uncertainty-is-a-skill-social-9x16.mp4 
+PASS final MP4 byte identity over HTTP (local Python returns 200, live host Range verified separately): meridian-03-governed-missions-master-16x9.mp4 200
+PASS native optional VTT available: meridian-03-governed-missions-master-16x9.mp4 
+PASS timestamped transcript available: meridian-03-governed-missions-master-16x9.mp4 
+PASS final MP4 byte identity over HTTP (local Python returns 200, live host Range verified separately): meridian-03-governed-missions-social-9x16.mp4 200
+PASS native optional VTT available: meridian-03-governed-missions-social-9x16.mp4 
+PASS timestamped transcript available: meridian-03-governed-missions-social-9x16.mp4 
+PASS public ZIP integrity and no HTML autoplay: meridian-browser-source-2026-12-30.zip 
+PASS public ZIP exact file identity: meridian-browser-source-2026-12-30.zip 
+PASS public ZIP integrity and no HTML autoplay: meridian-gamification-marketing-package.zip 
+PASS public ZIP exact file identity: meridian-gamification-marketing-package.zip 
+PASS public marketing route returns 200 
+PASS marketing title and canonical URL 
+PASS campaign has three nonautoplay landscape masters 
+PASS final video plays from public route: 1 {'w': 1920, 'h': 1080, 'duration': 74.466667, 'captions': 'disabled'}
+PASS optional English captions enable on request: 1 
+PASS on-demand video progresses with optional captions: 1 
+PASS pause works for public final video: 1 
+PASS final video plays from public route: 2 {'w': 1920, 'h': 1080, 'duration': 66.34, 'captions': 'disabled'}
+PASS optional English captions enable on request: 2 
+PASS on-demand video progresses with optional captions: 2 
+PASS pause works for public final video: 2 
+PASS final video plays from public route: 3 {'w': 1920, 'h': 1080, 'duration': 72.582, 'captions': 'disabled'}
+PASS optional English captions enable on request: 3 
+PASS on-demand video progresses with optional captions: 3 
+PASS pause works for public final video: 3 
+PASS three public vertical downloads 
+PASS six timestamped transcript links 
+PASS all campaign asset links resolve []
+PASS public toolkit links executive brief and buyer materials 
+PASS public toolkit three infographics and source download 
+PASS all toolkit asset links resolve []
+PASS campaign fits 320px without horizontal overflow 
+PASS campaign fits 390px without horizontal overflow 
+PASS campaign fits 768px without horizontal overflow 
+PASS campaign fits 1440px without horizontal overflow 
+PASS campaign has no JavaScript errors []
+PASS campaign has no failed non-media requests []
+PASS campaign has no external runtime requests []
+PASS source-available proprietary license is public 
+51/51 public marketing checks passed

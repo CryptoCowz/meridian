@@ -1,0 +1,317 @@
+{
+  "destination": "https://semajhtims.com/meridian/",
+  "source_commit": "4dcd42852a88de3bf102ee2a9b79323cedc8e755",
+  "started_at_utc": "2026-12-27T16:36:29.381403+00:00",
+  "completed_at_utc": "2026-12-27T18:00:02.922805+00:00",
+  "files_uploaded": 43,
+  "unchanged_files_retained": 110,
+  "failed": [],
+  "complete": true,
+  "method": "Passive FTP with EPSV/EPRT disabled; fresh control connection per file; remote byte sizes verified",
+  "scope": "Only /semajhtims.com/meridian/. Unrelated site content and .htaccess unchanged.",
+  "backup_manifest": "/home/ubuntu/meridian/.meridian-deploy-backup-20261227/backup-manifest.json",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 4562,
+      "sha256": "0d02adad7b95da1bbe091472385709485505f6a2cf4d5249561fbfcfb615d2fa",
+      "attempts": 2,
+      "size_verified": true
+    },
+    {
+      "path": "README.md",
+      "bytes": 14495,
+      "sha256": "8b573f830858d724c7fcd6159034844d29220d96a3cae7212abc86d788157b60",
+      "attempts": 2,
+      "size_verified": true
+    },
+    {
+      "path": "index.html",
+      "bytes": 94524,
+      "sha256": "d365160735187b58cac55b64646a82b7c3ffc3106dbdd7ad9019506936eb35b1",
+      "attempts": 2,
+      "size_verified": true
+    },
+    {
+      "path": "pilot.html",
+      "bytes": 15477,
+      "sha256": "b6f2a878a4036a3d08da79a0af6087b976e454f0660aedc8dff4a0a1d73c0817",
+      "attempts": 4,
+      "size_verified": true
+    },
+    {
+      "path": "publishing-metadata.json",
+      "bytes": 7209,
+      "sha256": "e9c3e402fe83ac6f61078b2fa342d76a078322030a04887ac61141c6877e8714",
+      "attempts": 2,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/deployment.md",
+      "bytes": 7903,
+      "sha256": "384f2187425203ab9057cdac20d22363529b80499c0d8931487dde3b12330bc3",
+      "attempts": 2,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/private-harness-architecture.md",
+      "bytes": 8780,
+      "sha256": "38b462dddeb8f6a0041811ca0f68cfa58b327fdaa1ddf989f48949fa130a1277",
+      "attempts": 2,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/private-harness-run.md",
+      "bytes": 7499,
+      "sha256": "45e92ddcd0d6cb4811d74efa08d11273b5d1477fe86a7a974e172a59785f07f8",
+      "attempts": 4,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/01-core-ux.html",
+      "bytes": 21787,
+      "sha256": "57def7a48a197b59e008207b375c6e9c734f2697b6b9a6f8a5d50523bf530e90",
+      "attempts": 3,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/02-performance-search.html",
+      "bytes": 20835,
+      "sha256": "a815b3b6b56ab52854cbbd34087aa56cfa44171f76bf3c6b7fe1bdfccaab0dab",
+      "attempts": 2,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/03-security-ai.html",
+      "bytes": 19809,
+      "sha256": "36456bdbdf29101416d01d652f8a6e03e86bc68188688c4b370363e2e2b45767",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/04-integration-versions.html",
+      "bytes": 19986,
+      "sha256": "f3524a4273f7c07ee440f1d1cd31f31ed45f8a15ff25c91d396c07b002e9ae93",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/05-mobile-admin-migration.html",
+      "bytes": 20151,
+      "sha256": "3d0a04e6a5ad4ed7569d64cc92dcc436106aad4e61ffd3e5138ec8bba5d08c97",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/06-public-cases.html",
+      "bytes": 33443,
+      "sha256": "149766700e1991aad89040ce0501a6cc73466f78c3b6e7b4caa52a224e610c73",
+      "attempts": 3,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/ai-governance.html",
+      "bytes": 9532,
+      "sha256": "30915f79a5e61d27973026bf7955efa7e75535250c2ef0e406eee34ac5d5da31",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/blueprint.html",
+      "bytes": 90148,
+      "sha256": "b45222e87bfd226e91d447f1709fd350d019e7d07afe1823267f484dcee8aedd",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/citation-access-specification.html",
+      "bytes": 42584,
+      "sha256": "ce2a0acb64b9a839c0ae755d42770120a08afa15c8e2777b6307202b6e57643e",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/competitive-ux.html",
+      "bytes": 70885,
+      "sha256": "4be3b8466c8605747a851d56281763931bd30d7e2917546d17cd1c862cf8f731",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/deployment.html",
+      "bytes": 12706,
+      "sha256": "b86efb6d613a9e174ef3bad6f18769b2d7cbc3f176733a98772d2f8f538a12ab",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/four-screen-build-notes.html",
+      "bytes": 20155,
+      "sha256": "2aa05e56d2246d6338e5e4abaec75f04db9fd16c17fefa0471ac8b1f5d90f4c1",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/imanage-research.html",
+      "bytes": 152163,
+      "sha256": "21476af7a5a183019a7d1563b521f3f656ed7c2b03f0e3b5b2680e22238a6eca",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/instructional-server-setup.html",
+      "bytes": 14860,
+      "sha256": "56400e1338a93b892e1cee36294886476cdc2a729535a1286ee21e5b8d9f9106",
+      "attempts": 2,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/instructional-storyboard.html",
+      "bytes": 12577,
+      "sha256": "1f41a0502902d723aa1907466c5f1729840de412701e070bded5ad19e5ea7331",
+      "attempts": 3,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/marketing-playbook.html",
+      "bytes": 11296,
+      "sha256": "3f6c7b721dcfa6e6f0ec29acf04e8680eddbbfaeffab88f4c47204dbd0377373",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/marketing-production-brief.html",
+      "bytes": 11267,
+      "sha256": "2e92ae54536fceeb1e67d78f2a7cba070f3a436f231cf8f3bc927018500cf7d0",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/marketing-script.html",
+      "bytes": 10894,
+      "sha256": "49511f5ad17926220fe01fbc8e60e71ceaa20bb8eed11c97d4ef346db1ad6527",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/marketing-storyboard.html",
+      "bytes": 14190,
+      "sha256": "88b15134d675bb7f71e38e3b44ccdafab0cbe100bd431e25a0a9a25e20c4f89d",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/marketing-video-series.html",
+      "bytes": 13260,
+      "sha256": "907cf41f6d927b3d1c3c76d5d8d8ca2f2dcecef0e4c3d84c16d30f0a5ce96bae",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/matter-cards.html",
+      "bytes": 10653,
+      "sha256": "44f11bdb9fe7eb65604fe9f8b5a51d33bbbb017e07dbc2b796310de1dbf4db44",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/navigation-booklet.html",
+      "bytes": 9368,
+      "sha256": "3ca2e03c5dc5522c37744060e65e073fa100a676c5431a710c38c8b73b930af4",
+      "attempts": 2,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/private-harness-architecture.html",
+      "bytes": 14706,
+      "sha256": "993b823589ff5e3ae8c74db4cb309fc18f847dd92ce23d93cbd6c3cb7d4f740a",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/private-harness-run.html",
+      "bytes": 12536,
+      "sha256": "aa7451f39b91ebdab3ad9edf46051239596642311e6445d03e60690905f2467a",
+      "attempts": 2,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/product-overview.html",
+      "bytes": 11122,
+      "sha256": "37b4312296dafc15352ed586c091993c2503f3d4002fa1594b148a6f3651be3f",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/responsive.html",
+      "bytes": 9721,
+      "sha256": "caeb81b41f2aebba73949a50fc6764255f54995b624f9bc40959cef5f49ed30f",
+      "attempts": 2,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/start-here.html",
+      "bytes": 10777,
+      "sha256": "726ead2c67012f2faee174efdf52119a9f78e6249c3c1c9204d31b063ea636e3",
+      "attempts": 2,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/ux-audit.html",
+      "bytes": 16981,
+      "sha256": "eb736776a11890d5872393bd5610617cbbdfe6c2da0388f8230d831b12361896",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/ux-gaps.html",
+      "bytes": 20331,
+      "sha256": "5af360c532f634ed8c43a2c6252715becd419940824e5d0072f2dfad04384c03",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/viewing-guide.html",
+      "bytes": 12444,
+      "sha256": "ec472e7b7b56baaff9bc01820ec5c77f2ed8394ba5b3e729c865fe270a5595da",
+      "attempts": 2,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/read/webserver-manual.html",
+      "bytes": 15283,
+      "sha256": "97289c316592a7c517e44da6927db429f0eb496c17a68363c27edc0d930ba539",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/files/start-here.md",
+      "bytes": 6080,
+      "sha256": "f0ada2cf14a7783ca822c7cb58ddce0549aa4861a9003ae765c91031c03b0b4d",
+      "attempts": 0,
+      "size_verified": true
+    },
+    {
+      "path": "resources/index.html",
+      "bytes": 65127,
+      "sha256": "f9a04559154a722eea531a220642f91d8bd8aaf91886b911ada2e11595099609",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "resources/styles.css",
+      "bytes": 13209,
+      "sha256": "9ed5c79dfeab9aa64ab25c420ac8fae7ac334bfbcdc9348fe84fc1fa80bac889",
+      "attempts": 1,
+      "size_verified": true
+    },
+    {
+      "path": "styles.css",
+      "bytes": 43522,
+      "sha256": "b6ed73cbaa7482d760e15313d4d92e925d602c5da719491b1c692c5fbaf06f37",
+      "attempts": 0,
+      "size_verified": true
+    }
+  ],
+  "resumed_at_utc": "2026-12-27T18:03:22.987911+00:00"
+}

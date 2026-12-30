@@ -1,0 +1,188 @@
+PASS command baseline HOLD 
+PASS command matter row linked 
+PASS six flow steps 
+PASS step 2 document label 
+PASS baseline client progress 
+PASS baseline client signatures 
+PASS baseline client waiting 
+PASS command opens Matter Control 
+PASS clause 7.3 default 
+PASS inspector 7.3 title 
+PASS source-bound answer labelled 
+PASS source-bound answer visible 
+PASS amber document cost 
+PASS high-risk margin 
+PASS paper is scrollable 
+PASS inspector actions visible 
+PASS outline selects 9.1 
+PASS 9.1 context changes 
+PASS inline clause reference calls 7.3 
+PASS outline selects 7.2 
+PASS drawer opens: Series B Playbook 
+PASS playbook rule rendered 
+PASS drawer back closes to clause 
+PASS drawer opens: Disclosure Schedule 
+PASS disclosure tab 3.1 
+PASS disclosure tab 2.4 
+PASS drawer footer calls clause 
+PASS drawer opens: Board Consent 
+PASS drawer closes:  
+PASS drawer opens: Matter Economics 
+PASS drawer closes:  
+PASS drawer opens: Version History 
+PASS drawer closes:  
+PASS drawer opens: SPM Security Wall 
+PASS drawer closes:  
+PASS drawer opens: Open Decisions 
+PASS three decisions recorded 
+PASS drawer closes:  
+PASS drawer opens: Version History 
+PASS v13 staged before approval 
+PASS version history compare action 
+PASS search arrows do not navigate 
+PASS search Enter selects clause 
+PASS search Escape clears and stays 
+PASS empty search state 
+PASS focused search blocks shortcut 
+PASS shortcuts work outside search 
+PASS drawer opens: Closing Memo 
+PASS Escape closes drawer only 
+PASS cost strip opens modal 
+PASS modal blocks navigation 
+PASS Escape closes modal 
+PASS client-safe view 
+PASS client notes hidden 
+PASS client source notes hidden 
+PASS client status read only 
+PASS client budget no percentile 
+PASS client primary is client room 
+PASS client view opens Client Room 
+PASS redline view 
+PASS redline deleted cap marked 
+PASS redline inserted uncapped marked 
+PASS document approval stays on screen 2 
+PASS approval green state 
+PASS approval forecast 498 
+PASS approval peer P70 
+PASS document chip clears 
+PASS document margin approved 
+PASS document outline resolved 
+PASS approval does not rewrite v12 body 
+PASS document primary stages v13 
+PASS v13 approval recorded locally 
+PASS header decisions 2 
+PASS cost modal green 
+PASS drawer opens: Version History 
+PASS versions v13 approved after document action 
+PASS drawer opens: Signature Pages 
+PASS document upload increments 
+PASS upload keeps drawer open 
+PASS document signatures complete 
+PASS document signature drawer all received 
+PASS not GO before review approval 
+PASS AI completion still navigates flight deck 
+PASS AI zero open findings 
+PASS partner approval unlocked 
+PASS flight approval stays on sign-off screen 
+PASS client room HOLD before production checks 
+PASS client room names remaining control checks 
+PASS client room forecast carried 
+PASS client room budget carried 
+PASS client room checklist 100% 
+PASS client room signatures ready 
+PASS board consent approved in document 
+PASS AI review status in document 
+PASS command stays HOLD pending controls 
+PASS demo note explains production blocker 
+PASS readiness opens from document 
+PASS readiness has four gap tabs 
+PASS six read-only adapters listed 
+PASS access tests gated by source checks 
+PASS six adapter checks recorded 
+PASS all six adapters pass 
+PASS access test enabled after adapter checks 
+PASS three permission boundary checks pass 
+PASS internal note denied to client 
+PASS source and access audit events recorded 
+PASS audit checksum chain valid 
+PASS audit export downloadable JSON 
+PASS audit export is chronological 
+PASS audit export discloses local limits 
+PASS export includes source and access evidence 
+PASS export includes version and answer snapshot 
+PASS one production gap verified 
+PASS board version mismatch visible 
+PASS stale signature set visible 
+PASS board consent aligned to v13 
+PASS alignment alone does not resolve closing gate 
+PASS board approval recorded locally 
+PASS old signature set still blocks approval 
+PASS new signing set requires confirmation 
+PASS confirmed restart resets signatures to zero 
+PASS superseded signing set audited 
+PASS version gate waits for eight new pages 
+PASS eight v13 pages complete version gate 
+PASS new pages use v13 audit label 
+PASS consent conflict cleared after restart 
+PASS no validated answer before a run 
+PASS supported local answer has citations 
+PASS answer source validation passes 
+PASS answer provider is explicitly local 
+PASS answer review still required for closing 
+PASS client-safe retrieval abstains without evidence 
+PASS unknown question abstains 
+PASS incomplete outside-date source abstains 
+PASS signature status is not execution proof 
+PASS example question populates input 
+PASS supported scenario restores evidence 
+PASS human answer review completes gap 
+PASS three controls verified 
+PASS citation calls the linked document material 
+PASS citation navigation preserves reviewed answer 
+PASS cohort review required before closing 
+PASS default matched closed cohort n=24 
+PASS benchmark median and percentiles retained 
+PASS forecast uncertainty intervals recorded 
+PASS exclusions include open matters and outliers 
+PASS matching and bootstrap reproducible 
+PASS outlier toggle changes cohort sample 
+PASS mode change invalidates prior review 
+PASS jurisdiction toggle uses matched cross-state sample 
+PASS uncertainty review verifies final gap 
+PASS all four production checks pass 
+PASS production closing gate passes 
+PASS closing forecast remains unchanged 
+PASS client room GO after all four controls 
+PASS command GO after all four controls 
+PASS reload restores matter decisions 
+PASS reload restores messages and upload receipts 
+PASS reload restores four readiness checks 
+PASS reload retains checksummed audit 
+PASS reload preserves GO 
+PASS audit tampering is detected 
+PASS tampered audit blocks closing readiness 
+PASS restoring audit digest revalidates chain 
+PASS client message still works 
+PASS reload restores client messages and their receipt 
+PASS reset returns command 
+PASS reset clears state 
+PASS reset removes messages 
+PASS reset clears control gates but retains audit 
+PASS reset restores document baseline 
+PASS reset document chip watch 
+PASS clear local data requires confirmation 
+PASS confirmed clear removes local demo and audit 
+PASS keyboard step 1 
+PASS footer next works 
+PASS render mode hides demo controls 
+PASS render mode renders baseline document 
+PASS render mode six frames 
+PASS frame width 1600 
+PASS render mode source-bound answer 
+PASS render mode ignores saved state 
+PASS render mode production controls remain interactive 
+PASS render mode does not persist harness state 
+PASS render mode materials still interactive 
+PASS no JavaScript errors []
+
+186/186 checks passed

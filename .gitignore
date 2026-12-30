@@ -23,3 +23,6 @@ playwright-report/
 *.key
 .meridian-*
 tmp/
+
+# Generated source-package downloads; reproduce with the builders.
+resource-hub/downloads/*.zip

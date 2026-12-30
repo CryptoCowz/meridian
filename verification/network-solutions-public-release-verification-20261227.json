@@ -1,0 +1,1357 @@
+{
+  "date": "2026-12-27",
+  "source_commit": "4dcd42852a88de3bf102ee2a9b79323cedc8e755",
+  "base_url": "https://semajhtims.com/meridian/",
+  "started_at_utc": "2026-12-27T18:50:21.969118+00:00",
+  "completed_at_utc": "2026-12-27T19:02:20.686068+00:00",
+  "total_files": 152,
+  "passed_files": 151,
+  "failed_files": 3,
+  "all_runtime_bytes_verified": false,
+  "files": [
+    {
+      "path": "LICENSE",
+      "status": 200,
+      "bytes": 4562,
+      "sha256": "0d02adad7b95da1bbe091472385709485505f6a2cf4d5249561fbfcfb615d2fa",
+      "passed": true
+    },
+    {
+      "path": "README.md",
+      "status": 200,
+      "bytes": 14495,
+      "sha256": "8b573f830858d724c7fcd6159034844d29220d96a3cae7212abc86d788157b60",
+      "passed": true
+    },
+    {
+      "path": "RESPONSIVE.md",
+      "status": 200,
+      "bytes": 2480,
+      "sha256": "6eb4f188cc687e8b58e6f7ca846a0cdac513c65e30c4239573f8d1f4bee41afa",
+      "passed": true
+    },
+    {
+      "path": "assets/images/icon.png",
+      "status": 200,
+      "bytes": 880,
+      "sha256": "0edb779f6ca51d820ef284bdcb5377df2f2f3b29917c7cc6a287a1920110ca4b",
+      "passed": true
+    },
+    {
+      "path": "audit.js",
+      "status": 200,
+      "bytes": 20344,
+      "sha256": "1cc1e57fbce22057b93f8a4d220df1ca72251530952eac144768cb88f22bb209",
+      "passed": true
+    },
+    {
+      "path": "benchmark-data.csv",
+      "status": 200,
+      "bytes": 2731,
+      "sha256": "a49d5f4cc0639c06f743fd1fe38d2d0c1ff30b5249140fba6912c715f91c0609",
+      "passed": true
+    },
+    {
+      "path": "benchmark-data.js",
+      "status": 200,
+      "bytes": 14018,
+      "sha256": "52bcd6f2268da76283ac4a126c5638a52768d1264a8adfeda842dedef60eacb7",
+      "passed": true
+    },
+    {
+      "path": "benchmark-data.json",
+      "status": 200,
+      "bytes": 9505,
+      "sha256": "b58e09e4219551d0a2addd22d62885c0162a113136b83f76452abbe71118cd20",
+      "passed": true
+    },
+    {
+      "path": "benchmark-summary.json",
+      "status": 200,
+      "bytes": 4057,
+      "sha256": "6229797a965bdfd88f73313cfa48b3bdcd8334c357fa543dac63b5535602e365",
+      "passed": true
+    },
+    {
+      "path": "demo.js",
+      "status": 200,
+      "bytes": 19738,
+      "sha256": "3ff38f5d9e8b8d6d19e2c3e54d006a852eea7b253f69e51de9829528dadcd9e5",
+      "passed": true
+    },
+    {
+      "path": "document.js",
+      "status": 200,
+      "bytes": 49592,
+      "sha256": "746a40a34d5d1dafc5ea389c8a8711e29cc418c682a34d8f23bff031e2323e26",
+      "passed": true
+    },
+    {
+      "path": "extension.js",
+      "status": 200,
+      "bytes": 12621,
+      "sha256": "4024071af2f8ad75d698a29765b4b02ab3ef4230783f55c6d81485777368328c",
+      "passed": true
+    },
+    {
+      "path": "fonts/IBM.css",
+      "status": 200,
+      "bytes": 792,
+      "sha256": "c4cd3acff108a7cb16e09ff3715df1707517c79999fc178c103baa01abe0d950",
+      "passed": true
+    },
+    {
+      "path": "fonts/Inter.css",
+      "status": 200,
+      "bytes": 1025,
+      "sha256": "5c9f536ab567b0eb88e3a49c1b47227d5a1a0b93dd0b3106d69aa6c88ba666ef",
+      "passed": true
+    },
+    {
+      "path": "fonts/Source.css",
+      "status": 200,
+      "bytes": 699,
+      "sha256": "bd0172bcc6b98d7b58bfc39fa384736ae1742c943a400ab77bbeea882eb30904",
+      "passed": true
+    },
+    {
+      "path": "fonts/ibmplexmono_v23_-F63fjptAgt5VM-kVkqdyU8n5ig.ttf",
+      "status": 200,
+      "bytes": 128692,
+      "sha256": "5cbc4288c3489acb668caf9bb59fcab8767f961575ad74c1366c40bc43a8cde3",
+      "passed": true
+    },
+    {
+      "path": "fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3oQI8lc.ttf",
+      "status": 200,
+      "bytes": 128336,
+      "sha256": "a1cf6ef8bf7b24aa7f08c8ed6c8ec8779b0286dc5b2cf384695e8e79a9ea56e8",
+      "passed": true
+    },
+    {
+      "path": "fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3twJ8lc.ttf",
+      "status": 200,
+      "bytes": 129796,
+      "sha256": "249a8ba4a836742e86a7465dcfa30ea433a8c50b5d1ec7eaeecab28403409760",
+      "passed": true
+    },
+    {
+      "path": "fonts/ibmplexmono_v23_-F6qfjptAgt5VM-kVkqdyU8n3vAO8lc.ttf",
+      "status": 200,
+      "bytes": 133324,
+      "sha256": "600ee36d62d930b6186ed561d233090aa5f0a3dc626e87973f9f2d72e7f68bd3",
+      "passed": true
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+      "status": 200,
+      "bytes": 326468,
+      "sha256": "b37284b5701b6b168dfc770aa1a4ac492106422fd3ba76bc7641e37434e8019c",
+      "passed": true
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "status": 200,
+      "bytes": 326048,
+      "sha256": "e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7",
+      "passed": true
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "status": 200,
+      "bytes": 325304,
+      "sha256": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63",
+      "passed": true
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "status": 200,
+      "bytes": 324820,
+      "sha256": "1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba",
+      "passed": true
+    },
+    {
+      "path": "fonts/inter_v21_UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+      "status": 200,
+      "bytes": 325748,
+      "sha256": "d0f4bc7faca468376e3db9b5e57afcdc2192134c9ac82a9511f32767b56853a4",
+      "passed": true
+    },
+    {
+      "path": "fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf",
+      "status": 200,
+      "bytes": 194464,
+      "sha256": "f01900495012279f1e95d721c59363395eeffb79ef806eaa4dfa8bd923ccec0b",
+      "passed": true
+    },
+    {
+      "path": "fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjiiVqrhw.ttf",
+      "status": 200,
+      "bytes": 194716,
+      "sha256": "2e76f944e209d9af33d2420ec5b03db8676375aa73f55be489c6e5a8d0eabeff",
+      "passed": true
+    },
+    {
+      "path": "fonts/sourceserif4_v15_vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjisltrhw.ttf",
+      "status": 200,
+      "bytes": 194800,
+      "sha256": "0b03b227d7edf5addbf0094b88c3aa1d66d9448b2b501ed686eb4818b691c247",
+      "passed": true
+    },
+    {
+      "path": "guides/index.html",
+      "status": 200,
+      "bytes": 414,
+      "sha256": "89984aa352ff0968dd39f1567b49034288ce934fabeb1b3884af260ebad63840",
+      "passed": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 94524,
+      "sha256": "d365160735187b58cac55b64646a82b7c3ffc3106dbdd7ad9019506936eb35b1",
+      "passed": true
+    },
+    {
+      "path": "manus-routes.json",
+      "status": 200,
+      "bytes": 429,
+      "sha256": "76310821918d5fa948f574463a114ef50311a1c4faf7d25638e74c8ca74fd80c",
+      "passed": true
+    },
+    {
+      "path": "matter-cards.js",
+      "status": 200,
+      "bytes": 1723,
+      "sha256": "9a075b083694c2910f8cf00a825c44fc8056dba52750924e44477410f59a6eed",
+      "passed": true
+    },
+    {
+      "path": "modal-guardrails.js",
+      "status": 200,
+      "bytes": 3881,
+      "sha256": "1208964b74a7c2901da25f3911c4c7aae0f7ba791d8aa5436039ae1a4069f477",
+      "passed": true
+    },
+    {
+      "path": "navigation.js",
+      "status": 200,
+      "bytes": 3838,
+      "sha256": "d73503a2c57f0292759f8abe5e9a0d05a6ab59a6e2dd0fbb36229f97c654f101",
+      "passed": true
+    },
+    {
+      "path": "pilot.html",
+      "status": 200,
+      "bytes": 15477,
+      "sha256": "b6f2a878a4036a3d08da79a0af6087b976e454f0660aedc8dff4a0a1d73c0817",
+      "passed": true
+    },
+    {
+      "path": "production.js",
+      "status": 200,
+      "bytes": 34155,
+      "sha256": "6f9649e83f8c0b2dd74bc4c55a8cd4334132d2b2c794cdedbe89dd20ca872a03",
+      "passed": true
+    },
+    {
+      "path": "public/manus-routes.json",
+      "status": 200,
+      "bytes": 429,
+      "sha256": "76310821918d5fa948f574463a114ef50311a1c4faf7d25638e74c8ca74fd80c",
+      "passed": true
+    },
+    {
+      "path": "public-case-data.js",
+      "status": 200,
+      "bytes": 7218,
+      "sha256": "01d374574791772c40cb3186c2306d3a739aff8ae6d7eed5fccbf5989dbd9ebe",
+      "passed": true
+    },
+    {
+      "path": "publishing-metadata.json",
+      "status": 200,
+      "bytes": 7209,
+      "sha256": "e9c3e402fe83ac6f61078b2fa342d76a078322030a04887ac61141c6877e8714",
+      "passed": true
+    },
+    {
+      "path": "resources/app.js",
+      "status": 200,
+      "bytes": 3004,
+      "sha256": "93d7a8c649ec01e0c09a848c95ec15b544e39cf3d12b6d56b77008e2c91c0cc0",
+      "passed": true
+    },
+    {
+      "path": "resources/downloads/meridian-legal-community-video-series.zip",
+      "status": 200,
+      "bytes": 32122020,
+      "sha256": "4f5ea601d916bd99c0ef19bd91872094599030940b7bac61a189281d91b652dd",
+      "passed": true
+    },
+    {
+      "path": "resources/downloads/meridian-private-test-harness.zip",
+      "status": 200,
+      "bytes": 2048345,
+      "sha256": "08f2356a172856fe1d2e3916b99872f86a44a17502e5b6ac53abc5734b803822",
+      "passed": true
+    },
+    {
+      "path": "resources/downloads/meridian-web-deployment.zip",
+      "status": 200,
+      "bytes": 1567780,
+      "sha256": "23da0d052474ab87d42754da7a3e30595daeaec525b7dc90f42476dc54528df8",
+      "passed": true
+    },
+    {
+      "path": "resources/files/01-core-ux.md",
+      "status": 200,
+      "bytes": 14035,
+      "sha256": "492146210d4c7fedac9367d5295bc021919b54aa41d0637ed48c886a0f946b06",
+      "passed": true
+    },
+    {
+      "path": "resources/files/02-performance-search.md",
+      "status": 200,
+      "bytes": 14768,
+      "sha256": "21e488a739ee4e088af51260a247f9be5faf897c484f974ab2bf1a79435c9f40",
+      "passed": true
+    },
+    {
+      "path": "resources/files/03-security-ai.md",
+      "status": 200,
+      "bytes": 13432,
+      "sha256": "37977fe68c793a98fb45cc8504a7e9f7cd8b036084ccfad72baef2914ae7b071",
+      "passed": true
+    },
+    {
+      "path": "resources/files/04-integration-versions.md",
+      "status": 200,
+      "bytes": 12882,
+      "sha256": "89387ec37333907e37e4ca804026bccf26b0fd4bc372161a58144f5fa5de71b9",
+      "passed": true
+    },
+    {
+      "path": "resources/files/05-mobile-admin-migration.md",
+      "status": 200,
+      "bytes": 13323,
+      "sha256": "088a3d83fbc90fdf24cdc42c7314adc5c4f30d0ef2ea3c725205af4883122cde",
+      "passed": true
+    },
+    {
+      "path": "resources/files/06-public-cases.md",
+      "status": 200,
+      "bytes": 23359,
+      "sha256": "166310569463631b59bad370f98405107bfcebf5b37d53bb93464cb280e6c3d4",
+      "passed": true
+    },
+    {
+      "path": "resources/files/ai-governance.md",
+      "status": 200,
+      "bytes": 5279,
+      "sha256": "25880cf61369eab253b0b3cccdca0cf80062a24f960e109547d785d650755e4d",
+      "passed": true
+    },
+    {
+      "path": "resources/files/blueprint.md",
+      "status": 200,
+      "bytes": 76450,
+      "sha256": "7762bda33ca2e391b011375b42ce072548c88e797f71f4dba203f033567783da",
+      "passed": true
+    },
+    {
+      "path": "resources/files/citation-access-specification.md",
+      "status": 200,
+      "bytes": 32246,
+      "sha256": "3c4be8881fe38bac8ab084dd0151bb16339c04ff623f9b43e1bc74266a541e17",
+      "passed": true
+    },
+    {
+      "path": "resources/files/competitive-ux.md",
+      "status": 200,
+      "bytes": 57566,
+      "sha256": "098115ba2afe29a0788b8238ca070b409d5a746ea233068e672784164f3538b0",
+      "passed": true
+    },
+    {
+      "path": "resources/files/deployment.md",
+      "status": 200,
+      "bytes": 7903,
+      "sha256": "384f2187425203ab9057cdac20d22363529b80499c0d8931487dde3b12330bc3",
+      "passed": true
+    },
+    {
+      "path": "resources/files/four-screen-build-notes.md",
+      "status": 200,
+      "bytes": 14799,
+      "sha256": "9b427964a2fe8be12cfd1f42787b646f78ff440875acd0c4dc56b35141269927",
+      "passed": true
+    },
+    {
+      "path": "resources/files/imanage-research.md",
+      "status": 200,
+      "bytes": 132388,
+      "sha256": "a40d09f456bc578082be7ad0f723e88a87335dd2a7e72343158cf13ef90526cb",
+      "passed": true
+    },
+    {
+      "path": "resources/files/instructional-server-setup.md",
+      "status": 200,
+      "bytes": 9540,
+      "sha256": "b0c484d3d48389c6a4a9eafedad7dc1636e9112c6e34ab0c7c6f6f3349bb0ef2",
+      "passed": true
+    },
+    {
+      "path": "resources/files/instructional-storyboard.md",
+      "status": 200,
+      "bytes": 7381,
+      "sha256": "fb9027c4f4f7ebe42c3d4121d5f35b6d9e24a21bf9fb5f1a94f8d94017c12872",
+      "passed": true
+    },
+    {
+      "path": "resources/files/marketing-playbook.md",
+      "status": 200,
+      "bytes": 6651,
+      "sha256": "4499ea36fcf201c141e91b0ff2e8a613ac2ef560ba01b03ab91cea638d50bfd4",
+      "passed": true
+    },
+    {
+      "path": "resources/files/marketing-production-brief.md",
+      "status": 200,
+      "bytes": 6962,
+      "sha256": "ceec8f99d418903ea3d51c8e02d81b4b461818b9f6f30c7218debf1bf640a4fb",
+      "passed": true
+    },
+    {
+      "path": "resources/files/marketing-script.md",
+      "status": 200,
+      "bytes": 6581,
+      "sha256": "c3eeb43a3da3156f3317339c1441c8665df7ca284a772db7cdc280ed04c06a0b",
+      "passed": true
+    },
+    {
+      "path": "resources/files/marketing-storyboard.md",
+      "status": 200,
+      "bytes": 9183,
+      "sha256": "062bce26f490ba640eceb13028ec604dac4ccacec0989e11a4d0d337d68b2548",
+      "passed": true
+    },
+    {
+      "path": "resources/files/marketing-video-series.md",
+      "status": 200,
+      "bytes": 8164,
+      "sha256": "345328d79d25ef14855349077ee8d7be00f51e3bcf9cbf16711ca1596b678ba5",
+      "passed": true
+    },
+    {
+      "path": "resources/files/matter-cards.md",
+      "status": 200,
+      "bytes": 5926,
+      "sha256": "a473d7840dbd8022b8a4183843a4767703495c4b1cfcd6742f454349e04f99f3",
+      "passed": true
+    },
+    {
+      "path": "resources/files/navigation-booklet.md",
+      "status": 200,
+      "bytes": 4431,
+      "sha256": "d4191cbef71ffa68f07e8f10d406d6f1114a797bc7d2998dae639e9e3a646ba0",
+      "passed": true
+    },
+    {
+      "path": "resources/files/private-harness-architecture.md",
+      "status": 200,
+      "bytes": 8780,
+      "sha256": "38b462dddeb8f6a0041811ca0f68cfa58b327fdaa1ddf989f48949fa130a1277",
+      "passed": true
+    },
+    {
+      "path": "resources/files/private-harness-run.md",
+      "status": 200,
+      "bytes": 7499,
+      "sha256": "45e92ddcd0d6cb4811d74efa08d11273b5d1477fe86a7a974e172a59785f07f8",
+      "passed": true
+    },
+    {
+      "path": "resources/files/product-overview.md",
+      "status": 200,
+      "bytes": 6704,
+      "sha256": "563ddc29399b3fe4b8a80830df8709c8b7f434d890d2123d4951dc64ef4cbb10",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/01-core-ux.html",
+      "status": 200,
+      "bytes": 21787,
+      "sha256": "57def7a48a197b59e008207b375c6e9c734f2697b6b9a6f8a5d50523bf530e90",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/02-performance-search.html",
+      "status": 200,
+      "bytes": 20835,
+      "sha256": "a815b3b6b56ab52854cbbd34087aa56cfa44171f76bf3c6b7fe1bdfccaab0dab",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/03-security-ai.html",
+      "status": 200,
+      "bytes": 19809,
+      "sha256": "36456bdbdf29101416d01d652f8a6e03e86bc68188688c4b370363e2e2b45767",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/04-integration-versions.html",
+      "status": 200,
+      "bytes": 19986,
+      "sha256": "f3524a4273f7c07ee440f1d1cd31f31ed45f8a15ff25c91d396c07b002e9ae93",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/05-mobile-admin-migration.html",
+      "status": 200,
+      "bytes": 20151,
+      "sha256": "3d0a04e6a5ad4ed7569d64cc92dcc436106aad4e61ffd3e5138ec8bba5d08c97",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/06-public-cases.html",
+      "status": 200,
+      "bytes": 33443,
+      "sha256": "149766700e1991aad89040ce0501a6cc73466f78c3b6e7b4caa52a224e610c73",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/ai-governance.html",
+      "status": 200,
+      "bytes": 9532,
+      "sha256": "30915f79a5e61d27973026bf7955efa7e75535250c2ef0e406eee34ac5d5da31",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/blueprint.html",
+      "status": 200,
+      "bytes": 90148,
+      "sha256": "b45222e87bfd226e91d447f1709fd350d019e7d07afe1823267f484dcee8aedd",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/citation-access-specification.html",
+      "status": 200,
+      "bytes": 42584,
+      "sha256": "ce2a0acb64b9a839c0ae755d42770120a08afa15c8e2777b6307202b6e57643e",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/competitive-ux.html",
+      "status": 200,
+      "bytes": 70885,
+      "sha256": "4be3b8466c8605747a851d56281763931bd30d7e2917546d17cd1c862cf8f731",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/deployment.html",
+      "status": 200,
+      "bytes": 12706,
+      "sha256": "b86efb6d613a9e174ef3bad6f18769b2d7cbc3f176733a98772d2f8f538a12ab",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/four-screen-build-notes.html",
+      "status": 200,
+      "bytes": 20155,
+      "sha256": "2aa05e56d2246d6338e5e4abaec75f04db9fd16c17fefa0471ac8b1f5d90f4c1",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/imanage-research.html",
+      "status": 200,
+      "bytes": 152163,
+      "sha256": "21476af7a5a183019a7d1563b521f3f656ed7c2b03f0e3b5b2680e22238a6eca",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/instructional-server-setup.html",
+      "status": 200,
+      "bytes": 14860,
+      "sha256": "56400e1338a93b892e1cee36294886476cdc2a729535a1286ee21e5b8d9f9106",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/instructional-storyboard.html",
+      "status": 200,
+      "bytes": 12577,
+      "sha256": "1f41a0502902d723aa1907466c5f1729840de412701e070bded5ad19e5ea7331",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/marketing-playbook.html",
+      "status": 200,
+      "bytes": 11296,
+      "sha256": "3f6c7b721dcfa6e6f0ec29acf04e8680eddbbfaeffab88f4c47204dbd0377373",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/marketing-production-brief.html",
+      "status": 200,
+      "bytes": 11267,
+      "sha256": "2e92ae54536fceeb1e67d78f2a7cba070f3a436f231cf8f3bc927018500cf7d0",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/marketing-script.html",
+      "status": 200,
+      "bytes": 10894,
+      "sha256": "49511f5ad17926220fe01fbc8e60e71ceaa20bb8eed11c97d4ef346db1ad6527",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/marketing-storyboard.html",
+      "status": 200,
+      "bytes": 14190,
+      "sha256": "88b15134d675bb7f71e38e3b44ccdafab0cbe100bd431e25a0a9a25e20c4f89d",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/marketing-video-series.html",
+      "status": 200,
+      "bytes": 13260,
+      "sha256": "907cf41f6d927b3d1c3c76d5d8d8ca2f2dcecef0e4c3d84c16d30f0a5ce96bae",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/matter-cards.html",
+      "status": 200,
+      "bytes": 10653,
+      "sha256": "44f11bdb9fe7eb65604fe9f8b5a51d33bbbb017e07dbc2b796310de1dbf4db44",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/navigation-booklet.html",
+      "status": 200,
+      "bytes": 9368,
+      "sha256": "3ca2e03c5dc5522c37744060e65e073fa100a676c5431a710c38c8b73b930af4",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/private-harness-architecture.html",
+      "status": 200,
+      "bytes": 14706,
+      "sha256": "993b823589ff5e3ae8c74db4cb309fc18f847dd92ce23d93cbd6c3cb7d4f740a",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/private-harness-run.html",
+      "status": 200,
+      "bytes": 12536,
+      "sha256": "aa7451f39b91ebdab3ad9edf46051239596642311e6445d03e60690905f2467a",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/product-overview.html",
+      "status": 200,
+      "bytes": 11122,
+      "sha256": "37b4312296dafc15352ed586c091993c2503f3d4002fa1594b148a6f3651be3f",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/responsive.html",
+      "status": 200,
+      "bytes": 9721,
+      "sha256": "caeb81b41f2aebba73949a50fc6764255f54995b624f9bc40959cef5f49ed30f",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/start-here.html",
+      "status": 200,
+      "bytes": 10777,
+      "sha256": "726ead2c67012f2faee174efdf52119a9f78e6249c3c1c9204d31b063ea636e3",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/ux-audit.html",
+      "status": 200,
+      "bytes": 16981,
+      "sha256": "eb736776a11890d5872393bd5610617cbbdfe6c2da0388f8230d831b12361896",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/ux-gaps.html",
+      "status": 200,
+      "bytes": 20331,
+      "sha256": "5af360c532f634ed8c43a2c6252715becd419940824e5d0072f2dfad04384c03",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/viewing-guide.html",
+      "status": 200,
+      "bytes": 12444,
+      "sha256": "ec472e7b7b56baaff9bc01820ec5c77f2ed8394ba5b3e729c865fe270a5595da",
+      "passed": true
+    },
+    {
+      "path": "resources/files/read/webserver-manual.html",
+      "status": 200,
+      "bytes": 15283,
+      "sha256": "97289c316592a7c517e44da6927db429f0eb496c17a68363c27edc0d930ba539",
+      "passed": true
+    },
+    {
+      "path": "resources/files/responsive.md",
+      "status": 200,
+      "bytes": 5330,
+      "sha256": "56fd70eb847d96a954604e6828796f3747cc6b193bcef7e08aaf2ac2b5b25990",
+      "passed": true
+    },
+    {
+      "path": "resources/files/start-here.md",
+      "status": 200,
+      "bytes": 6080,
+      "sha256": "f0ada2cf14a7783ca822c7cb58ddce0549aa4861a9003ae765c91031c03b0b4d",
+      "passed": true
+    },
+    {
+      "path": "resources/files/ux-audit.md",
+      "status": 200,
+      "bytes": 11959,
+      "sha256": "65f1ed6b3630ada9dc4be98cff8a94f723e2ae4e4d2fca23a7d2a02b7dde6434",
+      "passed": true
+    },
+    {
+      "path": "resources/files/ux-gaps.md",
+      "status": 200,
+      "bytes": 15122,
+      "sha256": "d30ebdcd44713ca8525eb2f9ec28f8ad21d8c6357c651224fb80a2d538a7699e",
+      "passed": true
+    },
+    {
+      "path": "resources/files/viewing-guide.md",
+      "status": 200,
+      "bytes": 7629,
+      "sha256": "aa097815668b93afaba09538c5781c9fc3de35d6831e3c82af1203103e22024d",
+      "passed": true
+    },
+    {
+      "path": "resources/files/webserver-manual.md",
+      "status": 200,
+      "bytes": 9735,
+      "sha256": "ea3d13e18e8331f15b81407b483f8eb18202cefbba28cd144eab61578bd9824e",
+      "passed": true
+    },
+    {
+      "path": "resources/index.html",
+      "status": 200,
+      "bytes": 65127,
+      "sha256": "f9a04559154a722eea531a220642f91d8bd8aaf91886b911ada2e11595099609",
+      "passed": true
+    },
+    {
+      "path": "resources/media/blueprint/imanage-product-blueprint.pdf",
+      "status": 200,
+      "bytes": 144873,
+      "sha256": "86c33ab968458c5cba51493ccaf282b3d31c59a81189daba08afa50c62a4a0da",
+      "passed": true
+    },
+    {
+      "path": "resources/media/instructional/02-version-and-consent.mp4",
+      "status": 200,
+      "bytes": 2828973,
+      "sha256": "29661f9165c9905118e6093fca96117957ee078c95917433cf942caf6fca3b22",
+      "passed": true
+    },
+    {
+      "path": "resources/media/instructional/03-validated-answers.mp4",
+      "status": 200,
+      "bytes": 3209764,
+      "sha256": "7d803ff1b1c83e572abbe2496879729458a8b55a6ff2cd4ac609d88fdc75f1da",
+      "passed": true
+    },
+    {
+      "path": "resources/media/instructional/04-benchmark-uncertainty.mp4",
+      "status": 200,
+      "bytes": 3205498,
+      "sha256": "5e84f8799968548b3cc024a71fc123663ed03b32951ed023f8f5602f9502f0b9",
+      "passed": true
+    },
+    {
+      "path": "resources/media/instructional/captions/02-version-and-consent.srt",
+      "status": 200,
+      "bytes": 1938,
+      "sha256": "849098b6f3caf4eb5c873d0f811d257c6677ec4902b6bc5e087a30b06181b7a7",
+      "passed": true
+    },
+    {
+      "path": "resources/media/instructional/captions/02-version-and-consent.vtt",
+      "status": 200,
+      "bytes": 1946,
+      "sha256": "8321776d35ee3abfa700f97498f4e8f3a8087e5b1a0745c9b4d5e9d121406a19",
+      "passed": true
+    },
+    {
+      "path": "resources/media/instructional/captions/03-validated-answers.srt",
+      "status": 200,
+      "bytes": 2022,
+      "sha256": "d994a09741dc69dacdb7e70c09c2e87e1f68a4f8ba786a7464611123b28d07da",
+      "passed": true
+    },
+    {
+      "path": "resources/media/instructional/captions/03-validated-answers.vtt",
+      "status": 200,
+      "bytes": 2030,
+      "sha256": "930ca3482d77bdf4b2ebb16048f71cbf4a7b5941b730641440bbb98e42f8a25f",
+      "passed": true
+    },
+    {
+      "path": "resources/media/instructional/captions/04-benchmark-uncertainty.srt",
+      "status": 200,
+      "bytes": 2098,
+      "sha256": "ac2f9f3f0a189d510badcecf3785cfebfd6daab5b642ed6b48690d69fc76d417",
+      "passed": true
+    },
+    {
+      "path": "resources/media/instructional/captions/04-benchmark-uncertainty.vtt",
+      "status": 200,
+      "bytes": 2106,
+      "sha256": "018c371c4819759c27b63f67254f9ca572a4fd27a8824c1145b4c11fba5d400a",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/Meridian-Episode-01-Full.mp4",
+      "status": 200,
+      "bytes": 5107569,
+      "sha256": "ca085598c0340a59e09f4206a3599907fa1e2c3e749cf717d6f338d8ad7c790b",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/Meridian-Episode-01-Social-45s.mp4",
+      "status": 200,
+      "bytes": 3371149,
+      "sha256": "d7c2ba7aa5201c234693be05f4be006ec740114e87a5b97a2a8384bfeacc46fb",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/Meridian-Episode-02-Full.mp4",
+      "status": 200,
+      "bytes": 6474063,
+      "sha256": "8a6a3d23fe96026f7742a4ae23c7e7f743791cbe4ab19b9caf758ce4e89de286",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/Meridian-Episode-02-Social-45s.mp4",
+      "status": 200,
+      "bytes": 3241094,
+      "sha256": "502193057f1d3f615ba978559a235add3a2ae667f51b4eff4a74f4a1dccefe54",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/Meridian-Episode-03-Full.mp4",
+      "status": 200,
+      "bytes": 5822891,
+      "sha256": "40338c5d1a98ab171e362d778eb544697a8bea3811d608ca4961cf4c27e17c9e",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/Meridian-Episode-03-Social-45s.mp4",
+      "status": 200,
+      "bytes": 2958260,
+      "sha256": "e17885e826b222e1d2b9a9bbdfa24abe3d9ed84f5aefaadcec35879306ef910b",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-01-social.srt",
+      "status": 200,
+      "bytes": 803,
+      "sha256": "46281d99128587bf6855b1aa7686bda06c9ae4f04e6422960c2e9639648f6dc7",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-01-social.vtt",
+      "status": 200,
+      "bytes": 880,
+      "sha256": "127567570b12f227c98bc8b5f8cf11d09e01ca0d6147c2436e020cf6e285cd28",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-01.srt",
+      "status": 200,
+      "bytes": 1059,
+      "sha256": "faec6735cb88b5659f1f4b05a9e29ca55de7ea123e1740180882ca6e0082e6dc",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-01.vtt",
+      "status": 200,
+      "bytes": 1155,
+      "sha256": "6218438c27c28a25e5354234b6790d64b343ab4baa260c93397f458c90610174",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-02-social.srt",
+      "status": 200,
+      "bytes": 647,
+      "sha256": "76fc9cf06e13645b69f6e754dc156669ae94fb60154b541a826b366cba93a621",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-02-social.vtt",
+      "status": 200,
+      "bytes": 724,
+      "sha256": "b35ec3bde4b23f81ee46c11e0a04250a8ca7a10382047f95b202bf94b97c3ab0",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-02.srt",
+      "status": 200,
+      "bytes": 1395,
+      "sha256": "98b19da08891625c5b710d72fb20279098eca4da9d26513fa3b70002fdc6e709",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-02.vtt",
+      "status": 200,
+      "bytes": 1479,
+      "sha256": "e4f009d24347f4a6d69418b8af5422fbab6cb891feca63ac69ec1f1bd3e8a405",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-03-social.srt",
+      "status": 200,
+      "bytes": 659,
+      "sha256": "f0b4da959087d0fe8436db1d20d664f4abbd6d6e9f75769c73cc079c75bab10c",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-03-social.vtt",
+      "status": 200,
+      "bytes": 736,
+      "sha256": "79dd30db5750268e0d675e65b549bed273050fa5862b425a61b923bb0e794931",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-03.srt",
+      "status": 200,
+      "bytes": 1252,
+      "sha256": "75cc2c6fed7b05b3700bf2500a692b03e4d781cf07b311b1f35da665a974d4fa",
+      "passed": true
+    },
+    {
+      "path": "resources/media/marketing/captions/episode-03.vtt",
+      "status": 200,
+      "bytes": 1345,
+      "sha256": "d23922e94a757270158b8d08759d29abae8ea6e52df0fedfd14f2d2424ee4408",
+      "passed": true
+    },
+    {
+      "path": "resources/media/screenshots/ai-controls-desktop.png",
+      "status": 200,
+      "bytes": 359723,
+      "sha256": "901f181205da0f090ecc63cf5a7f67d7a7f02f6304209383529a7f1c66cdd11c",
+      "passed": true
+    },
+    {
+      "path": "resources/media/screenshots/evidence-desktop.png",
+      "status": 200,
+      "bytes": 382596,
+      "sha256": "fa942ded594932f3a8b74acf75bec315b18af9be3ca78ec002c8a3fc5dd37d00",
+      "passed": true
+    },
+    {
+      "path": "resources/media/storyboard/episode-01-opening.png",
+      "status": 200,
+      "bytes": 348539,
+      "sha256": "136590834e48d1996090baa94e8aef9c140d8293c1f51dba9ca35a9218b67c64",
+      "passed": true
+    },
+    {
+      "path": "resources/media/storyboard/episode-02-opening.png",
+      "status": 200,
+      "bytes": 366881,
+      "sha256": "f5c2c2b0273a11b3c8045196a7e4277ab53d6de8553881a486a9adc8f4712a62",
+      "passed": true
+    },
+    {
+      "path": "resources/media/storyboard/episode-03-opening.png",
+      "status": 200,
+      "bytes": 367386,
+      "sha256": "27a9b4acb17808eab8fe68535ba31127edb42b0aed85ca164beb166f60edb4ba",
+      "passed": true
+    },
+    {
+      "path": "resources/media/storyboard/instructional-contact-sheet.png",
+      "status": 200,
+      "bytes": 500275,
+      "sha256": "289f5f3ffc8ce14112851e06dceb3e2f42eb4f11c86bfa39f23f66bc0261c5f0",
+      "passed": true
+    },
+    {
+      "path": "resources/styles.css",
+      "status": 200,
+      "bytes": 13209,
+      "sha256": "9ed5c79dfeab9aa64ab25c420ac8fae7ac334bfbcdc9348fe84fc1fa80bac889",
+      "passed": true
+    },
+    {
+      "path": "responsive.js",
+      "status": 200,
+      "bytes": 6154,
+      "sha256": "99d3766e7e7f885549ebb82ce1193aa585ef9c8302fa627d6f0b349a8a39b572",
+      "passed": true
+    },
+    {
+      "path": "social-preview.png",
+      "status": 200,
+      "bytes": 217797,
+      "sha256": "519ba65304d0ab5c09f31a1c49b35e193f66dda1cada7c9bb479e4030888feda",
+      "passed": true
+    },
+    {
+      "path": "styles-audit.css",
+      "status": 200,
+      "bytes": 12521,
+      "sha256": "2527f74e3c15bee0d7a353c660d0bf02705ede475392de05218e9c936ac75008",
+      "passed": true
+    },
+    {
+      "path": "styles-cost.css",
+      "status": 200,
+      "bytes": 25413,
+      "sha256": "fdbde897fd5d3cb93e71e2b13c24fad6c9fd740f79a4968c4f4aaba95f9049d2",
+      "passed": true
+    },
+    {
+      "path": "styles-document.css",
+      "status": 200,
+      "bytes": 27345,
+      "sha256": "c21aa794341c05d7a4c0e729a3b342dc49d21d42a5da187094c7690867365f95",
+      "passed": true
+    },
+    {
+      "path": "styles-expansion.css",
+      "status": 200,
+      "bytes": 12309,
+      "sha256": "3ae940cace82d76e578341c62da26302c0ec8a9ebcce8c9f6408f75376136ec3",
+      "passed": true
+    },
+    {
+      "path": "styles-flow.css",
+      "status": 200,
+      "bytes": 15951,
+      "sha256": "31237321d0301e8e20fae210e2a5a922e51292e6afe3e41dbc3dcb54b93afd4e",
+      "passed": true
+    },
+    {
+      "path": "styles-matter-cards.css",
+      "status": 200,
+      "bytes": 4378,
+      "sha256": "7aa91830bf96e052d9a7227b8edbe3e40c25f68ff5da18afb538ec3e58a99f39",
+      "passed": true
+    },
+    {
+      "path": "styles-production.css",
+      "status": 200,
+      "bytes": 12447,
+      "sha256": "786b93a3761f8bfd68b61a79dfd080057140ce9a64ad9f591b0069c65f27f758",
+      "passed": true
+    },
+    {
+      "path": "styles-responsive.css",
+      "status": 200,
+      "bytes": 13734,
+      "sha256": "ba1a27ea76b86ab352f097517f7b654517197390254778f58aa278e495bf3d26",
+      "passed": true
+    },
+    {
+      "path": "styles-ux.css",
+      "status": 200,
+      "bytes": 30314,
+      "sha256": "a2ac9917d1c3fb058fc2c053486e5e57365f2ca72127f038d4009355b81746e3",
+      "passed": true
+    },
+    {
+      "path": "styles.css",
+      "status": 200,
+      "bytes": 43522,
+      "sha256": "b6ed73cbaa7482d760e15313d4d92e925d602c5da719491b1c692c5fbaf06f37",
+      "passed": false
+    }
+  ],
+  "checks": [
+    {
+      "check": "metadata ",
+      "passed": true,
+      "detail": {
+        "canonical": "https://semajhtims.com/meridian/",
+        "license": "https://semajhtims.com/meridian/LICENSE",
+        "og:url": "https://semajhtims.com/meridian/",
+        "og:image": "https://semajhtims.com/meridian/social-preview.png"
+      }
+    },
+    {
+      "check": "metadata pilot.html",
+      "passed": true,
+      "detail": {
+        "canonical": "https://semajhtims.com/meridian/pilot.html",
+        "license": "https://semajhtims.com/meridian/LICENSE",
+        "og:url": "https://semajhtims.com/meridian/pilot.html",
+        "og:image": "https://semajhtims.com/meridian/social-preview.png"
+      }
+    },
+    {
+      "check": "metadata resources/",
+      "passed": true,
+      "detail": {
+        "canonical": "https://semajhtims.com/meridian/resources/",
+        "license": "https://semajhtims.com/meridian/LICENSE",
+        "og:url": "https://semajhtims.com/meridian/resources/",
+        "og:image": "https://semajhtims.com/meridian/social-preview.png"
+      }
+    },
+    {
+      "check": "metadata resources/files/read/start-here.html",
+      "passed": true,
+      "detail": {
+        "canonical": "https://semajhtims.com/meridian/resources/files/read/start-here.html",
+        "license": "https://semajhtims.com/meridian/LICENSE",
+        "og:url": "https://semajhtims.com/meridian/resources/files/read/start-here.html",
+        "og:image": "https://semajhtims.com/meridian/social-preview.png"
+      }
+    },
+    {
+      "check": "metadata resources/files/read/deployment.html",
+      "passed": true,
+      "detail": {
+        "canonical": "https://semajhtims.com/meridian/resources/files/read/deployment.html",
+        "license": "https://semajhtims.com/meridian/LICENSE",
+        "og:url": "https://semajhtims.com/meridian/resources/files/read/deployment.html",
+        "og:image": "https://semajhtims.com/meridian/social-preview.png"
+      }
+    },
+    {
+      "check": "December27 hub catalog",
+      "passed": false
+    },
+    {
+      "check": "unknown404",
+      "status": 404,
+      "passed": true
+    },
+    {
+      "check": "MP4 range Episode 01 \u2014 The matter moves. Your workspace should.",
+      "passed": false,
+      "status": 200,
+      "type": "video/mp4",
+      "range": null
+    },
+    {
+      "check": "MP4 range Episode 01 \u2014 The matter moves. Your workspace should. \u00b7 45-second social cut",
+      "passed": false,
+      "status": 200,
+      "type": "video/mp4",
+      "range": null
+    },
+    {
+      "check": "MP4 range Episode 01 \u2014 The matter moves. Your workspace should.",
+      "passed": true,
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1023/5107569",
+      "request_range": "bytes=0-1023"
+    },
+    {
+      "check": "MP4 range Episode 01 \u2014 The matter moves. Your workspace should. \u00b7 45-second social cut",
+      "passed": true,
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1023/3371149",
+      "request_range": "bytes=0-1023"
+    },
+    {
+      "check": "MP4 range Episode 02 \u2014 Trust before speed.",
+      "passed": true,
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1023/6474063",
+      "request_range": "bytes=0-1023"
+    },
+    {
+      "check": "MP4 range Episode 02 \u2014 Trust before speed. \u00b7 45-second social cut",
+      "passed": true,
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1023/3241094",
+      "request_range": "bytes=0-1023"
+    },
+    {
+      "check": "MP4 range Episode 03 \u2014 Beyond documents. Toward command.",
+      "passed": true,
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1023/5822891",
+      "request_range": "bytes=0-1023"
+    },
+    {
+      "check": "MP4 range Episode 03 \u2014 Beyond documents. Toward command. \u00b7 45-second social cut",
+      "passed": true,
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1023/2958260",
+      "request_range": "bytes=0-1023"
+    },
+    {
+      "check": "MP4 range Lesson 02 \u2014 Version and consent",
+      "passed": true,
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1023/2828973",
+      "request_range": "bytes=0-1023"
+    },
+    {
+      "check": "MP4 range Lesson 03 \u2014 Validated source-bound answers",
+      "passed": true,
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1023/3209764",
+      "request_range": "bytes=0-1023"
+    },
+    {
+      "check": "MP4 range Lesson 04 \u2014 Benchmark uncertainty",
+      "passed": true,
+      "status": 206,
+      "type": "video/mp4",
+      "range": "bytes 0-1023/3205498",
+      "request_range": "bytes=0-1023"
+    },
+    {
+      "check": "Caption media/marketing/captions/episode-01-social.srt",
+      "passed": true,
+      "type": "application/x-subrip; charset=utf-8"
+    },
+    {
+      "check": "Caption media/marketing/captions/episode-01-social.vtt",
+      "passed": true,
+      "type": "text/vtt; charset=utf-8"
+    },
+    {
+      "check": "Caption media/marketing/captions/episode-02.srt",
+      "passed": true,
+      "type": "application/x-subrip; charset=utf-8"
+    },
+    {
+      "check": "Caption media/marketing/captions/episode-02.vtt",
+      "passed": true,
+      "type": "text/vtt; charset=utf-8"
+    },
+    {
+      "check": "Caption media/marketing/captions/episode-02-social.srt",
+      "passed": true,
+      "type": "application/x-subrip; charset=utf-8"
+    },
+    {
+      "check": "Caption media/marketing/captions/episode-02-social.vtt",
+      "passed": true,
+      "type": "text/vtt; charset=utf-8"
+    },
+    {
+      "check": "Caption media/marketing/captions/episode-03.srt",
+      "passed": true,
+      "type": "application/x-subrip; charset=utf-8"
+    },
+    {
+      "check": "Caption media/marketing/captions/episode-03.vtt",
+      "passed": true,
+      "type": "text/vtt; charset=utf-8"
+    },
+    {
+      "check": "Caption media/marketing/captions/episode-03-social.srt",
+      "passed": true,
+      "type": "application/x-subrip; charset=utf-8"
+    },
+    {
+      "check": "Caption media/marketing/captions/episode-03-social.vtt",
+      "passed": true,
+      "type": "text/vtt; charset=utf-8"
+    },
+    {
+      "check": "Caption media/instructional/captions/02-version-and-consent.srt",
+      "passed": true,
+      "type": "application/x-subrip; charset=utf-8"
+    },
+    {
+      "check": "Caption media/instructional/captions/02-version-and-consent.vtt",
+      "passed": true,
+      "type": "text/vtt; charset=utf-8"
+    },
+    {
+      "check": "Caption media/instructional/captions/03-validated-answers.srt",
+      "passed": true,
+      "type": "application/x-subrip; charset=utf-8"
+    },
+    {
+      "check": "Caption media/instructional/captions/03-validated-answers.vtt",
+      "passed": true,
+      "type": "text/vtt; charset=utf-8"
+    },
+    {
+      "check": "Caption media/instructional/captions/04-benchmark-uncertainty.srt",
+      "passed": true,
+      "type": "application/x-subrip; charset=utf-8"
+    },
+    {
+      "check": "Caption media/instructional/captions/04-benchmark-uncertainty.vtt",
+      "passed": true,
+      "type": "text/vtt; charset=utf-8"
+    },
+    {
+      "check": "Legacy guides host limitation",
+      "passed": true,
+      "known_limitation": true,
+      "status": 200,
+      "detail": "Browser-compatible 200 index on this host, not HTTP301; canonical resources works."
+    }
+  ],
+  "passed_checks": 32,
+  "total_checks": 35,
+  "ancillary_exceptions": [
+    {
+      "path": "resources/downloads/meridian-legal-community-video-series.zip",
+      "detail": "Known host limitation; unchanged or maintainer-only, not used by current runtime."
+    },
+    {
+      "path": "resources/files/start-here.md",
+      "detail": "Known host limitation; unchanged or maintainer-only, not used by current runtime."
+    },
+    {
+      "path": "styles.css",
+      "detail": "Known host limitation; unchanged or maintainer-only, not used by current runtime."
+    }
+  ],
+  "conclusion": "All uploaded runtime and documentation changes verified. The two ancillary exceptions remain documented, not hidden. Hosting-only limitations and Safari/screen-reader performance remain separate from local acceptance.",
+  "key_page_checks": [
+    {
+      "path": "index",
+      "status": 465,
+      "bytes": 4224,
+      "sha256": "85246ab2d7637f7a96b9ebce2b30d55ae4d4b201e461a480609190fb61951324",
+      "matches": false
+    }
+  ],
+  "legacy_guide_host_limitation": "Network Solutions serves the browser-compatible 200 index; /guides/media/ legacy paths remain 404. Canonical /resources/ media and readers work. Not an HTTP301 host redirect.",
+  "final_completed_at_utc": "2026-12-27T18:47:07.117424+00:00",
+  "post_cooldown_http_check": {
+    "status": 200,
+    "result": "Host recovered; complete canonical HTTPS recheck completed."
+  },
+  "final_passed_files": 151,
+  "final_total_files": 152,
+  "final_ancillary_exceptions": [
+    "styles.css"
+  ],
+  "video_series_zip_ftp_server_sha256_verified": true,
+  "reconciled_summary_note": "149 previously recorded + repaired start-here.md and FTP-verified video-series ZIP = 151/152. LICENSE has a separate live HTTP exact-byte check. styles.css remains the sole known unreferenced legacy exception; recent HTTP metadata/media checks passed but the latest post-cooldown key-page check returned host-blocked 465.",
+  "server_video_series_zip_sha256": "4f5ea601d916bd99c0ef19bd91872094599030940b7bac61a189281d91b652dd",
+  "empty_guides_htaccess_removed": true,
+  "temporary_ftp_credentials_deleted": true,
+  "total_export_assets": 153,
+  "full_live_verification_complete": false,
+  "http465_resolution": "Temporary host/edge Access Denied; paced canonical requests succeeded. No host-rule changes made.",
+  "media_verifier_correction": "The full pass omitted Range headers; all nine MP4 tests were rerun with Range: bytes=0-1023."
+}

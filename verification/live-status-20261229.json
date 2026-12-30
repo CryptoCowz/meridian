@@ -1,0 +1,37 @@
+[
+  {
+    "path": "home",
+    "status": 200,
+    "bytes": 94524,
+    "matches_source": true,
+    "request_id": "275fb835-a49f-4e39-a0b3-68c68720e988"
+  },
+  {
+    "path": "LICENSE",
+    "status": 200,
+    "bytes": 4562,
+    "matches_source": true,
+    "request_id": "275fb835-a49f-4e39-a0b3-68c68720e988"
+  },
+  {
+    "path": "resources/",
+    "status": 465,
+    "bytes": 4224,
+    "matches_source": false,
+    "request_id": "c2c7fa63-9ced-4084-a701-8025e2449334",
+    "response_sha256": "55d62579596a8a47534574c2b8f3e8d726756a77cf0a8011c83527a9a4eedbbd",
+    "response_headers": {
+      "Date": "Tue, 29 Dec 2026 07:56:35 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Set-Cookie": "request_id=c2c7fa63-9ced-4084-a701-8025e2449334; Max-Age=3600; Path=/; HttpOnly",
+      "Cache-Control": "no-store, no-cache, must-revalidate, max-age=0",
+      "Pragma": "no-cache",
+      "Expires": "0",
+      "X-Request-ID": "c2c7fa63-9ced-4084-a701-8025e2449334"
+    },
+    "content_type": "text/html; charset=utf-8",
+    "diagnostic_text": "Access Denied\nSorry, you have been blocked\nYou are unable to access\nsemajhtims.com\nhttps://semajhtims.com\nWhy have I been blocked?\nIt seems that something in your recent request triggered our website\u2019s security system. These protections are in place to keep the site safe from online threats and misuse. Various actions can cause this block, such as submitting specific words or phrases, executing a SQL command, or sending improperly formatted data.\nWhat can I do to resolve this?\nIf you think you were blocked by mistake, please reach out to the site owner. Be sure to include the Request ID shown below so they can quickly look into your request and restore access if appropriate.\nREQUEST ID : c2c7fa63-9ced-4084-a701-8025e2449334"
+  }
+]

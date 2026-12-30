@@ -1,0 +1,65 @@
+Backing up 43 changed/new files before publication
+Backup complete: /home/ubuntu/meridian/.meridian-deploy-backup-20261227/backup-manifest.json
+Publishing 43 changed/new files; 110 unchanged assets retained
+RETRY LICENSE attempt 1: curl: (28) server response timeout
+RETRY README.md attempt 1: curl: (28) server response timeout
+RETRY index.html attempt 1: curl: (28) server response timeout
+RETRY index.html attempt 2: curl: (28) server response timeout
+RETRY index.html attempt 3: curl: (28) server response timeout
+RETRY index.html attempt 4: curl: (28) server response timeout
+FAILED index.html
+RETRY pilot.html attempt 1: curl: (28) server response timeout
+RETRY pilot.html attempt 2: curl: (28) server response timeout
+RETRY pilot.html attempt 3: curl: (28) server response timeout
+RETRY publishing-metadata.json attempt 1: curl: (28) server response timeout
+RETRY resources/files/deployment.md attempt 1: curl: (28) server response timeout
+RETRY resources/files/deployment.md attempt 2: curl: (28) server response timeout
+RETRY resources/files/deployment.md attempt 3: curl: (28) server response timeout
+RETRY resources/files/deployment.md attempt 4: curl: (28) server response timeout
+FAILED resources/files/deployment.md
+RETRY resources/files/private-harness-architecture.md attempt 1: curl: (28) server response timeout
+RETRY resources/files/private-harness-run.md attempt 1: curl: (28) server response timeout
+RETRY resources/files/private-harness-run.md attempt 2: curl: (28) server response timeout
+RETRY resources/files/private-harness-run.md attempt 3: curl: (28) server response timeout
+RETRY resources/files/read/01-core-ux.html attempt 1: curl: (28) server response timeout
+RETRY resources/files/read/01-core-ux.html attempt 2: curl: (28) server response timeout
+RETRY resources/files/read/02-performance-search.html attempt 1: curl: (28) server response timeout
+Processed 10/43; 2 failed
+RETRY resources/files/read/06-public-cases.html attempt 1: curl: (28) server response timeout
+RETRY resources/files/read/06-public-cases.html attempt 2: curl: (28) server response timeout
+RETRY resources/files/read/citation-access-specification.html attempt 1: curl: (28) server response timeout
+RETRY resources/files/read/citation-access-specification.html attempt 2: curl: (28) server response timeout
+RETRY resources/files/read/citation-access-specification.html attempt 3: curl: (28) server response timeout
+RETRY resources/files/read/citation-access-specification.html attempt 4: curl: (28) server response timeout
+FAILED resources/files/read/citation-access-specification.html
+RETRY resources/files/read/deployment.html attempt 1: curl: (28) server response timeout
+RETRY resources/files/read/deployment.html attempt 2: curl: (28) server response timeout
+RETRY resources/files/read/deployment.html attempt 3: curl: (28) server response timeout
+RETRY resources/files/read/deployment.html attempt 4: curl: (28) server response timeout
+FAILED resources/files/read/deployment.html
+Processed 20/43; 4 failed
+RETRY resources/files/read/instructional-server-setup.html attempt 1: curl: (28) server response timeout
+RETRY resources/files/read/instructional-storyboard.html attempt 1: curl: (28) server response timeout
+RETRY resources/files/read/instructional-storyboard.html attempt 2: curl: (28) server response timeout
+RETRY resources/files/read/navigation-booklet.html attempt 1: curl: (28) server response timeout
+Processed 30/43; 4 failed
+RETRY resources/files/read/private-harness-run.html attempt 1: curl: (28) server response timeout
+RETRY resources/files/read/responsive.html attempt 1: curl: (28) server response timeout
+RETRY resources/files/read/start-here.html attempt 1: curl: (28) server response timeout
+RETRY resources/files/read/viewing-guide.html attempt 1: curl: (28) server response timeout
+Processed 40/43; 4 failed
+Processed 43/43; 4 failed
+Upload complete: 39 files; 4 failed. Receipt: /home/ubuntu/meridian/verification/network-solutions-release-upload-20261227.json
+Transferring index.html attempt 1
+RETRY index.html: timed out
+Transferring index.html attempt 2
+VERIFIED index.html
+Transferring resources/files/deployment.md attempt 1
+RETRY resources/files/deployment.md: timed out
+Transferring resources/files/deployment.md attempt 2
+VERIFIED resources/files/deployment.md
+Transferring resources/files/read/citation-access-specification.html attempt 1
+VERIFIED resources/files/read/citation-access-specification.html
+Transferring resources/files/read/deployment.html attempt 1
+VERIFIED resources/files/read/deployment.html
+Publication complete: 43/43 changed files; backup retained

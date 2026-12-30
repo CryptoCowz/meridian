@@ -1,0 +1,199 @@
+{
+  "total": 38,
+  "passed": 38,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "practice launcher accessible name",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no achievements awarded merely by loading",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "mission dialog opens",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "dialog has modal and labelled semantics",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "four professional missions rendered",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "honest certificate absent before training",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "escape returns focus to launcher",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "dialog opening moves keyboard focus inside",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "18 forward tabs remain inside the mission dialog",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "18 reverse tabs remain inside the mission dialog",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Flight Deck displays five-stage mission strip",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "readiness stages do not override actual approval gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "three access tests earn boundary achievement",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source inspection earns source achievement",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unsupported outside date abstains",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "reviewed abstention earns uncertainty achievement",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "benchmark change invalidates previous review",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "stale review earns Current Record achievement",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "four-scenario path earns local certificate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "four earned achievements and training boundary displayed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "incomplete redaction rejected without ranking",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cooperative challenge completes safely",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "buyer checklist marks individual reviewed concept",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "buyer checklist includes read-only first week",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "demo reset retains professional practice progress",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "demo reset retains local audit evidence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "practice progress persists after reload",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "separate clear action clears practice state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "clear practice retains prior audit entries and valid chain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "practice progress remains persisted after clearing current session",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "practice dialog fits 320px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "practice dialog fits 390px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "practice dialog fits 768px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "practice dialog fits 1440px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no JavaScript errors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no external runtime requests",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "render mode never seeds practice writes in a clean context",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "reduced motion removes dialog and notification transitions",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "base_url": "http://127.0.0.1:3005",
+  "synthetic_local_only": true
+}
