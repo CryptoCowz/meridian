@@ -1,10 +1,10 @@
 {
   "resource_path": "/resources/",
   "legacy_resource_path": "/guides/",
-  "documents": 31,
+  "documents": 32,
   "media": 15,
   "downloads": 3,
-  "browser_files": 102,
+  "browser_files": 104,
   "catalog": {
     "sections": [
       {
@@ -39,6 +39,25 @@
       }
     ],
     "documents": [
+      {
+        "id": "professional-missions",
+        "source": "professional-missions.md",
+        "title": "Professional mission readiness and buyer evaluation",
+        "description": "Four synthetic practice scenarios, professional achievements, cooperative firm mission, honest local certificate and six-boundary pilot evaluation. Includes reset/clear semantics and current browser acceptance.",
+        "audience": "Partners, associates, legal operations, general counsel and legal-technology buyers.",
+        "category": "start",
+        "section": "guides",
+        "date": "30 December 2026",
+        "type": "Practice guide",
+        "tags": "mission readiness practice achievements cooperative buyer pilot keyboard mobile",
+        "historical": false,
+        "reviewed": "30 December 2026",
+        "reader": "files/read/professional-missions.html",
+        "download": "files/professional-missions.md",
+        "bytes": 7494,
+        "size": "7 KB",
+        "format": "Markdown / web reader"
+      },
       {
         "id": "start-here",
         "source": "start-here.md",
@@ -1094,6 +1113,11 @@
       "sha256": "563ddc29399b3fe4b8a80830df8709c8b7f434d890d2123d4951dc64ef4cbb10"
     },
     {
+      "path": "files/professional-missions.md",
+      "bytes": 7494,
+      "sha256": "3369e52b97745295cbf57e368d08aa2259970eab746a618e935a119d8af144d0"
+    },
+    {
       "path": "files/read/01-core-ux.html",
       "bytes": 21787,
       "sha256": "57def7a48a197b59e008207b375c6e9c734f2697b6b9a6f8a5d50523bf530e90"
@@ -1219,6 +1243,11 @@
       "sha256": "37b4312296dafc15352ed586c091993c2503f3d4002fa1594b148a6f3651be3f"
     },
     {
+      "path": "files/read/professional-missions.html",
+      "bytes": 12425,
+      "sha256": "32a747749bb8a75b4e0cb98a390a92f11e1323b2d7c64e93e1825d65bbb28c82"
+    },
+    {
       "path": "files/read/responsive.html",
       "bytes": 9721,
       "sha256": "caeb81b41f2aebba73949a50fc6764255f54995b624f9bc40959cef5f49ed30f"
@@ -1280,8 +1309,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 65127,
-      "sha256": "f9a04559154a722eea531a220642f91d8bd8aaf91886b911ada2e11595099609"
+      "bytes": 66462,
+      "sha256": "a3b8c6a04efa133477ee35a17b5039291bccd06b04450eff846f98d482fe3f0b"
     },
     {
       "path": "media/blueprint/imanage-product-blueprint.pdf",

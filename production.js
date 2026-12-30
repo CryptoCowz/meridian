@@ -220,6 +220,7 @@
   function clearLocal() {
     if (!pendingClear) { pendingClear = true; render(); return; }
     try { localStorage.removeItem('meridian.matter.v1'); localStorage.removeItem(KEY); } catch (e) {}
+    document.dispatchEvent(new CustomEvent('meridian:practiceclear'));
     location.reload();
   }
   function exportReadiness() {
@@ -340,7 +341,7 @@
     open: openPanel, openTab: openTab, close: close, ask: ask, summary: summary, isClosingReady: isClosingReady,
     getSignatureVersion: function () { return store.signatureVersion; }, getAudit: function () { return store.audit.slice().reverse(); },
     getAnswer: function () { return store.answer; }, getBenchmark: function () { return store.benchmark.result; },
-    verifyAudit: verifyAudit, sourceReady: sourceReady, versionReady: versionReady, answerReady: answerReady, benchmarkReady: benchmarkReady,
+    getAccessTests: function () { return store.accessTests; }, verifyAudit: verifyAudit, sourceReady: sourceReady, versionReady: versionReady, answerReady: answerReady, benchmarkReady: benchmarkReady,
     getMedian: function () { return 455; }, getDelta: function (f) { return f === 498 ? 9.5 : 12.5; }, getPeerPosition: function (f) { return f === 498 ? 70 : 83; }, clearAll: clearLocal
   };
   function init() { lastDemo = demo(); save(); dispatch(); }

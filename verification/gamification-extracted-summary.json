@@ -1,0 +1,28 @@
+{
+  "main": {
+    "passed": 186,
+    "total": 186
+  },
+  "audit": {
+    "passed": 40,
+    "total": 40
+  },
+  "navigation": {
+    "passed": 390,
+    "total": 390
+  },
+  "expansion": {
+    "passed": 58,
+    "total": 58
+  },
+  "resources": {
+    "passed": 182,
+    "total": 182
+  },
+  "practice": {
+    "passed": 38,
+    "total": 38
+  },
+  "total_passed": 894,
+  "total_checks": 894
+}

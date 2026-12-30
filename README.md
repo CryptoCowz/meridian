@@ -49,9 +49,19 @@ Use the screen tabs, Next/Previous or keys 1–4 to navigate the main workflow. 
 
 All 59 left-rail controls are native buttons with pointer, Enter and Space activation, visible focus and an active state. The 15 distinct destinations open local views, materials, readiness or economics. Escape dismisses the active overlay.
 
-**Reset demo** restores baseline matter/control state and retains audit. **Clear local data** requires two clicks and removes `meridian.matter.v1` and `meridian.production.v1`. If storage is unavailable, the demonstration falls back to memory for that session.
+**Reset demo** restores baseline matter/control state and retains professional practice progress and audit. **Clear local data** requires two clicks and removes `meridian.matter.v1` and `meridian.production.v1`, along with practice state. If storage is unavailable, the demonstration falls back to memory for that session.
 
 The economics example is synthetic calibration, not measured market fees: 32 records, a default New York cohort of 24, median $455K and interval $401K–$497K, using 3,000 deterministic bootstrap draws. The $512K and $498K scenarios are guided local scenarios. They are not live-model retraining or billing evidence.
+
+## Professional mission readiness
+
+The header’s **Missions 0/4** launcher opens four optional synthetic training scenarios: verify a source, pass the three local access-boundary tests, review a correctly withheld unsupported answer, and notice a benchmark review becoming stale. Source Verified, Boundary Keeper, Uncertainty Spotter and Current Record are local practice signals. No cash prizes, approval-count rankings, billable-time races or punitive streaks are awarded.
+
+Flight Deck adds a five-stage demonstration strip: inspect the amendment; verify sources; test boundaries; resolve review findings; record human approval. The existing four actual readiness checks, consent and named human approval remain authoritative. Practice never changes GO / HOLD / WATCH or unlocks legal delivery. Practice is session-friendly on phones, retains keyboard focus inside the dialog and suppresses transitions with reduced motion.
+
+The opt-in cooperative firm mission uses a fictional closing package and rejects unsafe redaction choices without ranking attorneys. The buyer evaluation checklist covers firm-owned keys, approved egress, human sign-off, source permissions, client-safe scope and retention/exit, followed by a proposed four-week read-only discovery → governed snapshot → acceptance/exit pilot. A completed four-scenario path creates **Meridian Operator — Source-Bound Review**, explicitly local product training, not legal competence, accreditation or security certification.
+
+Practice is stored separately in `meridian.practice.v1`. Reload restores it. **Reset demo** retains it; **Clear practice progress** confirms, resets dependent demonstration gates, and retains the existing checksummed local audit. The practice JSON export includes an explicit synthetic/local-training notice. `?render=1` neither reads nor writes practice state and does not earn achievements. See [the mission guide](resource-hub/docs/professional-missions.md).
 
 ## Build the browser-only site
 
@@ -62,7 +72,7 @@ python3 build_resources.py  # Render /resources/ and its catalog from resource-h
 python3 build_static.py     # Export dist/ and validate meridian-prototype.zip
 ```
 
-`build_static.py` also renders the resources, replaces `dist/` and writes a CRC-tested ZIP at the project root. The current export contains 153 browser files, including LICENSE. `dist/`, ZIPs and `__pycache__/` are generated outputs and are ignored by Git.
+`build_static.py` also renders the resources, replaces `dist/` and writes a CRC-tested ZIP at the project root. The current export contains **157 browser files**, including LICENSE. `dist/`, ZIPs and `__pycache__/` are generated outputs and are ignored by Git.
 
 Use a static host with missing routes returning 404 and no SPA fallback. The `ns-public/.htaccess` template supplies the Network Solutions 404, media MIME-type and legacy-guide rules; it is deployment configuration, not bundled into the browser ZIP. Configure the target host’s equivalent rules and verify them after upload.
 
@@ -70,7 +80,7 @@ The current public site is <https://semajhtims.com/meridian/>. Do not upload, ch
 
 ## Resource library
 
-The [library](https://semajhtims.com/meridian/resources/) contains 31 guides with on-page readers, nine instructional video masters with captions, six visual assets and three source/download packages. Search and purpose filters, role-specific starting paths and clearly labeled historical archives are built in.
+The local library contains **32 guides** with on-page readers, nine instructional video masters with captions, six visual assets and three source/download packages. Search and purpose filters, role-specific starting paths and clearly labeled historical archives are built in. The new professional-mission guide is in the current source; it reaches the public library only after a separately authorized release. The hosted library remains the December 27 publication until then.
 
 The three historical manuals are collapsed in independent archives. Older `/guides/` links reach `/resources/` through a browser-compatible page on Network Solutions, not a claimed HTTP 301 server redirect. The demo’s shared resource links use `/resources/`.
 
@@ -81,6 +91,7 @@ Source files live in `resource-hub/`. Edit curated sources and regenerate the re
 | Path | Purpose |
 |---|---|
 | `index.html`, `demo.js`, `document.js`, `production.js` | The six-screen browser application and local interaction state |
+| `practice.js`, `styles-practice.css` | Professional missions, local achievements, cooperative challenge, certificate boundary and buyer evaluation |
 | `navigation.js`, `matter-cards.js`, `audit.js` and matching CSS | Shared navigation, responsive matter cards and presentation refinements |
 | `public-case-data.js` | Synthetic case fixtures with attributed public-source URLs and excerpt locators |
 | `resource-hub/` | Curated guide sources, visual assets, captions and downloadable media |
@@ -124,6 +135,7 @@ python3 test-final.py                    # offline index.html; 186 checks
 python3 test_navigation.py               # port 3000; 390 checks
 python3 test_expansion.py                # port 3000; 58 checks
 python3 test_matter_cards.py             # port 3000; responsive cards at five widths
+python3 test_practice.py                 # port 3004; 38 professional-mission checks
 ```
 
 ```bash
@@ -136,8 +148,10 @@ python3 -m http.server 3002 --bind 127.0.0.1 --directory dist
 # Terminal 4: export acceptance with the local /guides/ redirect contract
 python3 test_audit.py                    # port 3002; 40 checks
 python3 serve_export.py                  # port 3003; PORT can override it
-python3 test_resources.py                # port 3003; 179 checks
+python3 test_resources.py                # port 3003; 182 checks
 ```
+
+The December 30 run used `PORT=3004 python3 serve_export.py` for a fresh host serving the rebuilt `dist/`, avoiding stale server processes. All six suites passed: **186 + 40 + 390 + 58 + 182 + 38 = 894 checks**. The professional suite covers real UI actions, negative redaction, persistence, reset/clear, four responsive widths, keyboard focus/containment, reduced motion, no external runtime requests and write-free render mode. This is synthetic local acceptance, not a production security or legal-release assessment.
 
 The output files under `verification/` record the latest local runs. Numeric totals are test counts, not a claim of hosted performance or production readiness. Use `MERIDIAN_URL` only with the reviewed suite that supports it. Run `python3 verify_staging_routes.py --help` for the isolated strict-404 route checker.
 
@@ -161,6 +175,8 @@ The selected license is proprietary, source-available and all rights reserved: s
 
 <details>
 <summary>Current public checks and dated limitations</summary>
+
+The professional-mission release is **implemented locally, not yet deployed**. The latest December 27 public release record distinguishes the published source commit from the current working tree. Hosted security/WAF 465 responses remain an unresolved hosting issue; no host rules were changed for this release.
 
 The December 25 Network Solutions release check used cache-busting HTTPS GET and SHA-256 comparisons for all 152 exported files. All 150 runtime assets matched the local release, including the demo, hub, readers, videos, captions and downloads. Overall result: **150/152**, not 152/152.
 

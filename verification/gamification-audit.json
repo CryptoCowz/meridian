@@ -1,0 +1,208 @@
+{
+  "total_checks": 40,
+  "passed": 40,
+  "failed": 0,
+  "base_url": "http://127.0.0.1:3004",
+  "checks": [
+    {
+      "name": "single persistent trust strip",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "single buyer entry from prototype",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "compact primary rail is expanded by request",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "rail toggle exposes expanded state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "primary navigation remains accessible after expanding",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all rail label text collapses with the navigation icons",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "partner focus replaces telemetry panel",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source health opens on demand",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source drawer restores focus to opener",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pilot brief opens as accessible dialog",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "buyer brief is portable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "buyer brief has honest no-certification boundary",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "buyer brief has proposed read-only Week 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "outline ends in rendered excerpt p12",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "rendered excerpt footer is not page42of42",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "immutable body and staged amendment explained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "redlines have non-color labels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "flight deck is sign-off not clause drafting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "flight-deck findings use excerpt pagination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "sign-off gate advertises missing review",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "gated sign-off does not advance screen",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "client signing readiness above history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "client upload action is above fold",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "detailed client history starts collapsed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "client footer date window coherent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "evidence links to concrete clause workflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "public precedent comparison filters without modifying Atlas",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "AI matrix has ownership, egress and human gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "AI matrix owns server-side keys",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "AI matrix states no synthetic egress",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "full AI policy controls remain available",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no future staged timestamp",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "readiness total says UNRUN, not failed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "portable pilot page resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pilot page explains DMS overlay not replacement",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pilot page procurement architecture brief exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pilot page security claims explicitly bounded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pilot page no fabricated price",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "phone pilot links portable architecture reader",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "browser has no JavaScript errors",
+      "passed": true,
+      "detail": "[]"
+    }
+  ]
+}
