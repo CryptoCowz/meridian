@@ -4,16 +4,16 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Meridian | Matter Control Prototype</title>
+<title>Meridian | Matter Control Layer · Built for iManage Cloud</title>
 <meta content="Explore a document-first legal matter workspace with clause-linked sources, readiness checks and synthetic budget signals." name="description"/>
 <meta content="legal matter management, legal workspaces, clause inspection, readiness checks, interactive prototype, document-first UX" name="keywords"/>
 <meta content="website" property="og:type"/>
 <meta content="Meridian" property="og:site_name"/>
-<meta content="Meridian | Matter Control Prototype" property="og:title"/>
+<meta content="Meridian | Matter Control Layer · Built for iManage Cloud" property="og:title"/>
 <meta content="Explore a document-first legal matter workspace with clause-linked sources, readiness checks and synthetic budget signals." property="og:description"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="Meridian | Matter Control Prototype" name="twitter:title"/>
+<meta content="Meridian | Matter Control Layer · Built for iManage Cloud" name="twitter:title"/>
 <meta content="Explore a document-first legal matter workspace with clause-linked sources, readiness checks and synthetic budget signals." name="twitter:description"/>
 <!-- Add canonical, og:url and absolute og:image/twitter:image URLs only after the public domain is known. -->
 <link href="styles-flow.css" rel="stylesheet"/>
@@ -67,15 +67,15 @@
 <header class="flow-hud">
 <div class="flow-brand">
 <div class="flow-mark">M</div>
-<div><div class="flow-name">MERIDIAN</div><div class="flow-sub">MATTER OPERATING LAYER / GUIDED FLOW</div></div>
+<div><div class="flow-name">MERIDIAN</div><div class="flow-sub">MATTER CONTROL LAYER · BUILT FOR IMANAGE CLOUD</div></div>
 </div>
 <nav aria-label="Product flow" class="flow-steps">
-<button class="flow-step active" data-step="1"><span class="n">01</span><span class="t">Command</span><span class="d">triage</span></button>
-<button class="flow-step" data-step="2"><span class="n">02</span><span class="t">Matter Control</span><span class="d">document</span></button>
-<button class="flow-step" data-step="3"><span class="n">03</span><span class="t">Flight Deck</span><span class="d">review</span></button>
-<button class="flow-step" data-step="4"><span class="n">04</span><span class="t">Client Room</span><span class="d">dock</span></button>
-<button class="flow-step" data-step="5"><span class="n">05</span><span class="t">Evidence</span><span class="d">sources</span></button><button class="flow-step" data-step="6"><span class="n">06</span><span class="t">AI &amp; Firm</span><span class="d">controls</span></button></nav>
-<div class="flow-meta"><span class="flow-live"><i></i> LIVE DEMO</span><span>6-SCREEN LOCAL DEMO</span><span>← → TO NAVIGATE</span></div>
+<button class="flow-step active" data-step="1"><span class="n">01</span><span class="t">Today</span><span class="d">Risk &amp; deadlines</span></button>
+<button class="flow-step" data-step="2"><span class="n">02</span><span class="t">Active Draft</span><span class="d">Clauses &amp; redlines</span></button>
+<button class="flow-step" data-step="3"><span class="n">03</span><span class="t">Approvals</span><span class="d">AI checks &amp; sign-off</span></button>
+<button class="flow-step" data-step="4"><span class="n">04</span><span class="t">Client Room</span><span class="d">External signing</span></button>
+<button class="flow-step" data-step="5"><span class="n">05</span><span class="t">Precedents</span><span class="d">Public record</span></button><button class="flow-step" data-step="6"><span class="n">06</span><span class="t">AI Policy</span><span class="d">Tenants &amp; walls</span></button></nav>
+<div class="flow-meta"><span>← → TO NAVIGATE</span><a class="resource-link" href="resources/" style="margin-left:8px">Resources ↗</a></div>
 </header>
 <div class="flow-body">
 <div class="flow-stage" id="flowStage">
@@ -87,9 +87,9 @@
 </div>
 <div class="rail-section">
 <div class="rail-label">Control</div>
-<button aria-label="Command — Open the Command decision queue" class="nav-item active" data-nav="command" title="Open the Command decision queue" type="button"><svg class="i"><use href="#i-command"></use></svg>Command</button>
-<button aria-label="Matters — Open Project Atlas in Matter Control" class="nav-item" data-nav="matters" title="Open Project Atlas in Matter Control" type="button"><svg class="i"><use href="#i-matter"></use></svg>Matters<span class="nav-count">38</span></button>
-<button aria-label="Documents — Open Matter Control" class="nav-item" data-nav="documents" title="Open Matter Control" type="button"><svg class="i"><use href="#i-doc"></use></svg>Documents</button>
+<button aria-label="Today: Open the Today decision queue" class="nav-item active" data-nav="command" title="Open the Today decision queue" type="button"><svg class="i"><use href="#i-command"></use></svg>Today</button>
+<button aria-label="Matters — Open Project Atlas in Active Draft" class="nav-item" data-nav="matters" title="Open Project Atlas in Active Draft" type="button"><svg class="i"><use href="#i-matter"></use></svg>Matters<span class="nav-count">38</span></button>
+<button aria-label="Documents: Open Active Draft" class="nav-item" data-nav="documents" title="Open Active Draft" type="button"><svg class="i"><use href="#i-doc"></use></svg>Documents</button>
 <button aria-label="Approvals — Open Board Consent" class="nav-item" data-nav="approvals" title="Open Board Consent" type="button"><svg class="i"><use href="#i-check"></use></svg>Approvals<span class="nav-count">3</span></button>
 <button aria-label="Sources — Open local Sources &amp; access checks" class="nav-item" data-nav="sources" title="Open local Sources &amp; access checks" type="button"><svg class="i"><use href="#i-layers"></use></svg>Sources</button>
 </div>
@@ -98,17 +98,17 @@
 <button aria-label="Clients — Open the Atlas Client Room" class="nav-item" data-nav="clients" title="Open the Atlas Client Room" type="button"><svg class="i"><use href="#i-people"></use></svg>Clients</button>
 <button aria-label="Deadlines — Open deadline-ranked decisions" class="nav-item" data-nav="deadlines" title="Open deadline-ranked decisions" type="button"><svg class="i"><use href="#i-clock"></use></svg>Deadlines<span class="nav-count">11</span></button>
 <button aria-label="Security — Open the SPM Security Wall" class="nav-item" data-nav="security" title="Open the SPM Security Wall" type="button"><svg class="i"><use href="#i-shield"></use></svg>Security</button>
-<button aria-label="Evidence — Open the public case library" class="nav-item" data-nav="evidence" title="Open the public case library" type="button"><svg class="i"><use href="#i-doc"></use></svg>Evidence<span class="nav-count">4</span></button>
-<button aria-label="AI Controls — Open firm-owned AI policy" class="nav-item" data-nav="ai-controls" title="Open firm-owned AI policy" type="button"><svg class="i"><use href="#i-spark"></use></svg>AI Controls</button>
+<button aria-label="Precedents: Open the public case library" class="nav-item" data-nav="evidence" title="Open the public case library" type="button"><svg class="i"><use href="#i-doc"></use></svg>Precedents<span class="nav-count">4</span></button>
+<button aria-label="AI Policy: Open firm-owned AI policy" class="nav-item" data-nav="ai-controls" title="Open firm-owned AI policy" type="button"><svg class="i"><use href="#i-spark"></use></svg>AI Policy</button>
 </div>
 <div class="rail-spacer"></div>
 <div class="rail-bottom">
 <div class="user"><div class="avatar">MC</div><div><div class="user-name">Maya Chen</div><div class="user-role">PARTNER · CORPORATE</div></div></div>
-<div class="system-mini"><div><b>●</b> Local fixture · no live connection</div><div>US-EAST · 09:42:18 ET</div><div>Harlow &amp; Finch LLP</div></div>
+<div class="system-mini"><div>US-EAST · 09:42:18 ET</div><div>Harlow &amp; Finch LLP</div></div>
 </div>
 </aside>
 <header class="topbar">
-<div class="crumbs">COMMAND <span class="sep">/</span> <b>WEDNESDAY 09 DEC 2026</b></div>
+<div class="crumbs">TODAY <span class="sep">/</span> <b>WEDNESDAY 09 DEC 2026 · 09:42:18 ET</b></div>
 <div class="top-actions">
 <div class="searchbox"><svg class="i"><use href="#i-search"></use></svg><span>Search matters, documents, people</span><span class="kbd">⌘K</span></div>
 <div class="iconbtn"><svg class="i"><use href="#i-bell"></use></svg></div>
@@ -119,9 +119,9 @@
 <main class="main">
 <div class="command-header">
 <div>
-<div class="eyebrow">MORNING WINDOW <span class="muted">/ 09:42 ET</span></div>
-<h1 class="h1">Good morning, Maya.</h1>
-<p class="sub">Three decisions need you before 11:00. The other 35 active matters are nominal or already owned.</p>
+<div class="eyebrow">MATTER CONTROL LAYER · BUILT FOR IMANAGE CLOUD</div>
+<h1 class="h1">iManage stores the file. Meridian runs the close.</h1>
+<p class="sub">Turn scattered folders, Outlook threads, billing alerts, and ethical walls into one mission screen. Surface what needs partner sign-off, what broke playbook, and what is safe for the client, without migrating a single workspace.</p><p class="sub" style="margin-top:6px;color:var(--text2);font-family:var(--mono);font-size:12px;">TODAY: Three decisions before 11:00. Thirty-five matters on track. A four-week read-only pilot is available on synthetic data.</p>
 </div>
 <div class="date-block">
 <div class="d">09 DEC 2026</div>
@@ -201,7 +201,7 @@
 <span class="tiny">CREW →</span>
 </div>
 <div class="panel" style="padding:14px 16px;border-color:#263945">
-<div class="label">Flight rules <span class="cyan">/ MATTER CONTROL</span></div>
+<div class="label">Playbook <span class="cyan">/ ACTIVE DRAFT</span></div>
 <div style="margin-top:11px;font-size:11px;line-height:1.5;color:var(--muted)">The matter is the mission. The clock is real. The source trail is the record.</div>
 <div class="row" style="margin-top:10px"><span class="chip go"><svg class="i"><use href="#i-check"></use></svg> 6 GO</span><span class="chip hold"><svg class="i"><use href="#i-pause"></use></svg> 1 HOLD</span><span class="chip done">0 NO-GO</span></div>
 </div>
@@ -218,16 +218,16 @@
 <div class="brand"><svg class="brand-mark i"><use href="#i-orbit"></use></svg><div><div class="brand-name">MERIDIAN</div><div class="brand-sub">LEGAL OPERATIONS</div></div></div>
 <div class="rail-section">
 <div class="rail-label">Control</div>
-<button aria-label="Command — Open the Command decision queue" class="nav-item" data-nav="command" title="Open the Command decision queue" type="button"><svg class="i"><use href="#i-command"></use></svg>Command</button>
+<button aria-label="Today: Open the Today decision queue" class="nav-item" data-nav="command" title="Open the Today decision queue" type="button"><svg class="i"><use href="#i-command"></use></svg>Today</button>
 <button aria-label="Work Inbox — Open the decision queue" class="nav-item" data-nav="work-inbox" title="Open the decision queue" type="button"><svg class="i"><use href="#i-inbox"></use></svg>Work Inbox<span class="nav-count">14</span></button>
-<button aria-label="Matters — Open Project Atlas in Matter Control" class="nav-item" data-nav="matters" title="Open Project Atlas in Matter Control" type="button"><svg class="i"><use href="#i-matter"></use></svg>Matters<span class="nav-count">38</span></button>
-<button aria-label="Documents — Open Matter Control" class="nav-item active" data-nav="documents" title="Open Matter Control" type="button"><svg class="i"><use href="#i-doc"></use></svg>Documents</button>
+<button aria-label="Matters — Open Project Atlas in Active Draft" class="nav-item" data-nav="matters" title="Open Project Atlas in Active Draft" type="button"><svg class="i"><use href="#i-matter"></use></svg>Matters<span class="nav-count">38</span></button>
+<button aria-label="Documents: Open Active Draft" class="nav-item active" data-nav="documents" title="Open Active Draft" type="button"><svg class="i"><use href="#i-doc"></use></svg>Documents</button>
 <button aria-label="Clients — Open the Atlas Client Room" class="nav-item" data-nav="clients" title="Open the Atlas Client Room" type="button"><svg class="i"><use href="#i-people"></use></svg>Clients</button>
 <button aria-label="Client Rooms — Open the Atlas Client Room" class="nav-item" data-nav="client-rooms" title="Open the Atlas Client Room" type="button"><svg class="i"><use href="#i-room"></use></svg>Client Rooms<span class="nav-count">12</span></button>
 </div>
 <div class="rail-section">
 <div class="rail-label">Intelligence</div>
-<button aria-label="Flight Deck — Open the Flight Deck" class="nav-item" data-nav="flight-deck" title="Open the Flight Deck" type="button"><svg class="i"><use href="#i-spark"></use></svg>Flight Deck</button>
+<button aria-label="Approvals: Open Approvals" class="nav-item" data-nav="flight-deck" title="Open Approvals" type="button"><svg class="i"><use href="#i-spark"></use></svg>Approvals</button>
 <button aria-label="Access — Open local Access boundary checks" class="nav-item" data-nav="access" title="Open local Access boundary checks" type="button"><svg class="i"><use href="#i-shield"></use></svg>Access</button>
 <button aria-label="Economics — Open Matter Economics" class="nav-item" data-nav="economics" title="Open Matter Economics" type="button"><svg class="i"><use href="#i-invoice"></use></svg>Economics</button>
 </div>
@@ -256,15 +256,15 @@
 <main class="main">
 <div class="md-head">
 <div>
-<div class="eyebrow">MATTER CONTROL <span class="muted">/ INTERACTIVE DOCUMENT</span></div>
-<div class="md-title-row"><h1 class="h1">Stock Purchase Agreement</h1><span class="chip proof">v12 · 42 PAGES</span><span class="chip watch" id="mdCostChip">COST WATCH</span></div>
+<div class="eyebrow">ACTIVE DRAFT <span class="muted">/ CLAUSES &amp; REDLINES</span></div>
+<div class="md-title-row"><h1 class="h1">Stock Purchase Agreement</h1><span class="chip proof">v12 CURRENT · EXCERPT 1–12 OF 42 PAGES</span><span class="chip watch" id="mdCostChip">COST WATCH</span></div>
 <div class="mission-sub">PROJECT ATLAS <span class="sep">·</span> NORTHSTAR ROBOTICS <span class="sep">·</span> SPA v12 <span class="sep">·</span> FILED 09:41 ET <span class="sep">·</span> <span class="green">PRIVILEGED · WALL ATLAS-07</span></div>
 </div>
 <div class="md-head-actions"><button class="btn ghost small md-compare" data-md-view="redline"><svg class="i"><use href="#i-compare"></use></svg> Compare v11</button><button class="btn small" data-md-action="modal" data-target="cost" id="mdBudget"><svg class="i"><use href="#i-invoice"></use></svg> Economics</button><button aria-label="Open production readiness controls" class="btn ghost small" id="mdReadinessButton"><svg class="i"><use href="#i-shield"></use></svg> Readiness</button><button class="btn small md-decision-button" data-md-action="material" data-target="decision" id="mdDecisionButton"><svg class="i"><use href="#i-check"></use></svg> Decisions <b id="mdDecisionCount">3</b></button></div>
 </div>
 <div class="md-workspace">
 <aside class="md-outline panel">
-<div class="md-panel-head"><div class="label">Document outline <span class="cyan">/ 42 PAGES</span></div><span class="tiny">SPA v12</span></div>
+<div class="md-panel-head"><div class="label">Document outline <span class="cyan">/ 42-PAGE SOURCE (EXCERPT 1–12)</span></div><span class="tiny">SPA v12</span></div>
 <div class="md-find-wrap"><svg class="i"><use href="#i-search"></use></svg><input aria-label="Find clause or term" autocomplete="off" id="mdFind" placeholder="Find clause or term" type="text"/></div>
 <div class="md-outline-scroll">
 <div class="md-outline-label">AGREEMENT</div>
@@ -314,7 +314,7 @@
 <div class="md-clause-margin" id="mdClauseMargin">HIGH · PARTNER DECISION</div>
 <h3><span>7.3</span> Data Breach Indemnity.</h3>
 <p>Notwithstanding <button class="md-ref" data-clause="7.2" type="button">Section 7.2</button>, the Company’s aggregate liability for any Losses arising out of a <button class="md-term" data-material="definitions" type="button">Data Breach</button> <span class="md-redline-removed">shall be capped at three times (3×) the annual fees received.</span> <span class="md-redline-added">shall be uncapped and shall include all consequential damages, including lost profits and regulatory fines</span>, without regard to the limitations set forth in <button class="md-ref" data-clause="7.4" type="button">Section 7.4</button>.</p>
-<div class="md-doc-note md-internal-note"><span>AI FLIGHT DECK · CLAUSE 7.3</span>Uncapped data-breach liability differs from the playbook. Partner decision required.</div>
+<div class="md-doc-note md-internal-note"><span>APPROVALS · CLAUSE 7.3</span>Uncapped data-breach liability differs from the playbook. Partner decision required.</div>
 <div class="md-source-line"><span class="md-source-label">SOURCE</span> SPA v12 §7.3 · <button data-material="playbook" type="button">Playbook</button> · <button data-material="disclosure" type="button">Disclosure §2.4</button></div>
 </section>
 <section class="md-clause" data-clause="7.4" id="md-clause-7-4">
@@ -326,14 +326,14 @@
 <section class="md-clause" data-clause="9.1" id="md-clause-9-1">
 <h3><span>9.1</span> Conditions to Closing.</h3>
 <p>The obligations of the Purchasers are subject to the conditions set forth in this Article, including receipt of the <button class="md-ref" data-material="board" type="button">Board Consent</button> and any required regulatory approval. <span class="md-redline-added">An outside date has not been specified in this clause.</span></p>
-<div class="md-doc-note md-internal-note"><span>AI FLIGHT DECK · CLAUSE 9.1</span>No long-stop date for regulatory approval. Client counsel notified 09:31.</div>
+<div class="md-doc-note md-internal-note"><span>APPROVALS · CLAUSE 9.1</span>No long-stop date for regulatory approval. Client counsel notified 09:31.</div>
 <div class="md-source-line"><span class="md-source-label">SOURCE</span> SPA v12 §9.1 · <button data-material="memo" type="button">Closing memo</button> · <button data-material="docket" type="button">Docket</button></div>
 </section>
 <div class="md-article-head">ARTICLE 10 — CONFIDENTIALITY</div>
 <section class="md-clause" data-clause="10.2" id="md-clause-10-2">
 <h3><span>10.2</span> Confidentiality.</h3>
 <p>Each party shall hold the terms of this Agreement in confidence and may disclose them only to its representatives with a <span class="md-redline-added">need to know</span> and subject to an appropriate confidentiality undertaking.</p>
-<div class="md-doc-note md-internal-note"><span>AI FLIGHT DECK · CLAUSE 10.2</span>Larkin LLP has document-level access, not folder access. Wall Atlas-07 and a 14-day expiry apply.</div>
+<div class="md-doc-note md-internal-note"><span>APPROVALS · CLAUSE 10.2</span>Larkin LLP has document-level access, not folder access. Wall Atlas-07 and a 14-day expiry apply.</div>
 <div class="md-source-line"><span class="md-source-label">SOURCE</span> SPA v12 §10.2 · <button data-material="spm" type="button">SPM wall</button> · <button data-material="clientroom" type="button">Client Room</button></div>
 </section>
 <div class="md-article-head">ARTICLE 11 — NOTICES</div>
@@ -358,7 +358,7 @@
 <div class="md-inspector-section"><div class="md-section-label">RELATED TO THIS CLAUSE</div><div class="md-related-list" id="mdRelatedList"></div></div>
 <div class="md-inspector-section"><div class="md-section-label">SOURCE TRACE</div><div class="md-source-trace"><div class="md-source-trace-title" id="mdSourceTitle">SPA v12 §7.3</div><div class="md-source-trace-meta" id="mdSourceMeta">iManage Cloud · filed 09:42:18 ET · 6 sources linked</div></div></div>
 <div class="md-inspector-section md-ask"><div class="md-section-label">ASK MERIDIAN <span class="md-demo-badge">DEMO</span></div><div class="md-ask-hint">Source-bound questions about this clause. No live model call.</div><div class="md-ask-chips" id="mdAskChips"></div><div class="md-answer-box" id="mdAnswerBox"><div class="md-answer-kicker" id="mdAnswerKicker">SOURCE-BOUND ANSWER</div><div id="mdAnswerText"></div></div></div>
-<div class="md-inspector-actions"><button class="btn primary md-primary-action" data-md-action="approve" id="mdPrimaryAction"><svg class="i"><use href="#i-check"></use></svg> Approve 3× cap</button><button class="btn small ghost md-secondary-action" data-md-action="screen" data-target="3" id="mdSecondaryAction"><svg class="i"><use href="#i-spark"></use></svg> Open in Flight Deck</button></div>
+<div class="md-inspector-actions"><button class="btn primary md-primary-action" data-md-action="approve" id="mdPrimaryAction"><svg class="i"><use href="#i-check"></use></svg> Approve 3× cap</button><button class="btn small ghost md-secondary-action" data-md-action="screen" data-target="3" id="mdSecondaryAction"><svg class="i"><use href="#i-spark"></use></svg> Open in Approvals</button></div>
 </div>
 <button class="md-cost-strip" data-md-action="modal" data-target="cost" id="mdCostStrip"><span><span class="md-cost-label" id="mdCostLabel">FORECAST / P83</span><b id="mdCostValue">$512K</b></span><span><em id="mdCostDelta">+12.5%</em><em id="mdCostPeer">24 peers</em></span><svg class="i"><use href="#i-chev"></use></svg></button>
 </aside>
@@ -375,10 +375,10 @@
 <div class="flow-screen" data-screen="3"><section class="frame" id="screen-flightdeck">
 <aside aria-label="Primary navigation" class="rail" role="navigation">
 <div class="brand"><svg class="brand-mark i"><use href="#i-orbit"></use></svg><div><div class="brand-name">MERIDIAN</div><div class="brand-sub">LEGAL OPERATIONS</div></div></div>
-<div class="rail-section"><div class="rail-label">Control</div><button aria-label="Command — Open the Command decision queue" class="nav-item" data-nav="command" title="Open the Command decision queue" type="button"><svg class="i"><use href="#i-command"></use></svg>Command</button><button aria-label="Matters — Open Project Atlas in Matter Control" class="nav-item" data-nav="matters" title="Open Project Atlas in Matter Control" type="button"><svg class="i"><use href="#i-matter"></use></svg>Matters<span class="nav-count">38</span></button><button aria-label="Documents — Open Matter Control" class="nav-item active" data-nav="documents" title="Open Matter Control" type="button"><svg class="i"><use href="#i-doc"></use></svg>Documents</button><button aria-label="Approvals — Open Board Consent" class="nav-item" data-nav="approvals" title="Open Board Consent" type="button"><svg class="i"><use href="#i-check"></use></svg>Approvals<span class="nav-count">3</span></button><button aria-label="Sources — Open local Sources &amp; access checks" class="nav-item" data-nav="sources" title="Open local Sources &amp; access checks" type="button"><svg class="i"><use href="#i-layers"></use></svg>Sources</button></div>
-<div class="rail-section"><div class="rail-label">Practice</div><button aria-label="Clients — Open the Atlas Client Room" class="nav-item" data-nav="clients" title="Open the Atlas Client Room" type="button"><svg class="i"><use href="#i-people"></use></svg>Clients</button><button aria-label="Deadlines — Open deadline-ranked decisions" class="nav-item" data-nav="deadlines" title="Open deadline-ranked decisions" type="button"><svg class="i"><use href="#i-clock"></use></svg>Deadlines<span class="nav-count">11</span></button><button aria-label="Security — Open the SPM Security Wall" class="nav-item" data-nav="security" title="Open the SPM Security Wall" type="button"><svg class="i"><use href="#i-shield"></use></svg>Security</button><button aria-label="AI Controls — Open firm-owned AI policy" class="nav-item" data-nav="ai-controls" title="Open firm-owned AI policy" type="button"></button><button aria-label="Evidence — Open the public case library" class="nav-item" data-nav="evidence" title="Open the public case library" type="button"></button></div>
+<div class="rail-section"><div class="rail-label">Control</div><button aria-label="Today: Open the Today decision queue" class="nav-item" data-nav="command" title="Open the Today decision queue" type="button"><svg class="i"><use href="#i-command"></use></svg>Today</button><button aria-label="Matters — Open Project Atlas in Active Draft" class="nav-item" data-nav="matters" title="Open Project Atlas in Active Draft" type="button"><svg class="i"><use href="#i-matter"></use></svg>Matters<span class="nav-count">38</span></button><button aria-label="Documents: Open Active Draft" class="nav-item active" data-nav="documents" title="Open Active Draft" type="button"><svg class="i"><use href="#i-doc"></use></svg>Documents</button><button aria-label="Approvals — Open Board Consent" class="nav-item" data-nav="approvals" title="Open Board Consent" type="button"><svg class="i"><use href="#i-check"></use></svg>Approvals<span class="nav-count">3</span></button><button aria-label="Sources — Open local Sources &amp; access checks" class="nav-item" data-nav="sources" title="Open local Sources &amp; access checks" type="button"><svg class="i"><use href="#i-layers"></use></svg>Sources</button></div>
+<div class="rail-section"><div class="rail-label">Practice</div><button aria-label="Clients — Open the Atlas Client Room" class="nav-item" data-nav="clients" title="Open the Atlas Client Room" type="button"><svg class="i"><use href="#i-people"></use></svg>Clients</button><button aria-label="Deadlines — Open deadline-ranked decisions" class="nav-item" data-nav="deadlines" title="Open deadline-ranked decisions" type="button"><svg class="i"><use href="#i-clock"></use></svg>Deadlines<span class="nav-count">11</span></button><button aria-label="Security — Open the SPM Security Wall" class="nav-item" data-nav="security" title="Open the SPM Security Wall" type="button"><svg class="i"><use href="#i-shield"></use></svg>Security</button><button aria-label="AI Policy: Open firm-owned AI policy" class="nav-item" data-nav="ai-controls" title="Open firm-owned AI policy" type="button"></button><button aria-label="Precedents: Open the public case library" class="nav-item" data-nav="evidence" title="Open the public case library" type="button"></button></div>
 <div class="rail-spacer"></div>
-<div class="rail-bottom"><div class="user"><div class="avatar">MC</div><div><div class="user-name">Maya Chen</div><div class="user-role">PARTNER · CORPORATE</div></div></div><div class="system-mini"><div><b>●</b> Local fixture · no live connection</div><div>US-EAST · 09:42:18 ET</div><div>Harlow &amp; Finch LLP</div></div></div>
+<div class="rail-bottom"><div class="user"><div class="avatar">MC</div><div><div class="user-name">Maya Chen</div><div class="user-role">PARTNER · CORPORATE</div></div></div><div class="system-mini"><div>US-EAST · 09:42:18 ET</div><div>Harlow &amp; Finch LLP</div></div></div>
 </aside>
 <header class="topbar">
 <div class="crumbs">MATTERS <span class="sep">/</span> PROJECT ATLAS <span class="sep">/</span> DOCUMENTS <span class="sep">/</span> <b>SPA v12</b></div>
@@ -387,7 +387,7 @@
 <main class="main">
 <div class="deck-header">
 <div>
-<div class="eyebrow">FLIGHT DECK <span class="muted">/ DOCUMENT REVIEW</span></div>
+<div class="eyebrow">APPROVALS <span class="muted">/ AI CHECKS &amp; SIGN-OFF</span></div>
 <div class="deck-title-row"><h1 class="h1">Stock Purchase Agreement</h1><span class="chip hold"><svg class="i"><use href="#i-pause"></use></svg> HOLD</span></div>
 <div class="deck-sub">PROJECT ATLAS <span>·</span> v12 CURRENT <span>·</span> v13 STAGED <span>·</span> 09:41 ET <span>·</span> <span style="color:var(--violet)">PRIVILEGED · WALL ACTIVE</span></div>
 </div>
@@ -462,10 +462,10 @@
 <div class="flow-screen" data-screen="4"><section class="frame" id="screen-docking">
 <aside aria-label="Primary navigation" class="rail" role="navigation">
 <div class="brand"><svg class="brand-mark i"><use href="#i-orbit"></use></svg><div><div class="brand-name">MERIDIAN</div><div class="brand-sub">LEGAL OPERATIONS</div></div></div>
-<div class="rail-section"><div class="rail-label">Control</div><button aria-label="Command — Open the Command decision queue" class="nav-item" data-nav="command" title="Open the Command decision queue" type="button"><svg class="i"><use href="#i-command"></use></svg>Command</button><button aria-label="Matters — Open Project Atlas in Matter Control" class="nav-item active" data-nav="matters" title="Open Project Atlas in Matter Control" type="button"><svg class="i"><use href="#i-matter"></use></svg>Matters<span class="nav-count">38</span></button><button aria-label="Documents — Open Matter Control" class="nav-item" data-nav="documents" title="Open Matter Control" type="button"><svg class="i"><use href="#i-doc"></use></svg>Documents</button><button aria-label="Approvals — Open Board Consent" class="nav-item" data-nav="approvals" title="Open Board Consent" type="button"><svg class="i"><use href="#i-check"></use></svg>Approvals<span class="nav-count">3</span></button><button aria-label="Sources — Open local Sources &amp; access checks" class="nav-item" data-nav="sources" title="Open local Sources &amp; access checks" type="button"><svg class="i"><use href="#i-layers"></use></svg>Sources</button></div>
-<div class="rail-section"><div class="rail-label">Practice</div><button aria-label="Clients — Open the Atlas Client Room" class="nav-item" data-nav="clients" title="Open the Atlas Client Room" type="button"><svg class="i"><use href="#i-people"></use></svg>Clients</button><button aria-label="Deadlines — Open deadline-ranked decisions" class="nav-item" data-nav="deadlines" title="Open deadline-ranked decisions" type="button"><svg class="i"><use href="#i-clock"></use></svg>Deadlines<span class="nav-count">11</span></button><button aria-label="Security — Open the SPM Security Wall" class="nav-item" data-nav="security" title="Open the SPM Security Wall" type="button"><svg class="i"><use href="#i-shield"></use></svg>Security</button><button aria-label="AI Controls — Open firm-owned AI policy" class="nav-item" data-nav="ai-controls" title="Open firm-owned AI policy" type="button"></button><button aria-label="Evidence — Open the public case library" class="nav-item" data-nav="evidence" title="Open the public case library" type="button"></button></div>
+<div class="rail-section"><div class="rail-label">Control</div><button aria-label="Today: Open the Today decision queue" class="nav-item" data-nav="command" title="Open the Today decision queue" type="button"><svg class="i"><use href="#i-command"></use></svg>Today</button><button aria-label="Matters — Open Project Atlas in Active Draft" class="nav-item active" data-nav="matters" title="Open Project Atlas in Active Draft" type="button"><svg class="i"><use href="#i-matter"></use></svg>Matters<span class="nav-count">38</span></button><button aria-label="Documents: Open Active Draft" class="nav-item" data-nav="documents" title="Open Active Draft" type="button"><svg class="i"><use href="#i-doc"></use></svg>Documents</button><button aria-label="Approvals — Open Board Consent" class="nav-item" data-nav="approvals" title="Open Board Consent" type="button"><svg class="i"><use href="#i-check"></use></svg>Approvals<span class="nav-count">3</span></button><button aria-label="Sources — Open local Sources &amp; access checks" class="nav-item" data-nav="sources" title="Open local Sources &amp; access checks" type="button"><svg class="i"><use href="#i-layers"></use></svg>Sources</button></div>
+<div class="rail-section"><div class="rail-label">Practice</div><button aria-label="Clients — Open the Atlas Client Room" class="nav-item" data-nav="clients" title="Open the Atlas Client Room" type="button"><svg class="i"><use href="#i-people"></use></svg>Clients</button><button aria-label="Deadlines — Open deadline-ranked decisions" class="nav-item" data-nav="deadlines" title="Open deadline-ranked decisions" type="button"><svg class="i"><use href="#i-clock"></use></svg>Deadlines<span class="nav-count">11</span></button><button aria-label="Security — Open the SPM Security Wall" class="nav-item" data-nav="security" title="Open the SPM Security Wall" type="button"><svg class="i"><use href="#i-shield"></use></svg>Security</button><button aria-label="AI Policy: Open firm-owned AI policy" class="nav-item" data-nav="ai-controls" title="Open firm-owned AI policy" type="button"></button><button aria-label="Precedents: Open the public case library" class="nav-item" data-nav="evidence" title="Open the public case library" type="button"></button></div>
 <div class="rail-spacer"></div>
-<div class="rail-bottom"><div class="user"><div class="avatar">MC</div><div><div class="user-name">Maya Chen</div><div class="user-role">PARTNER · CORPORATE</div></div></div><div class="system-mini"><div><b>●</b> Local fixture · no live connection</div><div>US-EAST · 09:42:18 ET</div><div>Harlow &amp; Finch LLP</div></div></div>
+<div class="rail-bottom"><div class="user"><div class="avatar">MC</div><div><div class="user-name">Maya Chen</div><div class="user-role">PARTNER · CORPORATE</div></div></div><div class="system-mini"><div>US-EAST · 09:42:18 ET</div><div>Harlow &amp; Finch LLP</div></div></div>
 </aside>
 <header class="topbar">
 <div class="crumbs">MATTERS <span class="sep">/</span> PROJECT ATLAS <span class="sep">/</span> <b>DOCKING</b></div>
@@ -508,7 +508,7 @@
 <div class="client-hero"><div><div class="h2">Signing bundle</div><div class="sub">3 of 8 signature pages uploaded · 5 outstanding.</div></div><span class="chip hold"><svg class="i"><use href="#i-pause"></use></svg> HOLD</span></div>
 <div class="client-progress"><div class="progress-line"><span></span></div><div class="progress-meta"><span>3 / 8 SIGNATURE PAGES UPLOADED</span><span>39 OTHER ITEMS COMPLETE · 09:38 ET</span></div></div>
 <div class="bundle-list">
-<div class="bundle-row"><div class="fileicon"><svg class="i"><use href="#i-doc"></use></svg></div><div><div class="bundle-name">Stock Purchase Agreement · v12</div><div class="bundle-meta">PDF · 42 PAGES · 09:41 ET · M. CHEN</div></div><div class="bundle-status go">READY</div><svg class="i arrow"><use href="#i-chev"></use></svg></div>
+<div class="bundle-row"><div class="fileicon"><svg class="i"><use href="#i-doc"></use></svg></div><div><div class="bundle-name">Stock Purchase Agreement · v12</div><div class="bundle-meta">PDF · 42-PAGE SOURCE · 09:42:18 ET · M. CHEN</div></div><div class="bundle-status go">READY</div><svg class="i arrow"><use href="#i-chev"></use></svg></div>
 <div class="bundle-row"><div class="fileicon"><svg class="i"><use href="#i-doc"></use></svg></div><div><div class="bundle-name">Disclosure Schedule · v9</div><div class="bundle-meta">XLSX · 18 TABS · 08:22 ET · J. OKAFOR</div></div><div class="bundle-status go">READY</div><svg class="i arrow"><use href="#i-chev"></use></svg></div>
 <div class="bundle-row"><div class="fileicon"><svg class="i"><use href="#i-doc"></use></svg></div><div><div class="bundle-name">Signature pages · 5 outstanding</div><div class="bundle-meta">PDF · 3 OF 8 UPLOADED · 09:38 ET · LARKIN</div></div><div class="bundle-status hold">WAITING</div><svg class="i arrow"><use href="#i-chev"></use></svg></div>
 <div class="bundle-row"><div class="fileicon"><svg class="i"><use href="#i-doc"></use></svg></div><div><div class="bundle-name">Board consent · final draft</div><div class="bundle-meta">DOCX · 4 PAGES · 08:12 ET · E. PARK</div></div><div class="bundle-status watch">REVIEW</div><svg class="i arrow"><use href="#i-chev"></use></svg></div>
@@ -550,9 +550,9 @@
 </section></div>
 <div class="flow-screen" data-screen="5"><section class="frame research-frame" id="screen-public-cases">
 <aside aria-label="Primary navigation" class="rail" data-clone-rail="" role="navigation"></aside>
-<header class="topbar"><div class="crumbs">RESEARCH <span class="sep">/</span> PUBLIC CASES <span class="sep">/</span> <b>EVIDENCE LIBRARY</b></div><div class="top-actions"><div class="live"><span class="dot amber"></span> PUBLIC RECORDS</div><span class="chip">RESEARCH ONLY</span><div class="avatar">MC</div></div><a class="resource-link" href="resources/" aria-label="Open the Meridian resource library">Resources <span aria-hidden="true">↗</span></a></header>
+<header class="topbar"><div class="crumbs">RESEARCH <span class="sep">/</span> PUBLIC CASES <span class="sep">/</span> <b>PRECEDENTS</b></div><div class="top-actions"><div class="live"><span class="dot amber"></span> PUBLIC RECORDS</div><span class="chip">RESEARCH ONLY</span><div class="avatar">MC</div></div><a class="resource-link" href="resources/" aria-label="Open the Meridian resource library">Resources <span aria-hidden="true">↗</span></a></header>
 <main class="main">
-<div class="research-header"><div><div class="eyebrow">EVIDENCE LIBRARY <span class="muted">/ COURT OPINIONS &amp; PUBLIC FILINGS</span></div><h1 class="h1">Learn from real disputes.<br/>Keep the record separate.</h1><p class="sub">Public opinions provide scenario context. A public research case is not a live client matter and does not alter Atlas workspace state.</p></div><button class="btn ghost" data-extension-action="research-sources" type="button">Read source policy</button></div>
+<div class="research-header"><div><div class="eyebrow">PRECEDENTS <span class="muted">/ PUBLIC RECORD</span></div><h1 class="h1">Learn from real disputes.<br/>Keep the record separate.</h1><p class="sub">Public opinions provide scenario context. A public research case is not a live client matter and does not alter Atlas workspace state.</p></div><button class="btn ghost" data-extension-action="research-sources" type="button">Read source policy</button></div>
 <div class="research-source-note"><b>Public source library.</b> These records are real public court opinions. Summaries and simulated matter snapshots are research aids, not legal advice. “AI-failure scenario” examples describe the underlying incident, not an allegation against Meridian.</div>
 <div class="research-toolbar"><label><span class="sr-only">Search public cases</span><input aria-label="Search public cases" id="caseSearch" placeholder="Search case name, court or issue" type="search"/></label><select aria-label="Filter public cases by court" id="caseCourt"><option value="">All jurisdictions</option><option value="Delaware">Delaware</option><option value="New York">New York</option></select><select aria-label="Filter public cases by issue" id="caseType"><option value="">All issues</option><option value="Contract close">Contract close</option><option value="AI verification">AI verification</option><option value="Review evidence">Review evidence</option></select></div>
 <div class="research-workspace"><div><div class="label" id="caseCount" style="margin-bottom:12px">PUBLIC RECORDS</div><div class="research-library" id="caseLibrary"></div></div><aside aria-live="polite" class="research-reader" id="caseReader"></aside></div>
@@ -632,7 +632,7 @@ Record the provider, policy version and reviewer decision for each approved draf
 <div aria-hidden="true" class="flow-modal" id="modal-ai">
 <div class="modal-card">
 <button aria-label="Close" class="modal-close" data-close="">×</button>
-<div class="modal-kicker">AI FLIGHT DECK / RUN PLAN</div>
+<div class="modal-kicker">APPROVALS / RUN PLAN</div>
 <div class="modal-title">Prepare board consent summary</div>
 <div class="modal-plan">
 <div><b>01</b><span>Read current SPA v12 body + staged v13 amendment</span><em>2 sources</em></div>
@@ -687,7 +687,7 @@ Record the provider, policy version and reviewer decision for each approved draf
 <button data-prod-tab="benchmark"><b>04</b><span>Benchmark uncertainty</span><em>CHECK</em></button>
 </nav>
 <div class="prod-body" id="prodBody"></div>
-<footer class="prod-footer"><div><span id="prodPersist">LOCAL STORAGE</span><span class="prod-separator">/</span><b id="prodChecks">0 / 4 LOCAL CHECKS</b></div><div class="prod-footer-actions"><button class="btn ghost small" data-prod-action="export">Export audit JSON</button><button class="btn ghost small" data-prod-action="clear">Clear local data</button><button class="btn primary small" data-prod-action="close">Close</button></div></footer>
+<footer class="prod-footer"><div><span id="prodPersist">LOCAL STORAGE</span><span class="prod-separator">/</span><b id="prodChecks">UNRUN · 0 / 4 LOCAL CHECKS</b></div><div class="prod-footer-actions"><button class="btn ghost small" data-prod-action="export">Export audit JSON</button><button class="btn ghost small" data-prod-action="clear">Clear local data</button><button class="btn primary small" data-prod-action="close">Close</button></div></footer>
 </div>
 </div>
 <div aria-hidden="true" class="flow-modal" id="modal-research"><div class="modal-card modal-wide"><button aria-label="Close public source policy" class="modal-close" data-close="">×</button><div class="modal-kicker">PUBLIC SOURCE POLICY / RESEARCH ONLY</div><div class="modal-title">Real opinions, separate from client state.</div><div class="modal-note" style="font-size:12px">Official opinions support attributed scenarios and evidence-preservation design. Research summaries and synthetic snapshots are not legal advice. Opening an external opinion follows the site you choose; no private case documents are bundled or uploaded.</div><div class="source-grid" id="researchGuideList"></div><div class="modal-actions"><button class="modal-btn" data-close="">Close</button></div></div></div>
@@ -708,12 +708,12 @@ Record the provider, policy version and reviewer decision for each approved draf
 <div class="flow-toast" id="flowToast" role="status"></div>
 <script>
 const screens = [
-  {k:'01 / COMMAND', t:'Start with consequence, not chronology.', d:'The queue ranks decisions by external deadline, not arrival time. One click opens the matter.'},
-  {k:'02 / MATTER CONTROL', t:'Start with the clause, call the source.', d:'A document-first workspace: click a clause, inspect the linked playbook, disclosure, approval and economics, and switch to redline or a client-safe view.'},
-  {k:'03 / FLIGHT DECK', t:'AI work is inspectable, not a black box.', d:'The plan, sources, findings and human review are visible before anything is approved.'},
+  {k:'01 / TODAY', t:'Start with consequence, not chronology.', d:'The queue ranks decisions by external deadline, not arrival time. One click opens the matter.'},
+  {k:'02 / ACTIVE DRAFT', t:'Start with the clause, call the source.', d:'A document-first workspace: click a clause, inspect the linked playbook, disclosure, approval and economics, and switch to redline or a client-safe view.'},
+  {k:'03 / APPROVALS', t:'AI work is inspectable, not a black box.', d:'The plan, sources, findings and human review are visible before anything is approved.'},
   {k:'04 / CLIENT ROOM', t:'The same truth, through a client-safe lens.', d:'Status, requests, documents, messages and budget health, without internal margins, write-offs or privileged work product.'},
-  {k:'05 / PUBLIC CASE LIBRARY', t:'Real public evidence. Separate research state.', d:'Browse attributed court opinions, inspect exact supporting passages and take a research lesson back to the synthetic matter workspace.'},
-  {k:'06 / AI & FIRM CONTROLS', t:'The firm chooses the model and approves the rules.', d:'Configure an approved workspace, consent gate and review boundary. The local preview makes no external model call or client delivery.'}
+  {k:'05 / PRECEDENTS', t:'Real public evidence. Separate research state.', d:'Browse attributed court opinions, inspect exact supporting passages and take a research lesson back to the synthetic matter workspace.'},
+  {k:'06 / AI POLICY', t:'The firm chooses the model and approves the rules.', d:'Configure an approved workspace, consent gate and review boundary. The local preview makes no external model call or client delivery.'}
 ];
 let current = 1;
 const body = document.querySelector('.flow-body');

@@ -277,7 +277,7 @@
     $$('[data-prod-tab]', modal).forEach(function (b) { var em = $('em', b); var ok = verified[b.dataset.prodTab]; em.textContent = ok ? 'VERIFIED' : 'CHECK'; em.className = ok ? 'go' : ''; });
     $('#prodBody').innerHTML = tab === 'sources' ? renderSources() : tab === 'versions' ? renderVersions() : tab === 'answers' ? renderAnswers() : renderBenchmark();
     var s = summary();
-    $('#prodChecks').textContent = (s.checks ? s.checks + ' / 4 CHECKS COMPLETE' : 'UNRUN · 0 / 4 CHECKS'); $('#prodChecks').className = s.checks === 4 ? 'go' : '';
+    $('#prodChecks').textContent = (s.checks ? s.checks + ' / 4 CHECKS COMPLETE' : 'UNRUN · 0 / 4 LOCAL CHECKS'); $('#prodChecks').className = s.checks === 4 ? 'go' : '';
     $('#prodPersist').textContent = RENDER ? 'RENDER MODE' : persistenceOK ? 'LOCAL STORAGE · AUDIT PERSISTS' : 'MEMORY ONLY · STORAGE BLOCKED';
     var clear = $('[data-prod-action="clear"]'); if (clear) clear.textContent = pendingClear ? 'Confirm clear local data' : 'Clear local data';
   }
@@ -325,8 +325,8 @@
     var gateChanged = !prev || ['indemnityOpen', 'aiComplete', 'reviewApproved', 'signatures'].some(function (k) { return prev[k] !== s[k]; });
     if (prev) {
       if (prev.indemnityOpen && !s.indemnityOpen) { audit('INDEMNITY_APPROVED', 'SPA §7.3 · 3× cap', 'LOCAL DECISION'); if (store.consent.version !== 'v13') { store.consent.aligned = false; store.consent.approved = false; } }
-      if (!prev.aiComplete && s.aiComplete) audit('AI_REVIEW_COMPLETED', 'Flight Deck · 3 findings', 'HUMAN REVIEW NEXT');
-      if (!prev.reviewApproved && s.reviewApproved) audit('REVIEW_APPROVED', 'Flight Deck · human reviewer', 'LOCAL APPROVAL');
+      if (!prev.aiComplete && s.aiComplete) audit('AI_REVIEW_COMPLETED', 'Approvals · 3 findings', 'HUMAN REVIEW NEXT');
+      if (!prev.reviewApproved && s.reviewApproved) audit('REVIEW_APPROVED', 'Approvals · human reviewer', 'LOCAL APPROVAL');
       if (s.signatures > prev.signatures) { for (var n = prev.signatures + 1; n <= s.signatures; n++) audit('SIGNATURE_RECEIVED', 'Page ' + n + ' · ' + store.signatureVersion, 'DEMO STATUS ONLY'); }
       if (s.messages > prev.messages) audit('CLIENT_UPDATE_SENT', 'Client Room · client-safe message', 'NO EMAIL REQUIRED');
       if (!prev.indemnityOpen && s.indemnityOpen && s.signatures === 3 && !s.aiComplete) { store.signatureVersion = 'v12'; store.consent = { ref: 'BC-002', version: 'v11', status: 'REVIEW', approved: false, aligned: false }; }

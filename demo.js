@@ -41,7 +41,8 @@
     var ready = matterIsReady() && controlsReady();
 
     /* ---------------------------------------------------------- Command */
-    text('.command-header .sub', (demo.indemnityOpen ? 'Three' : 'Two') + ' decisions need you before 11:00. The other 35 active matters are nominal or already owned.');
+    var todayLine = $$('.command-header .sub')[1];
+    if (todayLine) todayLine.textContent = 'TODAY: ' + (demo.indemnityOpen ? 'Three' : 'Two') + ' decisions before 11:00. Thirty-five matters on track. A four-week read-only pilot is available on synthetic data.';
 
     var queueState = (demo.indemnityOpen && demo.signatures === 3) || (matterIsReady() && !ready) ? 'HOLD' : (ready ? 'GO' : 'WATCH');
     var qchip = $('.queue-title .chip');
@@ -88,7 +89,7 @@
         : 'The color is a prompt for a decision, not a verdict on the matter. The client-safe view shows the approved budget and the drivers the client is entitled to see.');
     }
 
-    /* -------------------------------------------------------- Flight Deck */
+    /* -------------------------------------------------------- Approvals */
     var aiLabel = $('.review-panel .panel-head .label');
     var aiChip = $('.review-panel .panel-head .chip');
     if (aiLabel) aiLabel.innerHTML = 'AI review <span class="' + (demo.aiComplete ? 'green' : 'amber') + '">/ ' + (demo.aiComplete ? '0 OPEN' : '3 OPEN') + '</span>';
@@ -191,7 +192,7 @@
       if (demo.indemnityOpen) note.innerHTML = '<b>Next:</b> approve the indemnity decision to move the cost signal from amber to green.';
       else if (!demo.aiComplete) note.innerHTML = '<b>Cost signal is green.</b> Complete the AI review to unlock partner approval.';
       else if (sigLeft > 0) note.innerHTML = '<b>Review complete.</b> Upload signature pages to move the client checklist.';
-      else if (!ready) note.innerHTML = '<b>Core decisions complete; production controls block GO.</b> Open Readiness in Matter Control for sources, consent, answer and uncertainty checks.';
+      else if (!ready) note.innerHTML = '<b>Core decisions complete; production controls block GO.</b> Open Readiness in Active Draft for sources, consent, answer and uncertainty checks.';
       else note.innerHTML = '<b>All four screens aligned.</b> Core decisions and four local readiness checks are complete.';
     }
   }

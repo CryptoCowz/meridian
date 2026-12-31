@@ -5,7 +5,7 @@
    ============================================================ */
 
 html, body.flow { height: 100%; }
-body.flow { margin: 0; overflow: hidden; background: #020304; }
+body.flow { margin: 0; overflow: hidden; background: #090B0F; }
 body.flow * { scrollbar-width: thin; }
 
 .flow-shell { height: 100vh; display: flex; flex-direction: column; }
@@ -15,9 +15,7 @@ body.flow * { scrollbar-width: thin; }
   display: flex; align-items: center; gap: 22px;
   padding: 0 24px;
   border-bottom: 1px solid var(--line);
-  background:
-    radial-gradient(700px 80px at 50% 0%, rgba(106,220,247,.08), transparent 70%),
-    linear-gradient(180deg, #070d12, #05080b);
+  background: #090B0F;
   position: relative; z-index: 20;
 }
 
@@ -209,11 +207,11 @@ body.flow * { scrollbar-width: thin; }
 .flow-toast.show { opacity: 1; transform: translate(-50%, 0); }
 
 /* ------------------------------------------------------------ render mode */
-body.render { overflow: visible; background: #020304; }
+body.render { overflow: visible; background: #090B0F; }
 body.render .flow-shell { height: auto; }
 body.render .flow-hud, body.render .flow-note { display: none; }
 body.render .demo-toggle, body.render .demo-panel { display: none; }
-body.render .flow-body { display: block; overflow: visible; background: #020304; }
+body.render .flow-body { display: block; overflow: visible; background: #090B0F; }
 body.render .flow-stage { position: static; transform: none !important; width: auto; height: auto; }
 body.render .flow-screen { display: block; width: 1600px; height: 1000px; margin: 0 0 18px; }
 body.render .flow-screen .frame { box-shadow: none; }

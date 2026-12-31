@@ -27,7 +27,7 @@ def public_campaign():
     page = page.replace('href="https://semajhtims.com/meridian/pilot.html"', 'href="../pilot.html"')
     page = page.replace('href="https://semajhtims.com/meridian/resources/"', 'href="../resources/"')
     page = page.replace('href="https://semajhtims.com/meridian/"', 'href="../"')
-    page = page.replace('Earlier public prototype', 'Open Command prototype')
+    page = page.replace('Earlier public prototype', 'Open Today prototype')
     page = page.replace('CAMPAIGN 01 / DEC 2026', 'LIVE CAMPAIGN / DEC 2026')
     page = page.replace('href="../LICENSE.txt"', 'href="../LICENSE"')
     pattern = r'<a download="" href="([^"]+-master-16x9\.mp4)"><a download="" href="([^"]+-social-9x16\.mp4)">Vertical 9:16 cut <span aria-hidden="true">↗</span></a><a href="([^"]+-transcript\.md)">Timestamped transcript <span aria-hidden="true">↗</span></a>Download supplied MP4 <svg aria-hidden="true"><use href="#i-download"></use></svg></a>'
@@ -76,7 +76,7 @@ def public_toolkit():
     page = page.replace('href="https://semajhtims.com/meridian/pilot.html"', 'href="../../pilot.html"')
     page = page.replace('href="https://semajhtims.com/meridian/resources/"', 'href="../../resources/"')
     page = page.replace('href="https://semajhtims.com/meridian/"', 'href="../../"')
-    page = page.replace('Earlier public prototype', 'Open Command prototype')
+    page = page.replace('Earlier public prototype', 'Open Today prototype')
     page = page.replace('COORDINATED LAUNCH / ALL LOCAL / NO PUBLISHING', 'PUBLISHED CAMPAIGN / DEC 30, 2026')
     page = page.replace('Video binaries are delivered separately; local download links become available when the files are supplied.', 'All six final videos, caption sidecars and timestamped transcripts are published in the <a href="../">public marketing page</a>. The full coordinated ZIP is available in the project Drive folder.')
     page = page.replace('MP4s are delivered outside this marketing ZIP.', 'All six final MP4s and the timestamped transcripts are linked from the campaign.')

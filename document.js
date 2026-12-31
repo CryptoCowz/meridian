@@ -45,7 +45,7 @@
       related: [['playbook', 'Series B playbook', 'Survival rule'], ['versions', 'Version history', 'v12 · v13 staged'], ['disclosure', 'Disclosure Schedule', 'Schedule references']],
       chips: [['What is the survival period?', 'SPA v12 §7.1 provides a 24-month survival period for the Company representations and warranties.'], ['Is this on the playbook?', 'The Series B playbook supports a 24-month survival period. The prototype does not independently verify enforceability.']],
       question: 'SPA v12 §7.1 provides a 24-month survival period. The Series B playbook rule is linked, but legal review remains necessary.',
-      primary: ['Open playbook', 'material', 'playbook'], secondary: ['Open Flight Deck', 'screen', '3']
+      primary: ['Open playbook', 'material', 'playbook'], secondary: ['Open Approvals', 'screen', '3']
     },
     '7.2': {
       number: '7.2', title: 'General Indemnity', status: 'CROSS-REFERENCED',
@@ -55,7 +55,7 @@
       related: [['playbook', 'Indemnity playbook', 'General indemnity rule'], ['disclosure', 'Disclosure Schedule', 'Underlying exceptions'], ['memo', 'Closing memo', 'Data-breach exposure']],
       chips: [['Where is the exception?', 'SPA v12 §7.3 is the data-breach exception to §7.2. It removes the fee cap and includes consequential damages in this illustrative draft.'], ['What does the playbook say?', 'The playbook supports a 3× fee cap for data-breach liability. The v12 exception is not aligned with that rule.']],
       question: 'The general indemnity is qualified by §7.3. The current data-breach exception removes the 3× fee cap; the playbook supports a partner decision.',
-      primary: ['Inspect §7.3', 'clause', '7.3'], secondary: ['Open Flight Deck', 'screen', '3']
+      primary: ['Inspect §7.3', 'clause', '7.3'], secondary: ['Open Approvals', 'screen', '3']
     },
     '7.3': {
       number: '7.3', title: 'Data Breach Indemnity', status: 'HIGH · PARTNER DECISION',
@@ -65,7 +65,7 @@
       related: [['playbook', 'Series B playbook', '3× fee-cap rule'], ['disclosure', 'Disclosure Schedule', '§2.4 · data security'], ['billing', 'Matter economics', 'Forecast · peer cohort']],
       chips: [['Why is this high risk?', 'SPA v12 §7.3 is uncapped and includes consequential damages. The Series B playbook supports a 3× fee cap. The difference is a named decision for the partner.'], ['Does v13 change the cap?', 'The proposed v13 cap is 3× annual fees and is pending approval. Approval records the decision; it does not silently rewrite the v12 body.'], ['What changed in the forecast?', 'The local prototype forecasts $512K at baseline and $498K after the indemnity decision. The peer position moves from P83 to P70. These are illustrative values.']],
       question: 'SPA v12 §7.3 removes the 3× fee cap and includes consequential damages. The playbook supports a 3× cap; the proposed v13 change is staged pending partner approval.',
-      primary: ['Approve 3× cap', 'approve', ''], secondary: ['Open Flight Deck', 'screen', '3']
+      primary: ['Approve 3× cap', 'approve', ''], secondary: ['Open Approvals', 'screen', '3']
     },
     '7.4': {
       number: '7.4', title: 'Limitations', status: 'CROSS-REFERENCED',
@@ -75,7 +75,7 @@
       related: [['billing', 'Matter economics', 'Purchase-price context'], ['playbook', 'Liability playbook', 'Cap and exceptions'], ['versions', 'Version history', 'v12 · v13 staged']],
       chips: [['What does §7.4 limit?', 'SPA v12 §7.4 generally limits aggregate liability to the Purchase Price. Its limitation is expressly disapplied to the §7.3 data-breach exception.'], ['Is the forecast a verdict?', 'No. The local forecast is an illustrative cost signal, not a legal opinion or a client billing decision.']],
       question: 'The general limitation is subject to the §7.3 exception. The economics link is illustrative; the legal exposure requires counsel review.',
-      primary: ['Review economics', 'modal', 'cost'], secondary: ['Open Flight Deck', 'screen', '3']
+      primary: ['Review economics', 'modal', 'cost'], secondary: ['Open Approvals', 'screen', '3']
     },
     '9.1': {
       number: '9.1', title: 'Closing Conditions', status: 'OPEN · CLOSING',
@@ -83,9 +83,9 @@
       head: 'AI FLIGHT DECK · CLAUSE 9.1', issue: 'No long-stop date for regulatory approval. The closing memo and board consent are linked for review.',
       sourceTitle: 'SPA v12 §9.1', sourceMeta: 'Board consent · closing memo · docket · filed 09:42 ET',
       related: [['memo', 'Closing memo', 'Regulatory approval gap'], ['board', 'Board consent', 'Review · Elena Park'], ['docket', 'Docket · policy', 'Closing context']],
-      chips: [['What is missing?', 'SPA v12 §9.1 does not specify a long-stop date for regulatory approval. The closing memo records the gap; this is not a determination of enforceability.'], ['Who owns the consent?', 'Elena Park owns the board consent review in the illustrative workflow. Complete the AI review before Flight Deck partner approval.']],
+      chips: [['What is missing?', 'SPA v12 §9.1 does not specify a long-stop date for regulatory approval. The closing memo records the gap; this is not a determination of enforceability.'], ['Who owns the consent?', 'Elena Park owns the board consent review in the illustrative workflow. Complete the AI review before Approvals partner sign-off.']],
       question: 'SPA v12 §9.1 does not specify an outside date for regulatory approval. The closing memo records the gap; partner review remains required.',
-      primary: ['Review closing memo', 'material', 'memo'], secondary: ['Open Flight Deck', 'screen', '3']
+      primary: ['Review closing memo', 'material', 'memo'], secondary: ['Open Approvals', 'screen', '3']
     },
     '10.2': {
       number: '10.2', title: 'Confidentiality', status: 'WALL ATLAS-07',
@@ -139,7 +139,7 @@
           '<h4>DATA-BREACH LIABILITY</h4><div class="md-playbook-rule"><b>3×</b><span>Cap data-breach liability at three times<br>annual fees. Partner approval required<br>for any uncapped exception.</span></div><p>The current draft contains an uncapped exception including consequential damages. The playbook rule is a drafting guardrail, not a determination that the provision is unenforceable.</p>' + callout('SOURCE-BOUND FLAG<br>SPA v12 §7.3 differs from playbook §7.2.<br>Staged remedy: SPA v13, 3× fee cap.') + row('Rule source', 'Playbook §7.2', 'PARTNER DECISION') + row('Current draft', 'SPA v12 §7.3', 'UNCAPPED', false),
           'Internal work product. Removed from the Client Room and client-safe document view.');
       },
-      foot: function () { return foot('Internal · need-to-know', button('Inspect §7.3', 'clause', '7.3', true) + button('Open Flight Deck', 'screen', '3')); }
+      foot: function () { return foot('Internal · need-to-know', button('Inspect §7.3', 'clause', '7.3', true) + button('Open Approvals', 'screen', '3')); }
     },
     board: {
       title: 'Board Consent', kicker: 'RELATED MATERIAL / APPROVAL', status: function (s) { return s.reviewApproved ? 'APPROVED' : 'REVIEW · ELENA PARK'; }, icon: 'check',
@@ -150,7 +150,7 @@
           (s.reviewApproved ? callout('Board consent approved in this local demo. No backend approval or signature was transmitted.', true) : callout('REVIEW NOTE<br>The draft consent refers to a 3× cap.<br>SPA v12 currently contains an uncapped exception.<br>Elena Park owns the consent review.')),
           'Approval status changes only in this browser session. Not legal authorization or an executed corporate record.');
       },
-      foot: function () { return foot('Owner: Elena Park', button('Open Flight Deck', 'screen', '3', true) + button('Inspect §9.1', 'clause', '9.1')); }
+      foot: function () { return foot('Owner: Elena Park', button('Open Approvals', 'screen', '3', true) + button('Inspect §9.1', 'clause', '9.1')); }
     },
     signatures: {
       title: 'Signature Pages', kicker: 'RELATED MATERIAL / EXECUTION', status: function (s) { return s.sigLeft === 0 ? 'ALL RECEIVED' : 'WAITING ON CLIENT'; }, icon: 'upload',
@@ -204,7 +204,7 @@
           '<h4>01 / DATA-BREACH INDEMNITY</h4><p>The current exception is uncapped and includes consequential damages. Playbook §7.2 supports a 3× fee cap. The 3× cap is staged in v13 and requires partner approval.</p><h4>02 / REGULATORY OUTSIDE DATE</h4><p>§9.1 does not specify an outside date for regulatory approval. The closing memo records the gap. No determination of enforceability is made here.</p>' + callout('HUMAN REVIEW REQUIRED<br>AI findings are drafting prompts, not legal conclusions.<br>Every delivery to the client requires a reviewer.'),
           'Privileged internal work product. Removed from the Client Room and client-safe document view.', true);
       },
-      foot: function () { return foot('Owner: Maya Chen', button('Open Flight Deck', 'screen', '3', true) + button('Inspect §7.3', 'clause', '7.3')); }
+      foot: function () { return foot('Owner: Maya Chen', button('Open Approvals', 'screen', '3', true) + button('Inspect §7.3', 'clause', '7.3')); }
     },
     docket: {
       title: 'D&O Policy · Docket', kicker: 'RELATED MATERIAL / DOCKET', status: 'SEPARATE COVERAGE', icon: 'shield', meta: 'Policy DNO-ATL-004 · illustrative record',
@@ -224,7 +224,7 @@
     company: {
       title: 'Company Profile', kicker: 'RELATED MATERIAL / ENTITY', status: 'SOURCE LINKED', icon: 'matter', meta: 'Northstar Robotics · Delaware corporation · illustrative',
       build: function () { return sheet('MATTER PROFILE · PROJECT ATLAS', 'Northstar Robotics, Inc.', 'Delaware corporation · Series B · ILLUSTRATIVE',
-          row('Entity type', 'CORPORATION', 'DELAWARE', true) + row('Matter owner', 'HARLOW & FINCH LLP', 'PARTNER REVIEW') + row('Current document', 'SPA v12', '42 PAGES') + '<p>Northstar Robotics is the Company in the Agreement. Entity records, charter and cap table are linked source references; they are not copied into the prototype.</p>' + callout('Client-safe entity facts.<br>No privileged work product is included.'),
+          row('Entity type', 'CORPORATION', 'DELAWARE', true) + row('Matter owner', 'HARLOW & FINCH LLP', 'PARTNER REVIEW') + row('Current document', 'SPA v12 (Current)', '42-PAGE SOURCE (EXCERPT 1–12)') + '<p>Northstar Robotics is the Company in the Agreement. Entity records, charter and cap table are linked source references; they are not copied into the prototype.</p>' + callout('Client-safe entity facts.<br>No privileged work product is included.'),
           'Company names and entity details are illustrative. No external entity database was queried.');
       },
       foot: function () { return foot('Profile · source only', button('Inspect preamble', 'clause', 'parties', true) + clientButton()); }
@@ -248,7 +248,7 @@
       build: function (s) { return sheet('PROJECT ATLAS · DECISION RECORD', 'Decisions and owners', 'Illustrative decision log · ILLUSTRATIVE',
           '<div class="md-sheet-table">' + row('01 / Approve 3× indemnity cap', 'YOU · 10:30 ET', s.indemnityOpen ? 'OPEN' : 'RESOLVED', !s.indemnityOpen) + row('02 / Finalize board consent', 'ELENA PARK · 12:00 ET', s.reviewApproved ? 'APPROVED' : s.aiComplete ? 'READY' : 'AI REVIEW', s.reviewApproved) + row('03 / Approve 14-day access for L. Park', 'SECURITY · 10:00 ET', 'WALL ATLAS-07', true) + '</div><p>The decision record links each decision to its owner, source and deadline. Approving the cap records the decision; the v12 body is annotated and v13 is staged, not silently rewritten.</p>' + callout(s.indemnityOpen ? 'One cost-related decision remains open.<br>Forecast $512K · P83 · WATCH.' : 'Indemnity decision resolved.<br>Forecast $498K · P70 · ' + (s.ready ? 'GO' : 'WATCH') + '.', !s.indemnityOpen), 'A local demonstration of decision state. No approval is transmitted to a backend.');
       },
-      foot: function () { return foot('Decision owner: partner', button('Inspect §7.3', 'clause', '7.3', true) + button('Open Flight Deck', 'screen', '3')); }
+      foot: function () { return foot('Decision owner: partner', button('Inspect §7.3', 'clause', '7.3', true) + button('Open Approvals', 'screen', '3')); }
     }
   };
   MATERIALS['exhibit-a'] = MATERIALS.exhibit;
@@ -422,7 +422,7 @@
     else if (action === 'view') { closeDrawer(); setView(target); }
     else if (action === 'readiness') { closeDrawer(); if (window.MeridianProduction) window.MeridianProduction.open(); }
     else if (action === 'modal') { closeDrawer(); if (typeof window.openModal === 'function') window.openModal(target); }
-    else if (action === 'screen') { closeDrawer(); if (typeof window.closeModals === 'function') window.closeModals(); if (typeof window.showScreen === 'function') window.showScreen(Number(target), false); if (target === '4') toast('Client Room · same shared state, client-safe lens'); if (target === '3') toast('Flight Deck · inspect AI plan, sources and findings'); }
+    else if (action === 'screen') { closeDrawer(); if (typeof window.closeModals === 'function') window.closeModals(); if (typeof window.showScreen === 'function') window.showScreen(Number(target), false); if (target === '4') toast('Client Room · same shared state, client-safe lens'); if (target === '3') toast('Approvals · inspect AI plan, sources and findings'); }
     else if (action === 'approve') {
       var api = window.MeridianDemo;
       if (selectedClause !== '7.3') { toast('Select §7.3 to review the indemnity decision'); return; }

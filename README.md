@@ -1,10 +1,10 @@
-# Meridian — Matter Control
+# Meridian: Matter Control Layer
 
-Meridian is a synthetic, document-first legal-matter control prototype and an iManage alternative concept, with a SpaceX Starship launch-console-inspired interface. The agreement is the workspace, rather than a document image behind a dashboard.
+Meridian is a synthetic, document-first governed matter control layer built on top of iManage Cloud, with no rip-and-replace. The agreement is the workspace, rather than a document image behind a dashboard. The interface is inspired by launch-console clarity.
 
 [Live prototype](https://semajhtims.com/meridian/) · [Resource library](https://semajhtims.com/meridian/resources/) · [Buyer and pilot brief](https://semajhtims.com/meridian/pilot.html)
 
-![Meridian’s synthetic Command and Matter Control workspace](social-preview.png)
+![Meridian’s synthetic Today and Active Draft workspace](social-preview.png)
 
 **SIMULATION · SYNTHETIC DATA · READ-ONLY CONCEPT.** Every party, clause, source excerpt, permission, signature record, message and historical cohort is fictional. This is a local UX and governance demonstration, not legal advice, a production case-management system or a certified security boundary. It does not connect to iManage or call a legal AI model.
 
@@ -27,25 +27,25 @@ The preview server exposes `/health`, the route manifest and the generated `/res
 
 | Screen | What to explore |
 |---|---|
-| **Command** | A synthetic portfolio, priority matters, deadlines, status and the economics capsule |
-| **Matter Control** | Select clauses and references, open related material, search the outline, compare Draft/Redline/Client-safe views |
-| **Flight Deck** | Human sign-off and local readiness checks before a matter can show GO |
-| **Client Room** | Client-safe presentation without internal notes |
-| **Evidence Library** | Source-bound public-case research, filters and citation readers |
-| **AI Controls** | Synthetic adapter contracts, policy checks and local answer-validation boundaries |
+| **Today** | Risk and deadlines: a synthetic portfolio, priority matters, status and the economics capsule |
+| **Active Draft** | Clauses and redlines: select references, open related material, search the outline, compare Draft/Redline/Client-safe views |
+| **Approvals** | AI checks and sign-off, plus local readiness checks before a matter can show GO |
+| **Client Room** | External signing and client-safe presentation without internal notes |
+| **Precedents** | Public record: source-bound public-case research, filters and citation readers |
+| **AI Policy** | Tenants and walls: synthetic adapter contracts, policy checks and local answer-validation boundaries |
 
-GO / HOLD / WATCH describe this demonstration’s local state. They are not legal-release approval or evidence of production enforcement. “Flight Deck” means a review and sign-off queue here, not an actual launch operation.
+GO / HOLD / WATCH describe this demonstration’s local state. They are not legal-release approval or evidence of production enforcement. Approvals is a review and sign-off queue, not an actual launch operation.
 
 ## Walk through the demonstration
 
-Use the screen tabs, Next/Previous or keys 1–4 to navigate the main workflow. Evidence Library and AI Controls are additional screens available from the primary navigation.
+Use the screen tabs, Next/Previous or keys 1–4 to navigate the main workflow. Precedents and AI Policy are additional screens available from the primary navigation.
 
-1. **Approve §7.3.** Review the staged change in Matter Control and record a local human approval. Inspect the eight original signature pages.
+1. **Approve §7.3.** Review the staged change in Active Draft and record a local human approval. Inspect the eight original signature pages.
 2. **Check readiness.** Open Readiness and run six synthetic adapter checks and three access-boundary tests.
 3. **Align the amendment.** Inspect the staged board record against v13. Record its local approval, confirm the signing-set restart and upload eight new pages.
 4. **Review a supported answer.** Ask a source-bound question, inspect its citations and record source review. Unknown questions, missing dates, unsupported execution claims and client-only requests abstain.
 5. **Examine benchmark uncertainty.** Inspect matched and excluded cohorts, median intervals and forecast uncertainty. Acknowledge the limits, then change cohort mode to see the previous review invalidate.
-6. **Return to Command.** Once all four local readiness checks pass, Command and the Client Room can show GO. Reload restores the demonstration.
+6. **Return to Today.** Once all four local readiness checks pass, Today and the Client Room can show GO. Reload restores the demonstration.
 
 All 59 left-rail controls are native buttons with pointer, Enter and Space activation, visible focus and an active state. The 15 distinct destinations open local views, materials, readiness or economics. Escape dismisses the active overlay.
 
@@ -57,9 +57,9 @@ The economics example is synthetic calibration, not measured market fees: 32 rec
 
 The header’s **Missions 0/4** launcher opens four optional synthetic training scenarios: verify a source, pass the three local access-boundary tests, review a correctly withheld unsupported answer, and notice a benchmark review becoming stale. Source Verified, Boundary Keeper, Uncertainty Spotter and Current Record are local practice signals. No cash prizes, approval-count rankings, billable-time races or punitive streaks are awarded.
 
-Flight Deck adds a five-stage demonstration strip: inspect the amendment; verify sources; test boundaries; resolve review findings; record human approval. The existing four actual readiness checks, consent and named human approval remain authoritative. Practice never changes GO / HOLD / WATCH or unlocks legal delivery. Practice is session-friendly on phones, retains keyboard focus inside the dialog and suppresses transitions with reduced motion.
+Approvals adds a five-stage demonstration strip: inspect the amendment; verify sources; test boundaries; resolve review findings; record human approval. The existing four actual readiness checks, consent and named human approval remain authoritative. Practice never changes GO / HOLD / WATCH or unlocks legal delivery. Practice is session-friendly on phones, retains keyboard focus inside the dialog and suppresses transitions with reduced motion.
 
-The opt-in cooperative firm mission uses a fictional closing package and rejects unsafe redaction choices without ranking attorneys. The buyer evaluation checklist covers firm-owned keys, approved egress, human sign-off, source permissions, client-safe scope and retention/exit, followed by a proposed four-week read-only discovery → governed snapshot → acceptance/exit pilot. A completed four-scenario path creates **Meridian Operator — Source-Bound Review**, explicitly local product training, not legal competence, accreditation or security certification.
+The opt-in cooperative firm mission uses a fictional closing package and rejects unsafe redaction choices without ranking attorneys. The buyer evaluation checklist covers firm-owned keys, approved egress, human sign-off, source permissions, client-safe scope and retention/exit, followed by a proposed four-week read-only pilot on synthetic data with no live connectors: Week 1 discovery, a governed snapshot, then acceptance and exit. A completed four-scenario path creates **Meridian Operator: Source-Bound Review**, explicitly local product training, not legal competence, accreditation or security certification.
 
 Practice is stored separately in `meridian.practice.v1`. Reload restores it. **Reset demo** retains it; **Clear practice progress** confirms, resets dependent demonstration gates, and retains the existing checksummed local audit. The practice JSON export includes an explicit synthetic/local-training notice. `?render=1` neither reads nor writes practice state and does not earn achievements. See [the mission guide](resource-hub/docs/professional-missions.md).
 

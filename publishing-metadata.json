@@ -3,9 +3,9 @@
   "public_origin": "https://semajhtims.com/meridian/",
   "product": {
     "name": "Meridian",
-    "title": "Meridian | Six-Screen Matter Control Prototype",
+    "title": "Meridian | Matter Control Layer · Built for iManage Cloud",
     "short_description": "Explore a document-first legal workspace with public-case evidence, governed AI controls and synthetic budget signals.",
-    "long_description": "Meridian connects Command, Matter Control, Flight Deck, Client Room, Evidence Library and AI Controls. Public court-opinion research and firm-governed BYO AI are local simulations; all client matters and costs are synthetic.",
+    "long_description": "Meridian connects Today, Active Draft, Approvals, Client Room, Precedents and AI Policy. Public court-opinion research and firm-governed BYO AI are local simulations; all client matters and costs are synthetic.",
     "tagline": "The matter is the document. The document is the workspace.",
     "audience": "Legal operations teams, partners, in-house counsel and product reviewers evaluating a document-first matter workspace.",
     "boundary": "Interactive concept demo. Matters, agreement text, sources, permissions, approvals, answers and cost cohorts are fictional or synthetic. No live legal-system integrations, real model calls or production enforcement are included.",
