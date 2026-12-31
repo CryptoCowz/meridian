@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-30",
+  "files": [
+    {
+      "path": "resources/downloads/meridian-gamification-marketing-package.zip",
+      "remote_bytes_before": 4576250,
+      "bytes": 4576250,
+      "sha256": "90523947baf30292cceb20000d1f5018a82595a54aacf5bf7d4aecdd2c9f0c3a",
+      "expected_sha256": "90523947baf30292cceb20000d1f5018a82595a54aacf5bf7d4aecdd2c9f0c3a",
+      "exact_https_verified": true,
+      "method": "Scoped FTP APPE in 10 MiB chunks; remote size checks after every append; final exact HTTPS SHA-256",
+      "steps": [
+        {
+          "offset": 0,
+          "bytes_appended": 4576250,
+          "remote_verified_bytes": 4576250,
+          "checked_at_utc": "2026-12-31T07:12:44.933185+00:00"
+        }
+      ],
+      "checked_at_utc": "2026-12-31T07:12:56.735547+00:00"
+    }
+  ],
+  "complete": true,
+  "scope": "Only the deferred reviewed Meridian downloads; host/security configuration untouched"
+}

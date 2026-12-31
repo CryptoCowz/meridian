@@ -1,0 +1,59 @@
+FAIL hosted MP4 range prefix and MIME (full exact identity checked separately): meridian-01-readiness-over-clicks-master-16x9.mp4 465
+FAIL native optional VTT available: meridian-01-readiness-over-clicks-master-16x9.mp4 
+FAIL timestamped transcript available: meridian-01-readiness-over-clicks-master-16x9.mp4 
+FAIL hosted MP4 range prefix and MIME (full exact identity checked separately): meridian-01-readiness-over-clicks-social-9x16.mp4 465
+FAIL native optional VTT available: meridian-01-readiness-over-clicks-social-9x16.mp4 
+FAIL timestamped transcript available: meridian-01-readiness-over-clicks-social-9x16.mp4 
+FAIL hosted MP4 range prefix and MIME (full exact identity checked separately): meridian-02-uncertainty-is-a-skill-master-16x9.mp4 465
+FAIL native optional VTT available: meridian-02-uncertainty-is-a-skill-master-16x9.mp4 
+FAIL timestamped transcript available: meridian-02-uncertainty-is-a-skill-master-16x9.mp4 
+FAIL hosted MP4 range prefix and MIME (full exact identity checked separately): meridian-02-uncertainty-is-a-skill-social-9x16.mp4 465
+FAIL native optional VTT available: meridian-02-uncertainty-is-a-skill-social-9x16.mp4 
+FAIL timestamped transcript available: meridian-02-uncertainty-is-a-skill-social-9x16.mp4 
+FAIL hosted MP4 range prefix and MIME (full exact identity checked separately): meridian-03-governed-missions-master-16x9.mp4 465
+FAIL native optional VTT available: meridian-03-governed-missions-master-16x9.mp4 
+FAIL timestamped transcript available: meridian-03-governed-missions-master-16x9.mp4 
+FAIL hosted MP4 range prefix and MIME (full exact identity checked separately): meridian-03-governed-missions-social-9x16.mp4 465
+FAIL native optional VTT available: meridian-03-governed-missions-social-9x16.mp4 
+FAIL timestamped transcript available: meridian-03-governed-missions-social-9x16.mp4 
+PASS reviewed ZIP local integrity: meridian-browser-source-2026-12-30.zip 
+FAIL hosted ZIP range prefix and binary MIME: meridian-browser-source-2026-12-30.zip 465
+PASS reviewed ZIP local integrity: meridian-gamification-marketing-package.zip 
+FAIL hosted ZIP range prefix and binary MIME: meridian-gamification-marketing-package.zip 465
+PASS public marketing route returns 200 
+PASS marketing title and canonical URL 
+PASS campaign has three nonautoplay landscape masters 
+PASS final video plays from public route: 1 {'w': 1920, 'h': 1080, 'duration': 74.466667, 'captions': 'disabled'}
+PASS optional English captions enable on request: 1 
+PASS on-demand video progresses with optional captions: 1 
+PASS pause works for public final video: 1 
+PASS final video plays from public route: 2 {'w': 1920, 'h': 1080, 'duration': 66.34, 'captions': 'disabled'}
+PASS optional English captions enable on request: 2 
+PASS on-demand video progresses with optional captions: 2 
+PASS pause works for public final video: 2 
+Traceback (most recent call last):
+  File "/home/ubuntu/meridian/test_marketing_hosted_20261231.py", line 52, in <module>
+    page.wait_for_function('(v)=>v.readyState>=2', arg=video.element_handle())
+  File "/usr/local/lib/python3.12/dist-packages/playwright/sync_api/_generated.py", line 21268, in wait_for_function
+    self._sync(
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/_sync_base.py", line 124, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/page.py", line 1609, in wait_for_function
+    return await self._main_frame.wait_for_function(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/frame.py", line 1209, in wait_for_function
+    result = await self._channel.waitForFunction(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/channel_owner.py", line 387, in finish
+    raise e from None
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Page.wait_for_function: Timeout 15000ms exceeded.

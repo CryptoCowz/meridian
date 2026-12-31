@@ -1,0 +1,70 @@
+Verified 37 old backups; marked genuine replacement required
+Already backed up: 96 pending: 37
+RETRY README.md 1 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION README.md seconds=300
+RETRY README.md 2 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION README.md seconds=300
+VERIFIED README.md
+PROGRESS 1 / 37 ; total verified 97
+RETRY index.html 1 TimeoutError timed out
+STAGE_PHASE index.html store temporary
+STAGE_RETRY index.html TimeoutError timed out
+HOST_COOLDOWN_CONNECTION index.html seconds=300
+RETRY index.html 2 TimeoutError timed out
+STAGE_PHASE index.html store temporary
+STAGE_RETRY index.html KeyError '.meridian-index-stage-20261231.html'
+HOST_COOLDOWN_CONNECTION index.html seconds=300
+RETRY index.html 3 TimeoutError timed out
+STAGE_PHASE index.html store temporary
+STAGE_RETRY index.html KeyError '.meridian-index-stage-20261231.html'
+HOST_COOLDOWN_CONNECTION index.html seconds=300
+VERIFIED index.html
+PROGRESS 2 / 37 ; total verified 98
+RETRY manus-routes.json 1 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION manus-routes.json seconds=300
+RETRY manus-routes.json 2 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION manus-routes.json seconds=300
+RETRY manus-routes.json 3 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION manus-routes.json seconds=300
+RETRY manus-routes.json 4 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION manus-routes.json seconds=300
+RETRY manus-routes.json 5 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION manus-routes.json seconds=300
+VERIFIED manus-routes.json
+PROGRESS 3 / 37 ; total verified 99
+RETRY production.js 1 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION production.js seconds=300
+VERIFIED production.js
+PROGRESS 4 / 37 ; total verified 100
+VERIFIED public/manus-routes.json
+PROGRESS 5 / 37 ; total verified 101
+RETRY resources/files/read/01-core-ux.html 1 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION resources/files/read/01-core-ux.html seconds=300
+RETRY resources/files/read/01-core-ux.html 2 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION resources/files/read/01-core-ux.html seconds=300
+VERIFIED resources/files/read/01-core-ux.html
+PROGRESS 6 / 37 ; total verified 102
+RETRY resources/files/read/02-performance-search.html 1 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION resources/files/read/02-performance-search.html seconds=300
+RETRY resources/files/read/02-performance-search.html 2 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION resources/files/read/02-performance-search.html seconds=300
+VERIFIED resources/files/read/02-performance-search.html
+PROGRESS 7 / 37 ; total verified 103
+RETRY resources/files/read/03-security-ai.html 1 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION resources/files/read/03-security-ai.html seconds=300
+RETRY resources/files/read/03-security-ai.html 2 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION resources/files/read/03-security-ai.html seconds=300
+RETRY resources/files/read/03-security-ai.html 3 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION resources/files/read/03-security-ai.html seconds=300
+RETRY resources/files/read/03-security-ai.html 4 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION resources/files/read/03-security-ai.html seconds=300
+VERIFIED resources/files/read/03-security-ai.html
+PROGRESS 8 / 37 ; total verified 104
+RETRY resources/files/read/04-integration-versions.html 1 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION resources/files/read/04-integration-versions.html seconds=300
+VERIFIED resources/files/read/04-integration-versions.html
+PROGRESS 9 / 37 ; total verified 105
+RETRY resources/files/read/05-mobile-admin-migration.html 1 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION resources/files/read/05-mobile-admin-migration.html seconds=300
+VERIFIED resources/files/read/05-mobile-admin-migration.html
+PROGRESS 10 / 37 ; total verified 106

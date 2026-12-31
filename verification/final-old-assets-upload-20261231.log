@@ -1,0 +1,40 @@
+Verified 37 old backups; marked genuine replacement required
+Already backed up: 96 pending: 37
+RETRY README.md 1 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION README.md seconds=300
+RETRY README.md 2 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION README.md seconds=300
+VERIFIED README.md
+PROGRESS 1 / 37 ; total verified 97
+RETRY index.html 1 TimeoutError timed out
+STAGE_PHASE index.html store temporary
+STAGE_RETRY index.html TimeoutError timed out
+HOST_COOLDOWN_CONNECTION index.html seconds=300
+VERIFIED index.html
+PROGRESS 2 / 37 ; total verified 98
+VERIFIED manus-routes.json
+PROGRESS 3 / 37 ; total verified 99
+VERIFIED production.js
+PROGRESS 4 / 37 ; total verified 100
+VERIFIED public/manus-routes.json
+PROGRESS 5 / 37 ; total verified 101
+VERIFIED resources/files/read/01-core-ux.html
+PROGRESS 6 / 37 ; total verified 102
+VERIFIED resources/files/read/02-performance-search.html
+PROGRESS 7 / 37 ; total verified 103
+RETRY resources/files/read/03-security-ai.html 1 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION resources/files/read/03-security-ai.html seconds=300
+VERIFIED resources/files/read/03-security-ai.html
+PROGRESS 8 / 37 ; total verified 104
+RETRY resources/files/read/04-integration-versions.html 1 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION resources/files/read/04-integration-versions.html seconds=300
+RETRY resources/files/read/04-integration-versions.html 2 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION resources/files/read/04-integration-versions.html seconds=300
+VERIFIED resources/files/read/04-integration-versions.html
+PROGRESS 9 / 37 ; total verified 105
+RETRY resources/files/read/05-mobile-admin-migration.html 1 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION resources/files/read/05-mobile-admin-migration.html seconds=300
+RETRY resources/files/read/05-mobile-admin-migration.html 2 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION resources/files/read/05-mobile-admin-migration.html seconds=300
+RETRY resources/files/read/05-mobile-admin-migration.html 3 TimeoutError timed out
+HOST_COOLDOWN_CONNECTION resources/files/read/05-mobile-admin-migration.html seconds=300

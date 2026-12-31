@@ -1,0 +1,174 @@
+Completing downloads/meridian-browser-source-2026-12-30.zip remote 14013744 source 121517982
+ZIP_APPEND_RETRY downloads/meridian-browser-source-2026-12-30.zip 14013744 1 TimeoutError timed out
+APPEND_VERIFIED downloads/meridian-browser-source-2026-12-30.zip 24499504 / 121517982
+ZIP_APPEND_RETRY downloads/meridian-browser-source-2026-12-30.zip 24499504 1 TimeoutError timed out
+APPEND_VERIFIED downloads/meridian-browser-source-2026-12-30.zip 34985264 / 121517982
+ZIP_APPEND_RETRY downloads/meridian-browser-source-2026-12-30.zip 34985264 1 TimeoutError timed out
+ZIP_APPEND_RETRY downloads/meridian-browser-source-2026-12-30.zip 34985264 2 TimeoutError timed out
+APPEND_VERIFIED downloads/meridian-browser-source-2026-12-30.zip 45471024 / 121517982
+ZIP_APPEND_RETRY downloads/meridian-browser-source-2026-12-30.zip 45471024 1 TimeoutError timed out
+ZIP_APPEND_RETRY downloads/meridian-browser-source-2026-12-30.zip 45471024 2 TimeoutError timed out
+ZIP_APPEND_RETRY downloads/meridian-browser-source-2026-12-30.zip 45471024 3 TimeoutError timed out
+APPEND_VERIFIED downloads/meridian-browser-source-2026-12-30.zip 55956784 / 121517982
+ZIP_APPEND_RETRY downloads/meridian-browser-source-2026-12-30.zip 55956784 1 TimeoutError timed out
+ZIP_APPEND_RETRY downloads/meridian-browser-source-2026-12-30.zip 55956784 2 TimeoutError timed out
+APPEND_VERIFIED downloads/meridian-browser-source-2026-12-30.zip 66442544 / 121517982
+ZIP_APPEND_RETRY downloads/meridian-browser-source-2026-12-30.zip 66442544 1 TimeoutError timed out
+APPEND_VERIFIED downloads/meridian-browser-source-2026-12-30.zip 76928304 / 121517982
+APPEND_VERIFIED downloads/meridian-browser-source-2026-12-30.zip 87414064 / 121517982
+ZIP_APPEND_RETRY downloads/meridian-browser-source-2026-12-30.zip 87414064 1 RuntimeError Unexpected remote size before append
+ZIP_APPEND_RETRY downloads/meridian-browser-source-2026-12-30.zip 87414064 2 TimeoutError timed out
+ZIP_APPEND_RETRY downloads/meridian-browser-source-2026-12-30.zip 87414064 3 TimeoutError timed out
+APPEND_VERIFIED downloads/meridian-browser-source-2026-12-30.zip 97899824 / 121517982
+ZIP_APPEND_RETRY downloads/meridian-browser-source-2026-12-30.zip 97899824 1 TimeoutError timed out
+APPEND_VERIFIED downloads/meridian-browser-source-2026-12-30.zip 108385584 / 121517982
+APPEND_VERIFIED downloads/meridian-browser-source-2026-12-30.zip 118871344 / 121517982
+APPEND_VERIFIED downloads/meridian-browser-source-2026-12-30.zip 121517982 / 121517982
+FINAL_ZIP downloads/meridian-browser-source-2026-12-30.zip MATCH True
+Traceback (most recent call last):
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 34, in <module>
+    source=ROOT/'dist'/name;data=source.read_bytes();expected=len(data);start=remote_size(name);steps=[]
+                                                                              ^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 30, in remote_size
+    if r.returncode or r.stdout.strip()!='206':raise RuntimeError('Remote size unavailable: '+name+' '+r.stderr)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Remote size unavailable: downloads/meridian-gamification-marketing-package.zip 
+Traceback (most recent call last):
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 40, in <module>
+    data=source.read_bytes();start=remote_size(name);steps=[]
+                                   ^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 30, in remote_size
+    if r.returncode or r.stdout.strip()!='206':raise RuntimeError('Remote size unavailable: '+name+' '+r.stderr)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Remote size unavailable: downloads/meridian-gamification-marketing-package.zip 
+Traceback (most recent call last):
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 40, in <module>
+    data=source.read_bytes();start=remote_size(name);steps=[]
+                                   ^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 30, in remote_size
+    if r.returncode or r.stdout.strip()!='206':raise RuntimeError('Remote size unavailable: '+name+' '+r.stderr)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Remote size unavailable: downloads/meridian-gamification-marketing-package.zip 
+Completing downloads/meridian-gamification-marketing-package.zip remote 0 source 4576250
+ZIP_APPEND_RETRY downloads/meridian-gamification-marketing-package.zip 0 1 TimeoutError timed out
+ZIP_APPEND_RETRY downloads/meridian-gamification-marketing-package.zip 0 2 TimeoutError timed out
+ZIP_APPEND_RETRY downloads/meridian-gamification-marketing-package.zip 0 3 TimeoutError timed out
+APPEND_VERIFIED downloads/meridian-gamification-marketing-package.zip 4576250 / 4576250
+FINAL_ZIP downloads/meridian-gamification-marketing-package.zip MATCH True
+Traceback (most recent call last):
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 44, in <module>
+    data=source.read_bytes();start=remote_size(name);steps=[]
+                                   ^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 34, in remote_size
+    if r.returncode or r.stdout.strip() not in ('200','206') or total<0:raise RuntimeError('Remote size unavailable: '+name+' '+r.stderr)
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Remote size unavailable: resources/downloads/meridian-browser-source-2026-12-30.zip 
+Traceback (most recent call last):
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 44, in <module>
+    data=source.read_bytes();start=remote_size(name);steps=[]
+                                   ^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 34, in remote_size
+    if r.returncode or r.stdout.strip() not in ('200','206') or total<0:raise RuntimeError('Remote size unavailable: '+name+' '+r.stderr)
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Remote size unavailable: resources/downloads/meridian-browser-source-2026-12-30.zip 
+Traceback (most recent call last):
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 44, in <module>
+    data=source.read_bytes();start=remote_size(name);steps=[]
+                                   ^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 34, in remote_size
+    if r.returncode or r.stdout.strip() not in ('200','206') or total<0:raise RuntimeError('Remote size unavailable: '+name+' '+r.stderr)
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Remote size unavailable: resources/downloads/meridian-browser-source-2026-12-30.zip 
+Traceback (most recent call last):
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 60, in <module>
+    data=source.read_bytes();start=remote_size(name);steps=[]
+                                   ^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 34, in remote_size
+    if r.returncode or r.stdout.strip() not in ('200','206') or total<0:raise RuntimeError('Remote size unavailable: '+name+' '+r.stderr)
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Remote size unavailable: resources/downloads/meridian-browser-source-2026-12-30.zip 
+Traceback (most recent call last):
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 67, in <module>
+    active.sendcmd('TYPE I');active.sendcmd('STOR '+source.name);connection.close();active.getresp()
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ftplib.py", line 281, in sendcmd
+    return self.getresp()
+           ^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ftplib.py", line 244, in getresp
+    resp = self.getmultiline()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ftplib.py", line 230, in getmultiline
+    line = self.getline()
+           ^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ftplib.py", line 212, in getline
+    line = self.file.readline(self.maxline + 1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: timed out
+Traceback (most recent call last):
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 67, in <module>
+    active.sendcmd('TYPE I');active.sendcmd('STOR '+source.name);connection.close();active.getresp()
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ftplib.py", line 281, in sendcmd
+    return self.getresp()
+           ^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ftplib.py", line 244, in getresp
+    resp = self.getmultiline()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ftplib.py", line 230, in getmultiline
+    line = self.getline()
+           ^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ftplib.py", line 212, in getline
+    line = self.file.readline(self.maxline + 1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: timed out
+Completing resources/downloads/meridian-browser-source-2026-12-30.zip remote 0 source 0
+FINAL_ZIP resources/downloads/meridian-browser-source-2026-12-30.zip MATCH True
+Traceback (most recent call last):
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 72, in <module>
+    start=remote_size(name);steps=[]
+          ^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 34, in remote_size
+    if r.returncode or r.stdout.strip() not in ('200','206') or total<0:raise RuntimeError('Remote size unavailable: '+name+' '+r.stderr)
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Remote size unavailable: resources/downloads/meridian-gamification-marketing-package.zip 
+Traceback (most recent call last):
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 72, in <module>
+    start=remote_size(name);steps=[]
+          ^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 34, in remote_size
+    if r.returncode or r.stdout.strip() not in ('200','206') or total<0:raise RuntimeError('Remote size unavailable: '+name+' '+r.stderr)
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Remote size unavailable: resources/downloads/meridian-gamification-marketing-package.zip 
+Traceback (most recent call last):
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 72, in <module>
+    start=remote_size(name);steps=[]
+          ^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 34, in remote_size
+    if r.returncode or r.stdout.strip() not in ('200','206') or total<0:raise RuntimeError('Remote size unavailable: '+name+' '+r.stderr)
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Remote size unavailable: resources/downloads/meridian-gamification-marketing-package.zip 
+Traceback (most recent call last):
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 72, in <module>
+    start=remote_size(name);steps=[]
+          ^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 34, in remote_size
+    if r.returncode or r.stdout.strip() not in ('200','206') or total<0:raise RuntimeError('Remote size unavailable: '+name+' '+r.stderr)
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Remote size unavailable: resources/downloads/meridian-gamification-marketing-package.zip 
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 89
+    except Exception:
+SyntaxError: expected 'except' or 'finally' block
+Traceback (most recent call last):
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 73, in <module>
+    start=0 if name in missing else remote_size(name);steps=[]
+                                    ^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/meridian/complete_zip_upload_20261230.py", line 34, in remote_size
+    if r.returncode or r.stdout.strip() not in ('200','206') or total<0:raise RuntimeError('Remote size unavailable: '+name+' '+r.stderr)
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Remote size unavailable: resources/downloads/meridian-gamification-marketing-package.zip 
