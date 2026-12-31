@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   if (document.body.classList.contains('render')) return;
-  var quick = [['command', 'Command', 'i-command'], ['documents', 'Documents', 'i-doc'], ['flight-deck', 'Review', 'i-watch'], ['client-rooms', 'Client', 'i-room'], ['evidence', 'Library', 'i-layers'], ['ai-controls', 'AI', 'i-spark']];
+  var quick = [['command', 'Today', 'i-command'], ['documents', 'Draft', 'i-doc'], ['flight-deck', 'Approvals', 'i-watch'], ['client-rooms', 'Client', 'i-room'], ['evidence', 'Precedents', 'i-layers'], ['ai-controls', 'Policy', 'i-spark']];
   var bar = document.createElement('nav');
   bar.id = 'meridianMobileBar';
   bar.setAttribute('aria-label', 'Mobile primary navigation');

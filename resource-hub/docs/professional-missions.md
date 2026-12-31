@@ -10,16 +10,16 @@ Open **Open prototype → Missions** in the workspace trust strip. The launcher 
 
 | Mission | What to do in the real local UI | What it recognizes |
 |---|---|---|
-| Verify the source | Inspect a citation locator in Flight Deck or AI & Firm Controls, or run the six source checks. | **Source Verified:** a named source supports the inspected claim. |
+| Verify the source | Inspect a citation locator in Approvals or AI Policy, or run the six source checks. | **Source Verified:** a named source supports the inspected claim. |
 | Protect the boundary | Run source checks and all three local access tests. | **Boundary Keeper:** internal work product stays out of the client-safe lens. |
 | Spot the uncertainty | Ask about a regulatory outside date, inspect the answer, and review the correctly withheld unsupported answer. | **Uncertainty Spotter:** recognizing insufficient evidence is a professional skill. |
 | Keep the record current | Review a benchmark, then change cohort mode. The previous review becomes stale. | **Current Record:** changed material inputs require a fresh review. |
 
 These are actions in the local demonstration, not exercises against real client documents. The supported answer path and the abstention path remain separate. Reviewing an unsupported answer acknowledges its withholding; it does not invent missing evidence.
 
-## Flight Deck shows readiness, not a paywall
+## Approvals shows readiness, not a paywall
 
-The Flight Deck adds a five-stage demonstration strip: inspect the amendment; verify the sources; test access boundaries; resolve review findings; record human approval. Each stage explains its objective and current local evidence.
+Approvals adds a five-stage demonstration strip: inspect the amendment; verify the sources; test access boundaries; resolve review findings; record human approval. Each stage explains its objective and current local evidence.
 
 The existing four actual readiness checks, consent and named human approval remain authoritative. Practice progress never changes GO / HOLD / WATCH, unlocks legal release or substitutes for production authorization. A remaining stage identifies a HOLD reason in the demonstration.
 

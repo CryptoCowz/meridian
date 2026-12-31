@@ -10,7 +10,7 @@ Meridian’s proposed mission-readiness experience makes that sequence visible. 
 
 A partner should be able to move from a finding to its source, inspect the relevant boundary and identify the human-review step. A staged amendment must remain distinct from the approved body. A missing source must not become an invented conclusion.
 
-The proposed Flight Deck practice guide has five stages: inspect amendment, verify sources, test access boundaries, resolve review findings and record approval. Each stage explains its objective and the evidence to inspect. Meridian’s four actual readiness checks remain separate: source; version/consent/signature alignment; reviewed source-bound answers; uncertainty review. The practice guide does not authorize legal delivery.
+The proposed Approvals practice guide has five stages: inspect amendment, verify sources, test access boundaries, resolve review findings and record approval. Each stage explains its objective and the evidence to inspect. Meridian’s four actual readiness checks remain separate: source; version/consent/signature alignment; reviewed source-bound answers; uncertainty review. The practice guide does not authorize legal delivery.
 
 The practice record should show why a decision can proceed—or why it should remain on HOLD. The useful outcome to evaluate is a record that supports review, not an achievement that replaces it.
 

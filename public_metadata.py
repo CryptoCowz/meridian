@@ -32,7 +32,7 @@ def metadata_tags(title, description, path="/"):
         '<meta property="og:image" content="{image}">',
         '<meta property="og:image:width" content="1200">',
         '<meta property="og:image:height" content="630">',
-        '<meta property="og:image:alt" content="Meridian Command and Matter Control synthetic workspace preview">',
+        '<meta property="og:image:alt" content="Meridian Today and Active Draft synthetic workspace preview">',
         '<meta name="twitter:card" content="summary_large_image">',
         '<meta name="twitter:title" content="{title}">',
         '<meta name="twitter:description" content="{description}">',

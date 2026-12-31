@@ -15,7 +15,7 @@
       if (!title) return;
       row.setAttribute('tabindex', '0');
       row.setAttribute('role', 'button');
-      row.setAttribute('aria-label', 'Open ' + title.textContent.trim() + ' in Matter Control. Client: ' + (client ? client.textContent.trim() : 'Not supplied') + '. Stage: ' + (phase ? phase.textContent.trim() : 'Not supplied') + '. Status: ' + (status ? status.textContent.trim() : 'Not supplied') + '. Next external event: ' + (deadline ? deadline.textContent.trim() : 'Not supplied') + '. Owner: ' + (owner ? owner.textContent.trim() : 'Not supplied') + '.');
+      row.setAttribute('aria-label', 'Open ' + title.textContent.trim() + ' in Active Draft. Client: ' + (client ? client.textContent.trim() : 'Not supplied') + '. Stage: ' + (phase ? phase.textContent.trim() : 'Not supplied') + '. Status: ' + (status ? status.textContent.trim() : 'Not supplied') + '. Next external event: ' + (deadline ? deadline.textContent.trim() : 'Not supplied') + '. Owner: ' + (owner ? owner.textContent.trim() : 'Not supplied') + '.');
       function activate(event) {
         if (event.type === 'keydown' && event.key !== 'Enter' && event.key !== ' ') return;
         event.preventDefault();

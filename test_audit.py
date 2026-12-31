@@ -64,7 +64,7 @@ with sync_playwright() as p:
     check('AI matrix states no synthetic egress', 'Nothing in this prototype' in page.locator('.boundary-matrix').inner_text())
     check('full AI policy controls remain available', page.locator('.controls-grid').is_visible())
     check('no future staged timestamp', '09:44' not in page.locator('body').inner_text())
-    check('readiness total says UNRUN, not failed', 'UNRUN · 0 / 4 CHECKS' in page.locator('#prodChecks').text_content())
+    check('readiness total says UNRUN, not failed', 'UNRUN · 0 / 4 LOCAL CHECKS' in page.locator('#prodChecks').text_content())
     pilot = browser.new_page(viewport={'width': 390, 'height': 844})
     pilot.goto(BASE + '/pilot.html', wait_until='networkidle')
     check('portable pilot page resolves', pilot.locator('h1').is_visible())

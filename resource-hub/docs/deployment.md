@@ -8,9 +8,9 @@
 
 SPA **v12 is the current agreement body**; **v13 is a staged amendment**, never operative before human approval. The synthetic document has 42 pages, with displayed numbered excerpts ending at page 12. The scenario snapshot is Wednesday 9 December 2026 at 09:42:18 ET. Its closing/access window is dated in the demonstration; those dates do not imply a production approval or legal advice.
 
-The six screens are **Command, Matter Control, Flight Deck, Client Room, Evidence Library and AI Controls**. Command is partner-first. Matter Control makes the agreement the workspace. Flight Deck is human review and sign-off. Client Room removes internal notes. Evidence Library presents attributed public-case research. AI Controls explains synthetic firm policy and local adapter boundaries.
+The six screens are **Today, Active Draft, Approvals, Client Room, Precedents and AI Policy**. Today is partner-first. Active Draft makes the agreement the workspace. Approvals is human review and sign-off. Client Room removes internal notes. Precedents presents attributed public-case research. AI Policy explains synthetic firm policy and local adapter boundaries.
 
-All client matters, agreement text, source excerpts, permissions, signatures, messages and cost cohorts are fictional or synthetic. There are no live iManage, Outlook, Teams, Billing, SPM or Client Room connections, real legal-model calls or production permission services. A Week 1 read-only discovery pilot is proposed, not completed migration work.
+All client matters, agreement text, source excerpts, permissions, signatures, messages and cost cohorts are fictional or synthetic. There are no live iManage, Outlook, Teams, Billing, SPM or Client Room connections, real legal-model calls or production permission services. A four-week read-only pilot is proposed, not completed migration work.
 
 ## Build from reviewed source
 

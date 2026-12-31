@@ -194,6 +194,6 @@
       "detail": ""
     }
   ],
-  "base_url": "http://127.0.0.1:3005",
+  "base_url": "http://127.0.0.1:3002",
   "synthetic_local_only": true
 }

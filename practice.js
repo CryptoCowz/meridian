@@ -23,7 +23,7 @@
     ['record', 'Current Record', 'Watch a cohort change invalidate a previous benchmark review.', 'A changing sample needs a fresh review.']
   ];
   var MISSIONS = [
-    { id: 'source', n: '01', title: 'Verify the source', desc: 'Inspect a source locator in Flight Deck or AI & Firm.', target: '3' },
+    { id: 'source', n: '01', title: 'Verify the source', desc: 'Inspect a source locator in Approvals or AI Policy.', target: '3' },
     { id: 'boundary', n: '02', title: 'Protect the boundary', desc: 'Run source checks, then the three local access tests.', target: 'sources' },
     { id: 'uncertainty', n: '03', title: 'Spot the uncertainty', desc: 'Ask about a regulatory outside date, then review the supported evidence. The result is an abstention.', target: 'ai' },
     { id: 'record', n: '04', title: 'Keep the record current', desc: 'Review benchmark uncertainty, then change cohort mode. Notice the previous review becomes stale.', target: 'ai' }
@@ -62,7 +62,7 @@
       { title: 'Inspect the amendment', detail: 'Select §7.3 and compare Draft / Redline.', done: di.getClause && di.getClause() === '7.3' && di.getView && di.getView() === 'redline', target: '2' },
       { title: 'Verify the sources', detail: 'Inspect a citation and run the six local adapter checks.', done: !!(p.sources || inspected), target: '3' },
       { title: 'Test access boundaries', detail: 'All three local permission tests must pass.', done: !!(window.MeridianProduction && window.MeridianProduction.getAccessTests() && window.MeridianProduction.getAccessTests().passed === 3), target: 'sources' },
-      { title: 'Resolve review findings', detail: 'Complete the synthetic Flight Deck review.', done: !!d.aiComplete, target: '3' },
+      { title: 'Resolve review findings', detail: 'Complete the synthetic Approvals review.', done: !!d.aiComplete, target: '3' },
       { title: 'Record human approval', detail: 'Existing readiness gates, consent and human review must all pass.', done: !!(p.closingReady && d.reviewApproved), target: '3' }
     ];
   }
@@ -88,9 +88,9 @@
   }
   function buyer() {
     var n = CONTROLS.filter(function (c) { return store.buyer[c[0]]; }).length;
-    return '<div class="practice-intro"><div class="practice-kicker">BUYER EVALUATION MISSION / SIX BOUNDARIES</div><h2>A pilot you can inspect.</h2><p>' + n + ' of 6 control concepts reviewed. Expand a boundary, then mark it reviewed to build an internal evaluation checklist.</p></div><div class="practice-eval">' + CONTROLS.map(function (c, i) {
-      return '<article><details><summary><span>0' + (i + 1) + ' / ' + esc(c[1]) + '</span><b>' + (store.buyer[c[0]] ? 'REVIEWED' : 'INSPECT') + '</b></summary><p>' + esc(c[2]) + '</p><button type="button" class="btn small" data-practice-buyer="' + c[0] + '">' + (store.buyer[c[0]] ? 'Reviewed — reopen' : 'Mark concept reviewed') + '</button></details></article>';
-    }).join('') + '</div><section class="practice-pilot"><h3>Four weeks. Explicit exit criteria.</h3><div><b>Week 1</b><span>Read-only discovery; map permissions, walls and sources.</span></div><div><b>Weeks 2–3</b><span>Governed local snapshot; test citations, abstention and human review.</span></div><div><b>Week 4</b><span>Agree acceptance measures; revoke credentials and remove the snapshot.</span></div></section><section class="practice-note"><p>Reviewing this checklist is not a security assessment or a savings guarantee. No live adapters, provider calls, signed evidence or ROI measurement are deployed.</p><a class="btn small ghost" href="pilot.html">Open buyer and pilot brief ↗</a></section>';
+    return '<div class="practice-intro"><div class="practice-kicker">BUYER EVALUATION MISSION / SIX BOUNDARIES</div><h2>A four-week pilot you can inspect.</h2><p>' + n + ' of 6 control concepts reviewed. Expand a boundary, then mark it reviewed to build an internal evaluation checklist.</p></div><div class="practice-eval">' + CONTROLS.map(function (c, i) {
+      return '<article><details><summary><span>0' + (i + 1) + ' / ' + esc(c[1]) + '</span><b>' + (store.buyer[c[0]] ? 'REVIEWED' : 'INSPECT') + '</b></summary><p>' + esc(c[2]) + '</p><button type="button" class="btn small" data-practice-buyer="' + c[0] + '">' + (store.buyer[c[0]] ? 'Reviewed: reopen' : 'Mark concept reviewed') + '</button></details></article>';
+    }).join('') + '</div><section class="practice-pilot"><h3>Four weeks. Read-only first. Explicit exit criteria.</h3><div><b>Week 1</b><span>Read-only discovery on synthetic data; map permissions, walls and sources. No live connectors.</span></div><div><b>Weeks 2–3</b><span>Governed local snapshot; test citations, abstention and human review.</span></div><div><b>Week 4</b><span>Agree acceptance measures; revoke credentials and remove the snapshot.</span></div></section><section class="practice-note"><p>Reviewing this checklist is not a security assessment or a savings guarantee. No live adapters, provider calls, signed evidence or ROI measurement are deployed.</p><a class="btn small ghost" href="pilot.html">Open buyer and pilot brief ↗</a></section>';
   }
   function ensureStrip() {
     if (!document.getElementById('practiceMissionStages')) {

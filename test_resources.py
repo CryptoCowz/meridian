@@ -60,12 +60,12 @@ with sync_playwright() as p:
     historical = page.locator('.resource-archive .resource')
     check('historical records are retained out of the primary card grid', historical.count() == 3, historical.count())
     repeated = 'Historical record retained; use the dated current-release notice and current guides for operation.'
-    check('each historical guide explains its dated status exactly once', all(historical.nth(i).locator('p').text_content().count(repeated) == 1 for i in range(historical.count())))
+    check('historical guides omit the repeated notice', all(repeated not in historical.nth(i).text_content() and 'HISTORICAL SNAPSHOT' in historical.nth(i).text_content().upper() for i in range(historical.count())))
     for summary in page.locator('.resource-archive summary').all():
         summary.click()
     check('archive toggles open all retained historical records on request', page.locator('.resource-archive').evaluate_all('(els)=>els.every((e)=>e.open)') and page.locator('.resource-archive[open] .resource').count() == 3)
     check('the hub has one compact simulation boundary', page.locator('.trust-strip strong').inner_text() == 'SIMULATION · SYNTHETIC DATA · READ-ONLY CONCEPT' and page.locator('.notice').count() == 0)
-    page.fill('#resourceSearch', 'Historical record retained')
+    page.fill('#resourceSearch', 'historical')
     check('search opens the matching historical archives', page.locator('.resource-archive[open]').count() == 3 and page.locator('.resource-archive[open] .resource').count() == 3)
     page.fill('#resourceSearch', '')
     page.get_by_role('button', name='All', exact=True).click()
@@ -126,7 +126,7 @@ with sync_playwright() as p:
     mp.goto(BASE + '/guides/files/read/ux-audit.html', wait_until='networkidle')
     check('phone reader has no horizontal overflow', mp.evaluate('document.documentElement.scrollWidth <= innerWidth'))
     page.goto(BASE + '/?render=1', wait_until='networkidle')
-    check('all six screens link to the resource hub', page.locator('a.resource-link[href="resources/"]').count() == 6)
+    check('all six screens link to the resource hub', page.locator('a.resource-link[href="resources/"]').count() == 7)
     check('no external runtime requests occur', not external, external)
     check('no JavaScript errors occur', not errors, errors)
     check('no failed non-media runtime requests occur', not [x for x in failed if '.mp4' not in x], failed if False else [x for x in failed if '.mp4' not in x])

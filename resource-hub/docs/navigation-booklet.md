@@ -14,21 +14,21 @@ Meridian has **59 native left-rail controls across 15 distinct destinations** in
 
 | Label | Destination |
 |---|---|
-| Command | Command decision queue |
-| Work Inbox | Command decision queue |
-| Matters | Matter Control workspace |
-| Documents | Matter Control workspace |
+| Today | Today decision queue |
+| Work Inbox | Today decision queue |
+| Matters | Active Draft workspace |
+| Documents | Active Draft workspace |
 | Approvals | Board Consent material drawer |
 | Sources | Sources & access readiness |
 | Access | Sources & access readiness |
 | Clients | Client Room |
 | Client Rooms | Client Room |
-| Flight Deck | Flight Deck review/sign-off workspace |
+| Approvals | Approvals review/sign-off workspace |
 | Economics | Matter economics explanation modal |
-| Deadlines | Command decision queue |
+| Deadlines | Today decision queue |
 | Security | SPM Security Wall drawer |
-| Evidence | Evidence Library search |
-| AI Controls | AI & Firm Controls |
+| Precedents | Precedents search |
+| AI Policy | AI Policy |
 
 | Input | Current result |
 |---|---|
@@ -41,9 +41,9 @@ Meridian has **59 native left-rail controls across 15 distinct destinations** in
 
 ## Focus and active-state behavior
 
-Tab does not enter hidden screens. Enter/Space share the same delegated activation path as pointer clicks. When a destination such as Command, Work Inbox or Deadlines specifies a focus target, the controller checks that the intended screen remains active before moving focus. `tabindex="-1"` allows programmatic destination focus without adding the container to normal Tab order. CSS keeps hover, keyboard focus and selected destination styling distinct.
+Tab does not enter hidden screens. Enter/Space share the same delegated activation path as pointer clicks. When a destination such as Today, Work Inbox or Deadlines specifies a focus target, the controller checks that the intended screen remains active before moving focus. `tabindex="-1"` allows programmatic destination focus without adding the container to normal Tab order. CSS keeps hover, keyboard focus and selected destination styling distinct.
 
-The active mapping associates Command/Matters/Work Inbox/Deadlines with Command; Documents/Approvals/Sources/Access/Economics/Security with Matter Control; Documents with Flight Deck; Clients/Client Rooms with Client Room; Evidence with Evidence Library; and AI Controls with AI & Firm Controls. Multiple highlighted labels mean related navigation destinations, not multiple approvals or simultaneous documents. State is synchronized by screen-change events; moving between destinations does not alter signatures, review or readiness records.
+The active mapping associates Today/Matters/Work Inbox/Deadlines with Today; Documents/Approvals/Sources/Access/Economics/Security with Active Draft; Documents with Approvals; Clients/Client Rooms with Client Room; Precedents with Precedents; and AI Policy with AI Policy. Multiple highlighted labels mean related navigation destinations, not multiple approvals or simultaneous documents. State is synchronized by screen-change events; moving between destinations does not alter signatures, review or readiness records.
 
 ## Verification and boundaries
 

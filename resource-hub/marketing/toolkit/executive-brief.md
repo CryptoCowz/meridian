@@ -20,7 +20,7 @@ These are intended workflow benefits. Adoption, time savings and return on inves
 
 ## Six mechanics, one professional standard
 
-1. **Mission Readiness:** a five-stage Flight Deck sequence with an objective and evidence for each stage. It is demonstration guidance, not production control enforcement.
+1. **Mission Readiness:** a five-stage Approvals sequence with an objective and evidence for each stage. It is demonstration guidance, not production control enforcement.
 2. **Source-discipline achievements:** Source Verified, Boundary Keeper, Uncertainty Spotter and Current Record recognize responsible practice. Achievements are local signals, dismissible and disableable.
 3. **Firm onboarding missions:** the four-scenario Source-Bound Review path ends with **Meridian Operator — Source-Bound Review**, a product-training certificate. It is not legal competence, accreditation or security certification.
 4. **Cooperative firm challenge:** an opt-in synthetic team scenario with completion and a learning summary, not an attorney leaderboard.

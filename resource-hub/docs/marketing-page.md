@@ -10,7 +10,7 @@ The [marketing toolkit](/meridian/marketing/toolkit/) provides an executive brie
 
 ## What the release implements
 
-The browser prototype includes a five-stage Flight Deck readiness guide; Source Verified, Boundary Keeper, Uncertainty Spotter and Current Record practice signals; a four-scenario local training certificate; an opt-in cooperative firm challenge; restrained mission progression; and a six-boundary, four-week buyer checklist. Practice is stored independently in local browser state. Reset demo retains practice and audit; clear practice resets dependent demonstration gates and retains the previous audit chain. Render-only `?render=1` sessions do not read or write practice state.
+The browser prototype includes a five-stage Approvals readiness guide; Source Verified, Boundary Keeper, Uncertainty Spotter and Current Record practice signals; a four-scenario local training certificate; an opt-in cooperative firm challenge; restrained mission progression; and a six-boundary, four-week buyer checklist. Practice is stored independently in local browser state. Reset demo retains practice and audit; clear practice resets dependent demonstration gates and retains the previous audit chain. Render-only `?render=1` sessions do not read or write practice state.
 
 ## What it does not claim
 
