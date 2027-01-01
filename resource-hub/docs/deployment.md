@@ -34,6 +34,17 @@ python3 serve_export.py
 
 This preview adds the same `/guides/` → `/resources/` compatibility redirects used by the Network Solutions `.htaccess` template. A plain Python static server does not. See the [GitHub README](https://github.com/CryptoCowz/meridian#run-the-acceptance-suites) for all browser suites and their ports.
 
+Public CSS, script and image references carry content-hash `?v=` tags so a browser does not keep a stale cached copy after an upload. `build_resources.py` writes those tags on the hub and guide readers. `python3 cache_bust.py` refreshes the committed HTML sources.
+
+After publication, run the read-only scan:
+
+```bash
+python3 ux_scan.py
+python3 ux_scan.py --base-url http://127.0.0.1:3003/
+```
+
+It writes a Markdown report, JSON results and homepage screenshots under `verification/ux-scan/`. The scan does not upload files or change hosting configuration.
+
 ## Upload the browser archive
 
 Extract `meridian-prototype.zip` into the target public website folder. All exported files retain their relative paths, including `index.html`, scripts, styles, fonts, `resources/`, captions and downloadable media. No Python installation or build step is needed on the hosting server.

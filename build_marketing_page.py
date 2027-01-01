@@ -7,6 +7,7 @@ import re
 import shutil
 import sys
 from public_metadata import metadata_tags, inject_metadata
+from cache_bust import bust_file
 
 ROOT = Path(__file__).resolve().parent
 DELIVERY = Path('/home/ubuntu/meridian-delivery/gamification-marketing')
@@ -97,6 +98,8 @@ def main():
     shutil.copytree(DELIVERY / 'marketing/assets/captions', ROOT / 'resource-hub/media/marketing/mission-readiness/captions', dirs_exist_ok=True)
     (SOURCE / 'index.html').write_text(public_campaign())
     (SOURCE / 'toolkit/index.html').write_text(public_toolkit())
+    bust_file(SOURCE / 'index.html')
+    bust_file(SOURCE / 'toolkit/index.html')
     (SOURCE / 'assets/public-captions.js').write_text(caption_controls())
     handoff = (SOURCE / 'toolkit/captions-transcripts.md').read_text()
     handoff = handoff.replace('MP4 binaries are intentionally delivered outside the marketing ZIP. Keep `gamification-marketing/` and `gamification-videos/` as siblings under the delivery folder. The campaign uses relative local paths and never loads remote media or autoplays.', 'All six MP4 binaries, twelve caption sidecars and six timestamped transcripts are published at `/meridian/marketing/` and `/meridian/media/marketing/mission-readiness/`. The downloadable marketing ZIP contains the campaign, toolkit and captions; the full browser ZIP contains the entire published site. The portable offline coordination package remains in the Meridian project Drive folder. The campaign uses same-origin relative paths and never loads remote media or autoplays.')

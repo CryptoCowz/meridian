@@ -157,6 +157,15 @@ The output files under `verification/` record the latest local runs. Numeric tot
 
 Optional `test_live_interactions.py`, `test_responsive.py` and `test_guide_refresh.py` cover additional interaction, responsive and guide-catalog checks. Check their entry points and environment variables before running them; they are not part of the four-server sequence above. Fixture regeneration additionally needs `pip install -r integration-harness/requirements.txt`; it rewrites committed benchmark outputs, so inspect the diff afterward.
 
+After a publication, run the read-only UX scan. It defaults to the public origin and can target a local export:
+
+```bash
+python3 ux_scan.py
+python3 ux_scan.py --base-url http://127.0.0.1:3003/
+```
+
+The scan writes `verification/ux-scan/report.md`, `verification/ux-scan/results.json` and homepage screenshots at 390, 768 and 1440. It checks overflow, covered navigation, console errors, same-origin asset failures, images, download sizes, 14-day pilot wording, serious or critical axe findings, and stale plain-URL caches. Stylesheet, script and image tags use content-hash `?v=` values. Refresh those tags with `python3 cache_bust.py` after changing a referenced file, or regenerate readers with `python3 build_resources.py`.
+
 ## Production boundary
 
 Six adapter contracts, three policy tests, citation navigation, answer validation and checksummed audit demonstrate a local pattern. They do not establish live-provider authorization, authenticated identity, independent claim correctness, durable signed receipts or real execution evidence. No live iManage, Outlook, Teams, Billing, SPM or Client Room connection is implemented.
@@ -176,7 +185,7 @@ The selected license is proprietary, source-available and all rights reserved: s
 <details>
 <summary>Current public checks and dated limitations</summary>
 
-The professional-mission release was published on 30 December 2026 at the public origin. A January 1, 2027 repair covering hub downloads, guide readers, toolkit images, sharing previews and tablet layout is prepared for owner review and is not uploaded until separately approved. Hosted security/WAF 465 responses remain an unresolved hosting issue; no host rules were changed for this release.
+The professional-mission release was published on 30 December 2026 at the public origin. The January 1, 2027 repair covering hub downloads, guide readers, toolkit images, sharing previews and tablet layout went live on January 1, 2027 at 2:26 PM ET and was verified by hash. Hosted security/WAF 465 responses remain an unresolved hosting issue; no host rules were changed for this release.
 
 The December 25 Network Solutions release check used cache-busting HTTPS GET and SHA-256 comparisons for all 152 exported files. All 150 runtime assets matched the local release, including the demo, hub, readers, videos, captions and downloads. Overall result: **150/152**, not 152/152.
 

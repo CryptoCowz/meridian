@@ -8,6 +8,7 @@ from build_resources import main as build_resources_main
 from build_marketing_page import main as build_marketing_main, VIDEOS, DELIVERY
 from zipfile import ZIP_DEFLATED, ZipFile
 from public_metadata import metadata_tags, inject_metadata
+from cache_bust import bust_file, bust_tree
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'dist'
@@ -28,6 +29,7 @@ def build_public_marketing():
     shutil.copytree(source, OUT / 'marketing')
     page = OUT / 'marketing/index.html'
     page.write_text(inject_metadata(page.read_text(), metadata_tags('Meridian — Professional progress. Governed judgment.', 'Published mission-readiness campaign: source discipline, correct uncertainty, human-governed practice, six mechanics, original infographics and three episodes with social cuts and captions. Synthetic prototype; no legal advice.', 'marketing/'), str(page)))
+    bust_tree(OUT / 'marketing')
     media = OUT / 'media/marketing/mission-readiness'
     shutil.copytree(VIDEOS / 'final', media / 'videos')
     shutil.copytree(ROOT / 'resource-hub/media/marketing/mission-readiness/infographics', media / 'infographics')
@@ -59,6 +61,7 @@ def main():
         metadata_path = '' if name == 'index.html' else name
         tags = metadata_tags(public['product']['title'], public['product']['short_description'], metadata_path)
         source.write_text(inject_metadata(source.read_text(), tags, name))
+        bust_file(source)
     shutil.copy2(OUT / 'public/manus-routes.json', OUT / 'manus-routes.json')
     legacy = OUT / 'guides/index.html'
     legacy.parent.mkdir(parents=True, exist_ok=True)

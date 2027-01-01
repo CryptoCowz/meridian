@@ -168,7 +168,7 @@
         "reviewed": "27 December 2026",
         "reader": "files/read/deployment.html",
         "download": "files/deployment.md",
-        "bytes": 7849,
+        "bytes": 8407,
         "size": "8 KB",
         "format": "Markdown / web reader"
       },
@@ -1212,8 +1212,8 @@
     },
     {
       "path": "files/deployment.md",
-      "bytes": 7849,
-      "sha256": "3f53e781af7aec70f079bbcdce14a14c862720fb003d012ee8fa70cbc7152807"
+      "bytes": 8407,
+      "sha256": "ead6f631f5cede6c2949fc6233d5ae4f280e0876ad4bf25814b91e15676d94ae"
     },
     {
       "path": "files/four-screen-build-notes.md",
@@ -1297,168 +1297,168 @@
     },
     {
       "path": "files/read/01-core-ux.html",
-      "bytes": 21791,
-      "sha256": "93e5722a5f87ab6c7cc38c86c7ef408b64b2fb15b9641ab564113fd127648486"
+      "bytes": 21843,
+      "sha256": "bf4ff451bbac5ca3689be23c9a1f99eaf5fa93d0d2cd7c3f7632d11710e28f77"
     },
     {
       "path": "files/read/02-performance-search.html",
-      "bytes": 20835,
-      "sha256": "e2bd877ec0a6507c9445a5610ce9a2bf5333e0393450aef1c29a2213b1566402"
+      "bytes": 20887,
+      "sha256": "084bb414deaa8165025d6427d47042f765826f8a3bc608daec351f02d3eb777b"
     },
     {
       "path": "files/read/03-security-ai.html",
-      "bytes": 19794,
-      "sha256": "deea242c64ac620cfd56f4152809e70205dccc108e12ed9268576d1e4529f32f"
+      "bytes": 19846,
+      "sha256": "9879fddac65ea5aa451686c082a20330e3679b4fdc7191b0522fc16a315469bb"
     },
     {
       "path": "files/read/04-integration-versions.html",
-      "bytes": 19989,
-      "sha256": "ef4cffb6fed71df2cced99d6d0052f9e9ad224b77fec8c8a20f75d565822a754"
+      "bytes": 20041,
+      "sha256": "1826d41d9dd1300098e32cefa532bc4bb92e0a95edcc6eecae9d630c3fb30f3b"
     },
     {
       "path": "files/read/05-mobile-admin-migration.html",
-      "bytes": 20154,
-      "sha256": "cc612e53fd016bac5d6b781d2094f29e961cb2da978fb1b68c5ceed005cc128f"
+      "bytes": 20206,
+      "sha256": "447b97d7ee36dd645a26a47f35a37817dd674763c76e7dd70fd282ef44a5680c"
     },
     {
       "path": "files/read/06-public-cases.html",
-      "bytes": 33445,
-      "sha256": "0587bc5377f3156754676835771b4c872a9aae478b343b1faa47e93fba5b6f5c"
+      "bytes": 33497,
+      "sha256": "0ddedd8dc7444175ddf3584606f89bb56fb6f31e90be3751b1ad4a5b3534ef51"
     },
     {
       "path": "files/read/ai-governance.html",
-      "bytes": 9524,
-      "sha256": "99f15b1b36ab5654331353fe99faeb20409659caf45a7de351f3ca43e895520e"
+      "bytes": 9576,
+      "sha256": "e32f796ff12ee4e9728b95f6e61a90094892bf6b6d5b5e6248a3b6d2d4c8e2c4"
     },
     {
       "path": "files/read/blueprint.html",
-      "bytes": 90151,
-      "sha256": "18e89c781aae22a1dbd7c00125e0770543fb7eb957ee133eab13a1d844feff38"
+      "bytes": 90203,
+      "sha256": "e44bcc34c21c80d305a23d963d6cfce8156213ac7c4087c8139f1baa9e928181"
     },
     {
       "path": "files/read/citation-access-specification.html",
-      "bytes": 42582,
-      "sha256": "ed0435d1145a7107530cd6eed21453e4ccd6abbeaed4fc9c2befed5dc020d73d"
+      "bytes": 42634,
+      "sha256": "d58bbc11b9d6f1685e72b0a12e3a39107dd0bab94780c804b74463f2dae1c95c"
     },
     {
       "path": "files/read/competitive-ux.html",
-      "bytes": 70891,
-      "sha256": "1d7bb32cb6d4eb40e20425984233215b5784fe2e3daf37a6ffe5e776be8466aa"
+      "bytes": 70943,
+      "sha256": "615912f43a441a7c995877d3e6aeb821dd3c4e95a0b6407a07a76551512bf255"
     },
     {
       "path": "files/read/deployment.html",
-      "bytes": 12702,
-      "sha256": "8ea2e3aad8b254d70b47a36b395f072e9ca2d063a5107b9ac04c4780ad78d9a3"
+      "bytes": 13408,
+      "sha256": "626a442642773d8fcfe96b2914790206950d07cef24c27382086df8c390fc193"
     },
     {
       "path": "files/read/four-screen-build-notes.html",
-      "bytes": 19854,
-      "sha256": "d7fd04049fda595980900393b241636d27acdad0f6d2c6bf452ebbf368065856"
+      "bytes": 19906,
+      "sha256": "2d153c0bfd6680494ebd7e82834f9e42f078d345aaf0caa3440f13a219406208"
     },
     {
       "path": "files/read/imanage-research.html",
-      "bytes": 152161,
-      "sha256": "0b13cefb5bafd64535b826305853546150a32b2b32811ea659bbc2ab4a59196f"
+      "bytes": 152213,
+      "sha256": "1795ea3bcee3f38597ee17db1b293d9c19b4cad9d7afd2593a9908bfee8b1d3e"
     },
     {
       "path": "files/read/instructional-server-setup.html",
-      "bytes": 14569,
-      "sha256": "5f483202074b6520a829737cc189b14fbb817af02f27513c23b9e60d6fd72349"
+      "bytes": 14621,
+      "sha256": "0906c80267648afa6dabd0c47628b6c55fc283096b4f421ee395fd6611645656"
     },
     {
       "path": "files/read/instructional-storyboard.html",
-      "bytes": 12579,
-      "sha256": "cad11cb7b2ee01c28414c8595d2337a96c9a54de07c93c89069f2cb75e299465"
+      "bytes": 12631,
+      "sha256": "ec3711a8351b928605000f35264437761b08571cbdc6e0d2a57dc4f7522ddd20"
     },
     {
       "path": "files/read/marketing-page.html",
-      "bytes": 7110,
-      "sha256": "3b3ff2ffa1f12e8b7e107bf816b776ba84e75494e481460eb295c97cb24dedfa"
+      "bytes": 7162,
+      "sha256": "d88f9ba460fbae45fd160712f2bdfc4ee3dd2c9e96ea1774624debebeee249e4"
     },
     {
       "path": "files/read/marketing-playbook.html",
-      "bytes": 11289,
-      "sha256": "fc1766bcc14ec3a99c478c8086465a27fcb8e6638778c52705eeef2022c5d65c"
+      "bytes": 11341,
+      "sha256": "b40566adefde0a0f0c59264ba932b5afbcd9db5d8ca7ee17d19361f3eb43df3c"
     },
     {
       "path": "files/read/marketing-production-brief.html",
-      "bytes": 11222,
-      "sha256": "45f4ef5ba600d4eb89ce68e74b9cd156bc20030a94821c67e2424c57338e0212"
+      "bytes": 11274,
+      "sha256": "3de7cff4581d4bdccb6f55a45cae46d29e66bba6e74459821499842b6ecf7f06"
     },
     {
       "path": "files/read/marketing-script.html",
-      "bytes": 10892,
-      "sha256": "1503c12cac3089b90ff718506793c520f57cb0e50b966f3b64d08a6512a190c7"
+      "bytes": 10944,
+      "sha256": "9314e834af05e58a8d9b24dc3ed5da0b2520c258e48a236bf5fc5c48ae0418fb"
     },
     {
       "path": "files/read/marketing-storyboard.html",
-      "bytes": 14190,
-      "sha256": "6b06a309f3accea1e75d8ccb73186b0caee52cf6f58dff3911a02e7ace1ab14c"
+      "bytes": 14242,
+      "sha256": "72dc371154423f960d3584000be47182afea9256a8b76bd6b1786d44d5416f8d"
     },
     {
       "path": "files/read/marketing-video-series.html",
-      "bytes": 13266,
-      "sha256": "adbaaef7cbed7ad36d06e9112ae0dd4742336b095ec5dd8128b89af329e711ec"
+      "bytes": 13318,
+      "sha256": "8ebb706624b8f00295b6797c6d83fd3b09edb375f5e61818e1b26a43eeecc55a"
     },
     {
       "path": "files/read/matter-cards.html",
-      "bytes": 10628,
-      "sha256": "51123576ff1f9f6a2875b89a7a9205dacfe99dcb2b8160f850122ce26504c7e1"
+      "bytes": 10680,
+      "sha256": "0a8af3e126824af19d343ec4d2d2173972c38f0bd7c14bca22b2cd5d4057a2e8"
     },
     {
       "path": "files/read/navigation-booklet.html",
-      "bytes": 9354,
-      "sha256": "57503cf2423c0159d24f2a2d1e2e3ef36578115ca280f963dc75514bdd2087a3"
+      "bytes": 9406,
+      "sha256": "74fd689b999dde038dc06dae823e3d3b5d05a36b215884f359c62454f09aee33"
     },
     {
       "path": "files/read/private-harness-architecture.html",
-      "bytes": 14711,
-      "sha256": "af21bff10ad86363a29aef73583aef9c8a039ae627a6c8d5495d53c20195c88e"
+      "bytes": 14763,
+      "sha256": "82591ff495420aa6dc53c46453a7458789e52e2aecc9c4a93cb98aeae81fc990"
     },
     {
       "path": "files/read/private-harness-run.html",
-      "bytes": 12542,
-      "sha256": "ff56a5a6dfa2e8b78a908e9429abe72c67541d2dd9557a456c5941cd6510041e"
+      "bytes": 12594,
+      "sha256": "ea72f6af9aab66dfcb50f3e664c44a0f50bac507950429b38bdd3b34713c094e"
     },
     {
       "path": "files/read/product-overview.html",
-      "bytes": 11120,
-      "sha256": "ec6a53e66f81346082fe5e4c419788b97532b99f12940c457d94a0ed1d6b697d"
+      "bytes": 11172,
+      "sha256": "62a5059a95e10225b54c4a1ea742d2f713221bc2da2490f87e3bab27ae58e80e"
     },
     {
       "path": "files/read/professional-missions.html",
-      "bytes": 12467,
-      "sha256": "aed70d428890f8a2f829c11635b141d36229a1707bc05854800db6672e86b847"
+      "bytes": 12519,
+      "sha256": "2818189735779197859119d14ffeb04b9f9916b875906007de13dc5caa958e46"
     },
     {
       "path": "files/read/responsive.html",
-      "bytes": 9725,
-      "sha256": "952fd78baada28c121df862bd688c48f73744be2edb31b9e026f27d48c83f554"
+      "bytes": 9777,
+      "sha256": "afe762be5640189d02aa6f13561d8650de40ab12e9da05dead83e2186e4af2e4"
     },
     {
       "path": "files/read/start-here.html",
-      "bytes": 10701,
-      "sha256": "09ee1a8a4b3af98a19a1f1daca7191664ecb19448859af30933acabccd752110"
+      "bytes": 10753,
+      "sha256": "cd4b35f639321bd95b503df97b40ae1cbac774daf425996a2523441c0ae44c60"
     },
     {
       "path": "files/read/ux-audit.html",
-      "bytes": 16980,
-      "sha256": "de4daf5398d62a7bd76d64c213101fa188441431318da988dbdb23a45fbda8a8"
+      "bytes": 17032,
+      "sha256": "d648b8c761ad37b0a7de80864eb500a8e1e91df18d3eb20e35a434299387f5c9"
     },
     {
       "path": "files/read/ux-gaps.html",
-      "bytes": 20319,
-      "sha256": "2e1fa56ffcd12030c6dfabaa5d827d01c15d131a7436cb35b5b882e83c3e8146"
+      "bytes": 20371,
+      "sha256": "47f4d2b7460e2776a219621385ecd0fb152ff915ab7efb67c6966d05bdce6186"
     },
     {
       "path": "files/read/viewing-guide.html",
-      "bytes": 12448,
-      "sha256": "2f4ef91ab3157b6c8678d024c4cb264bab6b1c5f03611c1862f92dc5b8bb62db"
+      "bytes": 12500,
+      "sha256": "e7dfbc915017a9a051e71d0b03a5ed64e7ebadfd16b35c0cac6f8b4fdd842744"
     },
     {
       "path": "files/read/webserver-manual.html",
-      "bytes": 14992,
-      "sha256": "e405241c7a1c4dfb0e65eb5ea1b01186428516cfbd47589a3b80dc6b4f496edf"
+      "bytes": 15044,
+      "sha256": "9a4e27868cd4ed2c5f1a39119c5240938d42aa998a31a6ba67b4f4025a398f76"
     },
     {
       "path": "files/responsive.md",
@@ -1492,8 +1492,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 76391,
-      "sha256": "c2b6a69587c5bd42243639a18c53b7b0b6eb4dfa04ea627f37592f6261daada7"
+      "bytes": 76599,
+      "sha256": "f992863ba5fa4b66f1eff6a1ad335f7e1e0311ecc1a96a607b93d10a372d3de3"
     },
     {
       "path": "media/blueprint/imanage-product-blueprint.pdf",
