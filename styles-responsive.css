@@ -139,6 +139,7 @@
   .queue-actions { grid-column: auto; padding-top: 0; }
   .main { padding: 24px; }
   .md-scroll, .md-outline-scroll { max-height: 65dvh; }
+  #meridianMobileBar { grid-template-columns: repeat(7, minmax(0, 1fr)); }
 }
 @media (prefers-reduced-motion: reduce) { .flow-modal, .md-drawer, .demo-panel { transition: none; } }
 @media print { #meridianMobileBar, .meridian-mobile-menu, .demo-toggle, .demo-panel { display: none !important; } }

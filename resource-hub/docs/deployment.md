@@ -23,7 +23,7 @@ python3 build_resources.py
 python3 build_static.py
 ```
 
-`build_resources.py` renders the resource readers and manifest from `resource-hub/`. `build_static.py` also performs that step, replaces `dist/`, and validates the ZIP at `meridian-prototype.zip`. The current export contains 153 browser files. `dist/`, the ZIP and Python caches are generated and excluded from Git.
+`build_resources.py` renders the resource readers and manifest from `resource-hub/`. `build_static.py` also performs that step, replaces `dist/`, and validates the ZIP at `meridian-prototype.zip`. The current export contains 246 browser files. `dist/`, the ZIP and Python caches are generated and excluded from Git.
 
 To review the export locally:
 
@@ -60,7 +60,7 @@ The separate Manus deployment is not the canonical target of this public release
 ## Confirm the release
 
 1. `/`, `/resources/` and `/pilot.html` return 200 with the expected content and matching canonical metadata.
-2. The resource hub has 31 guides, nine instructional video masters, six visuals and three download packages. Historical guides remain collapsed.
+2. The resource hub has 33 guides, fifteen videos, six visuals and four download packages. Historical guides remain collapsed.
 3. A canonical lesson responds with `video/mp4`, supports HTTP ranges and plays with its captions.
 4. Missing routes return 404. Legacy `/guides/` links land at `/resources/`.
 5. Download every exported file with cache-busting GET and compare SHA-256 hashes, rather than relying only on upload receipts.

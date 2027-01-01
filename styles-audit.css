@@ -48,7 +48,7 @@
   border-bottom: 1px dotted #64748B;
 }
 .workspace-trust a:hover { color: #F1F5F9; border-bottom-color: #F1F5F9; }
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   .workspace-trust {
     height: auto;
     min-height: 32px;
@@ -58,7 +58,7 @@
   }
   .workspace-trust .workspace-rail-toggle { display: none; }
   .workspace-trust strong { font-size: 9px; white-space: normal; line-height: 1.35; }
-  .workspace-trust a { margin-left: 0; font-size: 10px; min-height: 24px; }
+  .workspace-trust a { margin-left: 0; font-size: 10px; min-height: 24px; white-space: normal; }
 }
 /* Quiet redundant per-screen demo pills */
 .flow-meta .flow-live,

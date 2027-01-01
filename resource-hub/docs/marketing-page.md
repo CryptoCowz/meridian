@@ -20,6 +20,6 @@ No live legal connectors, real legal-model calls, client data, attorney rankings
 
 All **894/894 browser checks**, **43/43 original marketing checks**, **43/43 extracted-copy checks** and **32/32 coordinated media/campaign checks** passed. All six final videos passed full decode, audio, dimension, caption and subtitle-stream checks. A missing embedded English subtitle stream on episode two's landscape master was repaired without changing its video or audio streams.
 
-Use the [current prototype source ZIP](/meridian/resources/downloads/meridian-browser-source-2026-12-30.zip) for reproduction or the [portable marketing package](/meridian/resources/downloads/meridian-gamification-marketing-package.zip) for the campaign, toolkit and infographics. The full coordinated delivery, source-editable video projects and integrity evidence are in the Meridian project Drive folder.
+Use the [current prototype source ZIP](/meridian/downloads/meridian-browser-source-2026-12-30.zip) for reproduction or the [portable marketing package](/meridian/resources/downloads/meridian-gamification-marketing-package.zip) for the campaign, toolkit and infographics. The full coordinated delivery, source-editable video projects and integrity evidence are in the Meridian project Drive folder.
 
 Copyright © 2026 CryptoCowz. Source-available; all rights reserved. See the Meridian [license](/meridian/LICENSE).
