@@ -12,6 +12,7 @@ from urllib.parse import unquote
 sys.path.insert(0, str(Path(__file__).resolve().parent / "vendor"))
 import markdown
 from public_metadata import metadata_tags, inject_metadata, reader_metadata_path
+from cache_bust import bust_file
 
 ROOT = Path(__file__).resolve().parent
 SOURCE = ROOT / 'resource-hub'
@@ -129,6 +130,7 @@ def main():
         read = OUT / 'files' / 'read' / f'{src.stem}.html'
         read.parent.mkdir(parents=True, exist_ok=True)
         read.write_text(inject_metadata(reader_page(item, catalog['documents'], docs), metadata_tags(item['title'] + ' | Meridian Resources', item['description'], reader_metadata_path(item['reader'])), str(read)))
+        bust_file(read)
     for item in catalog['media']:
         src = SOURCE / item['source']
         if not src.is_file():
@@ -168,6 +170,7 @@ def main():
     counts = f'{sum(x["type"] != "Still image" for x in catalog["documents"])} GUIDES · {sum(bool(x.get("video")) for x in catalog["media"])} VIDEOS · {sum(x["type"] == "Still image" for x in catalog["media"])} VISUALS · {len(catalog["downloads"])} DOWNLOADS'
     page = (SOURCE / 'index.html').read_text().replace('__CATALOG__', json.dumps(catalog, ensure_ascii=False).replace('</', '<\\/')).replace('__SECTIONS__', render_cards(catalog)).replace('__COUNTS__', counts)
     (OUT / 'index.html').write_text(inject_metadata(page, metadata_tags('Meridian Resource Library', 'Explore 33 guides, instructional videos, legal-community stories and research for the synthetic Meridian matter-control prototype.', 'resources/'), 'resource hub'))
+    bust_file(OUT / 'index.html')
     all_files = sorted(p for p in OUT.rglob('*') if p.is_file())
     manifest = {
         'resource_path': '/resources/',

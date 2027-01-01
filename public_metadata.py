@@ -3,8 +3,10 @@
 from html import escape
 from urllib.parse import quote
 
+from cache_bust import social_image_url
+
 PUBLIC_ORIGIN = "https://semajhtims.com/meridian"
-SOCIAL_IMAGE = PUBLIC_ORIGIN + "/social-preview.png"
+SOCIAL_IMAGE = social_image_url(PUBLIC_ORIGIN)
 LICENSE_URL = PUBLIC_ORIGIN + "/LICENSE"
 
 
