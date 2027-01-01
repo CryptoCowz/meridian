@@ -39,7 +39,7 @@ The inspected Meridian prototype is a synthetic, document-first browser demonstr
 
 The campaign’s six mechanics are **implemented and published**, with practice state separate from matter and audit state. The coordinated browser release passed 894 synthetic local acceptance checks. Three final landscape videos and three independently narrated vertical social cuts accompany the campaign, with burned-in captions, embedded English subtitle streams and matching SRT/VTT and timestamped audio-transcript handoffs. No live iManage connector, real legal-model call, tenant write, real Client Room delivery, legal advice or durable signed evidence is represented.
 
-The hosted website still serves the earlier December 27 publication. Publishing this new release, including the mission guide and campaign media, requires a separate authorization and deployment verification decision.
+The public website includes the December 30 mission-readiness publication. Any further upload, including later repairs, still requires a separate authorization and deployment verification decision.
 
 Production would need authenticated permissions, server-side ethical walls, provider contracts, approved hosting, encrypted retention, durable audit and human review. No certification, security approval or production deployment is claimed.
 

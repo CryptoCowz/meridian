@@ -879,9 +879,10 @@
     {
       "source": "downloads/meridian-browser-source-2026-12-30.zip",
       "title": "Current prototype source — December 30, 2026",
-      "description": "157 browser files with the six professional mission-readiness mechanics, local practice persistence and resets, 32-guide resource library, marketing campaign, videos and captions. Unzip at the site root; serve over local HTTP.",
+      "description": "246 browser files with the six professional mission-readiness mechanics, local practice persistence and resets, 33-guide resource library, marketing campaign, videos and captions. Unzip at the site root; serve over local HTTP.",
       "type": "Developer package",
-      "bytes": 121517982
+      "bytes": 121517982,
+      "sha256": "4f4a88ea7b18f1ebe1549e97e00b2da60509110146bc8a6bd23df14b3892d2a3"
     },
     {
       "source": "downloads/meridian-gamification-marketing-package.zip",

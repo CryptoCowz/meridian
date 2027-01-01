@@ -60,7 +60,7 @@ For deterministic captures, open the prototype with `?render=1`. Render mode nei
 
 The December 30 local release passed **38/38 professional-mission checks** on the exported build. The coordinated suites passed **186 main, 40 audit, 390 navigation, 58 expansion, 182 resource and 38 practice checks**, a total of **894**. These checks cover negative choices, persistence, reset/clear behavior, actual responsive dialog dimensions, keyboard behavior, reduced motion and no external runtime requests. They are synthetic local acceptance, not a production legal-release, security or accessibility certification.
 
-The campaign landing page, toolkit, executive brief and three mission-readiness infographic videos are separate marketing handoffs. Their package README and video captions distinguish the local demonstration from proposed production work. The hosted website remains the earlier December 27 publication until a separately authorized release. No hosting, ethical-wall, provider, retention or security setting is changed by opening the campaign.
+The campaign landing page, toolkit, executive brief and three mission-readiness infographic videos are separate marketing handoffs. Their package README and video captions distinguish the local demonstration from proposed production work. The public site includes the December 30 mission-readiness release. Further publication still requires owner approval. No hosting, ethical-wall, provider, retention or security setting is changed by opening the campaign.
 
 ## Licensing and visual direction
 

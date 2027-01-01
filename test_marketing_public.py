@@ -33,7 +33,7 @@ for name in ['meridian-browser-source-2026-12-30.zip', 'meridian-gamification-ma
     p = ROOT / 'downloads' / name
     with ZipFile(p) as z:
         check('public ZIP integrity and no HTML autoplay: ' + name, z.testzip() is None and len(z.namelist()) > 0)
-    check('public ZIP exact file identity: ' + name, hashlib.sha256(p.read_bytes()).hexdigest() in (Path('/home/ubuntu/meridian/resource-hub-manifest.json').read_text()))
+    check('public ZIP exact file identity: ' + name, hashlib.sha256(p.read_bytes()).hexdigest() in ((ROOT.parent / 'resource-hub-manifest.json').read_text()))
 with sync_playwright() as p:
     b = p.chromium.launch(**chromium_launch_options(headless=True, args=['--no-sandbox']))
     page = b.new_page(viewport={'width': 1440, 'height': 1000})
@@ -68,6 +68,22 @@ with sync_playwright() as p:
     page.goto(BASE + '/marketing/toolkit/', wait_until='networkidle')
     check('public toolkit links executive brief and buyer materials', page.locator('a[href="executive-brief.md"]').count() == 1 and page.locator('a[href="cio-objections-faq.md"]').count() == 1)
     check('public toolkit three infographics and source download', page.locator('.graphics img').count() == 3 and page.locator('a[href="../../downloads/meridian-browser-source-2026-12-30.zip"]').count() == 1)
+    page.locator('.graphics img').first.scroll_into_view_if_needed()
+    page.wait_for_function('()=>[...document.querySelectorAll(".graphics img")].every(img=>img.complete && img.naturalWidth>0)')
+    toolkit_images = page.evaluate('''()=>[...document.querySelectorAll(".graphics img")].map(img=>({src:img.getAttribute("src"), current:img.currentSrc||img.src, w:img.naturalWidth, h:img.naturalHeight, complete:img.complete}))''')
+    resolved_images = []
+    for img in toolkit_images:
+        url = urljoin(BASE + '/marketing/toolkit/', img['src'])
+        r = s.get(url, timeout=20)
+        resolved_images.append({'url': url, 'status': r.status_code, 'bytes': len(r.content), 'type': r.headers.get('Content-Type', ''), 'w': img['w'], 'h': img['h']})
+    check('toolkit infographic images resolve with non-zero size', len(resolved_images) == 3 and all(x['status'] == 200 and x['bytes'] > 0 and 'image/' in x['type'] and x['w'] > 0 and x['h'] > 0 for x in resolved_images), resolved_images)
+    download_hrefs = ['../../downloads/meridian-browser-source-2026-12-30.zip', '../../downloads/meridian-gamification-marketing-package.zip']
+    resolved_downloads = []
+    for href in download_hrefs:
+        url = urljoin(BASE + '/marketing/toolkit/', href)
+        r = s.get(url, timeout=60)
+        resolved_downloads.append({'url': url, 'status': r.status_code, 'bytes': len(r.content)})
+    check('toolkit download links resolve with non-zero size', all(x['status'] == 200 and x['bytes'] > 0 for x in resolved_downloads) and resolved_downloads[0]['bytes'] == 121517982, resolved_downloads)
     bad_toolkit = page.evaluate('()=>Promise.all([...document.querySelectorAll("a[href]")].filter(a=>!/^https?:|^#|^mailto:/.test(a.getAttribute("href"))).map(async a=>{const r=await fetch(a.href,{method:"HEAD"});return r.ok?"":a.href})).then(x=>x.filter(Boolean))')
     check('all toolkit asset links resolve', bad_toolkit == [], bad_toolkit)
     for width in (320, 390, 768, 1440):

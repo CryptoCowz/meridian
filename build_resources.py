@@ -95,7 +95,7 @@ def reader_page(item, files, docs):
 <main class="reader-layout"><aside class="reader-aside"><a href="../../">&larr; All resources</a><div class="eyebrow">{escaped(item['category'])}</div><h1>{escaped(item['title'])}</h1><p>{escaped(item['audience'])}</p><div class="guide-status">{'Historical record · original dated material retained below' if item.get('historical') else 'Current implementation guide'} · reviewed {escaped(item.get('reviewed', item['date']))}</div><a class="button" href="../../files/{escaped(item['source'])}" download>Download Markdown .md</a><div class="small-note">Source file {source} · reviewed {item.get('reviewed', item['date'])}. The published release adds professional mission-readiness practice and a dedicated video-and-marketing campaign; the six-screen product remains synthetic. Links to source scripts and private files are shown as plain text. Supporting reproduction packages are listed in the resource hub.</div></aside>
 <article class="article-body">{body}<footer class="article-footer"><p>Readiness evidence and proposed production requirements are documented in the deployment guide; see Readiness &amp; limits above.</p><a href="../../">Return to the resource hub &rarr;</a></footer></article></main>
 <footer class="site-footer"><span>MERIDIAN / RESOURCE ARCHIVE</span><span>Built for legal operations, product evaluation and governed pilot planning.</span></footer>
-<script src="../../../app.js" defer></script></body></html>'''
+<script src="../../app.js" defer></script></body></html>'''
 
 
 def main():
@@ -147,6 +147,16 @@ def main():
             shutil.copy2(SOURCE / relative, caption_target)
     for item in catalog['downloads']:
         src = SOURCE / item['source']
+        # The nested hub copy of the browser ZIP is an intentional 0-byte placeholder
+        # so the public archive does not recurse. Point the hub at the complete
+        # site-root package and keep the published size from the catalog.
+        if item['source'] == 'downloads/meridian-browser-source-2026-12-30.zip':
+            item['download'] = '../downloads/meridian-browser-source-2026-12-30.zip'
+            item['bytes'] = int(item.get('bytes') or 121517982)
+            if src.is_file() and src.stat().st_size > 0:
+                item['bytes'] = src.stat().st_size
+            item['size'] = human_size(item['bytes'])
+            continue
         if not src.is_file():
             raise SystemExit(f'Missing download source: {item["source"]}')
         item['download'] = item['source']

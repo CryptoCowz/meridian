@@ -4,7 +4,7 @@ Meridian is a synthetic, document-first governed matter control layer built on t
 
 [Live prototype](https://semajhtims.com/meridian/) · [Resource library](https://semajhtims.com/meridian/resources/) · [Buyer and pilot brief](https://semajhtims.com/meridian/pilot.html)
 
-![Meridian’s synthetic Today and Active Draft workspace](social-preview.png)
+![Meridian’s synthetic Today workspace](social-preview.png)
 
 **SIMULATION · SYNTHETIC DATA · READ-ONLY CONCEPT.** Every party, clause, source excerpt, permission, signature record, message and historical cohort is fictional. This is a local UX and governance demonstration, not legal advice, a production case-management system or a certified security boundary. It does not connect to iManage or call a legal AI model.
 
@@ -176,7 +176,7 @@ The selected license is proprietary, source-available and all rights reserved: s
 <details>
 <summary>Current public checks and dated limitations</summary>
 
-The professional-mission release is **implemented locally, not yet deployed**. The latest December 27 public release record distinguishes the published source commit from the current working tree. Hosted security/WAF 465 responses remain an unresolved hosting issue; no host rules were changed for this release.
+The professional-mission release was published on 30 December 2026 at the public origin. A January 1, 2027 repair covering hub downloads, guide readers, toolkit images, sharing previews and tablet layout is prepared for owner review and is not uploaded until separately approved. Hosted security/WAF 465 responses remain an unresolved hosting issue; no host rules were changed for this release.
 
 The December 25 Network Solutions release check used cache-busting HTTPS GET and SHA-256 comparisons for all 152 exported files. All 150 runtime assets matched the local release, including the demo, hub, readers, videos, captions and downloads. Overall result: **150/152**, not 152/152.
 

@@ -72,6 +72,7 @@ def public_toolkit():
     page = (DELIVERY / 'toolkit/index.html').read_text()
     page = page.replace('href="../marketing/', 'href="../').replace('href="../marketing"', 'href="../"')
     page = page.replace('href="../infographics/', 'href="../../media/marketing/mission-readiness/infographics/')
+    page = page.replace('src="../infographics/', 'src="../../media/marketing/mission-readiness/infographics/')
     page = page.replace('href="../LICENSE.txt"', 'href="../../LICENSE"')
     page = page.replace('href="https://semajhtims.com/meridian/pilot.html"', 'href="../../pilot.html"')
     page = page.replace('href="https://semajhtims.com/meridian/resources/"', 'href="../../resources/"')
