@@ -20,7 +20,7 @@ A firmer decision.
 
 6
 00:00:11,355 --> 00:00:16,499
-Flight Deck turns review into five readiness stages: inspect the
+Approvals turns review into five readiness stages: inspect the
 amendment;
 
 7
