@@ -7,7 +7,7 @@ File: `meridian-01-readiness-over-clicks-master-16x9.mp4`. Runtime: 74.47 second
 - **00:00.3 - 00:03.3** Professional progress, governed judgment.
 - **00:03.3 - 00:07.7** Meridian is a synthetic, document-first matter control prototype.
 - **00:07.7 - 00:10.6** A clearer record, a firmer decision.
-- **00:10.6 - 00:20.7** Flight deck turns review into five readiness stages: inspect the amendment, verify sources, test access boundaries, resolve
+- **00:10.6 - 00:20.7** Approvals turns review into five readiness stages: inspect the amendment, verify sources, test access boundaries, resolve
 - **00:20.7 - 00:22.9** review findings, record approval.
 - **00:22.9 - 00:26.1** Each stage names its objective and evidence.
 - **00:26.1 - 00:29.6** This is demonstration guidance, not production enforcement.
@@ -22,7 +22,7 @@ File: `meridian-01-readiness-over-clicks-master-16x9.mp4`. Runtime: 74.47 second
 - **00:00.3 - 00:03.3** Professional progress, governed judgment.
 - **00:03.3 - 00:07.7** Meridian is a synthetic, document-first matter control prototype.
 - **00:07.7 - 00:10.6** A clearer record, a firmer decision.
-- **00:10.6 - 00:20.7** Flight deck turns review into five readiness stages: inspect the amendment, verify sources, test access boundaries, resolve
+- **00:10.6 - 00:20.7** Approvals turns review into five readiness stages: inspect the amendment, verify sources, test access boundaries, resolve
 - **00:20.7 - 00:22.9** review findings, record approval.
 - **00:22.9 - 00:26.1** Each stage names its objective and evidence.
 - **00:26.1 - 00:29.6** This is demonstration guidance, not production enforcement.

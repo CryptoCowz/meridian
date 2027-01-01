@@ -1637,23 +1637,23 @@
     },
     {
       "path": "media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-master-16x9.srt",
-      "bytes": 2085,
-      "sha256": "882c1668304140958754a922ec339e30dd6d560dffed0b8fb625689abe8199a9"
+      "bytes": 2083,
+      "sha256": "e5c38f8d0174292be914aef283a55ef2035a64f504c445c1742a79f6f23c6957"
     },
     {
       "path": "media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-master-16x9.vtt",
-      "bytes": 2006,
-      "sha256": "55cab8435b48c1b5f2caf77e1c8ad46869c40e40959b88917b9701a0a1d7df54"
+      "bytes": 2004,
+      "sha256": "3fac4d4a079bfb7bc4515e711be16d26d12bce635c7604f7ece667063d2dc786"
     },
     {
       "path": "media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-social-9x16.srt",
-      "bytes": 979,
-      "sha256": "38e4407c43b77ddaa2d688961f00ca4a2e41794fb28333dfb774a55ca4a466be"
+      "bytes": 977,
+      "sha256": "62cf7a980c045cec6aeaf3d23966ed5e997c2f3c65721aa5d0a12fa34ecf6dce"
     },
     {
       "path": "media/marketing/mission-readiness/captions/meridian-01-readiness-over-clicks-social-9x16.vtt",
-      "bytes": 954,
-      "sha256": "8726d0a382baaeac05071e37b229a26c4bf4170f63dd67ae0100b232bf739118"
+      "bytes": 952,
+      "sha256": "42b9eba900a7bed28589c521251772d2d8d92546eb3856c9a91dd676e2885f88"
     },
     {
       "path": "media/marketing/mission-readiness/captions/meridian-02-uncertainty-is-a-skill-master-16x9.srt",
