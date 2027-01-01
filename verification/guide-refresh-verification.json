@@ -1,9 +1,9 @@
 {
-  "total": 25,
-  "passed": 25,
+  "total": 29,
+  "passed": 29,
   "checks": [
     {
-      "name": "all 31 catalog guide identities are unique",
+      "name": "all 33 catalog guide identities are unique",
       "passed": true,
       "detail": ""
     },
@@ -48,6 +48,16 @@
       "detail": ""
     },
     {
+      "name": "new December 30 guides retain their dates and synthetic boundaries",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no future 09:44 timestamps appear in new guides",
+      "passed": true,
+      "detail": ""
+    },
+    {
       "name": "navigation instructions now describe 59 controls and 15 destinations",
       "passed": true,
       "detail": ""
@@ -63,12 +73,12 @@
       "detail": ""
     },
     {
-      "name": "catalog has exactly five current sections and three source packages",
+      "name": "catalog has exactly five current sections and four source packages",
       "passed": true,
       "detail": ""
     },
     {
-      "name": "nine video masters are retained without adding replacement videos",
+      "name": "fifteen videos retain nine earlier videos and add six mission-readiness videos",
       "passed": true,
       "detail": ""
     },
@@ -100,10 +110,20 @@
     {
       "name": "every reader relative link resolves beside its bundled assets",
       "passed": true,
-      "detail": "248"
+      "detail": "264"
     },
     {
       "name": "readers load the bundled styled layout and reader behavior",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "every reader script resolves beside the resource hub assets",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "reader stylesheet and script tags carry content-hash cache busters",
       "passed": true,
       "detail": ""
     },
@@ -123,17 +143,17 @@
       "detail": "24 pages"
     },
     {
-      "name": "hub first visit explains guide reviews and historical records",
+      "name": "hub first visit links to campaign and four-week pilot with collapsed historical archives",
       "passed": true,
       "detail": ""
     }
   ],
-  "guide_count": 31,
+  "guide_count": 33,
   "historical_snapshots": [
     "four-screen-build-notes.md",
     "instructional-server-setup.md",
     "webserver-manual.md"
   ],
-  "video_masters": 9,
+  "video_masters": 15,
   "blueprint_pdf_pages": 24
 }

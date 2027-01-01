@@ -1,6 +1,6 @@
-@import url('./fonts/Inter.css');
-@import url('./fonts/IBM.css');
-@import url('./fonts/Source.css');
+@import url('./fonts/Inter.css?v=5c9f536ab5');
+@import url('./fonts/IBM.css?v=c4cd3acff1');
+@import url('./fonts/Source.css?v=bd0172bcc6');
 
 :root {
   --bg: #090B0F;
@@ -13,7 +13,7 @@
   --text: #F1F5F9;
   --text2: #CBD5E1;
   --muted: #94A3B8;
-  --dim: #64748B;
+  --dim: #7C8794;
   --cyan: #38BDF8;
   --cyan-dim: #1E3A4C;
   --green: #22C55E;

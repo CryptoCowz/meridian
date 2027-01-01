@@ -90,6 +90,39 @@ def bust_file(html_path: Path) -> bool:
     return False
 
 
+def bust_css(css_path: Path) -> bool:
+    original = css_path.read_text()
+
+    def replace_import(match: re.Match[str]) -> str:
+        url = match.group('url')
+        asset = resolve_asset(css_path, url)
+        if asset is None:
+            return match.group(0)
+        quote = match.group('quote')
+        return f"{match.group('prefix')}{quote}{versioned_url(url, asset)}{quote}{match.group('suffix')}"
+
+    updated = IMPORT_RE.sub(replace_import, original)
+    if updated != original:
+        css_path.write_text(updated)
+        return True
+    return False
+
+
+def bust_css_tree(root: Path) -> int:
+    changed = 0
+    # Imported files first so a parent stylesheet hash includes the child tag.
+    paths = sorted(root.rglob('*.css'), key=lambda path: len(path.parts), reverse=True)
+    for _ in range(4):
+        round_changed = 0
+        for path in paths:
+            if bust_css(path):
+                round_changed += 1
+        changed += round_changed
+        if not round_changed:
+            break
+    return changed
+
+
 def bust_tree(root: Path) -> int:
     changed = 0
     for path in sorted(root.rglob('*.html')):
@@ -114,15 +147,17 @@ def main() -> None:
         ROOT / 'resource-hub' / 'marketing' / 'index.html',
         ROOT / 'resource-hub' / 'marketing' / 'toolkit' / 'index.html',
     ]
+    css_changed = bust_css_tree(ROOT)
     changed = [str(path.relative_to(ROOT)) for path in targets if path.is_file() and bust_file(path)]
     dist = ROOT / 'dist'
     if dist.is_dir():
+        css_changed += bust_css_tree(dist)
         changed.extend(
             str(path.relative_to(ROOT))
             for path in sorted(dist.rglob('*.html'))
             if bust_file(path)
         )
-    print(f'Cache-bust tags updated in {len(changed)} HTML files')
+    print(f'Cache-bust tags updated in {len(changed)} HTML files and {css_changed} CSS imports')
     for name in changed:
         print(name)
 
