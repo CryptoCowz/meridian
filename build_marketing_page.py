@@ -46,6 +46,8 @@ def public_campaign():
     page = page.replace(old_video, 'Three final 16:9 masters and three vertical social cuts are ready to watch. All six have stereo audio, burned-in captions, optional embedded English captions and downloadable SRT/VTT sidecars with timestamped transcripts. Playback is on demand; nothing loads until you select Play.')
     page = re.sub(r'Final master delivered outside the marketing ZIP[^<]+', 'Final master ready. Select Play to watch with optional English captions.', page)
     page = re.sub(r'Developer handoff / delivered video paths \+ accessibility.*?</details>', '<details class="production-paths"><summary>Video, captions and accessibility handoff</summary><p>Download each landscape master or vertical cut below. All caption sidecars, timestamped transcripts and the portable marketing toolkit are linked here. No autoplay or remote media is loaded. The interface is an original Meridian design inspired by mission consoles, not an official SpaceX product or logo.</p></details>', page, flags=re.S)
+    page = page.replace('<details class="production-paths"><summary><details class="production-paths"><summary>', '<details class="production-paths"><summary>')
+    page = page.replace('</p></details></details>', '</p></details>')
     page = page.replace('LOCAL MISSION RELEASE', 'PUBLISHED MISSION RELEASE')
     page = page.replace('CAMPAIGN 01 / DEC 2026', 'PUBLISHED / DEC 30, 2026')
     page = page.replace('LOCAL RELEASE 01', 'PUBLIC RELEASE / DEC 30')

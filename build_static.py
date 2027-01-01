@@ -8,7 +8,7 @@ from build_resources import main as build_resources_main
 from build_marketing_page import main as build_marketing_main, VIDEOS, DELIVERY
 from zipfile import ZIP_DEFLATED, ZipFile
 from public_metadata import metadata_tags, inject_metadata
-from cache_bust import bust_file, bust_tree
+from cache_bust import bust_css_tree, bust_file, bust_tree
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'dist'
@@ -55,6 +55,7 @@ def main():
         dest = OUT / name
         dest.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(src, dest)
+    bust_css_tree(OUT)
     public = json.loads((OUT / 'publishing-metadata.json').read_text())
     for name in ('index.html', 'pilot.html'):
         source = OUT / name
